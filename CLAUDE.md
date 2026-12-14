@@ -20,7 +20,9 @@ js/session.js  Session engine + question types Q.meaning/reverse/listen/cloze/wr
 js/views.js    screens: home, unit, list, settings; startLesson()
 js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session)
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
-scripts/make_icons.py   (scripts/make_audio.py comes in stage 2)
+scripts/make_icons.py, scripts/make_audio.py (edge-tts clips; requirements.txt)
+audio/clips/*.mp3 + audio/clips.json  natural-voice clip per English text (text -> file); Speech.say() plays
+               the clip, built-in TTS only as fallback. Keys = exact text passed to Speech.say() (cleanSpeak for phrases).
 sources/       full transcripts / book text — in .gitignore, NEVER commit
 ```
 **After changing any app file, bump `CACHE` in `sw.js`** (e.g. `fge-v2`), or phones keep the old version.
@@ -64,9 +66,9 @@ last `en` = `full` exactly. The app highlights new words automatically; `added` 
 
 ## Content commands (the user says these in Mongolian)
 - **"Friends S01E02 нэм"** → read `sources/friends/s01e02.txt` (or `.srt` for timestamps) → choose 12 phrases →
-  write `data/friends/s01e02.json` → (stage 2: run `scripts/make_audio.py s01e02`) → add the unit to `data/index.json` → commit & push.
+  write `data/friends/s01e02.json` → add the unit to `data/index.json` → run `python scripts/make_audio.py` → commit & push.
 - **"Galí Ch1.2 нэм"** → read that section from `sources/gali/` (book PDF page = book page + 14) →
-  10 terms, 5 patterns, 3 layered sentences → JSON → MP3 → index → commit & push.
+  10 terms, 5 patterns, 3 layered sentences → JSON → index → `python scripts/make_audio.py` → commit & push.
 - **"Лекц нэм: [файл]"** → read from `sources/lecture/` → JSON → MP3 → index → push.
 - **"Долоо хоногийн багц"** → the next 5 episodes + the next 2 Galí sections in one go.
 
@@ -88,5 +90,6 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 
 ## Stages
 - [x] Stage 1: base, PWA, item bank, SRS, home, Friends Lv1–3, Galí Lv1–3, XP/streak/goal, export/import, S01E01 + Galí 1.1
-- [ ] Stage 2: make_audio.py (edge-tts), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
+- [x] Natural-voice clips (make_audio.py, Jenny/Guy) — pulled forward from stage 2 at the user's request
+- [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, lecture section, finalize this file

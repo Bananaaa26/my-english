@@ -42,7 +42,7 @@ async function init() {
   document.addEventListener('touchend', () => { if (State.data.settings.sound) Sfx.ensure(); }, { once: true, passive: true });
 
   try {
-    await Content.load();
+    await Promise.all([Content.load(), Speech.loadClips()]);
   } catch (e) {
     $('#view').innerHTML = '';
     $('#view').append(h('div.card', h('h2', '⚠️ Контент ачаалж чадсангүй'),

@@ -33,6 +33,7 @@ const Session = {
       else return this.finish();
     }
     const q = c.queue[c.i], item = Content.get(q.id);
+    Speech.prefetch([cleanSpeak(item.en || ''), item.quote, item.example, item.full]);
     const total = c.opts.type === 'endless' ? null : c.queue.length;
     view.innerHTML = '';
     const top = h('div.s-top',
@@ -221,7 +222,7 @@ const Q = {
         h('button.chip', { type: 'button', onclick: () => play(0.7) }, '🐢 0.7x'),
         h('button.chip', { type: 'button', onclick: () => play(1) }, '1.0x')));
     mc(ctx, prompt, options(it, 'en'), it.en);
-    setTimeout(() => play(1), 250);
+    play(1);   // inside the tap that opened the question, so iOS allows sound
   },
 
   cloze(ctx) {

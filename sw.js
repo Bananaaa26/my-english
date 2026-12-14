@@ -1,5 +1,5 @@
 /* sw.js — offline cache. Bump CACHE whenever app files change. */
-const CACHE = 'fge-v2';
+const CACHE = 'fge-v3';
 const SHELL = [
   './', 'index.html', 'style.css', 'manifest.json',
   'js/util.js', 'js/store.js', 'js/srs.js', 'js/session.js', 'js/views.js', 'js/app.js',
@@ -17,14 +17,14 @@ self.addEventListener('activate', e => {
 });
 
 // Stale-while-revalidate: answer from cache at once (fast on slow internet),
-// refresh the cache in the background. Audio is left to the browser (range requests).
+// refresh the cache in the background. Range requests (audio streaming) go straight to the network.
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== location.origin || url.pathname.includes('/audio/')) return;
-  // data/*.json: network first (new episodes show up at once), cache after 2.5 s or offline
-  if (url.pathname.includes('/data/')) {
+  if (url.origin !== location.origin || req.headers.has('range')) return;
+  // data/*.json and audio/clips.json: network first (new episodes show up at once), cache after 2.5 s or offline
+  if (url.pathname.includes('/data/') || url.pathname.endsWith('/clips.json')) {
     e.respondWith(caches.open(CACHE).then(cache => new Promise(resolve => {
       let done = false;
       const fromCache = () => cache.match(req, { ignoreSearch: true }).then(c => {

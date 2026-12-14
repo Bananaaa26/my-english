@@ -176,19 +176,55 @@ function clozeNode(sentence, part, fill) {
     sentence.slice(i + part.length));
 }
 
-/* ---------- speech (browser TTS; MP3 files take over in stage 2) ---------- */
+/* ---------- speech ----------
+   Natural neural-voice MP3 clips (audio/clips.json, made by scripts/make_audio.py);
+   the browser's built-in voice is only a fallback for texts without a clip. */
 const Speech = {
   voice: null,
+  clips: {},      // text -> mp3 path
+  blobs: {},      // mp3 path -> object URL (pre-loaded, also works offline)
+  audio: null,
   init() {
     if (!('speechSynthesis' in window)) return;
     const choose = () => {
       const vs = speechSynthesis.getVoices().filter(v => /^en[-_]US/i.test(v.lang));
-      this.voice = vs.find(v => /samantha|jenny|aria|google us/i.test(v.name)) || vs[0] || null;
+      this.voice = vs.find(v => /premium|enhanced|siri/i.test(v.name)) ||
+        vs.find(v => /samantha|jenny|aria|google us/i.test(v.name)) || vs[0] || null;
     };
     choose();
     speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', choose);
   },
+  async loadClips() {
+    try { this.clips = await fetchJSON('audio/clips.json'); } catch (e) { this.clips = {}; }
+  },
+  prefetch(texts) {
+    texts.forEach(t => {
+      const f = t && this.clips[t.trim()];
+      if (!f || this.blobs[f]) return;
+      this.blobs[f] = 'pending';
+      fetch(f).then(r => r.ok ? r.blob() : null)
+        .then(b => { if (b) this.blobs[f] = URL.createObjectURL(b); else delete this.blobs[f]; })
+        .catch(() => { delete this.blobs[f]; });
+    });
+  },
   say(text, rate) {
+    rate = rate || 1;
+    const f = this.clips[String(text || '').trim()];
+    if (f) {
+      if ('speechSynthesis' in window) speechSynthesis.cancel();
+      if (!this.audio) this.audio = new Audio();
+      const a = this.audio, b = this.blobs[f];
+      a.pause();
+      a.src = b && b !== 'pending' ? b : f;
+      a.defaultPlaybackRate = rate; a.playbackRate = rate;
+      a.play().catch(err => { if (err && err.name !== 'AbortError') this.tts(text, rate); });
+      this.prefetch([text]);
+      return;
+    }
+    this.tts(text, rate);
+  },
+  tts(text, rate) {
+    if (this.audio) this.audio.pause();
     if (!('speechSynthesis' in window)) { toast('Энэ хөтөч дуу унших боломжгүй'); return; }
     speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
