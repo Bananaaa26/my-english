@@ -1,0 +1,203 @@
+{
+ "id": "ch04_s1",
+ "type": "gali",
+ "chapter": 4,
+ "section": "4.1",
+ "title": "4.1 The Efficient Allocation",
+ "title_mn": "4.1 Үр ашигтай хуваарилалт",
+ "pages": "98–100",
+ "terms": [
+  {
+   "id": "g-ch04s1-t01",
+   "term": "efficient allocation",
+   "mn": "үр ашигтай хуваарилалт",
+   "explain_mn": "Технологи, хүсэл сонирхол өгөгдсөн үед төлөөлөх өрхийн сайн сайхныг хамгийн их болгох нөөцийн хуваарилалт.",
+   "quote": "The efficient allocation associated with the model economy described in chapter 3 can be determined by solving the problem facing a benevolent social planner seeking to maximize the representative household's welfare, given technology and preferences.",
+   "in_quote": "efficient allocation",
+   "page": 98
+  },
+  {
+   "id": "g-ch04s1-t02",
+   "term": "decentralized economy",
+   "mn": "төвлөрсөн бус (зах зээлийн) эдийн засаг",
+   "explain_mn": "Өрх, пүүс бүр өөрийн ашгийг бие даан оновчилж, үнээр дамжин зохицдог эдийн засаг; төлөвлөгчийн шийдтэй харьцуулдаг.",
+   "quote": "To start, that model's efficient allocation is characterized and shown to correspond to the equilibrium allocation of the decentralized economy under monopolistic competition and flexible prices once an appropriately chosen subsidy is in place.",
+   "in_quote": "decentralized economy",
+   "page": 98
+  },
+  {
+   "id": "g-ch04s1-t03",
+   "term": "simple rules",
+   "mn": "энгийн (бодлогын) дүрмүүд",
+   "explain_mn": "Ажиглагдах хувьсагчид (инфляци, гарц) хариу үзүүлдэг, бодит амьдралд хэрэгжүүлж болох бодлогын дүрэм.",
+   "quote": "That observation motivates the introduction of rules that a central bank could arguably follow in practice (labeled as simple rules), and the development of a welfare-based criterion to evaluate the relative desirability of those rules.",
+   "in_quote": "simple rules",
+   "page": 98
+  },
+  {
+   "id": "g-ch04s1-t04",
+   "term": "constant money growth rule",
+   "mn": "мөнгөний тогтмол өсөлтийн дүрэм",
+   "explain_mn": "Мөнгөний нийлүүлэлтийг үе бүрт тогтмол хувиар өсгөх (Фридманы k-хувийн) энгийн дүрэм.",
+   "quote": "An illustration of that approach to policy evaluation is provided by analyzing the properties of two examples of such simple rules: a Taylor rule and a constant money growth rule.",
+   "in_quote": "constant money growth rule",
+   "page": 98
+  },
+  {
+   "id": "g-ch04s1-t05",
+   "term": "observable (variable)",
+   "mn": "ажиглагдах (хувьсагч)",
+   "explain_mn": "Бодит өгөгдлөөр шууд хэмжиж болох хувьсагч; байгалийн хүү ажиглагдахгүй тул түүнд суурилсан дүрэм хэрэгжүүлэхэд хэцүү.",
+   "quote": "But an argument is given that none of those rules seems a likely candidate to guide monetary policy in practice, for they all require that the central bank responds contemporaneously to changes in a variable—the natural rate of interest—that is not observable in actual economies.",
+   "in_quote": "not observable",
+   "page": 98
+  },
+  {
+   "id": "g-ch04s1-t06",
+   "term": "concavity",
+   "mn": "хотгор (concave) байдал",
+   "explain_mn": "Функцийн ахиу өгөөж буурах шинж; ашигт байдал, үйлдвэрлэлийн функц хотгор тул жигд хуваарилалт оновчтой.",
+   "quote": "That result is a consequence of all goods entering the utility function symmetrically, combined with concavity of utility and production functions, identical for all goods.",
+   "in_quote": "concavity",
+   "page": 99
+  },
+  {
+   "id": "g-ch04s1-t07",
+   "term": "marginal rate of substitution (MRS)",
+   "mn": "орлуулалтын ахиу норм",
+   "explain_mn": "Ашигт байдлыг тогтмол барихад нэг нэгж ажлын цагийг хэдэн нэгж хэрэглээгээр нөхөх шаардлагатайг харуулна (−U_n/U_c).",
+   "quote": "Once that symmetric allocation is imposed, the remaining condition defining the efficient allocation, equation (3), equates the marginal rate of substitution between consumption and employment to the corresponding marginal rate of transformation (which in turn equals the marginal product of labor).",
+   "in_quote": "marginal rate of substitution",
+   "page": 99
+  },
+  {
+   "id": "g-ch04s1-t08",
+   "term": "marginal rate of transformation (MRT)",
+   "mn": "хувиргалтын ахиу норм",
+   "explain_mn": "Нэмэлт нэг нэгж хөдөлмөрөөр хэдэн нэгж бараа үйлдвэрлэж болохыг харуулна; энд хөдөлмөрийн ахиу бүтээгдэхүүнтэй тэнцүү.",
+   "quote": "Note also that the latter condition coincides with the one determining the equilibrium allocation of the classical monetary model (with perfect competition and fully flexible prices) analyzed in chapter 2.",
+   "in_quote": "coincides with",
+   "page": 99
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch04s1-p01",
+   "pattern": "X is shown to correspond to Y",
+   "mn": "X нь Y-тэй тохирч байгааг харуулна",
+   "example": "The efficient allocation is shown to correspond to the flexible price equilibrium.",
+   "example_mn": "Үр ашигтай хуваарилалт уян үнийн тэнцвэртэй тохирч байгааг харуулна.",
+   "blank": "shown to correspond to",
+   "page": 98
+  },
+  {
+   "id": "g-ch04s1-p02",
+   "pattern": "X can be attained by means of Y",
+   "mn": "X-д Y-ийн тусламжтайгаар хүрч болно",
+   "example": "Price stability can be attained by means of an appropriate interest rate rule.",
+   "example_mn": "Үнийн тогтвортой байдалд зохистой хүүгийн дүрмийн тусламжтайгаар хүрч болно.",
+   "blank": "by means of",
+   "page": 98
+  },
+  {
+   "id": "g-ch04s1-p03",
+   "pattern": "X seems a likely candidate to ...",
+   "mn": "X нь ...-х магадлалтай нэр дэвшигч мэт",
+   "example": "None of these rules seems a likely candidate to guide policy in practice.",
+   "example_mn": "Эдгээр дүрмийн аль нь ч бодлогыг практикт чиглүүлэх магадлалтай мэт харагдахгүй байна.",
+   "blank": "a likely candidate to",
+   "page": 98
+  },
+  {
+   "id": "g-ch04s1-p04",
+   "pattern": "X motivates the introduction of Y",
+   "mn": "X нь Y-ийг нэвтрүүлэх шалтгаан болдог",
+   "example": "The data problem motivates the introduction of simpler rules.",
+   "example_mn": "Өгөгдлийн асуудал илүү энгийн дүрмүүдийг нэвтрүүлэх шалтгаан болдог.",
+   "blank": "motivates the introduction of",
+   "page": 98
+  },
+  {
+   "id": "g-ch04s1-p05",
+   "pattern": "X equates A to B",
+   "mn": "X нь А-г Б-тэй тэнцүүлдэг",
+   "example": "The optimality condition equates the real wage to the marginal product of labor.",
+   "example_mn": "Оновчлолын нөхцөл бодит цалинг хөдөлмөрийн ахиу бүтээгдэхүүнтэй тэнцүүлдэг.",
+   "blank": "equates",
+   "page": 99
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch04s1-l01",
+   "page": 98,
+   "full": "As it will be demonstrated, when prices are sticky, that allocation can be attained by means of a policy that fully stabilizes the price level.",
+   "layers": [
+    {
+     "en": "That allocation can be attained.",
+     "mn": "Тэр хуваарилалтад хүрч болно.",
+     "added": "гол цөм: That allocation + can be attained (хүрч болно)"
+    },
+    {
+     "en": "That allocation can be attained by means of a policy that fully stabilizes the price level.",
+     "mn": "Үнийн түвшинг бүрэн тогтворжуулах бодлогын тусламжтайгаар тэр хуваарилалтад хүрч болно.",
+     "added": "by means of a policy that fully stabilizes the price level"
+    },
+    {
+     "en": "As it will be demonstrated, when prices are sticky, that allocation can be attained by means of a policy that fully stabilizes the price level.",
+     "mn": "Цааш харуулахчлан, үнэ хатуу үед үнийн түвшинг бүрэн тогтворжуулах бодлогоор тэр хуваарилалтад хүрч болно.",
+     "added": "As it will be demonstrated · when prices are sticky"
+    }
+   ]
+  },
+  {
+   "id": "g-ch04s1-l02",
+   "page": 98,
+   "full": "But an argument is given that none of those rules seems a likely candidate to guide monetary policy in practice, for they all require that the central bank responds contemporaneously to changes in a variable—the natural rate of interest—that is not observable in actual economies.",
+   "layers": [
+    {
+     "en": "None of those rules seems a likely candidate to guide monetary policy.",
+     "mn": "Тэдгээр дүрмийн аль нь ч мөнгөний бодлогыг чиглүүлэх магадлалтай мэт харагдахгүй.",
+     "added": "гол цөм: None of those rules + seems a likely candidate to ..."
+    },
+    {
+     "en": "None of those rules seems a likely candidate to guide monetary policy in practice, for they all require that the central bank responds to changes in a variable.",
+     "mn": "... практикт ..., учир нь бүгд төв банкнаас нэг хувьсагчийн өөрчлөлтөд хариу үзүүлэхийг шаарддаг.",
+     "added": "in practice · for (учир нь) they all require that ..."
+    },
+    {
+     "en": "None of those rules seems a likely candidate to guide monetary policy in practice, for they all require that the central bank responds contemporaneously to changes in a variable that is not observable in actual economies.",
+     "mn": "... учир нь бүгд төв банкнаас бодит эдийн засагт ажиглагдахгүй хувьсагчийн өөрчлөлтөд нэгэн зэрэг хариу үзүүлэхийг шаарддаг.",
+     "added": "contemporaneously (нэгэн зэрэг) · that is not observable in actual economies"
+    },
+    {
+     "en": "But an argument is given that none of those rules seems a likely candidate to guide monetary policy in practice, for they all require that the central bank responds contemporaneously to changes in a variable—the natural rate of interest—that is not observable in actual economies.",
+     "mn": "Гэвч эдгээр дүрмийн аль нь ч мөнгөний бодлогыг практикт чиглүүлэх магадлалтай биш гэсэн үндэслэл гаргана, учир нь бүгд төв банкнаас бодит эдийн засагт ажиглагдахгүй хувьсагч — байгалийн хүүгийн — өөрчлөлтөд нэгэн зэрэг хариу үзүүлэхийг шаарддаг.",
+     "added": "But an argument is given that · —the natural rate of interest— (тайлбар)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch04s1-l03",
+   "page": 99,
+   "full": "That result is a consequence of all goods entering the utility function symmetrically, combined with concavity of utility and production functions, identical for all goods.",
+   "layers": [
+    {
+     "en": "That result is a consequence of all goods entering the utility function symmetrically.",
+     "mn": "Энэ үр дүн нь бүх бараа ашигт байдлын функцэд тэгш хэмтэй ордгийн үр дагавар юм.",
+     "added": "гол цөм: That result + is a consequence of (-ийн үр дагавар) + ..."
+    },
+    {
+     "en": "That result is a consequence of all goods entering the utility function symmetrically, combined with concavity of utility and production functions.",
+     "mn": "Энэ үр дүн нь бүх бараа ашигт байдлын функцэд тэгш хэмтэй орох, мөн ашигт байдал, үйлдвэрлэлийн функц хотгор байхын хамтын үр дагавар юм.",
+     "added": "combined with concavity of utility and production functions"
+    },
+    {
+     "en": "That result is a consequence of all goods entering the utility function symmetrically, combined with concavity of utility and production functions, identical for all goods.",
+     "mn": "Энэ үр дүн нь бүх бараа ашигт байдлын функцэд тэгш хэмтэй орох, мөн бүх барааны хувьд ижил хотгор ашигт байдал, үйлдвэрлэлийн функцийн хамтын үр дагавар юм.",
+     "added": "identical for all goods"
+    }
+   ]
+  }
+ ]
+}

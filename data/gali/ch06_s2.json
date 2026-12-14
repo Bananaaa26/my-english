@@ -1,0 +1,216 @@
+{
+ "id": "ch06_s2",
+ "type": "gali",
+ "chapter": 6,
+ "section": "6.2",
+ "title": "6.2 Equilibrium",
+ "title_mn": "6.2 Тэнцвэр (хатуу цалин ба үнэтэй загвар)",
+ "pages": "170–177",
+ "terms": [
+  {
+   "id": "g-ch06s2-t01",
+   "term": "labor demand equation",
+   "mn": "хөдөлмөрийн эрэлтийн тэгшитгэл",
+   "explain_mn": "Технологи өгөгдсөн үед гарцаас хамааруулж ажил эрхлэлтийг тодорхойлох тэгшитгэл.",
+   "quote": "which can be thought of as a labor demand equation, determining employment as a function of output, given technology.",
+   "in_quote": "labor demand equation",
+   "page": 171
+  },
+  {
+   "id": "g-ch06s2-t02",
+   "term": "real wage gap",
+   "mn": "бодит цалингийн зөрүү",
+   "explain_mn": "Бодит цалин ба байгалийн бодит цалингийн зөрүү: ω̃ = ω − ωⁿ.",
+   "quote": "A new variable, the real wage gap, is introduced and denoted by ωt and formally defined as",
+   "in_quote": "real wage gap",
+   "page": 171
+  },
+  {
+   "id": "g-ch06s2-t03",
+   "term": "natural real wage",
+   "mn": "байгалийн бодит цалин",
+   "explain_mn": "Нэрлэсэн хатуу байдал байхгүй үед тогтох бодит цалин; технологийн цочролоор өөрчлөгдөнө.",
+   "quote": "is the natural real wage, that is, the real wage that would prevail in the absence of nominal rigidities",
+   "in_quote": "natural real wage",
+   "page": 171
+  },
+  {
+   "id": "g-ch06s2-t04",
+   "term": "identity",
+   "mn": "адилтгал (тодорхойлолтоор үнэн тэнцэтгэл)",
+   "explain_mn": "Зан төлөвөөс үл хамааран тодорхойлолтоор үргэлж биелэх тэнцэтгэл.",
+   "quote": "In addition, there is an identity relating the changes in the wage gap to price inflation, wage inflation, and the natural wage",
+   "in_quote": "identity",
+   "page": 172
+  },
+  {
+   "id": "g-ch06s2-t05",
+   "term": "predetermined variable",
+   "mn": "урьдчилан тодорхойлогдсон хувьсагч",
+   "explain_mn": "Өмнөх үеэс утга нь тогтсон, цочролд шууд үсрэх боломжгүй хувьсагч (жишээ нь ωₜ₋₁).",
+   "quote": "contains three non-predetermined variables and one predetermined variable",
+   "in_quote": "one predetermined variable",
+   "page": 174
+  },
+  {
+   "id": "g-ch06s2-t06",
+   "term": "lower bound",
+   "mn": "доод хязгаар",
+   "explain_mn": "Тэнцвэр цорын ганц байхад шаардагдах коэффициентийн хамгийн бага утга.",
+   "quote": "As φy increases, the lower bound on φp + φw consistent with a unique equilibrium declines",
+   "in_quote": "lower bound",
+   "page": 175
+  },
+  {
+   "id": "g-ch06s2-t07",
+   "term": "wage spell",
+   "mn": "цалин өөрчлөгдөлгүй үргэлжлэх хугацаа",
+   "explain_mn": "Нэг цалин шинэчлэгдэх хүртэл хэвээр үлдэх хугацаа; θw = 3/4 бол дунджаар 4 улирал.",
+   "quote": "In addition, θw = 3/4 is set, which implies an average duration of wage spells of four quarters.",
+   "in_quote": "wage spells",
+   "page": 176
+  },
+  {
+   "id": "g-ch06s2-t08",
+   "term": "percentage point",
+   "mn": "хувийн нэгж (п.п.)",
+   "explain_mn": "Хувиар илэрхийлсэн хоёр хэмжигдэхүүний шууд зөрүү; 2%-аас 3% болбол 1 п.п.",
+   "quote": "The policy intervention consists of an increase of 0.25 percentage points in the exogenous component of the interest rate rule.",
+   "in_quote": "percentage points",
+   "page": 176
+  },
+  {
+   "id": "g-ch06s2-t09",
+   "term": "unemployment rate",
+   "mn": "ажилгүйдлийн түвшин",
+   "explain_mn": "Ажиллах хүчний дотор ажилгүй хүмүүсийн эзлэх хувь.",
+   "quote": "In addition, we set ϵw = 4.5, a value that is justified in the next chapter as being consistent with an average unemployment rate of 5 percent.",
+   "in_quote": "unemployment rate",
+   "page": 177
+  },
+  {
+   "id": "g-ch06s2-t10",
+   "term": "muted response",
+   "mn": "сул (бүдгэрсэн) хариу урвал",
+   "explain_mn": "Цочролд хүлээгдсэнээс бага хэмжээгээр хариу үзүүлэх.",
+   "quote": "The presence of both sticky wages and prices (responses shown by the lines with circles) generates, not surprisingly, a more muted response of wage inflation.",
+   "in_quote": "muted response",
+   "page": 177
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch06s2-p01",
+   "pattern": "X is to be understood as referring to Y",
+   "mn": "X-ийг Y-г хэлж байна гэж ойлгох ёстой",
+   "example": "Natural output is to be understood as referring to output under flexible wages and prices.",
+   "example_mn": "Байгалийн гарцыг уян цалин, үнэтэй үеийн гарц гэж ойлгох ёстой.",
+   "blank": "is to be understood as referring to",
+   "page": 171
+  },
+  {
+   "id": "g-ch06s2-p02",
+   "pattern": "The intuition for X rests on the idea that Y",
+   "mn": "X-ийн цаад санаа нь Y гэсэн санаанд тулгуурладаг",
+   "example": "The intuition for this result rests on the idea that firms look ahead.",
+   "example_mn": "Энэ үр дүнгийн цаад санаа нь пүүсүүд ирээдүйг харж ажилладаг гэсэн санаанд тулгуурладаг.",
+   "blank": "rests on the idea that",
+   "page": 174
+  },
+  {
+   "id": "g-ch06s2-p03",
+   "pattern": "Not surprisingly, ...",
+   "mn": "Гайхах зүйлгүй, ...",
+   "example": "Not surprisingly, wage rigidity changes the response of real wages.",
+   "example_mn": "Гайхах зүйлгүй, цалингийн хатуу байдал бодит цалингийн хариу урвалыг өөрчилдөг.",
+   "blank": "Not surprisingly",
+   "page": 175
+  },
+  {
+   "id": "g-ch06s2-p04",
+   "pattern": "In order to disentangle the role played by X, ...",
+   "mn": "X-ийн гүйцэтгэх үүргийг салгаж харахын тулд ...",
+   "example": "In order to disentangle the role played by each rigidity, we compare three calibrations.",
+   "example_mn": "Хатуу байдал тус бүрийн үүргийг салгаж харахын тулд гурван калибровкыг харьцуулна.",
+   "blank": "disentangle the role played by",
+   "page": 176
+  },
+  {
+   "id": "g-ch06s2-p05",
+   "pattern": "X seems to accord with the empirical evidence",
+   "mn": "X эмпирик нотолгоотой нийцэж байх шиг байна",
+   "example": "A four-quarter duration seems to accord with the empirical evidence.",
+   "example_mn": "Дөрвөн улирлын үргэлжлэх хугацаа эмпирик нотолгоотой нийцэж байх шиг байна.",
+   "blank": "accord with",
+   "page": 176
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch06s2-l01",
+   "page": 174,
+   "full": "An implication of that result is that the allocation associated with the equilibrium with flexible prices and wages cannot be attained in the presence of nominal rigidities in both goods and labor markets.",
+   "layers": [
+    {
+     "en": "An implication of that result is that the allocation cannot be attained.",
+     "mn": "Тэр үр дүнгийн нэг үр дагавар нь тухайн хуваарилалтад хүрэх боломжгүй гэдэг.",
+     "added": "гол цөм: An implication of X + is that + ..."
+    },
+    {
+     "en": "An implication of that result is that the allocation associated with the equilibrium with flexible prices and wages cannot be attained.",
+     "mn": "... уян үнэ ба цалинтай тэнцвэрийн хуваарилалтад хүрэх боломжгүй ...",
+     "added": "associated with the equilibrium with flexible prices and wages"
+    },
+    {
+     "en": "An implication of that result is that the allocation associated with the equilibrium with flexible prices and wages cannot be attained in the presence of nominal rigidities in both goods and labor markets.",
+     "mn": "Тэр үр дүнгийн нэг үр дагавар нь бараа ба хөдөлмөрийн аль алинд нь нэрлэсэн хатуу байдал байвал уян үнэ, цалинтай тэнцвэрийн хуваарилалтад хүрэх боломжгүй гэдэг.",
+     "added": "in the presence of nominal rigidities in both goods and labor markets"
+    }
+   ]
+  },
+  {
+   "id": "g-ch06s2-l02",
+   "page": 174,
+   "full": "The intuition for the previous result rests on the idea that in order for the constraints on price and wage setting not to be binding (and hence, not to distort the equilibrium allocation) all firms and workers should view their current prices and wages as the desired ones.",
+   "layers": [
+    {
+     "en": "All firms and workers should view their current prices and wages as the desired ones.",
+     "mn": "Бүх пүүс, ажилчид одоогийн үнэ, цалингаа хүссэн түвшин гэж үзэх ёстой.",
+     "added": "гол цөм: All firms and workers + should view X as Y"
+    },
+    {
+     "en": "In order for the constraints on price and wage setting not to be binding, all firms and workers should view their current prices and wages as the desired ones.",
+     "mn": "Үнэ, цалин тогтоох хязгаарлалт үйлчлэхгүй байхын тулд бүх пүүс, ажилчид одоогийн үнэ, цалингаа хүссэн түвшин гэж үзэх ёстой.",
+     "added": "In order for X not to be binding"
+    },
+    {
+     "en": "The intuition for the previous result rests on the idea that in order for the constraints on price and wage setting not to be binding (and hence, not to distort the equilibrium allocation) all firms and workers should view their current prices and wages as the desired ones.",
+     "mn": "Өмнөх үр дүнгийн цаад санаа нь: үнэ, цалин тогтоох хязгаарлалт үйлчлэхгүй (тиймээс тэнцвэрийн хуваарилалтыг гажуудуулахгүй) байхын тулд бүх пүүс, ажилчид одоогийн үнэ, цалингаа хүссэн түвшин гэж үзэх ёстой гэсэн санаанд тулгуурладаг.",
+     "added": "The intuition for ... rests on the idea that · (and hence, not to distort ...)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch06s2-l03",
+   "page": 177,
+   "full": "The large decline in prices in turn leads to a rise in the average real wage that, in turn, dampens (and eventually overturns) the effects of the activity decline on price inflation.",
+   "layers": [
+    {
+     "en": "The large decline in prices leads to a rise in the average real wage.",
+     "mn": "Үнийн огцом бууралт дундаж бодит цалинг өсгөдөг.",
+     "added": "гол цөм: The decline in prices + leads to + a rise in the real wage"
+    },
+    {
+     "en": "The large decline in prices in turn leads to a rise in the average real wage that dampens the effects of the activity decline on price inflation.",
+     "mn": "Үнийн огцом бууралт эргээд дундаж бодит цалинг өсгөж, идэвхжлийн бууралтын үнийн инфляцид үзүүлэх нөлөөг сулруулдаг.",
+     "added": "in turn · that dampens the effects of ... on ..."
+    },
+    {
+     "en": "The large decline in prices in turn leads to a rise in the average real wage that, in turn, dampens (and eventually overturns) the effects of the activity decline on price inflation.",
+     "mn": "Үнийн огцом бууралт эргээд дундаж бодит цалинг өсгөж, энэ нь идэвхжлийн бууралтын үнийн инфляцид үзүүлэх нөлөөг сулруулж (эцэст нь эсрэгээр нь эргүүлж) өгдөг.",
+     "added": ", in turn, · (and eventually overturns)"
+    }
+   ]
+  }
+ ]
+}

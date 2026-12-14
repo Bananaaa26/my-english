@@ -1,0 +1,216 @@
+{
+ "id": "ch04_s4",
+ "type": "gali",
+ "chapter": 4,
+ "section": "4.4",
+ "title": "4.4 Two Simple Monetary Policy Rules",
+ "title_mn": "4.4 Мөнгөний бодлогын хоёр энгийн дүрэм",
+ "pages": "110–116",
+ "terms": [
+  {
+   "id": "g-ch04s4-t01",
+   "term": "welfare-based criterion",
+   "mn": "сайн сайхан (welfare)-д суурилсан шалгуур",
+   "explain_mn": "Бодлогын дүрмийг төлөөлөх өрхийн ашигт байдлын алдагдлаар нь үнэлэх шалгуур.",
+   "quote": "Following the seminal work of Rotemberg and Woodford (1999), much of the literature has adopted a welfare-based criterion, relying on a second-order approximation to the utility losses experienced by the representative consumer as a consequence of deviations from the efficient allocation.",
+   "in_quote": "welfare-based criterion",
+   "page": 110
+  },
+  {
+   "id": "g-ch04s4-t02",
+   "term": "second-order approximation",
+   "mn": "хоёрдугаар эрэмбийн ойролцоолол",
+   "explain_mn": "Тейлорын задаргааны квадрат гишүүнийг хүртэл хадгалсан ойролцоолол; сайн сайхны алдагдлыг хэмжихэд хэрэгтэй.",
+   "quote": "In particular, the paper by Rotemberg and Woodford (1999) derives a second-order approximation to the utility of the representative consumer.",
+   "in_quote": "second-order approximation",
+   "page": 116
+  },
+  {
+   "id": "g-ch04s4-t03",
+   "term": "welfare loss",
+   "mn": "сайн сайхны алдагдал",
+   "explain_mn": "Үр ашигтай хуваарилалтаас хазайснаас өрхийн ашигт байдал буурах хэмжээ; энд гарцын зөрүү, инфляцийн дисперсийн жигнэсэн нийлбэр.",
+   "quote": "The average welfare loss per period is thus given by a linear combination of the variances of the output gap and inflation",
+   "in_quote": "welfare loss",
+   "page": 111
+  },
+  {
+   "id": "g-ch04s4-t04",
+   "term": "curvature parameter",
+   "mn": "муруйлтын параметр",
+   "explain_mn": "Ашигт байдал, үйлдвэрлэлийн функц хэр хотгор болохыг тодорхойлох параметр (σ, φ, α).",
+   "quote": "The reason is that larger values of those “curvature” parameters amplify the effect of any given deviation of output from its natural (efficient) level on the size of the gap between the marginal rate of substitution and the marginal product of labor, which is a measure of the economy’s aggregate inefficiency.",
+   "in_quote": "parameters",
+   "page": 111
+  },
+  {
+   "id": "g-ch04s4-t05",
+   "term": "tradeoff",
+   "mn": "харилцан золиос (нэгийг сайжруулахад нөгөө нь муудах)",
+   "explain_mn": "Нэг зорилтыг тогтворжуулах нь нөгөөг тогтворгүй болгох нөхцөл; технологийн цочролын үед гарц ба инфляцийн хооронд гарна.",
+   "quote": "First, when technology shocks are the source of fluctuations, a tradeoff emerges between stabilization of output on the one hand, and stabilization of inflation and the output gap on the other",
+   "in_quote": "tradeoff",
+   "page": 113
+  },
+  {
+   "id": "g-ch04s4-t06",
+   "term": "volatility",
+   "mn": "хэлбэлзэл (тогтворгүй байдал)",
+   "explain_mn": "Хувьсагчийн хэлбэлзлийн хэмжээ; ихэвчлэн стандарт хазайлтаар хэмжинэ.",
+   "quote": "increasing the value of coefficient φy leads to a reduction in the volatility of output, but to higher volatility in the output gap and inflation and, hence, larger welfare losses.",
+   "in_quote": "volatility",
+   "page": 113
+  },
+  {
+   "id": "g-ch04s4-t07",
+   "term": "anti-inflation stance",
+   "mn": "инфляцийн эсрэг байр суурь",
+   "explain_mn": "Төв банк инфляцид хэр хүчтэй хариу үзүүлэх хандлага; φπ их байх тусам хатуу.",
+   "quote": "The second and third columns are based on a rules involving no response to output fluctuations, with a very aggressive anti-inflation stance in the case of the third rule (φπ = 5).",
+   "in_quote": "anti-inflation stance",
+   "page": 113
+  },
+  {
+   "id": "g-ch04s4-t08",
+   "term": "demand shocks",
+   "mn": "эрэлтийн цочрол",
+   "explain_mn": "Байгалийн гарцыг өөрчилдөггүй цочрол; тиймээс гарц ба гарцын зөрүүг тогтворжуулах нь нэг зүйл болно.",
+   "quote": "When the analysis is conditioned on demand shocks being the source of fluctuations, the previous tradeoff vanishes: the natural level of output remains unchanged, implying that output stabilization is equivalent to output gap stabilization.",
+   "in_quote": "demand shocks",
+   "page": 114
+  },
+  {
+   "id": "g-ch04s4-t09",
+   "term": "money demand shock",
+   "mn": "мөнгөний эрэлтийн цочрол",
+   "explain_mn": "Мөнгөний эрэлтийн гадаад өөрчлөлт; мөнгөний тогтмол өсөлтийн дүрмийн үед гарц, инфляцийг хэлбэлзүүлнэ.",
+   "quote": "Thus, under the monetary targeting rule considered here, money demand shocks will generally lead to fluctuations in the output gap and inflation, in a way formally identical to exogenous money supply shocks in the analysis of chapter 3.",
+   "in_quote": "money demand shocks",
+   "page": 115
+  },
+  {
+   "id": "g-ch04s4-t10",
+   "term": "monetary aggregate",
+   "mn": "мөнгөний нийлбэр үзүүлэлт (M1, M2 г.м.)",
+   "explain_mn": "Эдийн засаг дахь мөнгөний нийт хэмжээг илэрхийлэх үзүүлэлт.",
+   "quote": "Thus, the degree of stability of money demand is a key element in determining the desirability of a rule that focuses on the control of a monetary aggregate.",
+   "in_quote": "monetary aggregate",
+   "page": 116
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch04s4-p01",
+   "pattern": "The analysis is conducted conditional on X",
+   "mn": "Шинжилгээг X нөхцөлд (X-ээр нөхцөлдүүлж) хийнэ",
+   "example": "The analysis is conducted conditional on each shock separately.",
+   "example_mn": "Шинжилгээг цочрол тус бүрээр тусад нь нөхцөлдүүлж хийнэ.",
+   "blank": "conditional on",
+   "page": 113
+  },
+  {
+   "id": "g-ch04s4-p02",
+   "pattern": "Several results stand out.",
+   "mn": "Хэд хэдэн үр дүн онцгойлон харагдана.",
+   "example": "Several results stand out from the simulation.",
+   "example_mn": "Симуляциас хэд хэдэн үр дүн онцгойлон харагдаж байна.",
+   "blank": "stand out",
+   "page": 113
+  },
+  {
+   "id": "g-ch04s4-p03",
+   "pattern": "Taking X into account, it can be concluded that ...",
+   "mn": "X-ийг харгалзан үзвэл ... гэж дүгнэж болно",
+   "example": "Taking these estimates into account, it can be concluded that the rule is robust.",
+   "example_mn": "Эдгээр үнэлгээг харгалзан үзвэл дүрэм бат бөх гэж дүгнэж болно.",
+   "blank": "Taking these estimates into account",
+   "page": 114
+  },
+  {
+   "id": "g-ch04s4-p04",
+   "pattern": "X performs reasonably well relative to Y",
+   "mn": "X нь Y-тэй харьцуулахад нэлээд сайн ажилладаг",
+   "example": "The simple rule performs reasonably well relative to the optimal policy.",
+   "example_mn": "Энгийн дүрэм оновчтой бодлоготой харьцуулахад нэлээд сайн ажилладаг.",
+   "blank": "performs reasonably well relative to",
+   "page": 116
+  },
+  {
+   "id": "g-ch04s4-p05",
+   "pattern": "It is not difficult to come up with X",
+   "mn": "X-ийг олж гаргах нь хэцүү биш",
+   "example": "It is not difficult to come up with a rule that improves on money targeting.",
+   "example_mn": "Мөнгөний зорилтот бодлогоос илүү сайн дүрэм олж гаргах нь хэцүү биш.",
+   "blank": "come up with",
+   "page": 116
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch04s4-l01",
+   "page": 114,
+   "full": "Taking all the findings above into account, it can be concluded that in the context of the basic New Keynesian model considered here, a simple Taylor-type rule that responds aggressively to movements in inflation can approximate arbitrarily well the optimal policy.",
+   "layers": [
+    {
+     "en": "A simple Taylor-type rule can approximate the optimal policy.",
+     "mn": "Тейлорын төрлийн энгийн дүрэм оновчтой бодлогыг ойролцоолж чадна.",
+     "added": "гол цөм: A simple Taylor-type rule + can approximate + the optimal policy"
+    },
+    {
+     "en": "A simple Taylor-type rule that responds aggressively to movements in inflation can approximate arbitrarily well the optimal policy.",
+     "mn": "Инфляцийн хөдөлгөөнд хүчтэй хариу үзүүлдэг Тейлорын энгийн дүрэм оновчтой бодлогыг хүссэн хэмжээгээр нарийн ойролцоолж чадна.",
+     "added": "that responds aggressively to ... · arbitrarily well (хүссэн хэмжээгээр нарийн)"
+    },
+    {
+     "en": "Taking all the findings above into account, it can be concluded that in the context of the basic New Keynesian model considered here, a simple Taylor-type rule that responds aggressively to movements in inflation can approximate arbitrarily well the optimal policy.",
+     "mn": "Дээрх бүх үр дүнг харгалзан үзвэл, энд авч үзсэн энгийн шинэ кейнсийн загварын хүрээнд инфляцийн хөдөлгөөнд хүчтэй хариу үзүүлдэг Тейлорын энгийн дүрэм оновчтой бодлогыг хүссэн хэмжээгээр нарийн ойролцоолж чадна гэж дүгнэж болно.",
+     "added": "Taking ... into account, it can be concluded that · in the context of ..."
+    }
+   ]
+  },
+  {
+   "id": "g-ch04s4-l02",
+   "page": 115,
+   "full": "Note that this is in contrast with a Taylor rule or any other interest rate rule, for in that case the money supply is endogenous and gets adjusted one-for-one with any changes in money demand, insulating the interest rate and leaving the remaining variables unaffected.",
+   "layers": [
+    {
+     "en": "This is in contrast with a Taylor rule.",
+     "mn": "Энэ нь Тейлорын дүрмээс ялгаатай.",
+     "added": "гол цөм: This + is in contrast with + a Taylor rule"
+    },
+    {
+     "en": "This is in contrast with a Taylor rule, for in that case the money supply is endogenous and gets adjusted one-for-one with any changes in money demand.",
+     "mn": "Энэ нь Тейлорын дүрмээс ялгаатай, учир нь тэр үед мөнгөний нийлүүлэлт дотоод хувьсагч бөгөөд мөнгөний эрэлтийн өөрчлөлт бүрт яг тэнцүүгээр тохируулагддаг.",
+     "added": "for (учир нь) in that case ... gets adjusted one-for-one with ..."
+    },
+    {
+     "en": "Note that this is in contrast with a Taylor rule or any other interest rate rule, for in that case the money supply is endogenous and gets adjusted one-for-one with any changes in money demand, insulating the interest rate and leaving the remaining variables unaffected.",
+     "mn": "Энэ нь Тейлорын дүрэм болон бусад ямар ч хүүгийн дүрмээс ялгаатайг анхаар: тэр үед мөнгөний нийлүүлэлт дотоод хувьсагч бөгөөд мөнгөний эрэлтийн өөрчлөлт бүрт яг тэнцүүгээр тохируулагдаж, хүүг хамгаалж, бусад хувьсагчийг өөрчлөгдөөгүй үлдээдэг.",
+     "added": "Note that · or any other interest rate rule · insulating ... and leaving ... unaffected"
+    }
+   ]
+  },
+  {
+   "id": "g-ch04s4-l03",
+   "page": 116,
+   "full": "On the other hand the fluctuations and welfare losses associated with money demand disturbances, nonexistent in the case of an interest rate rule, are substantial when a constant money growth is adopted.",
+   "layers": [
+    {
+     "en": "The fluctuations and welfare losses are substantial.",
+     "mn": "Хэлбэлзэл ба сайн сайхны алдагдал их байна.",
+     "added": "гол цөм: The fluctuations and welfare losses + are substantial"
+    },
+    {
+     "en": "The fluctuations and welfare losses associated with money demand disturbances are substantial when a constant money growth is adopted.",
+     "mn": "Мөнгөний тогтмол өсөлт мөрдвөл мөнгөний эрэлтийн цочролтой холбоотой хэлбэлзэл ба алдагдал их байна.",
+     "added": "associated with money demand disturbances · when a constant money growth is adopted"
+    },
+    {
+     "en": "On the other hand the fluctuations and welfare losses associated with money demand disturbances, nonexistent in the case of an interest rate rule, are substantial when a constant money growth is adopted.",
+     "mn": "Нөгөө талаас, хүүгийн дүрмийн үед огт байхгүй мөнгөний эрэлтийн цочролтой холбоотой хэлбэлзэл ба алдагдал мөнгөний тогтмол өсөлт мөрдвөл их байна.",
+     "added": "On the other hand · , nonexistent in the case of an interest rate rule,"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "id": "ch08_s2",
+ "type": "gali",
+ "chapter": 8,
+ "section": "8.2",
+ "title": "8.2 Equilibrium",
+ "title_mn": "8.2 Тэнцвэр (жижиг нээлттэй эдийн засаг)",
+ "pages": "234–239",
+ "terms": [
+  {
+   "id": "g-ch08s2-t01",
+   "term": "aggregate exports",
+   "mn": "нийт экспорт",
+   "explain_mn": "Жижиг нээлттэй эдийн засгаас дэлхийн бусад хэсэгт гаргасан бүх барааны индекс.",
+   "quote": "is an index of aggregate exports from the small open economy to the rest of the world",
+   "in_quote": "aggregate exports",
+   "page": 234
+  },
+  {
+   "id": "g-ch08s2-t02",
+   "term": "balanced trade",
+   "mn": "тэнцвэржсэн худалдаа",
+   "explain_mn": "Экспорт ба импорт тэнцүү, цэвэр экспорт тэг байх нөхцөл.",
+   "quote": "Moreover, given that in that steady state CF = υC, and that C = Y∗(from the risk sharing condition) it follows that trade is balanced at the symmetric steady state.",
+   "in_quote": "trade is balanced",
+   "page": 234
+  },
+  {
+   "id": "g-ch08s2-t03",
+   "term": "net exports",
+   "mn": "цэвэр экспорт",
+   "explain_mn": "Экспортоос импортыг хассан дүн; энд тогтвортой төлөвийн гарцын хувиар илэрхийлнэ.",
+   "quote": "denote net exports in terms of domestic output, expressed as a fraction of steady state output Y",
+   "in_quote": "net exports",
+   "page": 236
+  },
+  {
+   "id": "g-ch08s2-t04",
+   "term": "trade deficit",
+   "mn": "худалдааны алдагдал",
+   "explain_mn": "Импорт экспортоос давах, цэвэр экспорт сөрөг байх байдал.",
+   "quote": "Note that, given the terms of trade, a positive preference shock induces a trade deficit in the small open economy.",
+   "in_quote": "trade deficit",
+   "page": 236
+  },
+  {
+   "id": "g-ch08s2-t05",
+   "term": "trade balance",
+   "mn": "худалдааны тэнцэл",
+   "explain_mn": "Экспорт ба импортын зөрүү; үнийн болон тоо хэмжээний нөлөөгөөр өөрчлөгдөнө.",
+   "quote": "In the special case of σ = η = 1, net exports are invariant to changes in the terms of trade: the latter’s price effects on the trade balance exactly offset its quantity effects in that case.",
+   "in_quote": "trade balance",
+   "page": 236
+  },
+  {
+   "id": "g-ch08s2-t06",
+   "term": "depreciation",
+   "mn": "сулрал (үнэ цэнэ буурах)",
+   "explain_mn": "Дотоод валют эсвэл худалдааны нөхцөлийн үнэ цэнэ буурах; экспортыг хямдруулж худалдааны тэнцлийг сайжруулж болно.",
+   "quote": "If υ and/or η are sufficiently large, a term of trade depreciation (i.e., an increase in st) will improve the trade balance.",
+   "in_quote": "depreciation",
+   "page": 236
+  },
+  {
+   "id": "g-ch08s2-t07",
+   "term": "product wage",
+   "mn": "үйлдвэрлэгчийн бодит цалин",
+   "explain_mn": "Нэрлэсэн цалинг дотоод барааны үнээр хуваасан цалин (W/P_H); consumption wage = W/P.",
+   "quote": "In addition, changes in the terms of trade have a direct effect, captured by the term υst, on the product wage, for any given consumption wage.",
+   "in_quote": "product wage",
+   "page": 237
+  },
+  {
+   "id": "g-ch08s2-t08",
+   "term": "labor productivity",
+   "mn": "хөдөлмөрийн бүтээмж",
+   "explain_mn": "Нэг нэгж хөдөлмөрөөр үйлдвэрлэх гарцын хэмжээ.",
+   "quote": "The influence of technology (through its direct effect on labor productivity) and of domestic output (through its effect on employment and, hence, on the real wage for a given output level) is analogous to that observed in the closed economy.",
+   "in_quote": "labor productivity",
+   "page": 237
+  },
+  {
+   "id": "g-ch08s2-t09",
+   "term": "domestic inflation",
+   "mn": "дотоодын (үйлдвэрлэсэн барааны) инфляци",
+   "explain_mn": "Дотоодод үйлдвэрлэсэн барааны үнийн индексийн өөрчлөлт; ХҮИ-ийн инфляциас ялгаатай.",
+   "quote": "Next it is shown how a version of the New Keynesian Phillips curve linking domestic inflation and the output gap can be derived.",
+   "in_quote": "domestic inflation",
+   "page": 238
+  },
+  {
+   "id": "g-ch08s2-t10",
+   "term": "closed form expression",
+   "mn": "битүү (шууд) томьёо",
+   "explain_mn": "Давталт, тоон аргагүйгээр параметрүүдээр шууд бичигдэх илэрхийлэл.",
+   "quote": "Finally, note that by combining (30) with (35) a closed form expression for the natural rate of interest can now be derived",
+   "in_quote": "closed form expression",
+   "page": 239
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch08s2-p01",
+   "pattern": "it follows that ...",
+   "mn": "үүнээс ... гэж гарна",
+   "example": "Exports equal imports in steady state, so it follows that trade is balanced.",
+   "example_mn": "Тогтвортой төлөвт экспорт импорттой тэнцүү тул худалдаа тэнцвэржсэн гэж гарна.",
+   "blank": "it follows that",
+   "page": 234
+  },
+  {
+   "id": "g-ch08s2-p02",
+   "pattern": "Nevertheless, two differences are worth pointing out.",
+   "mn": "Гэсэн хэдий ч хоёр ялгааг онцлох нь зүйтэй.",
+   "example": "The equations look similar; nevertheless, two differences are worth pointing out.",
+   "example_mn": "Тэгшитгэлүүд төстэй ч хоёр ялгааг онцлох нь зүйтэй.",
+   "blank": "worth pointing out",
+   "page": 236
+  },
+  {
+   "id": "g-ch08s2-p03",
+   "pattern": "X is invariant to Y",
+   "mn": "X нь Y-ээс үл хамаарна (өөрчлөгдөхгүй)",
+   "example": "Net exports are invariant to the terms of trade when σ = η = 1.",
+   "example_mn": "σ = η = 1 үед цэвэр экспорт худалдааны нөхцөлөөс үл хамаарна.",
+   "blank": "invariant to",
+   "page": 236
+  },
+  {
+   "id": "g-ch08s2-p04",
+   "pattern": "The sign of X is ambiguous, depending on Y",
+   "mn": "X-ийн тэмдэг тодорхойгүй бөгөөд Y-ээс хамаарна",
+   "example": "The sign of the effect is ambiguous, depending on the elasticities.",
+   "example_mn": "Нөлөөний тэмдэг тодорхойгүй бөгөөд мэдрэмжүүдээс хамаарна.",
+   "blank": "is ambiguous, depending on",
+   "page": 236
+  },
+  {
+   "id": "g-ch08s2-p05",
+   "pattern": "X differs somewhat from Y",
+   "mn": "X нь Y-ээс бага зэрэг ялгаатай",
+   "example": "The open economy Phillips curve differs somewhat from its closed economy version.",
+   "example_mn": "Нээлттэй эдийн засгийн Филлипсийн муруй хаалттай хувилбараасаа бага зэрэг ялгаатай.",
+   "blank": "differs somewhat from",
+   "page": 237
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch08s2-l01",
+   "page": 236,
+   "full": "Thus, it is seen that the small open economy’s equilibrium is characterized by a forward-looking dynamic IS-type equation similar to that found in the closed economy.",
+   "layers": [
+    {
+     "en": "The small open economy’s equilibrium is characterized by a dynamic IS-type equation.",
+     "mn": "Жижиг нээлттэй эдийн засгийн тэнцвэр IS төрлийн динамик тэгшитгэлээр тодорхойлогдоно.",
+     "added": "гол цөм: The equilibrium + is characterized by + ..."
+    },
+    {
+     "en": "Thus, it is seen that the small open economy’s equilibrium is characterized by a forward-looking dynamic IS-type equation similar to that found in the closed economy.",
+     "mn": "Тиймээс жижиг нээлттэй эдийн засгийн тэнцвэр хаалттай эдийн засгийнхтай төстэй, ирээдүйг харсан IS төрлийн динамик тэгшитгэлээр тодорхойлогддог нь харагдана.",
+     "added": "Thus, it is seen that · forward-looking · similar to that found in ..."
+    }
+   ]
+  },
+  {
+   "id": "g-ch08s2-l02",
+   "page": 236,
+   "full": "Second, openness generally makes the natural interest rate depend on expected world output growth, in addition to domestic shocks (also because, as shown below, the natural level of output will generally depend on world output).",
+   "layers": [
+    {
+     "en": "Openness makes the natural interest rate depend on expected world output growth.",
+     "mn": "Нээлттэй байдал байгалийн хүүг дэлхийн гарцын хүлээгдэж буй өсөлтөөс хамааралтай болгодог.",
+     "added": "гол цөм: Openness + makes X depend on Y"
+    },
+    {
+     "en": "Openness generally makes the natural interest rate depend on expected world output growth, in addition to domestic shocks.",
+     "mn": "Нээлттэй байдал ерөнхийдөө байгалийн хүүг дотоодын цочролоос гадна дэлхийн гарцын хүлээгдэж буй өсөлтөөс хамааралтай болгодог.",
+     "added": "generally · in addition to domestic shocks"
+    },
+    {
+     "en": "Second, openness generally makes the natural interest rate depend on expected world output growth, in addition to domestic shocks (also because, as shown below, the natural level of output will generally depend on world output).",
+     "mn": "Хоёрдугаарт, нээлттэй байдал ерөнхийдөө байгалийн хүүг дотоодын цочролоос гадна дэлхийн гарцын хүлээгдэж буй өсөлтөөс хамааралтай болгодог (доор харуулахчлан байгалийн гарц өөрөө дэлхийн гарцаас хамаардаг учраас ч мөн).",
+     "added": "Second · (also because, as shown below, ...)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch08s2-l03",
+   "page": 239,
+   "full": "In particular, if ση > 1 (and, hence, ϖ > 1), an increase in openness lowers συ, reducing the sensitivity of domestic inflation to the output gap due to the smaller effect of the latter on the average markup, as discussed above.",
+   "layers": [
+    {
+     "en": "An increase in openness lowers συ.",
+     "mn": "Нээлттэй байдал нэмэгдэхэд συ буурна.",
+     "added": "гол цөм: An increase in openness + lowers + συ"
+    },
+    {
+     "en": "An increase in openness lowers συ, reducing the sensitivity of domestic inflation to the output gap.",
+     "mn": "Нээлттэй байдал нэмэгдэхэд συ буурч, дотоодын инфляцийн гарцын зөрүүнд мэдрэмж багасна.",
+     "added": "reducing the sensitivity of X to Y"
+    },
+    {
+     "en": "In particular, if ση > 1 (and, hence, ϖ > 1), an increase in openness lowers συ, reducing the sensitivity of domestic inflation to the output gap due to the smaller effect of the latter on the average markup, as discussed above.",
+     "mn": "Тодруулбал, ση > 1 (тиймээс ϖ > 1) бол нээлттэй байдал нэмэгдэхэд συ буурч, гарцын зөрүүний дундаж нэмэгдэлд үзүүлэх нөлөө багассанаас дотоодын инфляцийн гарцын зөрүүнд мэдрэмж багасна.",
+     "added": "In particular, if ... · due to the smaller effect of the latter on ... · as discussed above"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "id": "ch07_s3",
+ "type": "gali",
+ "chapter": 7,
+ "section": "7.3",
+ "title": "7.3 Monetary Policy Design and Unemployment Fluctuations",
+ "title_mn": "7.3 Мөнгөний бодлого ба ажилгүйдлийн хэлбэлзэл",
+ "pages": "208–216",
+ "terms": [
+  {
+   "id": "g-ch07s3-t01",
+   "term": "transparency",
+   "mn": "ил тод, ойлгомжтой байдал",
+   "explain_mn": "Загварын механизм энгийн, юу юунаас болж байгаа нь тодорхой харагдах шинж.",
+   "quote": "Its advantage, on the other hand, lies in its simplicity and transparency.",
+   "in_quote": "transparency",
+   "page": 209
+  },
+  {
+   "id": "g-ch07s3-t02",
+   "term": "tightening (of monetary policy)",
+   "mn": "(мөнгөний бодлогыг) чангаруулах",
+   "explain_mn": "Бодлогын хүүг өсгөж, санхүүгийн нөхцлийг хатууруулах; эсрэг нь easing.",
+   "quote": "As the figure makes clear, the unemployment rate rises substantially, and persistently, in response to the tightening of monetary policy.",
+   "in_quote": "tightening of monetary policy",
+   "page": 210
+  },
+  {
+   "id": "g-ch07s3-t03",
+   "term": "wealth effect",
+   "mn": "баялгийн нөлөө",
+   "explain_mn": "Баялаг (хэрэглээ) буурахад хүмүүс илүү ажиллах хүсэлтэй болох зэрэг баялгийн өөрчлөлтийн нөлөө.",
+   "quote": "The latter is, in turn, a consequence of the negative wealth effect, as reflected in the consumption decline (not shown), combined with a nearly unchanged real wage.",
+   "in_quote": "wealth effect",
+   "page": 210
+  },
+  {
+   "id": "g-ch07s3-t04",
+   "term": "stand-in",
+   "mn": "орлуулагч, төлөөлөгч",
+   "explain_mn": "Өөр зүйлийг төлөөлүүлэн ашиглаж буй хувьсагч, цочрол.",
+   "quote": "One may want to view those shocks as a stand-in for other aggregate demand shocks.",
+   "in_quote": "stand-in",
+   "page": 210
+  },
+  {
+   "id": "g-ch07s3-t05",
+   "term": "cyclicality",
+   "mn": "мөчлөгийн шинж",
+   "explain_mn": "Хувьсагч бизнесийн мөчлөг (гарц)-тэй хэрхэн хамт хөдөлдөг вэ: procyclical эсвэл countercyclical.",
+   "quote": "Table 7.1 reports measures of volatility, persistence, and cyclicality of unemployment",
+   "in_quote": "cyclicality",
+   "page": 210
+  },
+  {
+   "id": "g-ch07s3-t06",
+   "term": "first-order autocorrelation",
+   "mn": "нэгдүгээр эрэмбийн автокорреляц",
+   "explain_mn": "Хувьсагчийн одоогийн утга ба өмнөх үеийн утгын корреляц; тогтвортой үргэлжлэлийн хэмжүүр.",
+   "quote": "The second panel of table 7.1 displays the first-order autocorrelation of the unemployment rate, as a measure of persistence.",
+   "in_quote": "first-order autocorrelation",
+   "page": 211
+  },
+  {
+   "id": "g-ch07s3-t07",
+   "term": "serially correlated",
+   "mn": "цуваа хамааралтай",
+   "explain_mn": "Хувьсагчийн дараалсан утгууд хоорондоо корреляцтай (эерэг эсвэл сөрөг).",
+   "quote": "It is also interesting to note that for sufficiently low values of ρv, the unemployment rate becomes negatively serially correlated, a property inherited from employment.",
+   "in_quote": "serially correlated",
+   "page": 211
+  },
+  {
+   "id": "g-ch07s3-t08",
+   "term": "countercyclicality",
+   "mn": "мөчлөгийн эсрэг хөдөлгөөн",
+   "explain_mn": "Гарц өсөхөд буурдаг шинж; ажилгүйдэл ийм шинжтэй.",
+   "quote": "Thus, the strong countercyclicality of unemployment in response of monetary shocks seems to be a robust feature of the model, independently of the degree of wage stickiness and the persistence of those shocks.",
+   "in_quote": "countercyclicality",
+   "page": 211
+  },
+  {
+   "id": "g-ch07s3-t09",
+   "term": "accommodative",
+   "mn": "дэмжих (зөөлөн) хандлагатай",
+   "explain_mn": "Цочролын нөлөөг сааруулахгүй, харин түүнд нийцүүлэн эрэлтийг дэмжих бодлого.",
+   "quote": "Note that the optimal policy is more accommodative of the productivity improvement than the Taylor rule",
+   "in_quote": "accommodative",
+   "page": 212
+  },
+  {
+   "id": "g-ch07s3-t10",
+   "term": "empirical fit",
+   "mn": "өгөгдөлд нийцэх байдал",
+   "explain_mn": "Загвар, дүрэм бодит өгөгдлийг хэр сайн тайлбарлаж байгааг хэлнэ.",
+   "quote": "In particular, the empirical fit of such a rule seems to improve on the standard Taylor",
+   "in_quote": "empirical fit",
+   "page": 215
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch07s3-p01",
+   "pattern": "Its advantage lies in X",
+   "mn": "Үүний давуу тал нь X-д оршино",
+   "example": "The model is stylized; its advantage lies in its simplicity.",
+   "example_mn": "Загвар хялбарчилсан ч давуу тал нь энгийн байдалд нь оршино.",
+   "blank": "lies in",
+   "page": 209
+  },
+  {
+   "id": "g-ch07s3-p02",
+   "pattern": "Thus, other things equal, ...",
+   "mn": "Тиймээс бусад зүйл тогтмол бол ...",
+   "example": "Thus, other things equal, more rigid wages imply more volatile unemployment.",
+   "example_mn": "Тиймээс бусад нөхцөл ижил бол цалин хатуу байх тусам ажилгүйдэл илүү хэлбэлзэлтэй.",
+   "blank": "other things equal",
+   "page": 211
+  },
+  {
+   "id": "g-ch07s3-p03",
+   "pattern": "The simplicity of X notwithstanding, ...",
+   "mn": "X энгийн хэдий ч ...",
+   "example": "The simplicity of the model notwithstanding, it matches the data well.",
+   "example_mn": "Загвар энгийн хэдий ч өгөгдөлд сайн нийцдэг.",
+   "blank": "notwithstanding",
+   "page": 211
+  },
+  {
+   "id": "g-ch07s3-p04",
+   "pattern": "for the sake of comparison",
+   "mn": "харьцуулах үүднээс",
+   "example": "For the sake of comparison, the figure also shows the Taylor rule.",
+   "example_mn": "Харьцуулах үүднээс зурагт Тейлорын дүрмийг мөн харуулав.",
+   "blank": "For the sake of comparison",
+   "page": 215
+  },
+  {
+   "id": "g-ch07s3-p05",
+   "pattern": "A similar result holds when X",
+   "mn": "X үед ч ижил төстэй үр дүн гарна",
+   "example": "A similar result holds when demand shocks drive fluctuations.",
+   "example_mn": "Хэлбэлзлийг эрэлтийн цочрол үүсгэх үед ч ижил төстэй үр дүн гарна.",
+   "blank": "A similar result holds when",
+   "page": 215
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch07s3-l01",
+   "page": 210,
+   "full": "The increase in the unemployment rate is largely due to the decline in employment and only marginally to an increase in the labor force.",
+   "layers": [
+    {
+     "en": "The increase in the unemployment rate is largely due to the decline in employment.",
+     "mn": "Ажилгүйдлийн өсөлт гол төлөв ажил эрхлэлтийн бууралтаас шалтгаална.",
+     "added": "гол цөм: The increase + is largely due to + the decline in employment"
+    },
+    {
+     "en": "The increase in the unemployment rate is largely due to the decline in employment and only marginally to an increase in the labor force.",
+     "mn": "Ажилгүйдлийн өсөлт гол төлөв ажил эрхлэлтийн бууралтаас, харин ажиллах хүчний өсөлтөөс дөнгөж бага зэрэг шалтгаална.",
+     "added": "and only marginally to ..."
+    }
+   ]
+  },
+  {
+   "id": "g-ch07s3-l02",
+   "page": 210,
+   "full": "Finally, the real wage is shown to decline, albeit by a small amount, due the downward pressure of unemployment on nominal wages, which appears to dominate the effect of the decline in price inflation.",
+   "layers": [
+    {
+     "en": "The real wage is shown to decline.",
+     "mn": "Бодит цалин буурч байгаа нь харагдана.",
+     "added": "гол цөм: The real wage + is shown to decline"
+    },
+    {
+     "en": "The real wage is shown to decline, albeit by a small amount, due the downward pressure of unemployment on nominal wages.",
+     "mn": "Ажилгүйдэл нэрлэсэн цалинг доош дарж байгаагаас бодит цалин бага зэрэг ч гэсэн буурч байгаа нь харагдана.",
+     "added": "albeit by a small amount · due (to) the downward pressure of X on Y"
+    },
+    {
+     "en": "Finally, the real wage is shown to decline, albeit by a small amount, due the downward pressure of unemployment on nominal wages, which appears to dominate the effect of the decline in price inflation.",
+     "mn": "Эцэст нь, ажилгүйдэл нэрлэсэн цалинг доош дарж буй нөлөө үнийн инфляцийн бууралтын нөлөөг давамгайлж байгаа тул бодит цалин бага зэрэг ч гэсэн буурдаг.",
+     "added": "Finally · which appears to dominate the effect of ..."
+    }
+   ]
+  },
+  {
+   "id": "g-ch07s3-l03",
+   "page": 215,
+   "full": "Galí (2011b) argues that such a rule provides a good account of the Fed’s interest rate decisions during the 1987 to 2008 period, before the federal funds rate hit the zero lower bound.",
+   "layers": [
+    {
+     "en": "Galí (2011b) argues that such a rule provides a good account of the Fed’s decisions.",
+     "mn": "Galí (2011b) ийм дүрэм ХНС-ийн шийдвэрийг сайн тайлбарладаг гэж үздэг.",
+     "added": "гол цөм: Galí + argues that + such a rule provides a good account of ..."
+    },
+    {
+     "en": "Galí (2011b) argues that such a rule provides a good account of the Fed’s interest rate decisions during the 1987 to 2008 period.",
+     "mn": "... ХНС-ийн 1987–2008 оны хүүгийн шийдвэрийг сайн тайлбарладаг ...",
+     "added": "interest rate · during the 1987 to 2008 period"
+    },
+    {
+     "en": "Galí (2011b) argues that such a rule provides a good account of the Fed’s interest rate decisions during the 1987 to 2008 period, before the federal funds rate hit the zero lower bound.",
+     "mn": "Galí (2011b) ийм дүрэм холбооны сангийн хүү тэг доод хязгаарт хүрэхээс өмнөх 1987–2008 оны ХНС-ийн хүүгийн шийдвэрийг сайн тайлбарладаг гэж үздэг.",
+     "added": "before the federal funds rate hit the zero lower bound"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "ch06_s3",
+ "type": "gali",
+ "chapter": 6,
+ "section": "6.3",
+ "title": "6.3 Monetary Policy Design with Sticky Wages and Prices",
+ "title_mn": "6.3 Хатуу цалин ба үнэтэй үеийн мөнгөний бодлогын загвар",
+ "pages": "178–180",
+ "terms": [
+  {
+   "id": "g-ch06s3-t01",
+   "term": "terms independent of policy (t.i.p.)",
+   "mn": "бодлогоос хамааралгүй гишүүд",
+   "explain_mn": "Бодлогоор өөрчлөх боломжгүй тул оновчлолд нөлөөлдөггүй, хасч болох гишүүд.",
+   "quote": "where t.i.p. collects various terms that are independent of policy.",
+   "in_quote": "independent of policy",
+   "page": 179
+  },
+  {
+   "id": "g-ch06s3-t02",
+   "term": "wage stickiness",
+   "mn": "цалингийн хатуу байдал",
+   "explain_mn": "Нэрлэсэн цалин ховор шинэчлэгдэх шинж; θw их байх тусам хатуу.",
+   "quote": "The contribution of wage inflation volatility to the welfare losses is increasing in (i) the elasticity of substitution among labor types (ϵw), (ii) the elasticity of output with respect to labor input 1−α, and (iii) the degree of wage stickiness θw (which is inversely related to λw).",
+   "in_quote": "wage stickiness",
+   "page": 179
+  },
+  {
+   "id": "g-ch06s3-t03",
+   "term": "wage dispersion",
+   "mn": "цалингийн тархалт (зөрүү)",
+   "explain_mn": "Ижил төстэй хөдөлмөрийн цалин хоорондоо зөрөх; нийт бүтээмжийг бууруулна.",
+   "quote": "Note that (i) and (ii) amplify the negative effect on aggregate productivity of any given dispersion of wages across labor types, while (iii) raises the degree of wage dispersion resulting from any given rate of wage inflation different from zero.",
+   "in_quote": "wage dispersion",
+   "page": 179
+  },
+  {
+   "id": "g-ch06s3-t04",
+   "term": "abovementioned",
+   "mn": "дээр дурдсан",
+   "explain_mn": "Өмнө нь нэрлэсэн зүйлсийг дахин заахад хэрэглэдэг академик үг.",
+   "quote": "The optimal policy will thus have to strike a balance in stabilizing the three abovementioned variables.",
+   "in_quote": "abovementioned",
+   "page": 180
+  },
+  {
+   "id": "g-ch06s3-t05",
+   "term": "wage-inflation equation",
+   "mn": "цалингийн инфляцийн тэгшитгэл",
+   "explain_mn": "Цалингийн инфляцийг хүлээлт ба гарцын зөрүүтэй холбосон, NKPC-тэй төстэй тэгшитгэл.",
+   "quote": "which, substituted into (20), yields the wage-inflation equation",
+   "in_quote": "wage-inflation equation",
+   "page": 180
+  },
+  {
+   "id": "g-ch06s3-t06",
+   "term": "limiting case",
+   "mn": "хязгаарын тохиолдол",
+   "explain_mn": "Параметр хязгаарын утгад (0 эсвэл ∞) хүрэх үеийн онцгой тохиолдол.",
+   "quote": "Thus, with the exception of the limiting case of full wage flexibility, a policy that seeks to stabilize price inflation completely (i.e., a strict price inflation targeting policy) will be suboptimal.",
+   "in_quote": "limiting case",
+   "page": 180
+  },
+  {
+   "id": "g-ch06s3-t07",
+   "term": "strict wage inflation targeting",
+   "mn": "цалингийн инфляцийн хатуу зорилт",
+   "explain_mn": "Цалингийн инфляцийг бүрэн тогтворжуулахыг зорьдог бодлого; үнэ бүрэн уян үед л оновчтой.",
+   "quote": "The same is true for a strict wage inflation targeting policy, with the exception of an economy with fully flexible prices.",
+   "in_quote": "strict wage inflation targeting",
+   "page": 180
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch06s3-p01",
+   "pattern": "X is assumed to hold for the remainder of this chapter",
+   "mn": "X-ийг энэ бүлгийн үлдсэн хэсэгт биелнэ гэж үзнэ",
+   "example": "This property is assumed to hold for the remainder of this chapter.",
+   "example_mn": "Энэ шинжийг бүлгийн үлдсэн хэсэгт биелнэ гэж үзнэ.",
+   "blank": "for the remainder of this chapter",
+   "page": 179
+  },
+  {
+   "id": "g-ch06s3-p02",
+   "pattern": "X is inversely related to Y",
+   "mn": "X нь Y-тэй урвуу хамааралтай",
+   "example": "The slope of the Phillips curve is inversely related to price stickiness.",
+   "example_mn": "Филлипсийн муруйн налуу үнийн хатуу байдалтай урвуу хамааралтай.",
+   "blank": "inversely related to",
+   "page": 179
+  },
+  {
+   "id": "g-ch06s3-p03",
+   "pattern": "X are identical to those derived in Y",
+   "mn": "X нь Y-д гаргасантай яг ижил",
+   "example": "The weights are identical to those derived in the previous chapter.",
+   "example_mn": "Жинүүд өмнөх бүлэгт гаргасантай яг ижил.",
+   "blank": "identical to those derived in",
+   "page": 179
+  },
+  {
+   "id": "g-ch06s3-p04",
+   "pattern": "with the exception of X",
+   "mn": "X-ийг эс тооцвол",
+   "example": "With the exception of full wage flexibility, strict price targeting is suboptimal.",
+   "example_mn": "Цалин бүрэн уян байхыг эс тооцвол үнийн хатуу зорилт оновчтой бус.",
+   "blank": "With the exception of",
+   "page": 180
+  },
+  {
+   "id": "g-ch06s3-p05",
+   "pattern": "The same is true for X",
+   "mn": "X-ийн хувьд ч мөн адил",
+   "example": "The same is true for a rule that targets wage inflation.",
+   "example_mn": "Цалингийн инфляцийг онилдог дүрмийн хувьд ч мөн адил.",
+   "blank": "The same is true for",
+   "page": 180
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch06s3-l01",
+   "page": 179,
+   "full": "The presence of sticky wages implies an additional source of welfare losses, associated with wage inflation fluctuations.",
+   "layers": [
+    {
+     "en": "The presence of sticky wages implies an additional source of welfare losses.",
+     "mn": "Хатуу цалин байгаа нь сайн сайхны алдагдлын нэмэлт эх үүсвэр бий болгоно.",
+     "added": "гол цөм: The presence of X + implies + an additional source of ..."
+    },
+    {
+     "en": "The presence of sticky wages implies an additional source of welfare losses, associated with wage inflation fluctuations.",
+     "mn": "Хатуу цалин байгаа нь цалингийн инфляцийн хэлбэлзэлтэй холбоотой сайн сайхны алдагдлын нэмэлт эх үүсвэр бий болгоно.",
+     "added": ", associated with wage inflation fluctuations"
+    }
+   ]
+  },
+  {
+   "id": "g-ch06s3-l02",
+   "page": 179,
+   "full": "Note that (i) and (ii) amplify the negative effect on aggregate productivity of any given dispersion of wages across labor types, while (iii) raises the degree of wage dispersion resulting from any given rate of wage inflation different from zero.",
+   "layers": [
+    {
+     "en": "(i) and (ii) amplify the negative effect on aggregate productivity.",
+     "mn": "(i), (ii) нь нийт бүтээмжид үзүүлэх сөрөг нөлөөг өсгөдөг.",
+     "added": "гол цөм: (i) and (ii) + amplify + the negative effect"
+    },
+    {
+     "en": "(i) and (ii) amplify the negative effect on aggregate productivity of any given dispersion of wages across labor types.",
+     "mn": "(i), (ii) нь хөдөлмөрийн төрлүүдийн хоорондох цалингийн аливаа тархалтын нийт бүтээмжид үзүүлэх сөрөг нөлөөг өсгөдөг.",
+     "added": "of any given dispersion of wages across labor types"
+    },
+    {
+     "en": "Note that (i) and (ii) amplify the negative effect on aggregate productivity of any given dispersion of wages across labor types, while (iii) raises the degree of wage dispersion resulting from any given rate of wage inflation different from zero.",
+     "mn": "(i), (ii) нь цалингийн аливаа тархалтын нийт бүтээмжид үзүүлэх сөрөг нөлөөг өсгөдөг бол (iii) нь тэгээс ялгаатай цалингийн инфляцийн аливаа түвшнээс үүдэх цалингийн тархалтыг ихэсгэдэг.",
+     "added": "Note that · while (iii) raises ... resulting from ..."
+    }
+   ]
+  },
+  {
+   "id": "g-ch06s3-l03",
+   "page": 180,
+   "full": "Thus, with the exception of the limiting case of full wage flexibility, a policy that seeks to stabilize price inflation completely (i.e., a strict price inflation targeting policy) will be suboptimal.",
+   "layers": [
+    {
+     "en": "A policy that seeks to stabilize price inflation completely will be suboptimal.",
+     "mn": "Үнийн инфляцийг бүрэн тогтворжуулахыг зорьсон бодлого оновчтой бус байна.",
+     "added": "гол цөм: A policy + will be suboptimal"
+    },
+    {
+     "en": "With the exception of the limiting case of full wage flexibility, a policy that seeks to stabilize price inflation completely will be suboptimal.",
+     "mn": "Цалин бүрэн уян байх хязгаарын тохиолдлыг эс тооцвол ...",
+     "added": "With the exception of the limiting case of ..."
+    },
+    {
+     "en": "Thus, with the exception of the limiting case of full wage flexibility, a policy that seeks to stabilize price inflation completely (i.e., a strict price inflation targeting policy) will be suboptimal.",
+     "mn": "Тиймээс цалин бүрэн уян байх хязгаарын тохиолдлыг эс тооцвол үнийн инфляцийг бүрэн тогтворжуулахыг зорьсон бодлого (өөрөөр хэлбэл үнийн инфляцийн хатуу зорилт) оновчтой бус байна.",
+     "added": "Thus · (i.e., a strict price inflation targeting policy)"
+    }
+   ]
+  }
+ ]
+}

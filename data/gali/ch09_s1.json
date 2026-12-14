@@ -1,0 +1,216 @@
+{
+ "id": "ch09_s1",
+ "type": "gali",
+ "chapter": 9,
+ "section": "9.1",
+ "title": "9.1 Extensions",
+ "title_mn": "9.1 Өргөтгөлүүд",
+ "pages": "263–266",
+ "terms": [
+  {
+   "id": "g-ch09s1-t01",
+   "term": "time-dependent models",
+   "mn": "хугацаанаас хамааралтай (үнийн) загвар",
+   "explain_mn": "Пүүс хэзээ үнээ өөрчлөхийг эдийн засгийн төлөвөөс үл хамааран гаднаас тогтоосон загвар (Calvo г.м.).",
+   "quote": "In such models, which are known as time-dependent models, the fraction of firms adjusting prices in any given period is independent of the state of the economy (e.g., the rate of inflation).",
+   "in_quote": "time-dependent models",
+   "page": 263
+  },
+  {
+   "id": "g-ch09s1-t02",
+   "term": "selection effect",
+   "mn": "сонгогдох нөлөө",
+   "explain_mn": "Үнэ нь зорилтоосоо хамгийн их зөрсөн пүүсүүд илүү их магадлалтайгаар, илүү их хэмжээгээр үнээ өөрчлөх үзэгдэл.",
+   "quote": "Its simplicity and strong assumptions notwithstanding, the Caplin-Spulber model yields an important insight: when firms choose optimally the timing of their price adjustments, a selection effect emerges—firms whose prices are more out of line with their target prices are more likely to adjust their price, and to do so by a larger amount.",
+   "in_quote": "selection effect",
+   "page": 263
+  },
+  {
+   "id": "g-ch09s1-t03",
+   "term": "state dependent pricing",
+   "mn": "төлөвөөс хамааралтай үнэ тогтоолт",
+   "explain_mn": "Пүүс одоогийн ба хүссэн үнийн зөрүүнээс хамааран хэзээ үнээ өөрчлөхөө өөрөө сонгодог загвар.",
+   "quote": "Recently, there has been a renewed effort to develop models with state dependent pricing, and in which the latter is fully integrated into a general equilibrium framework.",
+   "in_quote": "state dependent pricing",
+   "page": 263
+  },
+  {
+   "id": "g-ch09s1-t04",
+   "term": "adaptive learning",
+   "mn": "дасан зохицох суралцахуй",
+   "explain_mn": "Хүмүүс загварыг бүрэн мэдэхгүй, өгөгдлөөс аажмаар суралцаж хүлээлтээ шинэчилдэг гэсэн таамаглал.",
+   "quote": "studying the implications for monetary policy design of having private sector expectations being formed with some adaptive learning algorithm (e.g., recursive least squares)",
+   "in_quote": "adaptive learning",
+   "page": 264
+  },
+  {
+   "id": "g-ch09s1-t05",
+   "term": "near-rational expectations",
+   "mn": "бараг рационал хүлээлт",
+   "explain_mn": "Хүлээлт рационал хүлээлтээс «хэт их» зөрөхгүй гэсэн сул таамаглал (Woodford).",
+   "quote": "but only that the latter do not differ “too much” from their rational counterpart (an assumption that he terms near-rational expectations)",
+   "in_quote": "near-rational expectations",
+   "page": 265
+  },
+  {
+   "id": "g-ch09s1-t06",
+   "term": "rational inattention",
+   "mn": "рационал анхааралгүй байдал",
+   "explain_mn": "Хүмүүс мэдээлэл боловсруулах хязгаартай тул зарим мэдээллийг санаатайгаар үл тоох нь оновчтой гэсэн онол (Sims).",
+   "quote": "A branch of the literature on monetary policy and imperfect information has focused on the hypothesis of rational inattention, originally developed by Sims (1998, 2003), that formalizes the idea that agents face some constraints on the amount of information they can process.",
+   "in_quote": "rational inattention",
+   "page": 265
+  },
+  {
+   "id": "g-ch09s1-t07",
+   "term": "rental market",
+   "mn": "түрээсийн зах зээл",
+   "explain_mn": "Пүүсүүд капиталын үйлчилгээг түрээсээр авдаг зах зээл; NK загварт капитал оруулахыг хялбарчилна.",
+   "quote": "one is willing to assume the existence of a competitive rental market where capital services can be purchased by firms",
+   "in_quote": "rental market",
+   "page": 266
+  },
+  {
+   "id": "g-ch09s1-t08",
+   "term": "credit frictions",
+   "mn": "зээлийн саад (төгс бус байдал)",
+   "explain_mn": "Мэдээллийн тэгш бус байдал, барьцааны хязгаараас үүдэн зээл авахад гарах саад.",
+   "quote": "A reference model combining nominal rigidities and credit frictions has been developed in Bernanke, Gertler, and Gilchrist (1999).",
+   "in_quote": "credit frictions",
+   "page": 266
+  },
+  {
+   "id": "g-ch09s1-t09",
+   "term": "financial accelerator",
+   "mn": "санхүүгийн хурдасгуур",
+   "explain_mn": "Зээлдэгчийн цэвэр хөрөнгө буурахад гадаад санхүүжилтийн нэмэгдэл өсч, цочролын нөлөө томордог механизм.",
+   "quote": "That model features a “financial accelerator” property, whereby any shocks affecting the net worth of borrowers see their effects on aggregate demand and output amplified through their impact on the “external finance premium” paid by borrowing firms, which is inversely related to the net worth.",
+   "in_quote": "financial accelerator",
+   "page": 266
+  },
+  {
+   "id": "g-ch09s1-t10",
+   "term": "collateral-based borrowing constraints",
+   "mn": "барьцаанд суурилсан зээлийн хязгаарлалт",
+   "explain_mn": "Зээлдэгч барьцаа хөрөнгийнхөө үнэ цэнээс хэтрүүлэн зээлж чадахгүй гэсэн хязгаарлалт.",
+   "quote": "including collateral-based borrowing constraints",
+   "in_quote": "collateral-based borrowing constraints",
+   "page": 266
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch09s1-p01",
+   "pattern": "..., with no attempt to be exhaustive",
+   "mn": "..., бүгдийг нь хамруулах зорилгогүйгээр",
+   "example": "A list of readings is provided, with no attempt to be exhaustive.",
+   "example_mn": "Бүгдийг хамруулах зорилгогүйгээр уншлагын жагсаалт өгөв.",
+   "blank": "with no attempt to be exhaustive",
+   "page": 263
+  },
+  {
+   "id": "g-ch09s1-p02",
+   "pattern": "X are more amenable to Y",
+   "mn": "X нь Y-д илүү тохиромжтой (илүү амархан хийгдэх)",
+   "example": "The new models are more amenable to quantitative analysis.",
+   "example_mn": "Шинэ загварууд тоон шинжилгээнд илүү тохиромжтой.",
+   "blank": "more amenable to",
+   "page": 263
+  },
+  {
+   "id": "g-ch09s1-p03",
+   "pattern": "Research has sought to relax X",
+   "mn": "Судалгаа X-ийг сулруулахыг зорьсон",
+   "example": "Recent research has sought to relax the assumption of perfect information.",
+   "example_mn": "Сүүлийн үеийн судалгаа төгс мэдээллийн таамаглалыг сулруулахыг зорьсон.",
+   "blank": "has sought to relax",
+   "page": 264
+  },
+  {
+   "id": "g-ch09s1-p04",
+   "pattern": "X poses no major difficulty if Y",
+   "mn": "Y бол X томоохон хүндрэл учруулахгүй",
+   "example": "Adding capital poses no major difficulty if firms can rent it.",
+   "example_mn": "Пүүсүүд капиталыг түрээслэж чадвал түүнийг нэмэх нь томоохон хүндрэл учруулахгүй.",
+   "blank": "poses no major difficulty",
+   "page": 265
+  },
+  {
+   "id": "g-ch09s1-p05",
+   "pattern": "X cannot be ignored",
+   "mn": "X-ийг үл тоомсорлож болохгүй",
+   "example": "In a crisis, financial frictions cannot be ignored.",
+   "example_mn": "Хямралын үед санхүүгийн саадыг үл тоомсорлож болохгүй.",
+   "blank": "cannot be ignored",
+   "page": 266
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch09s1-l01",
+   "page": 263,
+   "full": "Thus, these new models identify tracking the natural equilibrium of the economy, which is not directly observable, as an important challenge for central banks.",
+   "layers": [
+    {
+     "en": "These new models identify tracking the natural equilibrium as an important challenge.",
+     "mn": "Эдгээр шинэ загвар байгалийн тэнцвэрийг ажиглаж явахыг чухал сорилт гэж тодорхойлдог.",
+     "added": "гол цөм: These models + identify X as Y"
+    },
+    {
+     "en": "These new models identify tracking the natural equilibrium of the economy as an important challenge for central banks.",
+     "mn": "Эдгээр шинэ загвар эдийн засгийн байгалийн тэнцвэрийг ажиглаж явахыг төв банкуудын чухал сорилт гэж үздэг.",
+     "added": "of the economy · for central banks"
+    },
+    {
+     "en": "Thus, these new models identify tracking the natural equilibrium of the economy, which is not directly observable, as an important challenge for central banks.",
+     "mn": "Тиймээс эдгээр шинэ загвар шууд ажиглагддаггүй эдийн засгийн байгалийн тэнцвэрийг ажиглаж явахыг төв банкуудын чухал сорилт гэж үздэг.",
+     "added": "Thus · , which is not directly observable,"
+    }
+   ]
+  },
+  {
+   "id": "g-ch09s1-l02",
+   "page": 266,
+   "full": "However, and as the recent financial crisis has made clear, there are periods when frictions and imperfections in the workings of financial markets cannot be ignored.",
+   "layers": [
+    {
+     "en": "There are periods when frictions cannot be ignored.",
+     "mn": "Саад бэрхшээлийг үл тоомсорлож болохгүй үеүд байдаг.",
+     "added": "гол цөм: There are periods + when X cannot be ignored"
+    },
+    {
+     "en": "There are periods when frictions and imperfections in the workings of financial markets cannot be ignored.",
+     "mn": "Санхүүгийн зах зээлийн үйл ажиллагааны саад, төгс бус байдлыг үл тоомсорлож болохгүй үеүд байдаг.",
+     "added": "and imperfections in the workings of financial markets"
+    },
+    {
+     "en": "However, and as the recent financial crisis has made clear, there are periods when frictions and imperfections in the workings of financial markets cannot be ignored.",
+     "mn": "Гэвч саяхны санхүүгийн хямрал тодорхой харуулсанчлан санхүүгийн зах зээлийн саад, төгс бус байдлыг үл тоомсорлож болохгүй үеүд байдаг.",
+     "added": "However · as the recent financial crisis has made clear"
+    }
+   ]
+  },
+  {
+   "id": "g-ch09s1-l03",
+   "page": 266,
+   "full": "Over the past few years, a great deal of effort has been made to incorporate financial factors within the New Keynesian framework, with the aim of better understanding the appropriate role of monetary policy in mitigating the effects of financial crises.",
+   "layers": [
+    {
+     "en": "A great deal of effort has been made to incorporate financial factors.",
+     "mn": "Санхүүгийн хүчин зүйлсийг оруулах их хүчин чармайлт гаргасан.",
+     "added": "гол цөм: A great deal of effort + has been made to ..."
+    },
+    {
+     "en": "A great deal of effort has been made to incorporate financial factors within the New Keynesian framework.",
+     "mn": "Санхүүгийн хүчин зүйлсийг шинэ кейнсийн тогтолцоонд оруулах их хүчин чармайлт гаргасан.",
+     "added": "within the New Keynesian framework"
+    },
+    {
+     "en": "Over the past few years, a great deal of effort has been made to incorporate financial factors within the New Keynesian framework, with the aim of better understanding the appropriate role of monetary policy in mitigating the effects of financial crises.",
+     "mn": "Сүүлийн хэдэн жилд санхүүгийн хямралын нөлөөг сааруулахад мөнгөний бодлогын зохистой үүргийг илүү сайн ойлгох зорилгоор санхүүгийн хүчин зүйлсийг шинэ кейнсийн тогтолцоонд оруулах их хүчин чармайлт гаргасан.",
+     "added": "Over the past few years · with the aim of better understanding ... in mitigating ..."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "ch05_s1",
+ "type": "gali",
+ "chapter": 5,
+ "section": "5.1",
+ "title": "5.1 Monetary Policy Tradeoffs: Discretion versus Commitment",
+ "title_mn": "5.1 Мөнгөний бодлогын золиос: үзэмж ба амлалт",
+ "pages": "126–127",
+ "terms": [
+  {
+   "id": "g-ch05s1-t01",
+   "term": "flexible inflation targeting",
+   "mn": "уян хатан инфляцийн зорилтот бодлого",
+   "explain_mn": "Богино хугацаанд инфляцийг хэсэгчлэн тэвчиж, гарцын хэлбэлзлийг ч анхаардаг инфляцийн зорилтот бодлого (Svensson).",
+   "quote": "A policy of that kind is often referred to in the literature as flexible inflation targeting.",
+   "in_quote": "flexible inflation targeting",
+   "page": 126
+  },
+  {
+   "id": "g-ch05s1-t02",
+   "term": "inflation targeter",
+   "mn": "инфляцийн зорилтот бодлого баримтлагч (төв банк)",
+   "explain_mn": "Инфляцийн тоон зорилтыг албан ёсоор зарласан төв банк.",
+   "quote": "As a result, even central banks that call themselves “inflation targeters” do not claim to be seeking to stabilize inflation completely month by month or quarter by quarter, regardless of the consequences that this would entail for the evolution of real variables like output and employment.",
+   "in_quote": "inflation targeters",
+   "page": 126
+  },
+  {
+   "id": "g-ch05s1-t03",
+   "term": "partial accommodation",
+   "mn": "хэсэгчлэн тэвчих (зөвшөөрөх)",
+   "explain_mn": "Инфляцийн дарамтыг бүрэн дарахгүй, хэсэгчлэн өсөхийг зөвшөөрөх бодлого.",
+   "quote": "Instead, the presence of short-run tradeoffs have led inflation targeting central banks to pursue a policy that allows for a partial accommodation of inflationary pressures in the short run.",
+   "in_quote": "partial accommodation",
+   "page": 126
+  },
+  {
+   "id": "g-ch05s1-t04",
+   "term": "medium-term inflation target",
+   "mn": "дунд хугацааны инфляцийн зорилт",
+   "explain_mn": "Сар, улирал бүр биш, 1–3 жилийн хугацаанд хүрэхээр төлөвлөсөн инфляцийн зорилт.",
+   "quote": "This is in order to avoid an excessive instability of output and employment, while remaining committed to a medium-term inflation target.",
+   "in_quote": "medium-term inflation target",
+   "page": 126
+  },
+  {
+   "id": "g-ch05s1-t05",
+   "term": "pedagogical",
+   "mn": "сургалтын, ойлгуулах зорилготой",
+   "explain_mn": "Бодит байдлыг бүрэн тусгахгүй ч санааг ойлгуулахад тустай.",
+   "quote": "The analysis of such an environment and its implications for the design of monetary policy is useful from a pedagogical point of view, but is not realistic.",
+   "in_quote": "pedagogical",
+   "page": 126
+  },
+  {
+   "id": "g-ch05s1-t06",
+   "term": "nontrivial tradeoff",
+   "mn": "мэдэгдэхүйц (бодит) золиос",
+   "explain_mn": "Инфляци ба гарцыг нэгэн зэрэг тогтворжуулах боломжгүй, сонголт хийх шаардлагатай нөхцөл.",
+   "quote": "In this chapter, the optimal design of monetary policy is analyzed in environments in which the central bank faces a nontrivial tradeoff.",
+   "in_quote": "nontrivial tradeoff",
+   "page": 127
+  },
+  {
+   "id": "g-ch05s1-t07",
+   "term": "optimal discretionary policy",
+   "mn": "оновчтой үзэмжийн бодлого",
+   "explain_mn": "Төв банк үе бүрт тухайн үедээ хамгийн сайн шийдвэрийг гаргадаг, өмнөх амлалтдаа баригддаггүй бодлого.",
+   "quote": "Thus, under the optimal discretionary policy each period the central bank makes whatever decision is optimal at that time, without feeling bound by earlier promises.",
+   "in_quote": "optimal discretionary policy",
+   "page": 127
+  },
+  {
+   "id": "g-ch05s1-t08",
+   "term": "state-contingent policy plan",
+   "mn": "нөхцөл байдлаас хамаарсан бодлогын төлөвлөгөө",
+   "explain_mn": "Ирээдүйн боломжит төлөв бүрт ямар арга хэмжээ авахыг урьдчилан тодорхойлсон төлөвлөгөө.",
+   "quote": "By contrast, the optimal policy with commitment assumes that the central bank can commit to a state-contingent policy plan, which generally involves actions that are suboptimal ex-post, but whose anticipation leads to an improvement of the policy tradeoffs (and higher welfare).",
+   "in_quote": "state-contingent policy plan",
+   "page": 127
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch05s1-p01",
+   "pattern": "The rationale for X is easy to summarize",
+   "mn": "X-ийн үндэслэлийг товч хэлэхэд амархан",
+   "example": "The rationale for an inflation target is easy to summarize.",
+   "example_mn": "Инфляцийн зорилтын үндэслэлийг товч хэлэхэд амархан.",
+   "blank": "is easy to summarize",
+   "page": 126
+  },
+  {
+   "id": "g-ch05s1-p02",
+   "pattern": "X view themselves as facing Y",
+   "mn": "X өөрсдийгөө Y-тэй тулгарч байна гэж үздэг",
+   "example": "Most central banks view themselves as facing a short-run tradeoff.",
+   "example_mn": "Ихэнх төв банк өөрсдийгөө богино хугацааны золиостой тулгарч байна гэж үздэг.",
+   "blank": "view themselves as",
+   "page": 126
+  },
+  {
+   "id": "g-ch05s1-p03",
+   "pattern": "regardless of the consequences",
+   "mn": "үр дагаврыг үл харгалзан",
+   "example": "The bank cannot target inflation regardless of the consequences for employment.",
+   "example_mn": "Банк ажил эрхлэлтэд гарах үр дагаврыг үл харгалзан инфляцийг онилж чадахгүй.",
+   "blank": "regardless of the consequences",
+   "page": 126
+  },
+  {
+   "id": "g-ch05s1-p04",
+   "pattern": "..., while remaining committed to X",
+   "mn": "..., X-д үнэнч хэвээр байхын зэрэгцээ",
+   "example": "The bank cut rates, while remaining committed to its inflation target.",
+   "example_mn": "Банк инфляцийн зорилтдоо үнэнч хэвээр байхын зэрэгцээ хүүгээ бууруулсан.",
+   "blank": "while remaining committed to",
+   "page": 126
+  },
+  {
+   "id": "g-ch05s1-p05",
+   "pattern": "without feeling bound by X",
+   "mn": "X-д баригдахгүйгээр",
+   "example": "A discretionary policymaker acts without feeling bound by past announcements.",
+   "example_mn": "Үзэмжээр ажилладаг бодлого боловсруулагч өмнөх мэдэгдэлдээ баригдахгүйгээр ажилладаг.",
+   "blank": "without feeling bound by",
+   "page": 127
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch05s1-l01",
+   "page": 126,
+   "full": "It was shown that a policy that seeks to replicate the flexible price equilibrium allocation is both feasible and optimal in that context.",
+   "layers": [
+    {
+     "en": "A policy is both feasible and optimal.",
+     "mn": "Бодлого хэрэгжих боломжтой бөгөөд оновчтой.",
+     "added": "гол цөм: A policy + is both feasible and optimal"
+    },
+    {
+     "en": "A policy that seeks to replicate the flexible price equilibrium allocation is both feasible and optimal in that context.",
+     "mn": "Уян үнийн тэнцвэрийн хуваарилалтыг давтахыг зорьдог бодлого тэр нөхцөлд хэрэгжих боломжтой бөгөөд оновчтой.",
+     "added": "that seeks to replicate ... · in that context"
+    },
+    {
+     "en": "It was shown that a policy that seeks to replicate the flexible price equilibrium allocation is both feasible and optimal in that context.",
+     "mn": "Уян үнийн тэнцвэрийн хуваарилалтыг давтахыг зорьдог бодлого тэр нөхцөлд хэрэгжих боломжтой бөгөөд оновчтой гэдгийг харуулсан.",
+     "added": "It was shown that ..."
+    }
+   ]
+  },
+  {
+   "id": "g-ch05s1-l02",
+   "page": 126,
+   "full": "Instead, the presence of short-run tradeoffs have led inflation targeting central banks to pursue a policy that allows for a partial accommodation of inflationary pressures in the short run.",
+   "layers": [
+    {
+     "en": "Short-run tradeoffs have led central banks to pursue a policy.",
+     "mn": "Богино хугацааны золиос төв банкуудыг тодорхой бодлого явуулахад хүргэсэн.",
+     "added": "гол цөм: X + have led central banks to pursue + a policy"
+    },
+    {
+     "en": "The presence of short-run tradeoffs have led inflation targeting central banks to pursue a policy that allows for a partial accommodation of inflationary pressures.",
+     "mn": "Богино хугацааны золиос байгаа нь инфляцийн зорилттой төв банкуудыг инфляцийн дарамтыг хэсэгчлэн тэвчих бодлого явуулахад хүргэсэн.",
+     "added": "the presence of · inflation targeting · that allows for a partial accommodation of ..."
+    },
+    {
+     "en": "Instead, the presence of short-run tradeoffs have led inflation targeting central banks to pursue a policy that allows for a partial accommodation of inflationary pressures in the short run.",
+     "mn": "Харин богино хугацааны золиос байгаа нь инфляцийн зорилттой төв банкуудыг богино хугацаанд инфляцийн дарамтыг хэсэгчлэн тэвчих бодлого явуулахад хүргэсэн.",
+     "added": "Instead · in the short run"
+    }
+   ]
+  },
+  {
+   "id": "g-ch05s1-l03",
+   "page": 127,
+   "full": "By contrast, the optimal policy with commitment assumes that the central bank can commit to a state-contingent policy plan, which generally involves actions that are suboptimal ex-post, but whose anticipation leads to an improvement of the policy tradeoffs (and higher welfare).",
+   "layers": [
+    {
+     "en": "The optimal policy with commitment assumes that the central bank can commit to a plan.",
+     "mn": "Амлалттай оновчтой бодлого нь төв банк төлөвлөгөөнд амлалт өгч чадна гэж үздэг.",
+     "added": "гол цөм: The optimal policy + assumes that + the central bank can commit to a plan"
+    },
+    {
+     "en": "The optimal policy with commitment assumes that the central bank can commit to a state-contingent policy plan, which generally involves actions that are suboptimal ex-post.",
+     "mn": "... нөхцөлөөс хамаарсан төлөвлөгөөнд амлалт өгч чадна гэж үздэг бөгөөд энэ нь ихэвчлэн хожим (ex-post) оновчгүй арга хэмжээг агуулдаг.",
+     "added": "state-contingent policy · which generally involves actions that are suboptimal ex-post"
+    },
+    {
+     "en": "By contrast, the optimal policy with commitment assumes that the central bank can commit to a state-contingent policy plan, which generally involves actions that are suboptimal ex-post, but whose anticipation leads to an improvement of the policy tradeoffs (and higher welfare).",
+     "mn": "Харин амлалттай оновчтой бодлого нь төв банк нөхцөлөөс хамаарсан төлөвлөгөөнд амлалт өгч чадна гэж үздэг; энэ нь хожим оновчгүй арга хэмжээг агуулдаг ч, түүнийг урьдчилан хүлээх нь бодлогын золиосыг сайжруулж (сайн сайхныг нэмэгдүүлдэг).",
+     "added": "By contrast · but whose anticipation leads to an improvement of ..."
+    }
+   ]
+  }
+ ]
+}

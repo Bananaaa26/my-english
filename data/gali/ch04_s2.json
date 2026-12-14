@@ -1,0 +1,207 @@
+{
+ "id": "ch04_s2",
+ "type": "gali",
+ "chapter": 4,
+ "section": "4.2",
+ "title": "4.2 Sources of Suboptimality in the Basic New Keynesian Model",
+ "title_mn": "4.2 Оновчгүй байдлын эх үүсвэрүүд",
+ "pages": "100–102",
+ "terms": [
+  {
+   "id": "g-ch04s2-t01",
+   "term": "distortion",
+   "mn": "гажуудал",
+   "explain_mn": "Тэнцвэрийг үр ашигтай хуваарилалтаас хазайлгадаг хүчин зүйл (монополь эрх мэдэл, хатуу үнэ, татвар г.м.).",
+   "quote": "The basic New Keynesian model developed in chapter 3 is characterized by two distortions, whose implications are worth considering separately.",
+   "in_quote": "distortions",
+   "page": 100
+  },
+  {
+   "id": "g-ch04s2-t02",
+   "term": "infrequent price adjustment",
+   "mn": "үнийг ховор өөрчлөх",
+   "explain_mn": "Пүүсүүд үнээ үе бүр биш, хааяа л шинэчилдэг; NK загварын хоёр дахь гажуудлын эх үүсвэр.",
+   "quote": "The second distortion results from the assumption of infrequent price adjustment by firms.",
+   "in_quote": "infrequent price adjustment",
+   "page": 100
+  },
+  {
+   "id": "g-ch04s2-t03",
+   "term": "imperfectly elastic demand",
+   "mn": "төгс бус мэдрэмжтэй эрэлт",
+   "explain_mn": "Үнээ өсгөхөд бүх худалдан авагчаа алдахгүй байх эрэлт; пүүст зах зээлийн эрх мэдэл өгдөг.",
+   "quote": "The fact that each firm perceives the demand for its differentiated product to be imperfectly elastic endows it with some market power and leads to pricing-above-marginal cost policies.",
+   "in_quote": "imperfectly elastic",
+   "page": 100
+  },
+  {
+   "id": "g-ch04s2-t04",
+   "term": "markup distortion",
+   "mn": "нэмэгдлийн гажуудал",
+   "explain_mn": "Үнэ ахиу зардлаас дээгүүр байснаас ажил эрхлэлт, гарц үр ашигтай түвшнээс доогуур байх үзэгдэл.",
+   "quote": "Because, in equilibrium, the marginal rate of substitution −Un,t/Uc,t and the marginal product of labor are, respectively, increasing and decreasing (or nonincreasing) in Nt, the presence of a markup distortion leads to an inefficiently low level of employment and output.",
+   "in_quote": "markup distortion",
+   "page": 100
+  },
+  {
+   "id": "g-ch04s2-t05",
+   "term": "employment subsidy",
+   "mn": "ажил эрхлэлтийн татаас",
+   "explain_mn": "Хөдөлмөрийн зардлын тодорхой хувийг засгийн газар даах татаас; монополийн гажуудлыг арилгахад ашиглана.",
+   "quote": "The above inefficiency, resulting from the presence of market power, can be eliminated through an employment subsidy, financed by means of lump-sum taxes.",
+   "in_quote": "employment subsidy",
+   "page": 101
+  },
+  {
+   "id": "g-ch04s2-t06",
+   "term": "lump-sum taxes",
+   "mn": "тогтмол дүнтэй (зан төлөвт нөлөөлөхгүй) татвар",
+   "explain_mn": "Хэний ч шийдвэрээс хамаарахгүй тогтмол дүнгээр ногдуулдаг татвар; гажуудал үүсгэдэггүй.",
+   "quote": "The above inefficiency, resulting from the presence of market power, can be eliminated through an employment subsidy, financed by means of lump-sum taxes.",
+   "in_quote": "lump-sum taxes",
+   "page": 101
+  },
+  {
+   "id": "g-ch04s2-t07",
+   "term": "average markup",
+   "mn": "дундаж нэмэгдэл",
+   "explain_mn": "Эдийн засгийн бүх пүүсийн нэмэгдлийн дундаж; үнэ хатуу үед цочролоор хэлбэлзэж саадгүй нэмэгдлээс хазайна.",
+   "quote": "First, the fact that firms do not adjust their prices continuously implies that the economy's average markup will vary over time in response to shocks, and will generally differ from the constant frictionless markup M.",
+   "in_quote": "average markup",
+   "page": 101
+  },
+  {
+   "id": "g-ch04s2-t08",
+   "term": "lack of synchronization",
+   "mn": "зохицуулалтгүй (нэгэн зэрэг биш) байдал",
+   "explain_mn": "Пүүсүүд үнээ нэг зэрэг өөрчилдөггүй тул харьцангуй үнэ үндэслэлгүйгээр зөрөх.",
+   "quote": "The latter has to do with the fact that the relative prices of different goods will vary in a way unwarranted by changes in preferences or technologies, as a result of the lack of synchronization in price adjustments.",
+   "in_quote": "lack of synchronization",
+   "page": 101
+  },
+  {
+   "id": "g-ch04s2-t09",
+   "term": "relative price distortions",
+   "mn": "харьцангуй үнийн гажуудал",
+   "explain_mn": "Ижил барааны үнэ өөр өөр болж, хэрэглээ, хөдөлмөр пүүсүүдийн хооронд үр ашиггүй хуваарилагдах үзэгдэл.",
+   "quote": "Such relative price distortions will lead, in turn, to different quantities of the different goods being produced and consumed",
+   "in_quote": "relative price distortions",
+   "page": 102
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch04s2-p01",
+   "pattern": "..., whose implications are worth considering separately",
+   "mn": "..., тэдгээрийн үр дагаврыг тусад нь авч үзэх нь зүйтэй",
+   "example": "The model has two frictions, whose implications are worth considering separately.",
+   "example_mn": "Загвар хоёр саадтай бөгөөд тэдгээрийн үр дагаврыг тусад нь авч үзэх нь зүйтэй.",
+   "blank": "worth considering separately",
+   "page": 100
+  },
+  {
+   "id": "g-ch04s2-p02",
+   "pattern": "X endows Y with Z",
+   "mn": "X нь Y-д Z-ийг олгодог",
+   "example": "Product differentiation endows each firm with some market power.",
+   "example_mn": "Бүтээгдэхүүний ялгаа пүүс бүрт тодорхой зах зээлийн эрх мэдэл олгодог.",
+   "blank": "endows",
+   "page": 100
+  },
+  {
+   "id": "g-ch04s2-p03",
+   "pattern": "for the time being, ...",
+   "mn": "одоохондоо, түр хугацаанд ...",
+   "example": "For the time being, let us assume that prices are fully flexible.",
+   "example_mn": "Одоохондоо үнийг бүрэн уян гэж үзье.",
+   "blank": "For the time being",
+   "page": 100
+  },
+  {
+   "id": "g-ch04s2-p04",
+   "pattern": "X is a source of inefficiency on two different grounds",
+   "mn": "X нь хоёр өөр үндэслэлээр үр ашиггүй байдлын эх үүсвэр болно",
+   "example": "Sticky wages are a source of inefficiency on two different grounds.",
+   "example_mn": "Хатуу цалин хоёр өөр үндэслэлээр үр ашиггүй байдлын эх үүсвэр болдог.",
+   "blank": "on two different grounds",
+   "page": 101
+  },
+  {
+   "id": "g-ch04s2-p05",
+   "pattern": "X has to do with the fact that Y",
+   "mn": "X нь Y-тэй холбоотой",
+   "example": "The second problem has to do with the fact that prices are not synchronized.",
+   "example_mn": "Хоёр дахь асуудал үнэ нэгэн зэрэг өөрчлөгддөггүйтэй холбоотой.",
+   "blank": "has to do with the fact that",
+   "page": 101
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch04s2-l01",
+   "page": 100,
+   "full": "The fact that each firm perceives the demand for its differentiated product to be imperfectly elastic endows it with some market power and leads to pricing-above-marginal cost policies.",
+   "layers": [
+    {
+     "en": "The fact endows it with some market power.",
+     "mn": "Энэ баримт түүнд тодорхой зах зээлийн эрх мэдэл олгодог.",
+     "added": "гол цөм: The fact + endows it with (түүнд олгодог) + some market power"
+    },
+    {
+     "en": "The fact that each firm perceives the demand for its product to be imperfectly elastic endows it with some market power.",
+     "mn": "Пүүс бүр бүтээгдэхүүнийхээ эрэлтийг төгс бус мэдрэмжтэй гэж үздэг нь түүнд тодорхой зах зээлийн эрх мэдэл олгодог.",
+     "added": "that each firm perceives X to be Y (X-ийг Y гэж үздэг)"
+    },
+    {
+     "en": "The fact that each firm perceives the demand for its differentiated product to be imperfectly elastic endows it with some market power and leads to pricing-above-marginal cost policies.",
+     "mn": "Пүүс бүр ялгаатай бүтээгдэхүүнийхээ эрэлтийг төгс бус мэдрэмжтэй гэж үздэг нь түүнд тодорхой зах зээлийн эрх мэдэл олгож, үнийг ахиу зардлаас дээгүүр тогтооход хүргэдэг.",
+     "added": "differentiated · and leads to pricing-above-marginal cost policies"
+    }
+   ]
+  },
+  {
+   "id": "g-ch04s2-l02",
+   "page": 101,
+   "full": "The efficiency of the equilibrium allocation can be restored only if the economy's average markup is stabilized at its frictionless level.",
+   "layers": [
+    {
+     "en": "The efficiency can be restored.",
+     "mn": "Үр ашгийг сэргээж болно.",
+     "added": "гол цөм: The efficiency + can be restored"
+    },
+    {
+     "en": "The efficiency of the equilibrium allocation can be restored only if the average markup is stabilized.",
+     "mn": "Дундаж нэмэгдэл тогтворжсон үед л тэнцвэрийн хуваарилалтын үр ашгийг сэргээж болно.",
+     "added": "of the equilibrium allocation · only if (… үед л)"
+    },
+    {
+     "en": "The efficiency of the equilibrium allocation can be restored only if the economy's average markup is stabilized at its frictionless level.",
+     "mn": "Эдийн засгийн дундаж нэмэгдэл саадгүй түвшиндээ тогтворжсон үед л тэнцвэрийн хуваарилалтын үр ашгийг сэргээж болно.",
+     "added": "the economy's · at its frictionless level"
+    }
+   ]
+  },
+  {
+   "id": "g-ch04s2-l03",
+   "page": 102,
+   "full": "Attaining the efficient allocation requires that the quantities produced and consumed of all goods are equalized, which in turn requires that their prices and marginal costs are equalized.",
+   "layers": [
+    {
+     "en": "Attaining the efficient allocation requires that the quantities are equalized.",
+     "mn": "Үр ашигтай хуваарилалтад хүрэхийн тулд тоо хэмжээг тэнцүүлэх шаардлагатай.",
+     "added": "гол цөм: Attaining X + requires that + ..."
+    },
+    {
+     "en": "Attaining the efficient allocation requires that the quantities produced and consumed of all goods are equalized.",
+     "mn": "Үр ашигтай хуваарилалтад хүрэхийн тулд бүх барааны үйлдвэрлэх, хэрэглэх хэмжээг тэнцүүлэх шаардлагатай.",
+     "added": "produced and consumed of all goods"
+    },
+    {
+     "en": "Attaining the efficient allocation requires that the quantities produced and consumed of all goods are equalized, which in turn requires that their prices and marginal costs are equalized.",
+     "mn": "Үр ашигтай хуваарилалтад хүрэхийн тулд бүх барааны үйлдвэрлэх, хэрэглэх хэмжээг тэнцүүлэх шаардлагатай бөгөөд энэ нь эргээд тэдгээрийн үнэ, ахиу зардлыг тэнцүүлэхийг шаарддаг.",
+     "added": "which in turn requires that their prices and marginal costs are equalized"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "ch08_s3",
+ "type": "gali",
+ "chapter": 8,
+ "section": "8.3",
+ "title": "8.3 Equilibrium Dynamics: An Illustration",
+ "title_mn": "8.3 Тэнцвэрийн динамик: жишээ",
+ "pages": "239–243",
+ "terms": [
+  {
+   "id": "g-ch08s3-t01",
+   "term": "open economy parameters",
+   "mn": "нээлттэй эдийн засгийн параметрүүд",
+   "explain_mn": "Хаалттай загварт байхгүй, нээлттэй байдал (υ) ба орлуулалтын мэдрэмж (η) зэрэг параметрүүд.",
+   "quote": "with the only difference lying in the fact that some of the coefficients are a function of the “open economy parameters” υ and η",
+   "in_quote": "open economy parameters",
+   "page": 240
+  },
+  {
+   "id": "g-ch08s3-t02",
+   "term": "locally unique",
+   "mn": "орон нутгийн хувьд цорын ганц",
+   "explain_mn": "Тогтвортой төлөвийн ойр орчимд зөвхөн нэг тэнцвэрийн зам байх.",
+   "quote": "In particular, the condition for a locally unique stationary equilibrium under rule (39) takes the same form as the one introduced in chapter 3, namely",
+   "in_quote": "locally unique",
+   "page": 240
+  },
+  {
+   "id": "g-ch08s3-t03",
+   "term": "isomorphism",
+   "mn": "изоморфизм (бүтцийн ижил байдал)",
+   "explain_mn": "Хоёр загвар гадаад хэлбэрээрээ ялгаатай ч математик бүтэц нь ижил байх.",
+   "quote": "Given the isomorphism with the closed economy model of chapter 3, many of the results derived there can be exploited.",
+   "in_quote": "isomorphism",
+   "page": 240
+  },
+  {
+   "id": "g-ch08s3-t04",
+   "term": "unambiguously",
+   "mn": "эргэлзээгүй, тодорхой",
+   "explain_mn": "Параметрийн утгаас үл хамааран үргэлж нэг чиглэлд гарах.",
+   "quote": "Thus the real rate increases unambiguously when vt rises, because the term in square brackets is always positive.",
+   "in_quote": "unambiguously",
+   "page": 241
+  },
+  {
+   "id": "g-ch08s3-t05",
+   "term": "appreciation",
+   "mn": "чангарал (валютын үнэ цэнэ өсөх)",
+   "explain_mn": "Дотоод валютын үнэ цэнэ өсөх; нэрлэсэн ханш буурна.",
+   "quote": "Thus, a tightening of monetary policy leads to a persistent improvement in the terms of trade (i.e., a decrease in the relative price of foreign goods) as well as a nominal exchange rate appreciation, both in the short run and in the long run.",
+   "in_quote": "appreciation",
+   "page": 242
+  },
+  {
+   "id": "g-ch08s3-t06",
+   "term": "overshooting",
+   "mn": "хэтрэлт (урт хугацааны түвшнээ давах)",
+   "explain_mn": "Ханш цочролын дараа урт хугацааны түвшнээсээ илүү хөдөлж, дараа нь буцах (Dornbusch).",
+   "quote": "Note that, in that case, the subsequent exchange rate depreciation required by the interest parity condition (18) leads to an initial overshooting.",
+   "in_quote": "overshooting",
+   "page": 242
+  },
+  {
+   "id": "g-ch08s3-t07",
+   "term": "unit elasticity",
+   "mn": "нэгж мэдрэмж (= 1)",
+   "explain_mn": "Мэдрэмж яг 1-тэй тэнцүү; энд дотоод ба гадаад барааны орлуулалтын мэдрэмж η = 1.",
+   "quote": "Regarding the additional, open-economy-related, parameters, it is assumed a unit elasticity of substitution between domestic and foreign goods (η = 1) and a openness index υ of 0.4, following Galí and Monacelli (2005).",
+   "in_quote": "unit elasticity",
+   "page": 242
+  },
+  {
+   "id": "g-ch08s3-t08",
+   "term": "CPI inflation",
+   "mn": "ХҮИ-ийн инфляци",
+   "explain_mn": "Импортын барааг багтаасан хэрэглээний үнийн индексийн өсөлт; ханшийн өөрчлөлтөд шууд мэдрэг.",
+   "quote": "The latter is also responsible for the short-run appreciation of the terms of trade and the nominal exchange rate, which leads to a large decline of CPI inflation on impact.",
+   "in_quote": "CPI inflation",
+   "page": 242
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch08s3-p01",
+   "pattern": "..., with the only difference lying in the fact that ...",
+   "mn": "..., цорын ганц ялгаа нь ... явдал юм",
+   "example": "The system is the same as before, with the only difference lying in the fact that two coefficients change.",
+   "example_mn": "Систем өмнөхтэй ижил бөгөөд цорын ганц ялгаа нь хоёр коэффициент өөрчлөгдсөн явдал юм.",
+   "blank": "with the only difference lying in the fact that",
+   "page": 240
+  },
+  {
+   "id": "g-ch08s3-p02",
+   "pattern": "Many of the results derived there can be exploited.",
+   "mn": "Тэнд гаргасан олон үр дүнг ашиглаж болно.",
+   "example": "Given the similarity, many of the results derived there can be exploited.",
+   "example_mn": "Төстэй тул тэнд гаргасан олон үр дүнг ашиглаж болно.",
+   "blank": "can be exploited",
+   "page": 240
+  },
+  {
+   "id": "g-ch08s3-p03",
+   "pattern": "The analysis of X is not pursued here",
+   "mn": "X-ийн шинжилгээг энд үргэлжлүүлэхгүй",
+   "example": "The analysis of fiscal shocks is not pursued here.",
+   "example_mn": "Төсвийн цочролын шинжилгээг энд хийхгүй.",
+   "blank": "is not pursued here",
+   "page": 240
+  },
+  {
+   "id": "g-ch08s3-p04",
+   "pattern": "The size of X depends on the values taken by Y",
+   "mn": "X-ийн хэмжээ Y-ийн авах утгаас хамаарна",
+   "example": "The size of the effect depends on the values taken by a few parameters.",
+   "example_mn": "Нөлөөний хэмжээ цөөн параметрийн утгаас хамаарна.",
+   "blank": "depends on the values taken by",
+   "page": 241
+  },
+  {
+   "id": "g-ch08s3-p05",
+   "pattern": "X helps bring Y back close to Z",
+   "mn": "X нь Y-ийг Z-д ойр буцаахад тусалдаг",
+   "example": "The later depreciation helps bring inflation back close to target.",
+   "example_mn": "Дараагийн сулрал инфляцийг зорилтод ойр буцаахад тусалдаг.",
+   "blank": "helps bring",
+   "page": 242
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch08s3-l01",
+   "page": 241,
+   "full": "Hence, as in the closed economy, an exogenous increase in the interest rate leads to a persistent decline in output and domestic inflation.",
+   "layers": [
+    {
+     "en": "An increase in the interest rate leads to a decline in output.",
+     "mn": "Хүүгийн өсөлт гарцыг бууруулдаг.",
+     "added": "гол цөм: An increase + leads to + a decline"
+    },
+    {
+     "en": "An exogenous increase in the interest rate leads to a persistent decline in output and domestic inflation.",
+     "mn": "Хүүгийн гадаад өсөлт гарц ба дотоодын инфляцийг удаан хугацаанд бууруулдаг.",
+     "added": "exogenous · persistent · and domestic inflation"
+    },
+    {
+     "en": "Hence, as in the closed economy, an exogenous increase in the interest rate leads to a persistent decline in output and domestic inflation.",
+     "mn": "Тиймээс хаалттай эдийн засгийн нэгэн адил хүүгийн гадаад өсөлт гарц ба дотоодын инфляцийг удаан хугацаанд бууруулдаг.",
+     "added": "Hence, as in the closed economy"
+    }
+   ]
+  },
+  {
+   "id": "g-ch08s3-l02",
+   "page": 242,
+   "full": "Thus, a tightening of monetary policy leads to a persistent improvement in the terms of trade (i.e., a decrease in the relative price of foreign goods) as well as a nominal exchange rate appreciation, both in the short run and in the long run.",
+   "layers": [
+    {
+     "en": "A tightening of monetary policy leads to an improvement in the terms of trade.",
+     "mn": "Мөнгөний бодлогын чангаралт худалдааны нөхцөлийг сайжруулдаг.",
+     "added": "гол цөм: A tightening + leads to + an improvement in ..."
+    },
+    {
+     "en": "A tightening of monetary policy leads to a persistent improvement in the terms of trade as well as a nominal exchange rate appreciation.",
+     "mn": "... худалдааны нөхцөлийг удаан хугацаанд сайжруулж, нэрлэсэн ханшийг чангаруулдаг.",
+     "added": "persistent · as well as a nominal exchange rate appreciation"
+    },
+    {
+     "en": "Thus, a tightening of monetary policy leads to a persistent improvement in the terms of trade (i.e., a decrease in the relative price of foreign goods) as well as a nominal exchange rate appreciation, both in the short run and in the long run.",
+     "mn": "Тиймээс мөнгөний бодлогын чангаралт богино ба урт хугацаанд аль алинд нь худалдааны нөхцөлийг (гадаад барааны харьцангуй үнэ буурах) удаан сайжруулж, нэрлэсэн ханшийг чангаруулдаг.",
+     "added": "(i.e., ...) · both in the short run and in the long run"
+    }
+   ]
+  },
+  {
+   "id": "g-ch08s3-l03",
+   "page": 242,
+   "full": "The subsequent depreciation of the exchange rate helps bring CPI inflation back close to its initial level despite the persistent response of domestic inflation.",
+   "layers": [
+    {
+     "en": "The subsequent depreciation helps bring CPI inflation back.",
+     "mn": "Дараагийн сулрал ХҮИ-ийн инфляцийг буцаахад тусалдаг.",
+     "added": "гол цөм: The depreciation + helps bring + CPI inflation back"
+    },
+    {
+     "en": "The subsequent depreciation of the exchange rate helps bring CPI inflation back close to its initial level.",
+     "mn": "Ханшийн дараагийн сулрал ХҮИ-ийн инфляцийг анхны түвшинд нь ойр буцаахад тусалдаг.",
+     "added": "of the exchange rate · close to its initial level"
+    },
+    {
+     "en": "The subsequent depreciation of the exchange rate helps bring CPI inflation back close to its initial level despite the persistent response of domestic inflation.",
+     "mn": "Дотоодын инфляци удаан хариу үзүүлж байгаа ч ханшийн дараагийн сулрал ХҮИ-ийн инфляцийг анхны түвшинд нь ойр буцаахад тусалдаг.",
+     "added": "despite the persistent response of domestic inflation"
+    }
+   ]
+  }
+ ]
+}

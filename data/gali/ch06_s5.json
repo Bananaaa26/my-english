@@ -1,0 +1,198 @@
+{
+ "id": "ch06_s5",
+ "type": "gali",
+ "chapter": 6,
+ "section": "6.5",
+ "title": "6.5 Evaluation of Simple Rules under Sticky Wages and Prices",
+ "title_mn": "6.5 Хатуу цалин ба үнэтэй үед энгийн дүрмийг үнэлэх",
+ "pages": "185–187",
+ "terms": [
+  {
+   "id": "g-ch06s5-t01",
+   "term": "strict composite inflation targeting",
+   "mn": "нийлмэл инфляцийн хатуу зорилт",
+   "explain_mn": "Үнэ, цалингийн инфляцийн жигнэсэн дундажийг үргэлж тэг байлгах дүрэм; гарцын зөрүүг бүрэн тогтворжуулахтай ижил.",
+   "quote": "That rule is referred to as a strict composite inflation targeting rule.",
+   "in_quote": "strict composite inflation targeting",
+   "page": 185
+  },
+  {
+   "id": "g-ch06s5-t02",
+   "term": "innovation",
+   "mn": "шинэ цочрол (санамсаргүй бүрэлдэхүүн)",
+   "explain_mn": "AR(1) процессын урьдчилан таамаглах боломжгүй шинэ хэсэг εₜ.",
+   "quote": "That variable is assumed to follow an AR(1) process with an autoregressive coefficient ρa = 0.9 and a standard deviation of 0.01 for its innovation.",
+   "in_quote": "innovation",
+   "page": 186
+  },
+  {
+   "id": "g-ch06s5-t03",
+   "term": "benchmark",
+   "mn": "жишиг (харьцуулах суурь)",
+   "explain_mn": "Бусад үр дүнг харьцуулж үнэлэх суурь болгон ашигладаг хувилбар.",
+   "quote": "In addition to the simple rules, the table also reports the corresponding statistics for the optimal policy, which provides a useful benchmark.",
+   "in_quote": "benchmark",
+   "page": 186
+  },
+  {
+   "id": "g-ch06s5-t04",
+   "term": "near-constancy",
+   "mn": "бараг тогтмол байх",
+   "explain_mn": "Хувьсагч маш бага хэлбэлзэж, бараг өөрчлөгдөхгүй байх.",
+   "quote": "The optimal policy implies near-constancy of the output gap, and a standard deviation of wage inflation that is about a third that of price inflation.",
+   "in_quote": "near-constancy",
+   "page": 186
+  },
+  {
+   "id": "g-ch06s5-t05",
+   "term": "unattainable",
+   "mn": "хүрэх боломжгүй",
+   "explain_mn": "Хязгаарлалтын улмаас бодитоор хүрч чадахгүй (жишээ нь first-best хуваарилалт).",
+   "quote": "The implied welfare losses (relative to the unattainable first-best allocation) are very small, about 1/30 of a percent of steady state consumption.",
+   "in_quote": "unattainable",
+   "page": 186
+  },
+  {
+   "id": "g-ch06s5-t06",
+   "term": "non-negligible",
+   "mn": "үл тоомсорлох аргагүй (мэдэгдэхүйц)",
+   "explain_mn": "Үл тоож болохгүй хэмжээний; negligible = үл ялиг.",
+   "quote": "The flexible targeting policies, on the other hand, fall short of attaining the efficient allocation, generating a non-negligible volatility in the output gap.",
+   "in_quote": "non-negligible",
+   "page": 187
+  },
+  {
+   "id": "g-ch06s5-t07",
+   "term": "dominant weight",
+   "mn": "давамгай жин",
+   "explain_mn": "Жигнэсэн дундажид бусдаасаа илүү их жин өгөх.",
+   "quote": "A policy that gives a slightly dominant weight to wage inflation in the definition of that composite performs as well as the optimal policy for all practical purposes.",
+   "in_quote": "dominant weight",
+   "page": 187
+  },
+  {
+   "id": "g-ch06s5-t08",
+   "term": "target variable",
+   "mn": "зорилтот хувьсагч",
+   "explain_mn": "Төв банк тогтворжуулахыг зорьдог хувьсагч (инфляци, гарцын зөрүү г.м.).",
+   "quote": "Interestingly, that conclusion appears at odds with the practice of most central banks, which seem to attach little weight to wage inflation as a target variable, with the interest in that variable often limited to its ability to influence (and thus help predict) current and future price inflation developments.",
+   "in_quote": "target variable",
+   "page": 187
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch06s5-p01",
+   "pattern": "A number of results are worth highlighting.",
+   "mn": "Хэд хэдэн үр дүнг онцлох нь зүйтэй.",
+   "example": "A number of results in table 6.1 are worth highlighting.",
+   "example_mn": "6.1-р хүснэгтийн хэд хэдэн үр дүнг онцлох нь зүйтэй.",
+   "blank": "worth highlighting",
+   "page": 186
+  },
+  {
+   "id": "g-ch06s5-p02",
+   "pattern": "X does, for practical purposes, as well as Y",
+   "mn": "X нь практикт Y-тэй адил сайн ажилладаг",
+   "example": "The composite rule does, for practical purposes, as well as the optimal policy.",
+   "example_mn": "Нийлмэл дүрэм практикт оновчтой бодлоготой адил сайн ажилладаг.",
+   "blank": "for practical purposes",
+   "page": 186
+  },
+  {
+   "id": "g-ch06s5-p03",
+   "pattern": "it is perhaps not surprising that ...",
+   "mn": "... нь магадгүй гайхах зүйл биш",
+   "example": "Given the large weight on wages, it is perhaps not surprising that wage targeting does well.",
+   "example_mn": "Цалинд их жин өгсөн тул цалингийн зорилт сайн ажилладаг нь гайхах зүйл биш.",
+   "blank": "it is perhaps not surprising that",
+   "page": 186
+  },
+  {
+   "id": "g-ch06s5-p04",
+   "pattern": "X ranks second among Y",
+   "mn": "X нь Y дундаа хоёрдугаарт жагсдаг",
+   "example": "Strict wage targeting ranks second among the simple rules.",
+   "example_mn": "Цалингийн хатуу зорилт энгийн дүрмүүд дундаа хоёрдугаарт жагсдаг.",
+   "blank": "ranks second among",
+   "page": 186
+  },
+  {
+   "id": "g-ch06s5-p05",
+   "pattern": "The message conveyed by X can be viewed as twofold.",
+   "mn": "X-ийн илэрхийлж буй санааг хоёр талтай гэж үзэж болно.",
+   "example": "The message conveyed by this exercise can be viewed as twofold.",
+   "example_mn": "Энэ дасгалын өгч буй санааг хоёр хэсэгтэй гэж үзэж болно.",
+   "blank": "the message conveyed by",
+   "page": 187
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch06s5-l01",
+   "page": 186,
+   "full": "Interestingly, under this baseline calibration, strict price inflation targeting rules are the worst, largely due to the large fluctuations in wage inflation and the output gap that result from following those rules.",
+   "layers": [
+    {
+     "en": "Strict price inflation targeting rules are the worst.",
+     "mn": "Үнийн инфляцийн хатуу зорилтот дүрмүүд хамгийн муу.",
+     "added": "гол цөм: Strict price inflation targeting rules + are the worst"
+    },
+    {
+     "en": "Strict price inflation targeting rules are the worst, largely due to the large fluctuations in wage inflation and the output gap.",
+     "mn": "... гол төлөв цалингийн инфляци, гарцын зөрүүний их хэлбэлзлээс болж хамгийн муу.",
+     "added": "largely due to the large fluctuations in ..."
+    },
+    {
+     "en": "Interestingly, under this baseline calibration, strict price inflation targeting rules are the worst, largely due to the large fluctuations in wage inflation and the output gap that result from following those rules.",
+     "mn": "Сонирхолтой нь, энэ суурь калибровкын дор үнийн инфляцийн хатуу зорилтот дүрмүүд хамгийн муу бөгөөд гол төлөв тэдгээрийг дагаснаас үүсэх цалингийн инфляци, гарцын зөрүүний их хэлбэлзэл шалтгаан болдог.",
+     "added": "Interestingly · under this baseline calibration · that result from following those rules"
+    }
+   ]
+  },
+  {
+   "id": "g-ch06s5-l02",
+   "page": 187,
+   "full": "First, in the presence of sticky wages (coexisting with sticky prices), policies that focus exclusively on stabilizing price inflation are clearly suboptimal, especially in the presence of technology shocks.",
+   "layers": [
+    {
+     "en": "Policies that focus exclusively on stabilizing price inflation are clearly suboptimal.",
+     "mn": "Зөвхөн үнийн инфляцийг тогтворжуулахад төвлөрсөн бодлого илт оновчгүй.",
+     "added": "гол цөм: Policies + are clearly suboptimal"
+    },
+    {
+     "en": "In the presence of sticky wages, policies that focus exclusively on stabilizing price inflation are clearly suboptimal.",
+     "mn": "Цалин хатуу үед зөвхөн үнийн инфляцийг тогтворжуулахад төвлөрсөн бодлого илт оновчгүй.",
+     "added": "In the presence of sticky wages"
+    },
+    {
+     "en": "First, in the presence of sticky wages (coexisting with sticky prices), policies that focus exclusively on stabilizing price inflation are clearly suboptimal, especially in the presence of technology shocks.",
+     "mn": "Нэгдүгээрт, цалин хатуу (үнэ ч хатуу) үед зөвхөн үнийн инфляцийг тогтворжуулахад төвлөрсөн бодлого, ялангуяа технологийн цочрол байвал, илт оновчгүй.",
+     "added": "First · (coexisting with sticky prices) · especially in the presence of technology shocks"
+    }
+   ]
+  },
+  {
+   "id": "g-ch06s5-l03",
+   "page": 187,
+   "full": "Second, when technology shocks are present and in the absence of further imperfections, a policy that responds aggressively to an appropriate weighted average of price and wage inflation emerges as a most desirable one.",
+   "layers": [
+    {
+     "en": "A policy emerges as a most desirable one.",
+     "mn": "Нэгэн бодлого хамгийн хүсүүштэй нь болж тодорно.",
+     "added": "гол цөм: A policy + emerges as + a most desirable one"
+    },
+    {
+     "en": "A policy that responds aggressively to an appropriate weighted average of price and wage inflation emerges as a most desirable one.",
+     "mn": "Үнэ, цалингийн инфляцийн зохистой жигнэсэн дундажид хүчтэй хариу үзүүлдэг бодлого хамгийн хүсүүштэй нь болж тодорно.",
+     "added": "that responds aggressively to an appropriate weighted average of ..."
+    },
+    {
+     "en": "Second, when technology shocks are present and in the absence of further imperfections, a policy that responds aggressively to an appropriate weighted average of price and wage inflation emerges as a most desirable one.",
+     "mn": "Хоёрдугаарт, технологийн цочрол байгаа бөгөөд өөр төгс бус байдал байхгүй үед үнэ, цалингийн инфляцийн зохистой жигнэсэн дундажид хүчтэй хариу үзүүлдэг бодлого хамгийн хүсүүштэй нь болж тодорно.",
+     "added": "Second · when ... are present and in the absence of further imperfections"
+    }
+   ]
+  }
+ ]
+}

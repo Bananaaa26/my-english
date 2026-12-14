@@ -1,0 +1,216 @@
+{
+ "id": "ch08_s4",
+ "type": "gali",
+ "chapter": 8,
+ "section": "8.4",
+ "title": "8.4 Optimal Monetary Policy: A Special Case",
+ "title_mn": "8.4 Оновчтой мөнгөний бодлого: онцгой тохиолдол",
+ "pages": "244–250",
+ "terms": [
+  {
+   "id": "g-ch08s4-t01",
+   "term": "terms of trade distortion",
+   "mn": "худалдааны нөхцөлийн гажуудал",
+   "explain_mn": "Гарцаа хязгаарлаж худалдааны нөхцөлийг өөртөө ашигтай болгох сэдлээс үүдэх гажуудал.",
+   "quote": "there is a constant employment subsidy that exactly offsets the combined effects of market power and the terms of trade distortions.",
+   "in_quote": "terms of trade distortions",
+   "page": 245
+  },
+  {
+   "id": "g-ch08s4-t02",
+   "term": "local currency pricing",
+   "mn": "орон нутгийн валютаар үнэ тогтоох",
+   "explain_mn": "Экспортлогч үнээ худалдан авагч орны валютаар тогтоож хатуу барих; нэг үнийн хууль зөрчигдөнө.",
+   "quote": "More generally, it is clear that there are several channels in the open economy that may potentially render a strict domestic inflation policy suboptimal, including a nonunitary elasticity of substitution, local currency pricing, incomplete financial markets, and so on, all of which are unrelated to the sources of policy tradeoffs that may potentially arise in the closed economy.",
+   "in_quote": "local currency pricing",
+   "page": 245
+  },
+  {
+   "id": "g-ch08s4-t03",
+   "term": "Ramsey policy",
+   "mn": "Рамсейн (оновчтой) бодлого",
+   "explain_mn": "Тэнцвэрийн нөхцлүүдийг хязгаарлалт болгон авч, өрхийн сайн сайхныг шууд оновчлох бодлого.",
+   "quote": "Faia and Monacelli (2008) solve for the Ramsey policy using the original nonlinear equilibrium conditions as constraints of the policy problem.",
+   "in_quote": "Ramsey policy",
+   "page": 245
+  },
+  {
+   "id": "g-ch08s4-t04",
+   "term": "possibilities set",
+   "mn": "боломжийн олонлог",
+   "explain_mn": "Хязгаарлалтын дор хүрч болох хэрэглээ, гарцын бүх хослол.",
+   "quote": "a consumption/output possibilities set implicit in the international risk sharing condition (16)",
+   "in_quote": "possibilities set",
+   "page": 246
+  },
+  {
+   "id": "g-ch08s4-t05",
+   "term": "domestic inflation targeting (DIT)",
+   "mn": "дотоодын инфляцийн зорилтот бодлого",
+   "explain_mn": "Дотоод барааны үнийн инфляцийг тогтворжуулж, ханш ба ХҮИ-ийг чөлөөтэй хөдлөхийг зөвшөөрөх бодлого.",
+   "quote": "Thus, in the special case under consideration, (strict) domestic inflation targeting (SDIT) is indeed the optimal policy.",
+   "in_quote": "domestic inflation targeting",
+   "page": 247
+  },
+  {
+   "id": "g-ch08s4-t06",
+   "term": "risk aversion",
+   "mn": "эрсдэлээс зайлсхийх хандлага",
+   "explain_mn": "Тодорхойгүй байдалд дургүй байх зэрэг; σ параметр хэмжинэ.",
+   "quote": "which in turn depends on the elasticity of substitution η and the risk aversion parameter σ.",
+   "in_quote": "risk aversion",
+   "page": 248
+  },
+  {
+   "id": "g-ch08s4-t07",
+   "term": "real depreciation",
+   "mn": "бодит сулрал",
+   "explain_mn": "Дотоод барааны харьцангуй үнэ буурах (худалдааны нөхцөл өсөх).",
+   "quote": "Thus, given world output, an improvement in domestic technology always leads to a real depreciation, through its expansionary effect on domestic output.",
+   "in_quote": "real depreciation",
+   "page": 248
+  },
+  {
+   "id": "g-ch08s4-t08",
+   "term": "comovement",
+   "mn": "хамтын хөдөлгөөн",
+   "explain_mn": "Хоёр хувьсагч хамт (нэг чиглэлд) хөдлөх зэрэг.",
+   "quote": "Thus, the volatility of the nominal exchange rate will tend to be high (low) when domestic natural output displays a weak (strong) positive comovement with world output.",
+   "in_quote": "comovement",
+   "page": 248
+  },
+  {
+   "id": "g-ch08s4-t09",
+   "term": "synchronized",
+   "mn": "уялдаатай, зэрэгцэн хөдөлдөг",
+   "explain_mn": "Хоёр эдийн засгийн мөчлөг нэгэн зэрэг өсч, буурах.",
+   "quote": "If the economy is very open, and if domestic productivity (and hence, the natural level of domestic output) is not much synchronized with world output, CPI prices could potentially be highly volatile, even if the domestic price level is constant.",
+   "in_quote": "synchronized",
+   "page": 249
+  },
+  {
+   "id": "g-ch08s4-t10",
+   "term": "idiosyncratic shocks",
+   "mn": "өвөрмөц (тухайн улсын) цочрол",
+   "explain_mn": "Зөвхөн тухайн эдийн засагт тохиолдох, дэлхийн бусад хэсэгтэй хамааралгүй цочрол.",
+   "quote": "Instead, and especially for an economy that is very open and subject to large idiosyncratic shocks, those fluctuations may be an equilibrium consequence of the adoption of an optimal policy, as illustrated by the model above.",
+   "in_quote": "idiosyncratic shocks",
+   "page": 249
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch08s4-p01",
+   "pattern": "One may wonder to what extent X",
+   "mn": "X нь хэр хэмжээнд ... вэ гэж гайхаж магадгүй",
+   "example": "One may wonder to what extent this result is specific to the special case.",
+   "example_mn": "Энэ үр дүн онцгой тохиолдолд л хамаарах уу гэж гайхаж магадгүй.",
+   "blank": "One may wonder to what extent",
+   "page": 245
+  },
+  {
+   "id": "g-ch08s4-p02",
+   "pattern": "With that consideration in mind, ...",
+   "mn": "Үүнийг санаж, ...",
+   "example": "With that consideration in mind, let us turn to the optimal policy.",
+   "example_mn": "Үүнийг санаж, оновчтой бодлого руу шилжье.",
+   "blank": "With that consideration in mind",
+   "page": 245
+  },
+  {
+   "id": "g-ch08s4-p03",
+   "pattern": "X will inherit the statistical properties of Y",
+   "mn": "X нь Y-ийн статистик шинжийг өвлөнө",
+   "example": "The exchange rate will inherit the statistical properties of the terms of trade.",
+   "example_mn": "Ханш худалдааны нөхцөлийн статистик шинжийг өвлөнө.",
+   "blank": "inherit",
+   "page": 248
+  },
+  {
+   "id": "g-ch08s4-p04",
+   "pattern": "An important lesson emerges from X:",
+   "mn": "X-ээс чухал сургамж гарна:",
+   "example": "An important lesson emerges from this analysis: volatility is not always bad.",
+   "example_mn": "Энэ шинжилгээнээс чухал сургамж гарна: хэлбэлзэл үргэлж муу биш.",
+   "blank": "An important lesson emerges from",
+   "page": 249
+  },
+  {
+   "id": "g-ch08s4-p05",
+   "pattern": "X are not necessarily undesirable",
+   "mn": "X нь заавал хүсээгүй зүйл биш",
+   "example": "Large exchange rate swings are not necessarily undesirable.",
+   "example_mn": "Ханшийн том хэлбэлзэл заавал муу зүйл биш.",
+   "blank": "not necessarily",
+   "page": 249
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch08s4-l01",
+   "page": 245,
+   "full": "The policy that maximizes welfare in that case requires that domestic inflation be fully stabilized, while allowing the nominal exchange rate (and, as a result, CPI inflation) to adjust as needed in order to replicate the response of the terms of trade that would be observed under flexible prices.",
+   "layers": [
+    {
+     "en": "The policy requires that domestic inflation be fully stabilized.",
+     "mn": "Бодлого дотоодын инфляцийг бүрэн тогтворжуулахыг шаарддаг.",
+     "added": "гол цөм: The policy + requires that X be ..."
+    },
+    {
+     "en": "The policy that maximizes welfare in that case requires that domestic inflation be fully stabilized, while allowing the nominal exchange rate to adjust as needed.",
+     "mn": "Тэр үед сайн сайхныг хамгийн их болгох бодлого дотоодын инфляцийг бүрэн тогтворжуулж, харин нэрлэсэн ханшийг шаардлагатай хэмжээгээр тохируулагдахыг зөвшөөрдөг.",
+     "added": "that maximizes welfare in that case · while allowing X to adjust as needed"
+    },
+    {
+     "en": "The policy that maximizes welfare in that case requires that domestic inflation be fully stabilized, while allowing the nominal exchange rate (and, as a result, CPI inflation) to adjust as needed in order to replicate the response of the terms of trade that would be observed under flexible prices.",
+     "mn": "Тэр үед сайн сайхныг хамгийн их болгох бодлого дотоодын инфляцийг бүрэн тогтворжуулж, уян үнийн үеийн худалдааны нөхцөлийн хариу урвалыг давтахын тулд нэрлэсэн ханш (улмаар ХҮИ-ийн инфляци)-ийг шаардлагатай хэмжээгээр тохируулагдахыг зөвшөөрдөг.",
+     "added": "(and, as a result, CPI inflation) · in order to replicate ..."
+    }
+   ]
+  },
+  {
+   "id": "g-ch08s4-l02",
+   "page": 247,
+   "full": "Note that the required subsidy is smaller than necessary to offset firms’ market power distortion, in order to exploit the gains from a more favorable terms of trade brought about by a somewhat lower domestic output.",
+   "layers": [
+    {
+     "en": "The required subsidy is smaller than necessary to offset firms’ market power distortion.",
+     "mn": "Шаардлагатай татаас пүүсийн зах зээлийн эрх мэдлийн гажуудлыг нөхөхөд хэрэгтэйгээс бага.",
+     "added": "гол цөм: The required subsidy + is smaller than necessary to ..."
+    },
+    {
+     "en": "The required subsidy is smaller than necessary to offset firms’ market power distortion, in order to exploit the gains from a more favorable terms of trade.",
+     "mn": "... илүү таатай худалдааны нөхцөлийн ашгийг ашиглахын тулд ...",
+     "added": "in order to exploit the gains from ..."
+    },
+    {
+     "en": "Note that the required subsidy is smaller than necessary to offset firms’ market power distortion, in order to exploit the gains from a more favorable terms of trade brought about by a somewhat lower domestic output.",
+     "mn": "Дотоодын гарцыг бага зэрэг бууруулснаар бий болох илүү таатай худалдааны нөхцөлийн ашгийг ашиглахын тулд шаардлагатай татаас пүүсийн зах зээлийн эрх мэдлийн гажуудлыг нөхөхөд хэрэгтэйгээс бага байдгийг анхаар.",
+     "added": "Note that · brought about by a somewhat lower domestic output"
+    }
+   ]
+  },
+  {
+   "id": "g-ch08s4-l03",
+   "page": 249,
+   "full": "An important lesson emerges from the previous analysis: Potentially large and persistent fluctuations in the nominal exchange rate, as well as in some inflation measures (like the CPI), are not necessarily undesirable, nor do they require a policy response aimed at dampening such fluctuations.",
+   "layers": [
+    {
+     "en": "Large fluctuations in the nominal exchange rate are not necessarily undesirable.",
+     "mn": "Нэрлэсэн ханшийн их хэлбэлзэл заавал хүсээгүй зүйл биш.",
+     "added": "гол цөм: Fluctuations + are not necessarily undesirable"
+    },
+    {
+     "en": "Potentially large and persistent fluctuations in the nominal exchange rate, as well as in some inflation measures (like the CPI), are not necessarily undesirable.",
+     "mn": "Нэрлэсэн ханш болон зарим инфляцийн хэмжүүрийн (ХҮИ гэх мэт) их, удаан хэлбэлзэл заавал хүсээгүй зүйл биш.",
+     "added": "Potentially large and persistent · as well as in some inflation measures (like the CPI)"
+    },
+    {
+     "en": "An important lesson emerges from the previous analysis: Potentially large and persistent fluctuations in the nominal exchange rate, as well as in some inflation measures (like the CPI), are not necessarily undesirable, nor do they require a policy response aimed at dampening such fluctuations.",
+     "mn": "Өмнөх шинжилгээнээс чухал сургамж гарна: нэрлэсэн ханш болон ХҮИ зэрэг инфляцийн хэмжүүрийн их, удаан хэлбэлзэл заавал муу биш бөгөөд түүнийг сааруулах бодлогын хариу үйлдэл ч шаардахгүй.",
+     "added": "An important lesson emerges from ...: · nor do they require ... aimed at ..."
+    }
+   ]
+  }
+ ]
+}

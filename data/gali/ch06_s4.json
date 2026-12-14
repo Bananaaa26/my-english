@@ -1,0 +1,193 @@
+{
+ "id": "ch06_s4",
+ "type": "gali",
+ "chapter": 6,
+ "section": "6.4",
+ "title": "6.4 Optimal Monetary Policy",
+ "title_mn": "6.4 Оновчтой мөнгөний бодлого (хатуу цалин ба үнэ)",
+ "pages": "181–185",
+ "terms": [
+  {
+   "id": "g-ch06s4-t01",
+   "term": "full commitment",
+   "mn": "бүрэн амлалт",
+   "explain_mn": "Төв банк ирээдүйн бүх үеийн бодлогоо урьдчилан тогтоож, түүндээ бүрэн баригдах таамаглал.",
+   "quote": "For concreteness, the analysis is restricted to the case of full commitment.",
+   "in_quote": "full commitment",
+   "page": 181
+  },
+  {
+   "id": "g-ch06s4-t02",
+   "term": "right-hand side",
+   "mn": "тэгшитгэлийн баруун тал",
+   "explain_mn": "Тэнцүүгийн тэмдгийн баруун талд байгаа илэрхийлэл (left-hand side = зүүн тал).",
+   "quote": "with the second term on the right-hand side included in order to guarantee a unique equilibrium",
+   "in_quote": "right-hand side",
+   "page": 182
+  },
+  {
+   "id": "g-ch06s4-t03",
+   "term": "natural counterpart",
+   "mn": "байгалийн харгалзах утга",
+   "explain_mn": "Тухайн хувьсагчийн уян үнэ, цалинтай үед авах утга.",
+   "quote": "Because that policy replicates the flexible price/flexible wage equilibrium allocation, the responses of both output and the real wage correspond to their natural counterparts, with the necessary adjustment of the real wage attained through large and persistent wage inflation that, given the assumed flexibility of wages, causes no distortions.",
+   "in_quote": "natural counterparts",
+   "page": 183
+  },
+  {
+   "id": "g-ch06s4-t04",
+   "term": "nominal instability",
+   "mn": "нэрлэсэн тогтворгүй байдал",
+   "explain_mn": "Үнэ, цалингийн инфляцийн хэлбэлзэл; харьцангуй үнэ, цалингийн гажуудал үүсгэнэ.",
+   "quote": "In that case, the optimal policy strikes a balance between attaining the output and real wage adjustments warranted by the rise in productivity and, on the other hand, keeping wage and price inflation close to zero to avoid the distortions associated with nominal instability.",
+   "in_quote": "nominal instability",
+   "page": 183
+  },
+  {
+   "id": "g-ch06s4-t05",
+   "term": "convexity",
+   "mn": "гүдгэр (convex) байдал",
+   "explain_mn": "Алдагдлын функц гүдгэр тул нэг том хазайлтаас олон жижиг хазайлт бага хохиролтой; иймээс аажмаар тохируулах нь оновчтой.",
+   "quote": "Given the convexity of welfare losses in price and wage inflation, it is optimal to raise the real wage smoothly, through a mix of negative price inflation and positive wage inflation.",
+   "in_quote": "convexity",
+   "page": 183
+  },
+  {
+   "id": "g-ch06s4-t06",
+   "term": "quantitatively small",
+   "mn": "тоон хэмжээгээр бага",
+   "explain_mn": "Онолын хувьд тэг биш ч бодит тоон утга нь маш бага.",
+   "quote": "Note finally that the output gap deviates from zero in response to the shock, though such deviations are quantitatively very small.",
+   "in_quote": "quantitatively very small",
+   "page": 183
+  },
+  {
+   "id": "g-ch06s4-t07",
+   "term": "analytically",
+   "mn": "аналитик байдлаар (томьёогоор)",
+   "explain_mn": "Тоон симуляцгүйгээр, томьёогоор шууд шийдэж гаргах.",
+   "quote": "Next, a particular configuration of parameter values is examined for which the optimal policy takes a simple form that can be characterized analytically.",
+   "in_quote": "analytically",
+   "page": 183
+  },
+  {
+   "id": "g-ch06s4-t08",
+   "term": "composite inflation",
+   "mn": "нийлмэл инфляци",
+   "explain_mn": "Үнэ ба цалингийн инфляцийн жигнэсэн дундаж; хатуу байдал ихтэйд нь их жин өгнө.",
+   "quote": "is a weighted average of price and wage inflation, henceforth referred to as composite inflation, in which the relative weight associated with wage (price) inflation is increasing in the degree of wage (price) rigidities.",
+   "in_quote": "composite inflation",
+   "page": 184
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch06s4-p01",
+   "pattern": "X warranted by Y",
+   "mn": "Y-ээр зөвтгөгдөх (шаардагдах) X",
+   "example": "The rise in real wages is warranted by higher productivity.",
+   "example_mn": "Бодит цалингийн өсөлт бүтээмжийн өсөлтөөр зөвтгөгдөнө.",
+   "blank": "warranted by",
+   "page": 183
+  },
+  {
+   "id": "g-ch06s4-p02",
+   "pattern": "X does not rely on Y being observable",
+   "mn": "X нь Y ажиглагдахаас хамаардаггүй",
+   "example": "This rule does not rely on the output gap being observable.",
+   "example_mn": "Энэ дүрэм гарцын зөрүү ажиглагдахаас хамаардаггүй.",
+   "blank": "does not rely on",
+   "page": 184
+  },
+  {
+   "id": "g-ch06s4-p03",
+   "pattern": "It suffices that X keeps track of Y",
+   "mn": "X нь Y-ийг хянаж байхад л хангалттай",
+   "example": "It suffices that the bank keeps track of composite inflation.",
+   "example_mn": "Банк нийлмэл инфляцийг хянаж байхад л хангалттай.",
+   "blank": "keeps track of",
+   "page": 185
+  },
+  {
+   "id": "g-ch06s4-p04",
+   "pattern": "This is thus an instance in which ...",
+   "mn": "Энэ бол ... болох нэг жишээ юм",
+   "example": "This is thus an instance in which a simple rule is optimal.",
+   "example_mn": "Энэ бол энгийн дүрэм оновчтой байх нэг жишээ юм.",
+   "blank": "an instance in which",
+   "page": 185
+  },
+  {
+   "id": "g-ch06s4-p05",
+   "pattern": "an issue that is attended to in X",
+   "mn": "X-д авч үзэх асуудал",
+   "example": "Welfare costs differ across rules, an issue that is attended to in the next section.",
+   "example_mn": "Сайн сайхны зардал дүрмүүдийн хооронд ялгаатай бөгөөд энэ асуудлыг дараагийн хэсэгт авч үзнэ.",
+   "blank": "is attended to in",
+   "page": 185
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch06s4-l01",
+   "page": 183,
+   "full": "When both prices and wages are sticky the natural allocation can no longer be attained.",
+   "layers": [
+    {
+     "en": "The natural allocation can no longer be attained.",
+     "mn": "Байгалийн хуваарилалтад хүрэх боломжгүй болно.",
+     "added": "гол цөм: The natural allocation + can no longer be attained"
+    },
+    {
+     "en": "When both prices and wages are sticky the natural allocation can no longer be attained.",
+     "mn": "Үнэ, цалин хоёулаа хатуу үед байгалийн хуваарилалтад хүрэх боломжгүй болно.",
+     "added": "When both prices and wages are sticky"
+    }
+   ]
+  },
+  {
+   "id": "g-ch06s4-l02",
+   "page": 183,
+   "full": "In that case, the optimal policy strikes a balance between attaining the output and real wage adjustments warranted by the rise in productivity and, on the other hand, keeping wage and price inflation close to zero to avoid the distortions associated with nominal instability.",
+   "layers": [
+    {
+     "en": "The optimal policy strikes a balance between two goals.",
+     "mn": "Оновчтой бодлого хоёр зорилтын хооронд тэнцвэр олдог.",
+     "added": "гол цөм: The optimal policy + strikes a balance between ..."
+    },
+    {
+     "en": "The optimal policy strikes a balance between attaining the output and real wage adjustments warranted by the rise in productivity and keeping wage and price inflation close to zero.",
+     "mn": "Оновчтой бодлого бүтээмжийн өсөлтөөр шаардагдах гарц, бодит цалингийн тохируулгад хүрэх ба цалин, үнийн инфляцийг тэгтэй ойр байлгах хоёрын хооронд тэнцвэр олдог.",
+     "added": "attaining ... warranted by ... · keeping ... close to zero"
+    },
+    {
+     "en": "In that case, the optimal policy strikes a balance between attaining the output and real wage adjustments warranted by the rise in productivity and, on the other hand, keeping wage and price inflation close to zero to avoid the distortions associated with nominal instability.",
+     "mn": "Тэр тохиолдолд оновчтой бодлого нэг талаас бүтээмжийн өсөлтөөр шаардагдах гарц, бодит цалингийн тохируулгад хүрэх, нөгөө талаас нэрлэсэн тогтворгүй байдлын гажуудлаас зайлсхийхийн тулд цалин, үнийн инфляцийг тэгтэй ойр байлгах хоёрын хооронд тэнцвэр олдог.",
+     "added": "In that case · on the other hand · to avoid the distortions associated with nominal instability"
+    }
+   ]
+  },
+  {
+   "id": "g-ch06s4-l03",
+   "page": 184,
+   "full": "Thus, in the particular case considered here, the optimal policy takes a simple form: The central bank should focus uniquely on targeting and fully stabilizing a weighted average of price and wage inflation, with the weights determined by underlying parameters.",
+   "layers": [
+    {
+     "en": "The optimal policy takes a simple form.",
+     "mn": "Оновчтой бодлого энгийн хэлбэртэй болно.",
+     "added": "гол цөм: The optimal policy + takes a simple form"
+    },
+    {
+     "en": "The optimal policy takes a simple form: The central bank should focus uniquely on targeting and fully stabilizing a weighted average of price and wage inflation.",
+     "mn": "Оновчтой бодлого энгийн хэлбэртэй: төв банк зөвхөн үнэ, цалингийн инфляцийн жигнэсэн дундажийг онилж, бүрэн тогтворжуулахад анхаарах ёстой.",
+     "added": ": The central bank should focus uniquely on ..."
+    },
+    {
+     "en": "Thus, in the particular case considered here, the optimal policy takes a simple form: The central bank should focus uniquely on targeting and fully stabilizing a weighted average of price and wage inflation, with the weights determined by underlying parameters.",
+     "mn": "Тиймээс энд авч үзсэн онцгой тохиолдолд оновчтой бодлого энгийн: төв банк зөвхөн үнэ, цалингийн инфляцийн жигнэсэн дундажийг онилж бүрэн тогтворжуулах ёстой бөгөөд жинг нь суурь параметрүүд тодорхойлно.",
+     "added": "Thus, in the particular case considered here · with the weights determined by ..."
+    }
+   ]
+  }
+ ]
+}

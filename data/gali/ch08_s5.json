@@ -1,0 +1,198 @@
+{
+ "id": "ch08_s5",
+ "type": "gali",
+ "chapter": 8,
+ "section": "8.5",
+ "title": "8.5 Simple Monetary Policy Rules for the Small Open Economy",
+ "title_mn": "8.5 Жижиг нээлттэй эдийн засгийн энгийн бодлогын дүрмүүд",
+ "pages": "250–252",
+ "terms": [
+  {
+   "id": "g-ch08s5-t01",
+   "term": "strict CPI inflation targeting",
+   "mn": "ХҮИ-ийн инфляцийн хатуу зорилт",
+   "explain_mn": "Импортын барааг багтаасан хэрэглээний үнийн инфляцийг бүрэн тогтворжуулах дүрэм (SCIT).",
+   "quote": "Under the second rule considered, referred to as strict CPI inflation targeting (SCIT, for short), consumer price inflation is fully",
+   "in_quote": "strict CPI inflation targeting",
+   "page": 250
+  },
+  {
+   "id": "g-ch08s5-t02",
+   "term": "stylized",
+   "mn": "хялбарчилсан (загварчилсан)",
+   "explain_mn": "Бодит байдлын гол шинжийг л хадгалж, энгийнээр илэрхийлсэн.",
+   "quote": "In addition to the previous rules, two stylized Taylor-type rules are considered, which can be thought of as flexible versions of the inflation targeting rules specified above, allowing for some concern for output fluctuations.",
+   "in_quote": "stylized",
+   "page": 250
+  },
+  {
+   "id": "g-ch08s5-t03",
+   "term": "prototype",
+   "mn": "загвар жишээ (төлөөлөх жишээ)",
+   "explain_mn": "Тухайн ангиллын хамгийн ердийн, төлөөлөх жишээ.",
+   "quote": "The latter corresponds roughly to the import/GDP ratio in Canada, which is taken as a prototype small open economy.",
+   "in_quote": "prototype",
+   "page": 251
+  },
+  {
+   "id": "g-ch08s5-t04",
+   "term": "excess smoothness",
+   "mn": "хэт жигд байдал",
+   "explain_mn": "Хувьсагч оновчтой түвшнээс хэт бага хэлбэлзэх; ханшийг тогтоовол худалдааны нөхцөл хэт жигд болно.",
+   "quote": "A critical element that distinguishes each simple rule relative to the optimal policy is the excess smoothness of both the terms of trade and the (first-differenced) nominal exchange rate.",
+   "in_quote": "excess smoothness",
+   "page": 251
+  },
+  {
+   "id": "g-ch08s5-t05",
+   "term": "unit root",
+   "mn": "нэгж үндэс",
+   "explain_mn": "Цочролын нөлөө байнга үлддэг тогтворгүй цуваа; тиймээс түвшин биш өөрчлөлтийг нь судална.",
+   "quote": "Statistics are reported for the nominal depreciation rate, as opposed to the level, given the unit root in the nominal exchange rate.",
+   "in_quote": "unit root",
+   "page": 251
+  },
+  {
+   "id": "g-ch08s5-t06",
+   "term": "policy regime",
+   "mn": "бодлогын горим",
+   "explain_mn": "Төв банкны баримталж буй ерөнхий бодлогын тогтолцоо (инфляцийн зорилт, ханшийн тогтмол г.м.).",
+   "quote": "Note also that the terms of trade are more stable under an exchange rate peg than under any other policy regime, but this is not reflected in smaller welfare losses.",
+   "in_quote": "policy regime",
+   "page": 251
+  },
+  {
+   "id": "g-ch08s5-t07",
+   "term": "compensate for",
+   "mn": "нөхөх",
+   "explain_mn": "Нэг хүчин зүйлийн нөлөөг өөр хүчин зүйлээр тэнцвэржүүлэх.",
+   "quote": "That feature is a consequence of the inability of prices (which are sticky) to compensate for the constancy of the nominal exchange rate.",
+   "in_quote": "compensate for",
+   "page": 252
+  },
+  {
+   "id": "g-ch08s5-t08",
+   "term": "nontrivial",
+   "mn": "мэдэгдэхүйц, ач холбогдолтой",
+   "explain_mn": "Үл тоомсорлож болохгүй хэмжээний (trivial = өчүүхэн).",
+   "quote": "Under the baseline calibration all rules other than SDIT are suboptimal because they involve nontrivial deviations from the efficient/natural allocation.",
+   "in_quote": "nontrivial",
+   "page": 252
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch08s5-p01",
+   "pattern": "..., allowing for some concern for X",
+   "mn": "..., X-ийг тодорхой хэмжээгээр анхаарах боломж олгож",
+   "example": "The rule targets inflation, allowing for some concern for output.",
+   "example_mn": "Дүрэм инфляцийг онилохын зэрэгцээ гарцыг тодорхой хэмжээгээр анхаардаг.",
+   "blank": "allowing for some concern for",
+   "page": 250
+  },
+  {
+   "id": "g-ch08s5-p02",
+   "pattern": "X corresponds roughly to Y",
+   "mn": "X нь ойролцоогоор Y-тэй тохирно",
+   "example": "An openness of 0.4 corresponds roughly to Mongolia's import share.",
+   "example_mn": "0.4 нээлттэй байдал ойролцоогоор Монголын импортын хувьтай тохирно.",
+   "blank": "corresponds roughly to",
+   "page": 251
+  },
+  {
+   "id": "g-ch08s5-p03",
+   "pattern": "..., with X lying somewhere in between",
+   "mn": "..., X нь энэ хоёрын дунд хаа нэгтээ байна",
+   "example": "The peg is worst and SDIT is best, with CPI targeting lying somewhere in between.",
+   "example_mn": "Тогтмол ханш хамгийн муу, SDIT хамгийн сайн бөгөөд ХҮИ-ийн зорилт хоёрын дунд байна.",
+   "blank": "lying somewhere in between",
+   "page": 251
+  },
+  {
+   "id": "g-ch08s5-p04",
+   "pattern": "X points to the existence of Y",
+   "mn": "X нь Y байгааг заана",
+   "example": "This finding points to the existence of excess smoothness under a peg.",
+   "example_mn": "Энэ үр дүн тогтмол ханшийн үед хэт жигд байдал байгааг заана.",
+   "blank": "points to the existence of",
+   "page": 251
+  },
+  {
+   "id": "g-ch08s5-p05",
+   "pattern": "as is usually the case in X",
+   "mn": "X-д ихэвчлэн байдаг шиг",
+   "example": "As is usually the case in such exercises, the welfare losses are small.",
+   "example_mn": "Ийм дасгалуудад ихэвчлэн байдаг шиг сайн сайхны алдагдал бага.",
+   "blank": "as is usually the case in",
+   "page": 252
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch08s5-l01",
+   "page": 251,
+   "full": "In particular, the PEG regime is the one that amplifies both output gap and domestic inflation volatility to the largest extent, with the CITR regime lying somewhere in between.",
+   "layers": [
+    {
+     "en": "The PEG regime amplifies output gap volatility.",
+     "mn": "Тогтмол ханшийн горим гарцын зөрүүний хэлбэлзлийг өсгөдөг.",
+     "added": "гол цөм: The PEG regime + amplifies + volatility"
+    },
+    {
+     "en": "The PEG regime is the one that amplifies both output gap and domestic inflation volatility to the largest extent.",
+     "mn": "Тогтмол ханшийн горим гарцын зөрүү ба дотоодын инфляцийн хэлбэлзлийг хамгийн ихээр өсгөдөг горим юм.",
+     "added": "is the one that · both X and Y · to the largest extent"
+    },
+    {
+     "en": "In particular, the PEG regime is the one that amplifies both output gap and domestic inflation volatility to the largest extent, with the CITR regime lying somewhere in between.",
+     "mn": "Тодруулбал, тогтмол ханшийн горим гарцын зөрүү ба дотоодын инфляцийн хэлбэлзлийг хамгийн ихээр өсгөдөг бол ХҮИ-ийн дүрэмтэй горим энэ хоёрын дунд хаа нэгтээ байна.",
+     "added": "In particular · with the CITR regime lying somewhere in between"
+    }
+   ]
+  },
+  {
+   "id": "g-ch08s5-l02",
+   "page": 252,
+   "full": "Note that both Taylor rules imply substantially larger welfare losses than the other three rules considered, largely due to their implied higher volatility in domestic inflation.",
+   "layers": [
+    {
+     "en": "Both Taylor rules imply larger welfare losses.",
+     "mn": "Тейлорын хоёр дүрэм хоёулаа илүү их алдагдал үүсгэдэг.",
+     "added": "гол цөм: Both Taylor rules + imply + larger welfare losses"
+    },
+    {
+     "en": "Both Taylor rules imply substantially larger welfare losses than the other three rules considered.",
+     "mn": "Тейлорын хоёр дүрэм бусад гурван дүрмээс хамаагүй их алдагдал үүсгэдэг.",
+     "added": "substantially · than the other three rules considered"
+    },
+    {
+     "en": "Note that both Taylor rules imply substantially larger welfare losses than the other three rules considered, largely due to their implied higher volatility in domestic inflation.",
+     "mn": "Тейлорын хоёр дүрэм дотоодын инфляцийг илүү хэлбэлзүүлдгээс болж бусад гурван дүрмээс хамаагүй их алдагдал үүсгэдэг болохыг анхаар.",
+     "added": "Note that · largely due to their implied higher volatility in ..."
+    }
+   ]
+  },
+  {
+   "id": "g-ch08s5-l03",
+   "page": 252,
+   "full": "However, and as is usually the case in welfare exercises of this sort found in the literature, the implied welfare losses are quantitatively small under all policy regimes.",
+   "layers": [
+    {
+     "en": "The implied welfare losses are quantitatively small.",
+     "mn": "Тооцоолсон алдагдал тоон хувьд бага.",
+     "added": "гол цөм: The welfare losses + are quantitatively small"
+    },
+    {
+     "en": "The implied welfare losses are quantitatively small under all policy regimes.",
+     "mn": "Бүх бодлогын горимд тооцоолсон алдагдал тоон хувьд бага.",
+     "added": "under all policy regimes"
+    },
+    {
+     "en": "However, and as is usually the case in welfare exercises of this sort found in the literature, the implied welfare losses are quantitatively small under all policy regimes.",
+     "mn": "Гэсэн хэдий ч судалгаанд ийм төрлийн дасгалуудад ихэвчлэн байдаг шиг бүх бодлогын горимд тооцоолсон алдагдал тоон хувьд бага.",
+     "added": "However · as is usually the case in welfare exercises of this sort"
+    }
+   ]
+  }
+ ]
+}

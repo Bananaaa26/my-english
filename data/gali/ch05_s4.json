@@ -1,0 +1,221 @@
+{
+ "id": "ch05_s4",
+ "type": "gali",
+ "chapter": 5,
+ "section": "5.4",
+ "title": "5.4 Optimal Monetary Policy under a Zero Lower Bound on the Nominal Interest Rate",
+ "title_mn": "5.4 Нэрлэсэн хүүгийн тэг доод хязгаартай үеийн оновчтой бодлого",
+ "pages": "144–152",
+ "terms": [
+  {
+   "id": "g-ch05s4-t01",
+   "term": "floor",
+   "mn": "доод хязгаар (шал)",
+   "explain_mn": "Хувьсагч түүнээс доош буух боломжгүй түвшин; бэлэн мөнгө байгаа тул нэрлэсэн хүү 0-ээс доош буухад хэцүү.",
+   "quote": "That floor is commonly known as the zero lower bound (ZLB, for short) on the nominal rate.",
+   "in_quote": "floor",
+   "page": 144
+  },
+  {
+   "id": "g-ch05s4-t02",
+   "term": "inequality constraint",
+   "mn": "тэнцэтгэл бишийн хязгаарлалт",
+   "explain_mn": "Хувьсагч тодорхой утгаас их (бага) байхыг шаарддаг хязгаарлалт, жишээ нь iₜ ≥ 0.",
+   "quote": "It can be represented by a simple inequality constraint:",
+   "in_quote": "inequality constraint",
+   "page": 144
+  },
+  {
+   "id": "g-ch05s4-t03",
+   "term": "non-negativity constraint",
+   "mn": "сөрөг биш байх хязгаарлалт",
+   "explain_mn": "Нэрлэсэн хүү тэгээс бага байж болохгүй гэсэн хязгаарлалт.",
+   "quote": "How should the central bank conduct its monetary policy in response to the natural rate shock, given the non-negativity constraint on the nominal interest rate?",
+   "in_quote": "non-negativity constraint",
+   "page": 145
+  },
+  {
+   "id": "g-ch05s4-t04",
+   "term": "binding (constraint)",
+   "mn": "үйлчилж буй (хүчинтэй) хязгаарлалт",
+   "explain_mn": "Хязгаарлалт яг тэнцүүгээр биелж, оновчтой шийдийг өөрчилж байгаа төлөв.",
+   "quote": "In particular, that constraint prevents, while binding, the attainment of the optimal allocation, characterized by zero inflation and a zero output gap at all times.",
+   "in_quote": "while binding",
+   "page": 145
+  },
+  {
+   "id": "g-ch05s4-t05",
+   "term": "second best",
+   "mn": "хоёрдогч сайн (боломжит хамгийн сайн)",
+   "explain_mn": "Хамгийн сайн (first best) үр дүнд хязгаарлалтын улмаас хүрэх боломжгүй үед хүрч болох хамгийн сайн үр дүн.",
+   "quote": "The optimal policy will thus necessarily involve a second best outcome.",
+   "in_quote": "second best",
+   "page": 145
+  },
+  {
+   "id": "g-ch05s4-t06",
+   "term": "slackness conditions",
+   "mn": "сул байдлын (complementary slackness) нөхцөл",
+   "explain_mn": "Үржигдэхүүн эерэг бол хязгаарлалт тэнцүүгээр биелнэ, хязгаарлалт сул бол үржигдэхүүн тэг гэсэн нөхцөл.",
+   "quote": "and the slackness conditions:",
+   "in_quote": "slackness conditions",
+   "page": 146
+  },
+  {
+   "id": "g-ch05s4-t07",
+   "term": "first best",
+   "mn": "хамгийн сайн (оновчтой) үр дүн",
+   "explain_mn": "Ямар ч хязгаарлалтгүй үед хүрэх үр ашигтай хуваарилалт.",
+   "quote": "which attains the first best, once the ZLB constraint is no longer binding.",
+   "in_quote": "first best",
+   "page": 147
+  },
+  {
+   "id": "g-ch05s4-t08",
+   "term": "adverse demand shock",
+   "mn": "эрэлтийн сөрөг цочрол",
+   "explain_mn": "Эрэлт, байгалийн хүүг огцом бууруулдаг таагүй цочрол.",
+   "quote": "The presence of the zero lower bound is the ultimate source of the welfare losses resulting from the adverse demand shock.",
+   "in_quote": "adverse demand shock",
+   "page": 148
+  },
+  {
+   "id": "g-ch05s4-t09",
+   "term": "looser monetary policy",
+   "mn": "илүү зөөлөн мөнгөний бодлого",
+   "explain_mn": "Хүүг ердийнхөөс бага барьж, эрэлтийг дэмжих бодлого (tight = хатуу).",
+   "quote": "What makes this possible is the central bank’s (credible) promise to adopt a looser monetary policy than would be warranted by an assessment of contemporaneous conditions only once the adverse demand shock is gone.",
+   "in_quote": "looser monetary policy",
+   "page": 152
+  },
+  {
+   "id": "g-ch05s4-t10",
+   "term": "forward guidance",
+   "mn": "ирээдүйн чиг баримжаа (урьдчилсан удирдамж)",
+   "explain_mn": "Төв банк ирээдүйн хүүгийн замналын талаар амлалт өгч хүлээлтэд нөлөөлөх стратеги.",
+   "quote": "The previous analysis can be viewed as providing the theoretical underpinning to the so-called “forward guidance” strategy adopted by the Fed and the ECB (among other central banks)",
+   "in_quote": "forward guidance",
+   "page": 152
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch05s4-p01",
+   "pattern": "It is not meant to provide a comprehensive treatment of X",
+   "mn": "Энэ нь X-ийг бүрэн дэлгэрэнгүй авч үзэх зорилгогүй",
+   "example": "This section is not meant to provide a comprehensive treatment of fiscal policy.",
+   "example_mn": "Энэ хэсэг төсвийн бодлогыг бүрэн дэлгэрэнгүй авч үзэх зорилгогүй.",
+   "blank": "not meant to provide a comprehensive treatment of",
+   "page": 144
+  },
+  {
+   "id": "g-ch05s4-p02",
+   "pattern": "The question posed here is the following: ...",
+   "mn": "Энд тавьж буй асуулт нь дараах: ...",
+   "example": "The question posed here is the following: how should policy respond to the shock?",
+   "example_mn": "Энд тавьж буй асуулт нь: бодлого цочролд хэрхэн хариу үзүүлэх ёстой вэ?",
+   "blank": "The question posed here",
+   "page": 145
+  },
+  {
+   "id": "g-ch05s4-p03",
+   "pattern": "The solution is conjectured (and subsequently verified) to be ...",
+   "mn": "Шийдийг ... гэж таамаглаад (дараа нь шалгаж баталгаажуулна)",
+   "example": "The solution is conjectured, and subsequently verified, to be linear in the shock.",
+   "example_mn": "Шийдийг цочролоос шугаман хамааралтай гэж таамаглаад дараа нь шалгана.",
+   "blank": "subsequently verified",
+   "page": 149
+  },
+  {
+   "id": "g-ch05s4-p04",
+   "pattern": "What makes this possible is X",
+   "mn": "Үүнийг боломжтой болгож буй зүйл бол X",
+   "example": "What makes this possible is the credibility of the central bank.",
+   "example_mn": "Үүнийг боломжтой болгож буй зүйл бол төв банкны итгэл үнэмшил.",
+   "blank": "What makes this possible is",
+   "page": 152
+  },
+  {
+   "id": "g-ch05s4-p05",
+   "pattern": "X lies beyond the scope of this book",
+   "mn": "X нь энэ номын хүрээнээс гадуур",
+   "example": "A full treatment of financial frictions lies beyond the scope of this book.",
+   "example_mn": "Санхүүгийн саадыг бүрэн авч үзэх нь энэ номын хүрээнээс гадуур.",
+   "blank": "lies beyond the scope of",
+   "page": 153
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch05s4-l01",
+   "page": 148,
+   "full": "Those losses cannot be fully avoided, but are considerably reduced when the central bank can commit credibly to a future policy plan, as shown next.",
+   "layers": [
+    {
+     "en": "Those losses cannot be fully avoided.",
+     "mn": "Тэдгээр алдагдлаас бүрэн зайлсхийх боломжгүй.",
+     "added": "гол цөм: Those losses + cannot be fully avoided"
+    },
+    {
+     "en": "Those losses cannot be fully avoided, but are considerably reduced when the central bank can commit credibly to a future policy plan.",
+     "mn": "Тэдгээр алдагдлаас бүрэн зайлсхийх боломжгүй ч, төв банк ирээдүйн бодлогын төлөвлөгөөнд итгэл үнэмшилтэй амлалт өгч чадвал мэдэгдэхүйц буурна.",
+     "added": "but are considerably reduced when ... can commit credibly to ..."
+    },
+    {
+     "en": "Those losses cannot be fully avoided, but are considerably reduced when the central bank can commit credibly to a future policy plan, as shown next.",
+     "mn": "Дараа харуулахчлан, тэдгээр алдагдлаас бүрэн зайлсхийх боломжгүй ч төв банк итгэл үнэмшилтэй амлалт өгч чадвал мэдэгдэхүйц буурна.",
+     "added": "as shown next"
+    }
+   ]
+  },
+  {
+   "id": "g-ch05s4-l02",
+   "page": 152,
+   "full": "The anticipation of such a policy reduces the initial impact of the excessively tight policy implied by the binding ZLB, leading to much smaller deviations of the output gap and inflation from target between t = 0 and t = tz, which more than offset from a welfare point of view the subsequent deviations.",
+   "layers": [
+    {
+     "en": "The anticipation of such a policy reduces the initial impact.",
+     "mn": "Ийм бодлогыг урьдчилан хүлээх нь эхний нөлөөг бууруулдаг.",
+     "added": "гол цөм: The anticipation + reduces + the initial impact"
+    },
+    {
+     "en": "The anticipation of such a policy reduces the initial impact of the excessively tight policy implied by the binding ZLB.",
+     "mn": "Ийм бодлогыг хүлээх нь үйлчилж буй тэг доод хязгаараас үүдэх хэт хатуу бодлогын эхний нөлөөг бууруулдаг.",
+     "added": "of the excessively tight policy implied by the binding ZLB"
+    },
+    {
+     "en": "The anticipation of such a policy reduces the initial impact of the excessively tight policy implied by the binding ZLB, leading to much smaller deviations of the output gap and inflation from target between t = 0 and t = tz.",
+     "mn": "... ингэснээр t = 0-ээс t = tz хүртэл гарцын зөрүү ба инфляцийн зорилтоос хазайлт хамаагүй бага болно.",
+     "added": "leading to much smaller deviations ... between t = 0 and t = tz"
+    },
+    {
+     "en": "The anticipation of such a policy reduces the initial impact of the excessively tight policy implied by the binding ZLB, leading to much smaller deviations of the output gap and inflation from target between t = 0 and t = tz, which more than offset from a welfare point of view the subsequent deviations.",
+     "mn": "Ийм бодлогыг урьдчилан хүлээх нь тэг доод хязгаараас үүдэх хэт хатуу бодлогын эхний нөлөөг бууруулж, t = 0-ээс t = tz хүртэлх хазайлтыг хамаагүй бага болгодог бөгөөд энэ нь сайн сайхны үүднээс дараагийн хазайлтуудыг илүүтэй нөхдөг.",
+     "added": "which more than offset from a welfare point of view the subsequent deviations"
+    }
+   ]
+  },
+  {
+   "id": "g-ch05s4-l03",
+   "page": 152,
+   "full": "The previous analysis can be viewed as providing the theoretical underpinning to the so-called “forward guidance” strategy adopted by the Fed and the ECB (among other central banks) during the aftermath of the economic and financial crisis of 2008–2009 when policy rates were at zero (or nearly zero) levels, and whereby those central banks promised to keep policy rates low for a long period, even beyond the time when inflation and output would start recovering.",
+   "layers": [
+    {
+     "en": "The previous analysis can be viewed as providing the theoretical underpinning to the “forward guidance” strategy.",
+     "mn": "Өмнөх шинжилгээг «ирээдүйн чиг баримжаа» стратегийн онолын үндэслэл гэж үзэж болно.",
+     "added": "гол цөм: The analysis + can be viewed as providing + the theoretical underpinning to ..."
+    },
+    {
+     "en": "The previous analysis can be viewed as providing the theoretical underpinning to the so-called “forward guidance” strategy adopted by the Fed and the ECB (among other central banks) during the aftermath of the economic and financial crisis of 2008–2009.",
+     "mn": "... 2008–2009 оны эдийн засаг, санхүүгийн хямралын дараа ХНС, ЕТБ (бусад төв банкуудын хамт) хэрэгжүүлсэн ... стратегийн онолын үндэслэл ...",
+     "added": "so-called · adopted by ... during the aftermath of ..."
+    },
+    {
+     "en": "The previous analysis can be viewed as providing the theoretical underpinning to the so-called “forward guidance” strategy adopted by the Fed and the ECB (among other central banks) during the aftermath of the economic and financial crisis of 2008–2009 when policy rates were at zero (or nearly zero) levels, and whereby those central banks promised to keep policy rates low for a long period, even beyond the time when inflation and output would start recovering.",
+     "mn": "Өмнөх шинжилгээг 2008–2009 оны хямралын дараа бодлогын хүү тэг (бараг тэг) байх үед ХНС, ЕТБ зэрэг төв банкуудын хэрэгжүүлсэн «ирээдүйн чиг баримжаа» стратегийн онолын үндэслэл гэж үзэж болно; энэ стратегиар тэд инфляци, гарц сэргэж эхэлсний дараа ч бодлогын хүүг удаан хугацаанд бага байлгахаа амласан.",
+     "added": "when policy rates were at zero · and whereby (… замаар) ... promised to ... even beyond the time when ..."
+    }
+   ]
+  }
+ ]
+}

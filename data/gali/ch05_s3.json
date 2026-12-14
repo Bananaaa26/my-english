@@ -1,0 +1,221 @@
+{
+ "id": "ch05_s3",
+ "type": "gali",
+ "chapter": 5,
+ "section": "5.3",
+ "title": "5.3 The Monetary Policy Problem: The Case of a Distorted Steady State",
+ "title_mn": "5.3 Гажсан тогтвортой төлөвтэй үеийн мөнгөний бодлого",
+ "pages": "138–144",
+ "terms": [
+  {
+   "id": "g-ch05s3-t01",
+   "term": "distorted steady state",
+   "mn": "гажсан тогтвортой төлөв",
+   "explain_mn": "Засаагүй бодит гажуудлаас (жишээ нь монополь эрх мэдэл) болж тогтвортой төлөвийн гарц үр ашигтай түвшнээс доогуур байх.",
+   "quote": "Thus, it is seen that the presence of a distorted steady state does not affect the response of the output gap and inflation to cost-push shocks under the optimal discretionary policy.",
+   "in_quote": "distorted steady state",
+   "page": 141
+  },
+  {
+   "id": "g-ch05s3-t02",
+   "term": "wedge",
+   "mn": "зөрүү (шаантаг)",
+   "explain_mn": "Үр ашигтай байх ёстой хоёр хэмжигдэхүүний (энд MPN ба MRS) хоорондох зөрүү.",
+   "quote": "representing the wedge between the marginal product of labor and the marginal rate of substitution between consumption and hours, both evaluated at the steady state.",
+   "in_quote": "wedge",
+   "page": 139
+  },
+  {
+   "id": "g-ch05s3-t03",
+   "term": "gross markup",
+   "mn": "нийт нэмэгдэл (үнэ/ахиу зардал)",
+   "explain_mn": "Үнийг ахиу зардалд харьцуулсан харьцаа M = P/MC; 1-ээс их бол монополь эрх мэдэлтэй.",
+   "quote": "where M is the steady state gross markup",
+   "in_quote": "gross markup",
+   "page": 139
+  },
+  {
+   "id": "g-ch05s3-t04",
+   "term": "first-order effect",
+   "mn": "нэгдүгээр эрэмбийн нөлөө",
+   "explain_mn": "Жижиг өөрчлөлтөд шууд, шугаман хэмжээгээр гарах нөлөө.",
+   "quote": "Note that the linear term in xt captures the fact that any marginal increase in the output gap relative to its steady state value has a positive first-order effect on welfare (thus decreasing welfare losses)",
+   "in_quote": "first-order effect",
+   "page": 139
+  },
+  {
+   "id": "g-ch05s3-t05",
+   "term": "linear-quadratic",
+   "mn": "шугаман-квадрат (асуудал)",
+   "explain_mn": "Квадрат зорилгын функцийг шугаман хязгаарлалттайгаар оновчлох хялбар бүтэц.",
+   "quote": "Note that under the assumption of the “small” steady state distortion made above, the linear term yt is already of second order, thus giving the central bank’s problem the convenient linear-quadratic format.",
+   "in_quote": "linear-quadratic",
+   "page": 140
+  },
+  {
+   "id": "g-ch05s3-t06",
+   "term": "commitment technology",
+   "mn": "амлалт өгөх механизм",
+   "explain_mn": "Төв банкны ирээдүйн үйлдлийг баталгаажуулж, амлалтыг итгэл үнэмшилтэй болгох институц, механизм.",
+   "quote": "In the absence of a commitment technology, the monetary authority chooses (xt, πt) in order to minimize the period losses",
+   "in_quote": "commitment technology",
+   "page": 140
+  },
+  {
+   "id": "g-ch05s3-t07",
+   "term": "expansionary policy",
+   "mn": "тэлэх бодлого",
+   "explain_mn": "Хүүг бууруулж, эрэлт ба гарцыг нэмэгдүүлэх чиглэлтэй бодлого.",
+   "quote": "Note that (19) implies, for any given level of inflation, a more expansionary policy than that given in the absence of a steady state distortion.",
+   "in_quote": "expansionary policy",
+   "page": 140
+  },
+  {
+   "id": "g-ch05s3-t08",
+   "term": "inflation bias",
+   "mn": "инфляцийн хэвийлт",
+   "explain_mn": "Үзэмжийн бодлого гарцыг байгалийн түвшнээс дээш түлхэх сэдэлтэй тул дундаж инфляци байнга эерэг байх үзэгдэл.",
+   "quote": "As shown above, in the case of discretion that component takes the form of a constant positive mean, resulting from the period-by-period incentive to close the gap between output and its efficient level, which results in a permanent inflation bias (and a permanent increase of output above its natural level).",
+   "in_quote": "inflation bias",
+   "page": 143
+  },
+  {
+   "id": "g-ch05s3-t09",
+   "term": "transitional dynamics",
+   "mn": "шилжилтийн динамик",
+   "explain_mn": "Эдийн засаг шинэ тогтвортой төлөв рүү аажмаар шилжих замын хөдөлгөөн.",
+   "quote": "A glance at (24) and (27) reveals the main implication of the presence of a distorted steady state on the path of the price level and output under the optimal policy with commitment: it leads to some persistent, deterministic transitional dynamics.",
+   "in_quote": "transitional dynamics",
+   "page": 143
+  },
+  {
+   "id": "g-ch05s3-t10",
+   "term": "observationally equivalent",
+   "mn": "ажиглалтын хувьд ялгагдахгүй",
+   "explain_mn": "Өгөгдлөөр харахад хоёр өөр загвар, нөхцөл ижил үр дүн өгдөг тул ялгах боломжгүй.",
+   "quote": "it is (asymptotically) observationally equivalent to the outcome of an economy with an efficient steady state.",
+   "in_quote": "observationally equivalent",
+   "page": 144
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch05s3-p01",
+   "pattern": "X has the same order of magnitude as Y",
+   "mn": "X нь Y-тэй ижил эрэмбийн хэмжээтэй",
+   "example": "The distortion has the same order of magnitude as typical fluctuations in inflation.",
+   "example_mn": "Гажуудал инфляцийн ердийн хэлбэлзэлтэй ижил эрэмбийн хэмжээтэй.",
+   "blank": "the same order of magnitude as",
+   "page": 139
+  },
+  {
+   "id": "g-ch05s3-p02",
+   "pattern": "..., giving rise to X",
+   "mn": "..., ингэснээр X-ийг бий болгоно",
+   "example": "Firms raise prices at different times, giving rise to price dispersion.",
+   "example_mn": "Пүүсүүд үнээ өөр өөр үед өсгөдөг тул үнийн тархалт бий болдог.",
+   "blank": "giving rise to",
+   "page": 141
+  },
+  {
+   "id": "g-ch05s3-p03",
+   "pattern": "A glance at X reveals Y",
+   "mn": "X-ийг харахад л Y илэрнэ",
+   "example": "A glance at the figure reveals a persistent decline in output.",
+   "example_mn": "Зургийг харахад л гарцын удаан үргэлжлэх бууралт илэрнэ.",
+   "blank": "A glance at",
+   "page": 143
+  },
+  {
+   "id": "g-ch05s3-p04",
+   "pattern": "even at the cost of X",
+   "mn": "X-ийн үнээр ч гэсэн",
+   "example": "The bank raised output, even at the cost of higher inflation.",
+   "example_mn": "Банк өндөр инфляцийн үнээр ч гэсэн гарцыг нэмэгдүүлсэн.",
+   "blank": "even at the cost of",
+   "page": 143
+  },
+  {
+   "id": "g-ch05s3-p05",
+   "pattern": "X remain valid in the present context",
+   "mn": "X одоогийн нөхцөлд хүчинтэй хэвээр байна",
+   "example": "The earlier conclusions remain valid in the present context.",
+   "example_mn": "Өмнөх дүгнэлтүүд одоогийн нөхцөлд хүчинтэй хэвээр байна.",
+   "blank": "remain valid",
+   "page": 144
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch05s3-l01",
+   "page": 143,
+   "full": "Thus, in the absence of cost-push shocks, the monetary authority chooses an output gap and inflation persistently above their steady state levels, and converging to the latter only asymptotically.",
+   "layers": [
+    {
+     "en": "The monetary authority chooses an output gap and inflation above their steady state levels.",
+     "mn": "Мөнгөний бодлогын байгууллага гарцын зөрүү, инфляцийг тогтвортой төлөвийн түвшнээс дээгүүр сонгоно.",
+     "added": "гол цөм: The monetary authority + chooses + an output gap and inflation"
+    },
+    {
+     "en": "In the absence of cost-push shocks, the monetary authority chooses an output gap and inflation persistently above their steady state levels.",
+     "mn": "Зардлын цочрол байхгүй үед ч ... удаан хугацаанд дээгүүр сонгоно.",
+     "added": "In the absence of cost-push shocks · persistently"
+    },
+    {
+     "en": "Thus, in the absence of cost-push shocks, the monetary authority chooses an output gap and inflation persistently above their steady state levels, and converging to the latter only asymptotically.",
+     "mn": "Тиймээс зардлын цочрол байхгүй үед ч мөнгөний бодлогын байгууллага гарцын зөрүү, инфляцийг тогтвортой төлөвөөс удаан хугацаанд дээгүүр сонгож, зөвхөн асимптотоор (хязгаарт) тэдгээрт ойртуулна.",
+     "added": "and converging to the latter only asymptotically"
+    }
+   ]
+  },
+  {
+   "id": "g-ch05s3-l02",
+   "page": 144,
+   "full": "The desirability of zero long-run inflation can be explained by the benefits arising from its anticipation by the public, which leads to an improvement in the short-run tradeoff facing the central bank, allowing it to raise output above its natural level (with the consequent welfare improvement) with more subdued effects on inflation (since the public anticipates a gradual return of output to its natural level).",
+   "layers": [
+    {
+     "en": "The desirability of zero long-run inflation can be explained by the benefits arising from its anticipation by the public.",
+     "mn": "Урт хугацаанд тэг инфляцийн давуу талыг олон нийт үүнийг урьдчилан хүлээснээс үүдэх ашгаар тайлбарлаж болно.",
+     "added": "гол цөм: The desirability of X + can be explained by + the benefits"
+    },
+    {
+     "en": "The desirability of zero long-run inflation can be explained by the benefits arising from its anticipation by the public, which leads to an improvement in the short-run tradeoff facing the central bank.",
+     "mn": "... энэ нь төв банкны тулгарч буй богино хугацааны золиосыг сайжруулдаг.",
+     "added": "which leads to an improvement in the short-run tradeoff facing ..."
+    },
+    {
+     "en": "The desirability of zero long-run inflation can be explained by the benefits arising from its anticipation by the public, which leads to an improvement in the short-run tradeoff facing the central bank, allowing it to raise output above its natural level with more subdued effects on inflation.",
+     "mn": "... ингэснээр гарцыг байгалийн түвшнээс дээш инфляцид бага нөлөөтэйгээр өсгөх боломж олгоно.",
+     "added": "allowing it to raise output ... with more subdued effects on inflation"
+    },
+    {
+     "en": "The desirability of zero long-run inflation can be explained by the benefits arising from its anticipation by the public, which leads to an improvement in the short-run tradeoff facing the central bank, allowing it to raise output above its natural level (with the consequent welfare improvement) with more subdued effects on inflation (since the public anticipates a gradual return of output to its natural level).",
+     "mn": "Урт хугацааны тэг инфляцийн давуу тал нь олон нийт үүнийг урьдчилан хүлээснээс үүдэх ашигт оршино: энэ нь төв банкны богино хугацааны золиосыг сайжруулж, гарцыг байгалийн түвшнээс дээш (сайн сайхныг нэмэгдүүлэн) инфляцид бага нөлөөтэйгээр өсгөх боломж олгоно (учир нь олон нийт гарц аажмаар байгалийн түвшиндээ буцна гэж хүлээдэг).",
+     "added": "(with the consequent welfare improvement) · (since the public anticipates ...)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch05s3-l03",
+   "page": 144,
+   "full": "Thus, the central bank’s ability to commit avoids (at least asymptotically) the inflation bias that characterizes the outcome of the discretionary policy.",
+   "layers": [
+    {
+     "en": "The central bank’s ability to commit avoids the inflation bias.",
+     "mn": "Төв банкны амлалт өгөх чадвар инфляцийн хэвийлтээс сэргийлдэг.",
+     "added": "гол цөм: The ability to commit + avoids + the inflation bias"
+    },
+    {
+     "en": "The central bank’s ability to commit avoids the inflation bias that characterizes the outcome of the discretionary policy.",
+     "mn": "Төв банкны амлалт өгөх чадвар үзэмжийн бодлогын үр дүнгийн онцлог болох инфляцийн хэвийлтээс сэргийлдэг.",
+     "added": "that characterizes the outcome of the discretionary policy"
+    },
+    {
+     "en": "Thus, the central bank’s ability to commit avoids (at least asymptotically) the inflation bias that characterizes the outcome of the discretionary policy.",
+     "mn": "Тиймээс төв банкны амлалт өгөх чадвар үзэмжийн бодлогод хамаарах инфляцийн хэвийлтээс (наад зах нь урт хугацаанд) сэргийлдэг.",
+     "added": "Thus · (at least asymptotically)"
+    }
+   ]
+  }
+ ]
+}

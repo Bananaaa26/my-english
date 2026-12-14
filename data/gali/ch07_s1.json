@@ -1,0 +1,216 @@
+{
+ "id": "ch07_s1",
+ "type": "gali",
+ "chapter": 7,
+ "section": "7.1",
+ "title": "7.1 Introducing Unemployment in the New Keynesian Model",
+ "title_mn": "7.1 Шинэ кейнсийн загварт ажилгүйдлийг оруулах",
+ "pages": "201–207",
+ "terms": [
+  {
+   "id": "g-ch07s1-t01",
+   "term": "indivisible labor",
+   "mn": "хуваагдашгүй хөдөлмөр",
+   "explain_mn": "Хүн тогтсон цагаар бүтэн ажиллах эсвэл огт ажиллахгүй; цагийг хэсэгчлэн сонгох боломжгүй гэсэн таамаглал.",
+   "quote": "The variant presented here, based on Galí (2011a, 2011b), assumes that labor is indivisible, that is, in each period any given individual either works a fixed number of hours or does not work at all.",
+   "in_quote": "indivisible",
+   "page": 201
+  },
+  {
+   "id": "g-ch07s1-t02",
+   "term": "extensive margin",
+   "mn": "өргөн хүрээний ахиу (ажиллах эсэх)",
+   "explain_mn": "Хөдөлмөрийн өөрчлөлт ажилчдын тоогоор гарах; intensive margin = нэг хүний ажлын цаг.",
+   "quote": "As a result, all variations in labor input take place at the extensive margin (i.e., in the form of variations in employment).",
+   "in_quote": "extensive margin",
+   "page": 201
+  },
+  {
+   "id": "g-ch07s1-t03",
+   "term": "tractability",
+   "mn": "шийдвэрлэхэд хялбар байдал",
+   "explain_mn": "Загварыг аналитикаар задлан шинжлэх, шийдэх боломжтой байлгах шинж.",
+   "quote": "This is not an innocuous assumption, especially from a welfare viewpoint, but one that I stick to in order to preserve the model’s tractability.",
+   "in_quote": "tractability",
+   "page": 202
+  },
+  {
+   "id": "g-ch07s1-t04",
+   "term": "labor force",
+   "mn": "ажиллах хүч",
+   "explain_mn": "Ажиллаж байгаа болон ажил хайж буй (ажиллах хүсэлтэй) хүмүүсийн нийлбэр.",
+   "quote": "that individual will be willing to work (and thus be part of the labor force) in period t if and only if",
+   "in_quote": "labor force",
+   "page": 204
+  },
+  {
+   "id": "g-ch07s1-t05",
+   "term": "marginal supplier",
+   "mn": "ахиу нийлүүлэгч",
+   "explain_mn": "Одоогийн цалингаар ажиллах эсэхдээ яг ялгаагүй байгаа сүүлчийн хүн; ажиллах хүчний хэмжээг тодорхойлно.",
+   "quote": "Thus, the marginal supplier of type j labor, denoted by Lt( j), is given by",
+   "in_quote": "marginal supplier",
+   "page": 204
+  },
+  {
+   "id": "g-ch07s1-t06",
+   "term": "participation equation",
+   "mn": "ажиллах хүчний оролцооны тэгшитгэл",
+   "explain_mn": "Бодит цалин, хэрэглээ ба ажиллах хүчний хэмжээг холбосон нийт хөдөлмөрийн нийлүүлэлтийн тэгшитгэл.",
+   "quote": "can be thought of as an aggregate labor supply or participation equation.",
+   "in_quote": "participation equation",
+   "page": 204
+  },
+  {
+   "id": "g-ch07s1-t07",
+   "term": "natural rate of unemployment",
+   "mn": "ажилгүйдлийн байгалийн түвшин",
+   "explain_mn": "Нэрлэсэн цалингийн хатуу байдал байхгүй үеийн ажилгүйдэл; хүссэн цалингийн нэмэгдлээр тодорхойлогдоно.",
+   "quote": "In that case the natural rate of unemployment will fluctuate in response to variations in the desired markup",
+   "in_quote": "natural rate of unemployment",
+   "page": 206
+  },
+  {
+   "id": "g-ch07s1-t08",
+   "term": "unemployment gap",
+   "mn": "ажилгүйдлийн зөрүү",
+   "explain_mn": "Бодит ажилгүйдэл ба түүний байгалийн түвшний зөрүү: uₜ − uⁿ.",
+   "quote": "Finally, note that by combining (4), (8), and (10) one can derive a simple relation between wage inflation and the unemployment gap",
+   "in_quote": "unemployment gap",
+   "page": 207
+  },
+  {
+   "id": "g-ch07s1-t09",
+   "term": "New Keynesian Wage Phillips Curve",
+   "mn": "Шинэ кейнсийн цалингийн Филлипсийн муруй",
+   "explain_mn": "Цалингийн инфляцийг хүлээгдэж буй цалингийн инфляци ба ажилгүйдлийн зөрүүтэй холбосон ирээдүйг харсан муруй.",
+   "quote": "Galí (2011a) refers to the previous equation as the New Keynesian Wage Phillips Curve, and provides some evidence in its support using postwar U.S. data.",
+   "in_quote": "New Keynesian Wage Phillips Curve",
+   "page": 207
+  },
+  {
+   "id": "g-ch07s1-t10",
+   "term": "first principles",
+   "mn": "анхдагч зарчим (микро суурь)",
+   "explain_mn": "Өрх, пүүсийн оновчлол зэрэг үндсэн таамаглалаас шууд гаргаж авсан.",
+   "quote": "Furthermore, while the original Phillips curve was a purely empirical relation, without any theoretical justification, (11) is derived from first principles, with its coefficients being a function of structural parameters.",
+   "in_quote": "first principles",
+   "page": 207
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch07s1-p01",
+   "pattern": "The chapter then turns its focus to X",
+   "mn": "Дараа нь бүлэг X руу анхаарлаа хандуулна",
+   "example": "The chapter then turns its focus to the design of monetary policy.",
+   "example_mn": "Дараа нь бүлэг мөнгөний бодлогын загварчлал руу анхаарлаа хандуулна.",
+   "blank": "turns its focus to",
+   "page": 201
+  },
+  {
+   "id": "g-ch07s1-p02",
+   "pattern": "X remains a good first approximation",
+   "mn": "X нь анхны ойролцоолол болохуйц сайн хэвээр",
+   "example": "The closed economy assumption remains a good first approximation.",
+   "example_mn": "Хаалттай эдийн засгийн таамаглал анхны сайн ойролцоолол хэвээр байна.",
+   "blank": "remains a good first approximation",
+   "page": 201
+  },
+  {
+   "id": "g-ch07s1-p03",
+   "pattern": "The reader is referred to X for the details",
+   "mn": "Дэлгэрэнгүйг X-ээс үзнэ үү",
+   "example": "The reader is referred to chapter 6 for the details of the derivation.",
+   "example_mn": "Гаргалгааны дэлгэрэнгүйг 6-р бүлгээс үзнэ үү.",
+   "blank": "the reader is referred to",
+   "page": 201
+  },
+  {
+   "id": "g-ch07s1-p04",
+   "pattern": "This is not an innocuous assumption",
+   "mn": "Энэ бол хор хөнөөлгүй (энгийн) таамаглал биш",
+   "example": "Full risk sharing is not an innocuous assumption.",
+   "example_mn": "Эрсдэлийг бүрэн хуваалцах нь үр дагаваргүй таамаглал биш.",
+   "blank": "not an innocuous assumption",
+   "page": 202
+  },
+  {
+   "id": "g-ch07s1-p05",
+   "pattern": "X hinges critically on Y",
+   "mn": "X нь Y-ээс шийдвэрлэх байдлаар хамаардаг",
+   "example": "The result hinges critically on a constant desired markup.",
+   "example_mn": "Үр дүн хүссэн нэмэгдэл тогтмол байхаас шийдвэрлэх байдлаар хамаардаг.",
+   "blank": "hinges critically on",
+   "page": 206
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch07s1-l01",
+   "page": 201,
+   "full": "That analysis suggests the presence of likely welfare gains from stabilizing the unemployment rate beyond what is implied by the Taylor rule.",
+   "layers": [
+    {
+     "en": "That analysis suggests the presence of likely welfare gains.",
+     "mn": "Тэр шинжилгээ сайн сайхны ашиг гарах магадлалтайг харуулж байна.",
+     "added": "гол цөм: That analysis + suggests + the presence of ..."
+    },
+    {
+     "en": "That analysis suggests the presence of likely welfare gains from stabilizing the unemployment rate.",
+     "mn": "Тэр шинжилгээ ажилгүйдлийг тогтворжуулснаар сайн сайхны ашиг гарах магадлалтайг харуулж байна.",
+     "added": "from stabilizing the unemployment rate"
+    },
+    {
+     "en": "That analysis suggests the presence of likely welfare gains from stabilizing the unemployment rate beyond what is implied by the Taylor rule.",
+     "mn": "Тэр шинжилгээ ажилгүйдлийг Тейлорын дүрмийн заахаас илүү тогтворжуулснаар сайн сайхны ашиг гарах магадлалтайг харуулж байна.",
+     "added": "beyond what is implied by the Taylor rule"
+    }
+   ]
+  },
+  {
+   "id": "g-ch07s1-l02",
+   "page": 206,
+   "full": "The unemployment rate corresponds to the horizontal gap between the labor supply and labor demand schedules, at the level of the prevailing average real wage.",
+   "layers": [
+    {
+     "en": "The unemployment rate corresponds to the horizontal gap.",
+     "mn": "Ажилгүйдлийн түвшин хэвтээ зөрүүтэй тохирно.",
+     "added": "гол цөм: The unemployment rate + corresponds to + the horizontal gap"
+    },
+    {
+     "en": "The unemployment rate corresponds to the horizontal gap between the labor supply and labor demand schedules.",
+     "mn": "Ажилгүйдлийн түвшин хөдөлмөрийн нийлүүлэлт ба эрэлтийн муруйн хоорондох хэвтээ зөрүүтэй тохирно.",
+     "added": "between the labor supply and labor demand schedules"
+    },
+    {
+     "en": "The unemployment rate corresponds to the horizontal gap between the labor supply and labor demand schedules, at the level of the prevailing average real wage.",
+     "mn": "Ажилгүйдлийн түвшин одоо мөрдөгдөж буй дундаж бодит цалингийн түвшинд хөдөлмөрийн нийлүүлэлт ба эрэлтийн муруйн хоорондох хэвтээ зөрүүтэй тохирно.",
+     "added": "at the level of the prevailing average real wage"
+    }
+   ]
+  },
+  {
+   "id": "g-ch07s1-l03",
+   "page": 206,
+   "full": "In particular, (10) shows that the presence of market power in the labor market, reflected in the wage markup µw > 0, accounts for the existence of positive unemployment, even in the absence of wage rigidities.",
+   "layers": [
+    {
+     "en": "The presence of market power accounts for the existence of positive unemployment.",
+     "mn": "Зах зээлийн эрх мэдэл байгаа нь эерэг ажилгүйдэл оршин байхыг тайлбарладаг.",
+     "added": "гол цөм: The presence of X + accounts for + the existence of ..."
+    },
+    {
+     "en": "The presence of market power in the labor market, reflected in the wage markup µw > 0, accounts for the existence of positive unemployment.",
+     "mn": "Цалингийн нэмэгдэл µw > 0-ээр илэрдэг хөдөлмөрийн зах зээл дэх зах зээлийн эрх мэдэл эерэг ажилгүйдлийг тайлбарладаг.",
+     "added": "in the labor market · , reflected in the wage markup µw > 0,"
+    },
+    {
+     "en": "In particular, (10) shows that the presence of market power in the labor market, reflected in the wage markup µw > 0, accounts for the existence of positive unemployment, even in the absence of wage rigidities.",
+     "mn": "Тодруулбал, (10) нь цалингийн хатуу байдал байхгүй үед ч хөдөлмөрийн зах зээл дэх зах зээлийн эрх мэдэл (µw > 0) эерэг ажилгүйдлийг тайлбарладгийг харуулна.",
+     "added": "In particular, (10) shows that · even in the absence of wage rigidities"
+    }
+   ]
+  }
+ ]
+}

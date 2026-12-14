@@ -1,0 +1,140 @@
+{
+ "id": "ch07_s2",
+ "type": "gali",
+ "chapter": 7,
+ "section": "7.2",
+ "title": "7.2 Equilibrium",
+ "title_mn": "7.2 Тэнцвэр (ажилгүйдэлтэй загвар)",
+ "pages": "207–208",
+ "terms": [
+  {
+   "id": "g-ch07s2-t01",
+   "term": "static relation",
+   "mn": "статик (нэг үеийн) хамаарал",
+   "explain_mn": "Зөвхөн нэг үеийн хувьсагчдыг холбосон, хүлээлт ороогүй хамаарал; forward-looking-ийн эсрэг.",
+   "quote": "Note that in contrast with Phillips’s original curve (Phillips (1958)), which involved a simple static relation between wage inflation and unemployment, (11) is a forward-looking relation, which can be rewritten to express wage inflation as a function of current and expected future unemployment gaps.",
+   "in_quote": "static relation",
+   "page": 207
+  },
+  {
+   "id": "g-ch07s2-t02",
+   "term": "medium-scale model",
+   "mn": "дунд хэмжээний загвар",
+   "explain_mn": "Капитал, хэрэглээний зуршил зэрэг олон нэмэлт бүхий, төв банкуудын хэрэглэдэг том DSGE загвар.",
+   "quote": "The interested reader can find an analysis of a medium-scale version of the present model allowing for variations in the desired wage markup",
+   "in_quote": "medium-scale",
+   "page": 207
+  },
+  {
+   "id": "g-ch07s2-t03",
+   "term": "therein",
+   "mn": "тэнд (тэр бүтээл, бүлэгт)",
+   "explain_mn": "Өмнө дурдсан эх сурвалж, бүлгийн дотор гэсэн утгатай албан үг.",
+   "quote": "Since they were derived and analyzed in detail therein, they are only listed below, together with (11), for convenience:",
+   "in_quote": "therein",
+   "page": 207
+  },
+  {
+   "id": "g-ch07s2-t04",
+   "term": "natural value",
+   "mn": "байгалийн утга",
+   "explain_mn": "Нэрлэсэн хатуу байдалгүй үед хувьсагчийн авах утга (жишээ нь байгалийн бодит хүү, бодит цалин).",
+   "quote": "The natural values of the real interest rate and the real wage are now given by (ignoring constant terms):",
+   "in_quote": "natural values",
+   "page": 208
+  },
+  {
+   "id": "g-ch07s2-t05",
+   "term": "participation",
+   "mn": "(ажиллах хүчний) оролцоо",
+   "explain_mn": "Ажиллах хүчинд хамрагдаж буй хүмүүсийн хэмжээ (lₜ).",
+   "quote": "can be used to determine the equilibrium behavior of employment, nt, and participation, lt.",
+   "in_quote": "participation",
+   "page": 208
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch07s2-p01",
+   "pattern": "X are only listed below, for convenience",
+   "mn": "Тав тухтай болгох үүднээс X-ийг доор зөвхөн жагсаав",
+   "example": "The key equations are only listed below, for convenience.",
+   "example_mn": "Тав тухтай байх үүднээс гол тэгшитгэлүүдийг доор зөвхөн жагсаав.",
+   "blank": "for convenience",
+   "page": 207
+  },
+  {
+   "id": "g-ch07s2-p02",
+   "pattern": "..., to which one must add X",
+   "mn": "..., үүн дээр X-ийг нэмэх ёстой",
+   "example": "These are the conditions of chapter 6, to which one must add an equation for unemployment.",
+   "example_mn": "Эдгээр нь 6-р бүлгийн нөхцлүүд бөгөөд үүн дээр ажилгүйдлийн тэгшитгэлийг нэмэх ёстой.",
+   "blank": "to which one must add",
+   "page": 208
+  },
+  {
+   "id": "g-ch07s2-p03",
+   "pattern": "(ignoring constant terms)",
+   "mn": "(тогтмол гишүүдийг үл тооцвол)",
+   "example": "The natural wage is given, ignoring constant terms, by a linear function of technology.",
+   "example_mn": "Тогтмол гишүүдийг үл тооцвол байгалийн цалин технологийн шугаман функцээр өгөгдөнө.",
+   "blank": "ignoring constant terms",
+   "page": 208
+  },
+  {
+   "id": "g-ch07s2-p04",
+   "pattern": "one or more X must be added",
+   "mn": "нэг буюу хэд хэдэн X нэмэх шаардлагатай",
+   "example": "To close the model, one or more policy equations must be added.",
+   "example_mn": "Загварыг хаахын тулд нэг буюу хэд хэдэн бодлогын тэгшитгэл нэмэх шаардлагатай.",
+   "blank": "one or more",
+   "page": 208
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch07s2-l01",
+   "page": 207,
+   "full": "Note that in contrast with Phillips’s original curve (Phillips (1958)), which involved a simple static relation between wage inflation and unemployment, (11) is a forward-looking relation, which can be rewritten to express wage inflation as a function of current and expected future unemployment gaps.",
+   "layers": [
+    {
+     "en": "(11) is a forward-looking relation.",
+     "mn": "(11) бол ирээдүйг харсан хамаарал.",
+     "added": "гол цөм: (11) + is + a forward-looking relation"
+    },
+    {
+     "en": "In contrast with Phillips’s original curve, which involved a simple static relation between wage inflation and unemployment, (11) is a forward-looking relation.",
+     "mn": "Цалингийн инфляци, ажилгүйдлийн энгийн статик хамаарал байсан Филлипсийн анхны муруйгаас ялгаатай нь (11) ирээдүйг харсан хамаарал.",
+     "added": "In contrast with ..., which involved a simple static relation ..."
+    },
+    {
+     "en": "Note that in contrast with Phillips’s original curve (Phillips (1958)), which involved a simple static relation between wage inflation and unemployment, (11) is a forward-looking relation, which can be rewritten to express wage inflation as a function of current and expected future unemployment gaps.",
+     "mn": "Филлипсийн (1958) анхны муруйгаас ялгаатай нь (11) ирээдүйг харсан хамаарал бөгөөд цалингийн инфляцийг одоогийн ба ирээдүйн хүлээгдэж буй ажилгүйдлийн зөрүүний функцээр дахин бичиж болно.",
+     "added": "Note that · (Phillips (1958)) · which can be rewritten to express X as a function of Y"
+    }
+   ]
+  },
+  {
+   "id": "g-ch07s2-l02",
+   "page": 208,
+   "full": "Finally, and in order to close the model, one or more equations describing monetary policy must be added.",
+   "layers": [
+    {
+     "en": "One or more equations must be added.",
+     "mn": "Нэг буюу хэд хэдэн тэгшитгэл нэмэх шаардлагатай.",
+     "added": "гол цөм: One or more equations + must be added"
+    },
+    {
+     "en": "One or more equations describing monetary policy must be added.",
+     "mn": "Мөнгөний бодлогыг дүрсэлсэн нэг буюу хэд хэдэн тэгшитгэл нэмэх шаардлагатай.",
+     "added": "describing monetary policy"
+    },
+    {
+     "en": "Finally, and in order to close the model, one or more equations describing monetary policy must be added.",
+     "mn": "Эцэст нь загварыг хаахын тулд мөнгөний бодлогыг дүрсэлсэн нэг буюу хэд хэдэн тэгшитгэл нэмэх шаардлагатай.",
+     "added": "Finally, and in order to close the model"
+    }
+   ]
+  }
+ ]
+}

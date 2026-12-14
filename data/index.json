@@ -481,6 +481,182 @@
       "label": "Ch3.4",
       "title": "Equilibrium Dynamics under Alternative Monetary Policy Rules",
       "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch04_s1",
+      "type": "gali",
+      "file": "data/gali/ch04_s1.json",
+      "label": "Ch4.1",
+      "title": "The Efficient Allocation",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch04_s2",
+      "type": "gali",
+      "file": "data/gali/ch04_s2.json",
+      "label": "Ch4.2",
+      "title": "Sources of Suboptimality in the Basic New Keynesian Model",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch04_s3",
+      "type": "gali",
+      "file": "data/gali/ch04_s3.json",
+      "label": "Ch4.3",
+      "title": "Optimal Monetary Policy: The Case of an Efficient Natural Allocation",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch04_s4",
+      "type": "gali",
+      "file": "data/gali/ch04_s4.json",
+      "label": "Ch4.4",
+      "title": "Two Simple Monetary Policy Rules",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch05_s1",
+      "type": "gali",
+      "file": "data/gali/ch05_s1.json",
+      "label": "Ch5.1",
+      "title": "Monetary Policy Tradeoffs: Discretion versus Commitment",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch05_s2",
+      "type": "gali",
+      "file": "data/gali/ch05_s2.json",
+      "label": "Ch5.2",
+      "title": "Monetary Policy Tradeoffs under an Efficient Steady State",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch05_s3",
+      "type": "gali",
+      "file": "data/gali/ch05_s3.json",
+      "label": "Ch5.3",
+      "title": "The Monetary Policy Problem: The Case of a Distorted Steady State",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch05_s4",
+      "type": "gali",
+      "file": "data/gali/ch05_s4.json",
+      "label": "Ch5.4",
+      "title": "Optimal Monetary Policy under a Zero Lower Bound on the Nominal Interest Rate",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch06_s1",
+      "type": "gali",
+      "file": "data/gali/ch06_s1.json",
+      "label": "Ch6.1",
+      "title": "A Model with Staggered Wage and Price Setting",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch06_s2",
+      "type": "gali",
+      "file": "data/gali/ch06_s2.json",
+      "label": "Ch6.2",
+      "title": "Equilibrium",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch06_s3",
+      "type": "gali",
+      "file": "data/gali/ch06_s3.json",
+      "label": "Ch6.3",
+      "title": "Monetary Policy Design with Sticky Wages and Prices",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch06_s4",
+      "type": "gali",
+      "file": "data/gali/ch06_s4.json",
+      "label": "Ch6.4",
+      "title": "Optimal Monetary Policy",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch06_s5",
+      "type": "gali",
+      "file": "data/gali/ch06_s5.json",
+      "label": "Ch6.5",
+      "title": "Evaluation of Simple Rules under Sticky Wages and Prices",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch07_s1",
+      "type": "gali",
+      "file": "data/gali/ch07_s1.json",
+      "label": "Ch7.1",
+      "title": "Introducing Unemployment in the New Keynesian Model",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch07_s2",
+      "type": "gali",
+      "file": "data/gali/ch07_s2.json",
+      "label": "Ch7.2",
+      "title": "Equilibrium",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch07_s3",
+      "type": "gali",
+      "file": "data/gali/ch07_s3.json",
+      "label": "Ch7.3",
+      "title": "Monetary Policy Design and Unemployment Fluctuations",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch08_s1",
+      "type": "gali",
+      "file": "data/gali/ch08_s1.json",
+      "label": "Ch8.1",
+      "title": "A Small Open Economy Model",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch08_s2",
+      "type": "gali",
+      "file": "data/gali/ch08_s2.json",
+      "label": "Ch8.2",
+      "title": "Equilibrium",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch08_s3",
+      "type": "gali",
+      "file": "data/gali/ch08_s3.json",
+      "label": "Ch8.3",
+      "title": "Equilibrium Dynamics: An Illustration",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch08_s4",
+      "type": "gali",
+      "file": "data/gali/ch08_s4.json",
+      "label": "Ch8.4",
+      "title": "Optimal Monetary Policy: A Special Case",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch08_s5",
+      "type": "gali",
+      "file": "data/gali/ch08_s5.json",
+      "label": "Ch8.5",
+      "title": "Simple Monetary Policy Rules for the Small Open Economy",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch09_s1",
+      "type": "gali",
+      "file": "data/gali/ch09_s1.json",
+      "label": "Ch9.1",
+      "title": "Extensions",
+      "added": "2026-12-15"
     }
   ]
 }

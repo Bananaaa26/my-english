@@ -1,0 +1,221 @@
+{
+ "id": "ch05_s2",
+ "type": "gali",
+ "chapter": 5,
+ "section": "5.2",
+ "title": "5.2 Monetary Policy Tradeoffs under an Efficient Steady State",
+ "title_mn": "5.2 Үр ашигтай тогтвортой төлөв дэх бодлогын золиос",
+ "pages": "127–138",
+ "terms": [
+  {
+   "id": "g-ch05s2-t01",
+   "term": "cost-push shock",
+   "mn": "зардлын түлхэлтийн цочрол",
+   "explain_mn": "Байгалийн ба үр ашигтай гарцын зөрүүг өөрчилж, инфляци ба гарцын хооронд золиос үүсгэдэг цочрол.",
+   "quote": "Following much of the literature, the disturbance ut in (2) is referred to as a cost-push shock.",
+   "in_quote": "cost-push shock",
+   "page": 129
+  },
+  {
+   "id": "g-ch05s2-t02",
+   "term": "welfare-relevant output gap",
+   "mn": "сайн сайхны хувьд ач холбогдолтой гарцын зөрүү",
+   "explain_mn": "Гарцыг үр ашигтай (байгалийн биш) түвшинтэй нь харьцуулсан зөрүү: x = y − yᵉ.",
+   "quote": "can be interpreted as the welfare-relevant output gap",
+   "in_quote": "welfare-relevant output gap",
+   "page": 128
+  },
+  {
+   "id": "g-ch05s2-t03",
+   "term": "sequential optimization",
+   "mn": "дараалсан (үе үеийн) оновчлол",
+   "explain_mn": "Үе бүрт асуудлыг шинээр оновчилдог арга; үзэмжийн бодлогын мөн чанар.",
+   "quote": "Under that assumption the above problem becomes one of sequential optimization, that is, each period the central bank makes whatever decision is optimal at that time, without feeling bound by any earlier promises.",
+   "in_quote": "sequential optimization",
+   "page": 129
+  },
+  {
+   "id": "g-ch05s2-t04",
+   "term": "leaning against the wind",
+   "mn": "салхины эсрэг налах (эсрэг чиглэлийн) бодлого",
+   "explain_mn": "Инфляци өсөхөд гарцыг үр ашигтай түвшнээс доош түлхэж инфляцийг сааруулах бодлого.",
+   "quote": "The central bank carries out such a “leaning against the wind” policy up to the point where condition (4) is satisfied.",
+   "in_quote": "leaning against the wind",
+   "page": 130
+  },
+  {
+   "id": "g-ch05s2-t05",
+   "term": "targeting rule",
+   "mn": "зорилтот дүрэм",
+   "explain_mn": "Хүүг шууд заахгүй, зорилтот хувьсагчдын хооронд тодорхой харьцаа хадгалагдах хүртэл хэрэгслээ тохируулах дүрэм.",
+   "quote": "Under a targeting rule, the central bank would adjust its instrument until a certain optimal relation between target variables is satisfied.",
+   "in_quote": "targeting rule",
+   "page": 134
+  },
+  {
+   "id": "g-ch05s2-t06",
+   "term": "full credibility",
+   "mn": "бүрэн итгэл үнэмшил",
+   "explain_mn": "Төв банкны амлалтад олон нийт бүрэн итгэдэг байх; амлалттай бодлогын урьдчилсан нөхцөл.",
+   "quote": "After having analyzed the optimal policy under discretion, next is the case of a central bank that is assumed to be able to commit, with full credibility, to a policy plan.",
+   "in_quote": "full credibility",
+   "page": 134
+  },
+  {
+   "id": "g-ch05s2-t07",
+   "term": "law of iterated expectations",
+   "mn": "давталттай хүлээлтийн хууль",
+   "explain_mn": "Өнөөдрийн мэдээллээр маргаашийн хүлээлтийг хүлээх нь өнөөдрийн хүлээлттэй тэнцүү: Eₜ{Eₜ₊₁{X}} = Eₜ{X}.",
+   "quote": "and where the law of iterated expectations has been used to eliminate the conditional expectation that appeared in each constraint.",
+   "in_quote": "law of iterated expectations",
+   "page": 134
+  },
+  {
+   "id": "g-ch05s2-t08",
+   "term": "Lagrange multiplier",
+   "mn": "Лагранжийн үржигдэхүүн",
+   "explain_mn": "Хязгаарлалттай оновчлолд хязгаарлалт бүрийн «сүүдрийн үнэ»-ийг илэрхийлэх хувьсагч.",
+   "quote": "Combining the two optimality conditions to eliminate the Lagrange multipliers yields",
+   "in_quote": "Lagrange multipliers",
+   "page": 135
+  },
+  {
+   "id": "g-ch05s2-t09",
+   "term": "intrinsic persistence",
+   "mn": "дотоод тогтвортой үргэлжлэл",
+   "explain_mn": "Цочрол алга болсон ч хувьсагч зорилтоосоо удаан хазайсан хэвээр байх шинж.",
+   "quote": "By contrast, and as implied by (15) and (16), under the optimal policy with commitment the deviations in the output gap and inflation from target persist well beyond the life of the shock, that is, those variables display endogenous or intrinsic persistence.",
+   "in_quote": "intrinsic persistence",
+   "page": 136
+  },
+  {
+   "id": "g-ch05s2-t10",
+   "term": "stabilization bias",
+   "mn": "тогтворжуулалтын хэвийлт",
+   "explain_mn": "Үзэмжийн бодлого дунд хугацаанд гарцын зөрүүг хэт тогтворжуулж, богино хугацааны тогтвортой байдлын ашгийг алддаг хэвийлт.",
+   "quote": "This characteristic, which is most clearly illustrated by the example of a purely transitory cost-push shock represented in figure 5.1, is often referred to as the stabilization bias associated with the discretionary policy.",
+   "in_quote": "stabilization bias",
+   "page": 138
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch05s2-p01",
+   "pattern": "stepping beyond X, one can interpret Y as Z",
+   "mn": "X-ээс цааш алхаж, Y-ийг Z гэж тайлбарлаж болно",
+   "example": "Stepping beyond the model, one can interpret the weight as a policy preference.",
+   "example_mn": "Загвараас цааш алхаж, жинг бодлогын сонголт гэж тайлбарлаж болно.",
+   "blank": "Stepping beyond",
+   "page": 128
+  },
+  {
+   "id": "g-ch05s2-p02",
+   "pattern": "for the reasons spelled out in X",
+   "mn": "X-д дэлгэрэнгүй тайлбарласан шалтгаанаар",
+   "example": "Such a rule is hard to implement, for the reasons spelled out in the previous chapter.",
+   "example_mn": "Өмнөх бүлэгт дэлгэрэнгүй тайлбарласан шалтгаанаар ийм дүрмийг хэрэгжүүлэхэд хэцүү.",
+   "blank": "for the reasons spelled out in",
+   "page": 133
+  },
+  {
+   "id": "g-ch05s2-p03",
+   "pattern": "..., thus limiting its practical appeal",
+   "mn": "..., ингэснээр практик ач холбогдлыг нь хязгаарлана",
+   "example": "The rule needs unobservable data, thus limiting its practical appeal.",
+   "example_mn": "Дүрэм ажиглагдахгүй өгөгдөл шаарддаг тул практик ач холбогдол нь хязгаарлагдана.",
+   "blank": "limiting its practical appeal",
+   "page": 134
+  },
+  {
+   "id": "g-ch05s2-p04",
+   "pattern": "X persists well beyond Y",
+   "mn": "X нь Y-ээс хамаагүй удаан үргэлжилнэ",
+   "example": "The effect on inflation persists well beyond the life of the shock.",
+   "example_mn": "Инфляцид үзүүлэх нөлөө цочролын хугацаанаас хамаагүй удаан үргэлжилнэ.",
+   "blank": "well beyond",
+   "page": 136
+  },
+  {
+   "id": "g-ch05s2-p05",
+   "pattern": "X stands ready to ...",
+   "mn": "X ...-д бэлэн байна",
+   "example": "The central bank stands ready to respond to any deviation from target.",
+   "example_mn": "Төв банк зорилтоос гарах аливаа хазайлтад хариу үзүүлэхэд бэлэн байна.",
+   "blank": "stands ready to",
+   "page": 138
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch05s2-l01",
+   "page": 128,
+   "full": "Second, and most important, time variations in the gap between the efficient and natural levels of output—reflected in fluctuations in ut—generate a tradeoff for the monetary authority, because they make it impossible to attain simultaneously zero inflation and an efficient level of activity.",
+   "layers": [
+    {
+     "en": "Time variations in the gap generate a tradeoff.",
+     "mn": "Зөрүүний цаг хугацааны өөрчлөлт золиос үүсгэдэг.",
+     "added": "гол цөм: Time variations + generate + a tradeoff"
+    },
+    {
+     "en": "Time variations in the gap between the efficient and natural levels of output generate a tradeoff for the monetary authority.",
+     "mn": "Үр ашигтай ба байгалийн гарцын зөрүүний өөрчлөлт мөнгөний бодлогын байгууллагад золиос үүсгэдэг.",
+     "added": "between the efficient and natural levels of output · for the monetary authority"
+    },
+    {
+     "en": "Time variations in the gap between the efficient and natural levels of output generate a tradeoff for the monetary authority, because they make it impossible to attain simultaneously zero inflation and an efficient level of activity.",
+     "mn": "... золиос үүсгэдэг, учир нь тэг инфляци ба үр ашигтай идэвхжлийн түвшинд нэгэн зэрэг хүрэх боломжгүй болгодог.",
+     "added": "because they make it impossible to attain simultaneously ..."
+    },
+    {
+     "en": "Second, and most important, time variations in the gap between the efficient and natural levels of output—reflected in fluctuations in ut—generate a tradeoff for the monetary authority, because they make it impossible to attain simultaneously zero inflation and an efficient level of activity.",
+     "mn": "Хоёрдугаарт, хамгийн чухал нь, үр ашигтай ба байгалийн гарцын зөрүүний өөрчлөлт (uₜ-ийн хэлбэлзлээр илэрдэг) мөнгөний бодлогод золиос үүсгэдэг, учир нь тэг инфляци ба үр ашигтай идэвхжилд нэгэн зэрэг хүрэх боломжгүй болгодог.",
+     "added": "Second, and most important · —reflected in fluctuations in ut—"
+    }
+   ]
+  },
+  {
+   "id": "g-ch05s2-l02",
+   "page": 130,
+   "full": "In the face of inflationary pressures resulting from a cost-push shock the central bank must respond by driving output below its efficient level, thus creating a negative output gap, with the objective of dampening the rise in inflation.",
+   "layers": [
+    {
+     "en": "The central bank must respond by driving output below its efficient level.",
+     "mn": "Төв банк гарцыг үр ашигтай түвшнээс доош түлхэж хариу үзүүлэх ёстой.",
+     "added": "гол цөм: The central bank + must respond by + driving output below ..."
+    },
+    {
+     "en": "In the face of inflationary pressures resulting from a cost-push shock the central bank must respond by driving output below its efficient level.",
+     "mn": "Зардлын түлхэлтийн цочролоос үүдэлтэй инфляцийн дарамттай тулгарахад төв банк гарцыг үр ашигтай түвшнээс доош түлхэж хариу үзүүлэх ёстой.",
+     "added": "In the face of inflationary pressures resulting from ..."
+    },
+    {
+     "en": "In the face of inflationary pressures resulting from a cost-push shock the central bank must respond by driving output below its efficient level, thus creating a negative output gap, with the objective of dampening the rise in inflation.",
+     "mn": "... доош түлхэж, сөрөг гарцын зөрүү үүсгэн, инфляцийн өсөлтийг сааруулах зорилгоор хариу үзүүлэх ёстой.",
+     "added": "thus creating a negative output gap · with the objective of dampening ..."
+    }
+   ]
+  },
+  {
+   "id": "g-ch05s2-l03",
+   "page": 137,
+   "full": "Hence, it is seen that the central bank can offset the inflationary impact of a cost-push shock by lowering the current output gap xt, but also by committing to lower future output gaps (or, equivalently, future reductions in the price level).",
+   "layers": [
+    {
+     "en": "The central bank can offset the inflationary impact of a cost-push shock.",
+     "mn": "Төв банк зардлын түлхэлтийн цочролын инфляцийн нөлөөг саармагжуулж чадна.",
+     "added": "гол цөм: The central bank + can offset + the inflationary impact"
+    },
+    {
+     "en": "The central bank can offset the inflationary impact of a cost-push shock by lowering the current output gap xt, but also by committing to lower future output gaps.",
+     "mn": "... одоогийн гарцын зөрүүг бууруулах замаар, мөн ирээдүйн гарцын зөрүүг бууруулахаа амлах замаар саармагжуулж чадна.",
+     "added": "by lowering ... · but also by committing to ..."
+    },
+    {
+     "en": "Hence, it is seen that the central bank can offset the inflationary impact of a cost-push shock by lowering the current output gap xt, but also by committing to lower future output gaps (or, equivalently, future reductions in the price level).",
+     "mn": "Тиймээс төв банк зардлын түлхэлтийн цочролын инфляцийн нөлөөг одоогийн гарцын зөрүүг бууруулахаас гадна ирээдүйн гарцын зөрүүг (эсвэл ирээдүйд үнийн түвшинг бууруулахаа) амлах замаар саармагжуулж чадна.",
+     "added": "Hence, it is seen that · (or, equivalently, ...)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "id": "ch04_s3",
+ "type": "gali",
+ "chapter": 4,
+ "section": "4.3",
+ "title": "4.3 Optimal Monetary Policy: The Case of an Efficient Natural Allocation",
+ "title_mn": "4.3 Оновчтой мөнгөний бодлого: байгалийн хуваарилалт үр ашигтай үед",
+ "pages": "102–110",
+ "terms": [
+  {
+   "id": "g-ch04s3-t01",
+   "term": "natural allocation",
+   "mn": "байгалийн хуваарилалт",
+   "explain_mn": "Үнэ бүрэн уян байх үеийн тэнцвэрийн хуваарилалт; татаас байвал үр ашигтай хуваарилалттай давхцана.",
+   "quote": "In the present section the optimal monetary policy in the basic New Keynesian model is derived for the case in which the equilibrium allocation under flexible prices—henceforth referred to as the natural allocation—is efficient (e.g., due to the presence of an optimal subsidy).",
+   "in_quote": "natural allocation",
+   "page": 102
+  },
+  {
+   "id": "g-ch04s3-t02",
+   "term": "optimal subsidy",
+   "mn": "оновчтой татаас",
+   "explain_mn": "Монополийн нэмэгдлийн гажуудлыг яг нөхөх хэмжээний татаас; байгалийн хуваарилалтыг үр ашигтай болгоно.",
+   "quote": "An optimal subsidy is assumed that exactly offsets the market power distortion.",
+   "in_quote": "optimal subsidy",
+   "page": 102
+  },
+  {
+   "id": "g-ch04s3-t03",
+   "term": "price stability",
+   "mn": "үнийн тогтвортой байдал",
+   "explain_mn": "Үнийн ерөнхий түвшин өөрчлөгдөхгүй (инфляци тэг) байх; энгийн NK загварт оновчтой бодлогын үр дүн болж гарна.",
+   "quote": "Second, price stability emerges as a feature of the optimal policy even though, a priori, the policymaker does not attach any weight to such an objective.",
+   "in_quote": "price stability",
+   "page": 103
+  },
+  {
+   "id": "g-ch04s3-t04",
+   "term": "suboptimal",
+   "mn": "оновчтой бус, хангалтгүй сайн",
+   "explain_mn": "Боломжит хамгийн сайн үр дүнгээс доогуур; жишээ нь гарцыг тогтвортой барихыг онцолсон бодлого.",
+   "quote": "In that context, policies that stress output stability (possibly around a smooth trend) may generate potentially large deviations of output from its natural level and, thus, be suboptimal.",
+   "in_quote": "suboptimal",
+   "page": 103
+  },
+  {
+   "id": "g-ch04s3-t05",
+   "term": "one-for-one",
+   "mn": "нэгийг нэгээр (яг ижил хэмжээгээр)",
+   "explain_mn": "Нэг хувьсагч 1 нэгжээр өөрчлөгдөхөд нөгөөг нь яг 1 нэгжээр өөрчлөх харьцаа.",
+   "quote": "This is a rule that instructs the central bank to adjust the nominal rate one-for-one with variations in the natural rate, and only in response to variations in the latter.",
+   "in_quote": "one-for-one",
+   "page": 104
+  },
+  {
+   "id": "g-ch04s3-t06",
+   "term": "eigenvalue",
+   "mn": "хувийн утга",
+   "explain_mn": "Динамик системийн матрицын хувийн утгууд нэгж тойргийн дотор эсэхээс тэнцвэр цорын ганц эсэх шалтгаална.",
+   "quote": "That solution, however, is not unique: It can be shown that one of the two (real) eigenvalues of AO always lies in the interval (0, 1), while the second is strictly greater than unity.",
+   "in_quote": "eigenvalues",
+   "page": 105
+  },
+  {
+   "id": "g-ch04s3-t07",
+   "term": "determinate equilibrium",
+   "mn": "тодорхой (цорын ганц) тэнцвэр",
+   "explain_mn": "Загвар нэг л тогтвортой тэнцвэртэй байх төлөв; Тейлорын зарчим хангагдвал бий болно.",
+   "quote": "Figure 4.1 illustrates graphically the regions of parameter space for (φπ, φy) associated with determinate and indeterminate equilibria, as implied by condition (14).",
+   "in_quote": "determinate",
+   "page": 106
+  },
+  {
+   "id": "g-ch04s3-t08",
+   "term": "forward-looking rule",
+   "mn": "ирээдүйг харсан дүрэм",
+   "explain_mn": "Хүүг одоогийн биш, хүлээгдэж буй инфляци, гарцын зөрүүнд хариу үзүүлж тогтоох дүрэм.",
+   "quote": "which has the monetary authority adjust the nominal rate in response to variations in expected inflation and the expected output gap, as opposed to their current values, as assumed in (11).",
+   "in_quote": "expected inflation",
+   "page": 108
+  },
+  {
+   "id": "g-ch04s3-t09",
+   "term": "observability",
+   "mn": "ажиглагдах боломж",
+   "explain_mn": "Хувьсагчийг бодит цаг хугацаанд хэмжих боломж; байгалийн хүү ажиглагдахгүй тул оновчтой дүрэм практикт хэцүү.",
+   "quote": "The reason is that they both require that the policy rate is adjusted one-for-one with the natural rate of interest, thus implicitly assuming observability of the latter variable.",
+   "in_quote": "observability",
+   "page": 109
+  },
+  {
+   "id": "g-ch04s3-t10",
+   "term": "robustness",
+   "mn": "бат бөх байдал (найдвартай ажиллах чадвар)",
+   "explain_mn": "Дүрэм өөр өөр загвар, параметрийн утгад ч сайн үр дүн өгөх чадвар.",
+   "quote": "The desirability of any given simple rule is thus given to a large extent by its robustness, that is, its ability to yield a good performance across different models and parameter configurations.",
+   "in_quote": "robustness",
+   "page": 110
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch04s3-p01",
+   "pattern": "X is dealt with in Y",
+   "mn": "X-ийг Y-д авч үзнэ / шийдвэрлэнэ",
+   "example": "The case of an inefficient steady state is dealt with in the next chapter.",
+   "example_mn": "Үр ашиггүй тогтвортой төлөвийн тохиолдлыг дараагийн бүлэгт авч үзнэ.",
+   "blank": "is dealt with in",
+   "page": 102
+  },
+  {
+   "id": "g-ch04s3-p02",
+   "pattern": "Two features of X are worth emphasizing.",
+   "mn": "X-ийн хоёр онцлогийг онцлох нь зүйтэй.",
+   "example": "Two features of the optimal rule are worth emphasizing.",
+   "example_mn": "Оновчтой дүрмийн хоёр онцлогийг онцолж хэлэх нь зүйтэй.",
+   "blank": "worth emphasizing",
+   "page": 103
+  },
+  {
+   "id": "g-ch04s3-p03",
+   "pattern": "X is not desirable in and of itself",
+   "mn": "X нь өөрөө (дангаараа) хүсүүштэй зүйл биш",
+   "example": "A stable exchange rate is not desirable in and of itself.",
+   "example_mn": "Тогтвортой ханш өөрөө дангаараа зорилт байх ёстой зүйл биш.",
+   "blank": "in and of itself",
+   "page": 103
+  },
+  {
+   "id": "g-ch04s3-p04",
+   "pattern": "X suffices to rule out Y",
+   "mn": "X нь Y-ийг үгүйсгэхэд хангалттай",
+   "example": "A credible threat of a strong response suffices to rule out self-fulfilling inflation.",
+   "example_mn": "Хүчтэй хариу үйлдлийн итгэл үнэмшилтэй сүрдүүлэг өөрөө биелэх инфляцийг үгүйсгэхэд хангалттай.",
+   "blank": "suffices to rule out",
+   "page": 106
+  },
+  {
+   "id": "g-ch04s3-p05",
+   "pattern": "X is not nearly as binding as Y",
+   "mn": "X нь Y шиг хүчтэй хязгаарлалт огт биш",
+   "example": "The data constraint is not nearly as binding as the lack of a reliable model.",
+   "example_mn": "Өгөгдлийн хязгаарлалт найдвартай загвар байхгүйтэй адил хүчтэй хязгаарлалт огт биш.",
+   "blank": "not nearly as binding as",
+   "page": 110
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch04s3-l01",
+   "page": 103,
+   "full": "The previous finding, often referred to as the divine coincidence in the literature, implies that a central bank doesn't need to know or worry about what the efficient level of output is at each point in time, for the latter can be attained automatically, as a byproduct of a successful price stabilization policy.",
+   "layers": [
+    {
+     "en": "The previous finding implies that a central bank doesn't need to know the efficient level of output.",
+     "mn": "Өмнөх үр дүн нь төв банк үр ашигтай гарцын түвшинг мэдэх шаардлагагүй гэсэн үг.",
+     "added": "гол цөм: The previous finding + implies that + ..."
+    },
+    {
+     "en": "The previous finding implies that a central bank doesn't need to know or worry about what the efficient level of output is at each point in time.",
+     "mn": "Өмнөх үр дүн нь төв банк цаг мөч бүрт үр ашигтай гарц хэд байгааг мэдэх, санаа зовох шаардлагагүй гэсэн үг.",
+     "added": "or worry about what ... is · at each point in time"
+    },
+    {
+     "en": "The previous finding implies that a central bank doesn't need to know or worry about what the efficient level of output is at each point in time, for the latter can be attained automatically, as a byproduct of a successful price stabilization policy.",
+     "mn": "... учир нь түүнд амжилттай үнийн тогтворжуулалтын дагалдах үр дүн болж автоматаар хүрнэ.",
+     "added": "for (учир нь) the latter can be attained automatically · as a byproduct of"
+    },
+    {
+     "en": "The previous finding, often referred to as the divine coincidence in the literature, implies that a central bank doesn't need to know or worry about what the efficient level of output is at each point in time, for the latter can be attained automatically, as a byproduct of a successful price stabilization policy.",
+     "mn": "Судалгаанд ихэвчлэн «тэнгэрлэг давхцал» гэж нэрлэдэг өмнөх үр дүн нь төв банк цаг мөч бүрт үр ашигтай гарц хэд байгааг мэдэх, санаа зовох шаардлагагүй гэсэн үг, учир нь түүнд амжилттай үнийн тогтворжуулалтын дагалдах үр дүн болж автоматаар хүрнэ.",
+     "added": ", often referred to as the divine coincidence in the literature,"
+    }
+   ]
+  },
+  {
+   "id": "g-ch04s3-l02",
+   "page": 107,
+   "full": "Thus, the equilibrium will be unique under interest rate rule (11) whenever φπ and φy are sufficiently large to guarantee that the real rate eventually rises in the face of a permanent increase in inflation.",
+   "layers": [
+    {
+     "en": "The equilibrium will be unique.",
+     "mn": "Тэнцвэр цорын ганц байна.",
+     "added": "гол цөм: The equilibrium + will be unique"
+    },
+    {
+     "en": "The equilibrium will be unique whenever φπ and φy are sufficiently large.",
+     "mn": "φπ, φy хангалттай том байх бүрд тэнцвэр цорын ганц байна.",
+     "added": "whenever (… бүрд) φπ and φy are sufficiently large"
+    },
+    {
+     "en": "Thus, the equilibrium will be unique under interest rate rule (11) whenever φπ and φy are sufficiently large to guarantee that the real rate eventually rises in the face of a permanent increase in inflation.",
+     "mn": "Тиймээс инфляци байнга өсөхөд бодит хүү эцэстээ өсөхийг баталгаажуулахуйц φπ, φy том байвал (11) хүүгийн дүрмийн дор тэнцвэр цорын ганц байна.",
+     "added": "Thus · under interest rate rule (11) · to guarantee that ... in the face of (… тулгарахад)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch04s3-l03",
+   "page": 109,
+   "full": "That assumption is plainly unrealistic because determination of the natural rate and its movements requires an exact knowledge of (i) the economy's \"true model,\" (ii) the values taken by all its parameters, and (iii) the realized value (observed in real time) of all the shocks that affect the natural rate.",
+   "layers": [
+    {
+     "en": "That assumption is plainly unrealistic.",
+     "mn": "Тэр таамаглал илт бодит бус.",
+     "added": "гол цөм: That assumption + is plainly unrealistic"
+    },
+    {
+     "en": "That assumption is plainly unrealistic because determination of the natural rate requires an exact knowledge of the economy's \"true model.\"",
+     "mn": "Тэр таамаглал илт бодит бус, учир нь байгалийн хүүг тодорхойлоход эдийн засгийн «жинхэнэ загвар»-ыг яг таг мэдэх шаардлагатай.",
+     "added": "because determination of X requires an exact knowledge of Y"
+    },
+    {
+     "en": "That assumption is plainly unrealistic because determination of the natural rate and its movements requires an exact knowledge of (i) the economy's \"true model,\" (ii) the values taken by all its parameters, and (iii) the realized value (observed in real time) of all the shocks that affect the natural rate.",
+     "mn": "Тэр таамаглал илт бодит бус, учир нь байгалийн хүү ба түүний хөдөлгөөнийг тодорхойлоход (i) эдийн засгийн «жинхэнэ загвар», (ii) бүх параметрийн утга, (iii) байгалийн хүүд нөлөөлөх бүх цочролын (бодит цагт ажиглагдсан) утгыг яг таг мэдэх шаардлагатай.",
+     "added": "and its movements · (ii) ... (iii) ... жагсаалт"
+    }
+   ]
+  }
+ ]
+}

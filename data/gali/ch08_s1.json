@@ -1,0 +1,216 @@
+{
+ "id": "ch08_s1",
+ "type": "gali",
+ "chapter": 8,
+ "section": "8.1",
+ "title": "8.1 A Small Open Economy Model",
+ "title_mn": "8.1 Жижиг нээлттэй эдийн засгийн загвар",
+ "pages": "225–233",
+ "terms": [
+  {
+   "id": "g-ch08s1-t01",
+   "term": "openness",
+   "mn": "нээлттэй байдал",
+   "explain_mn": "Хэрэглээнд импортын барааны эзлэх хувь (υ); их байх тусам эдийн засаг гадаадтай илүү холбоотой.",
+   "quote": "Parameter υ ∈[0, 1] can be interpreted as a measure of openness.",
+   "in_quote": "openness",
+   "page": 225
+  },
+  {
+   "id": "g-ch08s1-t02",
+   "term": "substitutability",
+   "mn": "орлуулах боломж",
+   "explain_mn": "Дотоод ба гадаад барааг бие биеэр хэр амархан орлуулж болохыг илэрхийлнэ (η).",
+   "quote": "Parameter η > 0 measures the substitutability between domestic and foreign goods.",
+   "in_quote": "substitutability",
+   "page": 225
+  },
+  {
+   "id": "g-ch08s1-t03",
+   "term": "contingent claims",
+   "mn": "нөхцөлт нэхэмжлэл (үнэт цаас)",
+   "explain_mn": "Ирээдүйн тодорхой төлөв биелэх үед л төлбөр өгдөг санхүүгийн хэрэгсэл; бүрэн багц бол эрсдэлийг бүрэн хуваалцана.",
+   "quote": "Households have access to a complete set of contingent claims, traded internationally.",
+   "in_quote": "contingent claims",
+   "page": 226
+  },
+  {
+   "id": "g-ch08s1-t04",
+   "term": "consumer price index (CPI)",
+   "mn": "хэрэглээний үнийн индекс (ХҮИ)",
+   "explain_mn": "Дотоод ба импортын барааны үнийг хэрэглээний жингээр нэгтгэсэн индекс.",
+   "quote": "is the consumer price index (CPI)",
+   "in_quote": "consumer price index",
+   "page": 226
+  },
+  {
+   "id": "g-ch08s1-t05",
+   "term": "Arrow security",
+   "mn": "Эрроугийн үнэт цаас",
+   "explain_mn": "Зөвхөн нэг тодорхой төлөв биелэхэд нэг нэгж мөнгө төлдөг, бусад үед юу ч төлөхгүй үнэт цаас.",
+   "quote": "where Vt,t+1 is the period t price (in domestic currency) of an Arrow security, that is, a one-period security that yields one unit of domestic currency if a specific state of nature is realized in period t + 1, and nothing otherwise",
+   "in_quote": "Arrow security",
+   "page": 227
+  },
+  {
+   "id": "g-ch08s1-t06",
+   "term": "terms of trade",
+   "mn": "худалдааны нөхцөл",
+   "explain_mn": "Гадаад барааны үнийг дотоод барааны үнэтэй харьцуулсан харьцаа: S = P_F / P_H.",
+   "quote": "The terms of trade, denoted by St, is defined as the price of foreign goods relative to domestic goods.",
+   "in_quote": "terms of trade",
+   "page": 229
+  },
+  {
+   "id": "g-ch08s1-t07",
+   "term": "law of one price",
+   "mn": "нэг үнийн хууль",
+   "explain_mn": "Ижил бараа ханшаар хөрвүүлсэн үед хаана ч ижил үнэтэй байна гэсэн зарчим.",
+   "quote": "It is assumed that the law of one price holds for individual goods at all times (both for import and export prices).",
+   "in_quote": "law of one price",
+   "page": 229
+  },
+  {
+   "id": "g-ch08s1-t08",
+   "term": "nominal exchange rate",
+   "mn": "нэрлэсэн валютын ханш",
+   "explain_mn": "Нэг нэгж гадаад валютын дотоод валютаар илэрхийлсэн үнэ.",
+   "quote": "is the nominal exchange rate (defined as the price of foreign currency in terms of domestic currency)",
+   "in_quote": "nominal exchange rate",
+   "page": 229
+  },
+  {
+   "id": "g-ch08s1-t09",
+   "term": "real exchange rate",
+   "mn": "бодит валютын ханш",
+   "explain_mn": "Дэлхийн ба дотоодын ХҮИ-ийн харьцаа (хоёуланг нь дотоод валютаар илэрхийлсэн).",
+   "quote": "The real exchange rate is defined as the ratio of world and domestic CPI’s, both expressed in domestic currency",
+   "in_quote": "real exchange rate",
+   "page": 230
+  },
+  {
+   "id": "g-ch08s1-t10",
+   "term": "uncovered interest parity",
+   "mn": "хамгаалалтгүй хүүгийн паритет",
+   "explain_mn": "Дотоод ба гадаад хүүгийн зөрүү ханшийн хүлээгдэж буй өөрчлөлттэй тэнцүү байх нөхцөл.",
+   "quote": "Log-linearizing around a perfect foresight steady state yields the familiar uncovered interest parity condition:",
+   "in_quote": "uncovered interest parity",
+   "page": 232
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch08s1-p01",
+   "pattern": "X is modeled as being Y",
+   "mn": "X-ийг Y гэж загварчилна",
+   "example": "Mongolia is modeled as being small relative to the world economy.",
+   "example_mn": "Монголыг дэлхийн эдийн засагтай харьцуулахад жижиг гэж загварчилна.",
+   "blank": "is modeled as being",
+   "page": 225
+  },
+  {
+   "id": "g-ch08s1-p02",
+   "pattern": "X can be interpreted as a measure of Y",
+   "mn": "X-ийг Y-ийн хэмжүүр гэж тайлбарлаж болно",
+   "example": "The import share can be interpreted as a measure of openness.",
+   "example_mn": "Импортын хувийг нээлттэй байдлын хэмжүүр гэж тайлбарлаж болно.",
+   "blank": "can be interpreted as a measure of",
+   "page": 225
+  },
+  {
+   "id": "g-ch08s1-p03",
+   "pattern": "It is useful to note, for future reference, that ...",
+   "mn": "Цаашид ашиглах үүднээс ... гэдгийг тэмдэглэх нь зүйтэй",
+   "example": "It is useful to note, for future reference, that the relation holds exactly.",
+   "example_mn": "Цаашид ашиглах үүднээс энэ хамаарал яг биелдэгийг тэмдэглэе.",
+   "blank": "for future reference",
+   "page": 229
+  },
+  {
+   "id": "g-ch08s1-p04",
+   "pattern": "On the same grounds, ...",
+   "mn": "Үүнтэй ижил үндэслэлээр ...",
+   "example": "On the same grounds, world inflation is not affected by domestic policy.",
+   "example_mn": "Үүнтэй ижил үндэслэлээр дэлхийн инфляцид дотоодын бодлого нөлөөлөхгүй.",
+   "blank": "On the same grounds",
+   "page": 229
+  },
+  {
+   "id": "g-ch08s1-p05",
+   "pattern": "It must be pointed out that ...",
+   "mn": "... гэдгийг онцлон тэмдэглэх ёстой",
+   "example": "It must be pointed out that this equation is not an additional condition.",
+   "example_mn": "Энэ тэгшитгэл нэмэлт нөхцөл биш гэдгийг онцлон тэмдэглэх ёстой.",
+   "blank": "It must be pointed out that",
+   "page": 232
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch08s1-l01",
+   "page": 225,
+   "full": "The economy is modeled as being infinitesimally small (relative to the world economy), with its performance not having any impact on the rest of the world.",
+   "layers": [
+    {
+     "en": "The economy is modeled as being infinitesimally small.",
+     "mn": "Эдийн засгийг хязгааргүй жижиг гэж загварчилна.",
+     "added": "гол цөм: The economy + is modeled as being + infinitesimally small"
+    },
+    {
+     "en": "The economy is modeled as being infinitesimally small (relative to the world economy).",
+     "mn": "Эдийн засгийг (дэлхийн эдийн засагтай харьцуулахад) хязгааргүй жижиг гэж загварчилна.",
+     "added": "(relative to the world economy)"
+    },
+    {
+     "en": "The economy is modeled as being infinitesimally small (relative to the world economy), with its performance not having any impact on the rest of the world.",
+     "mn": "Эдийн засгийг (дэлхийнхтэй харьцуулахад) хязгааргүй жижиг гэж загварчлах бөгөөд түүний гүйцэтгэл дэлхийн бусад хэсэгт ямар ч нөлөөгүй.",
+     "added": "with its performance not having any impact on ..."
+    }
+   ]
+  },
+  {
+   "id": "g-ch08s1-l02",
+   "page": 231,
+   "full": "Thus, the assumption of a complete market for state-contingent securities at the international level leads to a simple relationship linking domestic consumption with world output and the terms of trade.",
+   "layers": [
+    {
+     "en": "The assumption leads to a simple relationship.",
+     "mn": "Энэ таамаглал энгийн хамаарал руу хөтөлнө.",
+     "added": "гол цөм: The assumption + leads to + a simple relationship"
+    },
+    {
+     "en": "The assumption of a complete market for state-contingent securities at the international level leads to a simple relationship.",
+     "mn": "Олон улсын түвшинд нөхцөлт үнэт цаасны бүрэн зах зээл байна гэсэн таамаглал энгийн хамаарал руу хөтөлнө.",
+     "added": "of a complete market for state-contingent securities at the international level"
+    },
+    {
+     "en": "Thus, the assumption of a complete market for state-contingent securities at the international level leads to a simple relationship linking domestic consumption with world output and the terms of trade.",
+     "mn": "Тиймээс олон улсын түвшинд нөхцөлт үнэт цаасны бүрэн зах зээл байна гэсэн таамаглал дотоодын хэрэглээг дэлхийн гарц ба худалдааны нөхцөлтэй холбосон энгийн хамаарал руу хөтөлнө.",
+     "added": "Thus · linking X with Y and Z"
+    }
+   ]
+  },
+  {
+   "id": "g-ch08s1-l03",
+   "page": 232,
+   "full": "It must be pointed out that while equations (19) and (20) provide a convenient (and intuitive) way of representing the connection between terms of trade and interest rate differentials, they do not constitute an additional independent equilibrium condition.",
+   "layers": [
+    {
+     "en": "They do not constitute an additional equilibrium condition.",
+     "mn": "Тэдгээр нь нэмэлт тэнцвэрийн нөхцөл болохгүй.",
+     "added": "гол цөм: They + do not constitute + an additional condition"
+    },
+    {
+     "en": "While equations (19) and (20) provide a convenient way of representing the connection between terms of trade and interest rate differentials, they do not constitute an additional equilibrium condition.",
+     "mn": "(19), (20) тэгшитгэл худалдааны нөхцөл ба хүүгийн зөрүүний холбоог илэрхийлэх тохиромжтой арга боловч нэмэлт тэнцвэрийн нөхцөл болохгүй.",
+     "added": "While X provide a convenient way of representing ..."
+    },
+    {
+     "en": "It must be pointed out that while equations (19) and (20) provide a convenient (and intuitive) way of representing the connection between terms of trade and interest rate differentials, they do not constitute an additional independent equilibrium condition.",
+     "mn": "(19), (20) тэгшитгэл худалдааны нөхцөл ба хүүгийн зөрүүний холбоог илэрхийлэх тохиромжтой (ойлгомжтой) арга боловч нэмэлт бие даасан тэнцвэрийн нөхцөл болохгүй гэдгийг онцлох ёстой.",
+     "added": "It must be pointed out that · (and intuitive) · independent"
+    }
+   ]
+  }
+ ]
+}
