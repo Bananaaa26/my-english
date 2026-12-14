@@ -14,6 +14,8 @@ function defaultState() {
     lessons: {},   // 'friends/s01e01:1' -> {best, done, date}
     fav: {},       // unit key -> item id
     layered: {},   // layered id -> {myMn, myEn}
+    opened: {},    // unit key -> last opened (ms)
+    pickSeason: 1, // last season shown in the episode picker
     couple: { me: 0, wife: 0 },   // stage 2 (📺 watch mode)
     listenLevel: 1,               // stage 2
     writings: []                  // stage 3
@@ -63,6 +65,7 @@ const State = {
    w2 items (write English from Mongolian) are derived from Friends quotes and layered sentences. */
 const Content = {
   units: [],        // [{key, type, label, title, data, itemIds}]
+  galiToc: null,    // data/gali/toc.json: every chapter & section (for the picker)
   items: {},        // id -> item
   order: [],        // ids in content order
 
@@ -72,6 +75,7 @@ const Content = {
       fetchJSON(u.file).then(data => Object.assign({}, u, { data }), () => null)));
     this.units = units.filter(Boolean);
     this.units.forEach(u => this.register(u));
+    this.galiToc = await fetchJSON('data/gali/toc.json').catch(() => null);
   },
 
   add(item) {

@@ -24,6 +24,8 @@ function route() {
   let m;
   if ((m = hash.match(/^#\/u\/(.+)$/))) viewUnit(view, decodeURIComponent(m[1]));
   else if ((m = hash.match(/^#\/list\/(.+)$/))) viewList(view, decodeURIComponent(m[1]));
+  else if ((m = hash.match(/^#\/pick\/friends(?:\/(\d+))?$/))) viewPickFriends(view, m[1] ? +m[1] : 0);
+  else if (hash === '#/pick/gali') viewPickGali(view);
   else if (hash === '#/settings') viewSettings(view);
   else viewHome(view);
   updateHeaderStats();

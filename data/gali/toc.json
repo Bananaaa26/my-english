@@ -1,0 +1,57 @@
+{
+  "book": "Galí (2015), Monetary Policy, Inflation, and the Business Cycle, 2nd ed.",
+  "chapters": [
+    { "ch": 1, "title": "Introduction", "mn": "Оршил", "sections": [
+      { "s": 1, "title": "Background: RBC Theory and Classical Monetary Models", "mn": "Суурь: RBC онол ба сонгодог мөнгөний загварууд", "page": 1 },
+      { "s": 2, "title": "The New Keynesian Model: Main Elements and Features", "mn": "Шинэ Кейнсийн загвар: гол элемент, онцлогууд", "page": 5 },
+      { "s": 3, "title": "Organization of the Book", "mn": "Номын бүтэц", "page": 10 }
+    ]},
+    { "ch": 2, "title": "A Classical Monetary Model", "mn": "Сонгодог мөнгөний загвар", "sections": [
+      { "s": 1, "title": "Households", "mn": "Өрхүүд", "page": 18 },
+      { "s": 2, "title": "Firms", "mn": "Пүүсүүд", "page": 22 },
+      { "s": 3, "title": "Equilibrium", "mn": "Тэнцвэр", "page": 23 },
+      { "s": 4, "title": "Monetary Policy and Price Level Determination", "mn": "Мөнгөний бодлого ба үнийн түвшин тодорхойлогдох нь", "page": 24 },
+      { "s": 5, "title": "Money in the Utility Function", "mn": "Ашигт байдлын функц дэх мөнгө", "page": 31 }
+    ]},
+    { "ch": 3, "title": "The Basic New Keynesian Model", "mn": "Шинэ Кейнсийн үндсэн загвар", "sections": [
+      { "s": 1, "title": "Households", "mn": "Өрхүүд", "page": 52 },
+      { "s": 2, "title": "Firms", "mn": "Пүүсүүд", "page": 55 },
+      { "s": 3, "title": "Equilibrium", "mn": "Тэнцвэр", "page": 57 },
+      { "s": 4, "title": "Equilibrium Dynamics under Alternative Monetary Policy Rules", "mn": "Өөр өөр бодлогын дүрмийн үеийн тэнцвэрийн динамик", "page": 64 }
+    ]},
+    { "ch": 4, "title": "Monetary Policy Design in the Basic New Keynesian Model", "mn": "Үндсэн загвар дахь мөнгөний бодлогын дизайн", "sections": [
+      { "s": 1, "title": "The Efficient Allocation", "mn": "Үр ашигтай хуваарилалт", "page": 98 },
+      { "s": 2, "title": "Sources of Suboptimality in the Basic New Keynesian Model", "mn": "Оновчгүй байдлын эх үүсвэрүүд", "page": 100 },
+      { "s": 3, "title": "Optimal Monetary Policy: The Case of an Efficient Natural Allocation", "mn": "Оновчтой бодлого: байгалийн хуваарилалт үр ашигтай үед", "page": 102 },
+      { "s": 4, "title": "Two Simple Monetary Policy Rules", "mn": "Мөнгөний бодлогын хоёр энгийн дүрэм", "page": 110 }
+    ]},
+    { "ch": 5, "title": "Monetary Policy Tradeoffs: Discretion versus Commitment", "mn": "Бодлогын сонголт: үзэмж ба амлалт", "sections": [
+      { "s": 1, "title": "Monetary Policy Tradeoffs: Discretion versus Commitment", "mn": "Оршил: үзэмж ба амлалт", "page": 126 },
+      { "s": 2, "title": "Monetary Policy Tradeoffs under an Efficient Steady State", "mn": "Үр ашигтай тогтвортой төлөв дэх сонголтууд", "page": 127 },
+      { "s": 3, "title": "The Monetary Policy Problem: The Case of a Distorted Steady State", "mn": "Гажуудалтай тогтвортой төлөвийн үеийн бодлого", "page": 138 },
+      { "s": 4, "title": "Optimal Monetary Policy under a Zero Lower Bound on the Nominal Interest Rate", "mn": "Нэрлэсэн хүүгийн тэг доод хязгаарын үеийн оновчтой бодлого", "page": 144 }
+    ]},
+    { "ch": 6, "title": "A Model with Sticky Wages and Prices", "mn": "Хатуу цалин, үнэтэй загвар", "sections": [
+      { "s": 1, "title": "A Model with Staggered Wage and Price Setting", "mn": "Цалин, үнийг ээлжлэн тогтоодог загвар", "page": 163 },
+      { "s": 2, "title": "Equilibrium", "mn": "Тэнцвэр", "page": 170 },
+      { "s": 3, "title": "Monetary Policy Design with Sticky Wages and Prices", "mn": "Хатуу цалин, үнэтэй үеийн бодлогын дизайн", "page": 178 },
+      { "s": 4, "title": "Optimal Monetary Policy", "mn": "Оновчтой мөнгөний бодлого", "page": 181 },
+      { "s": 5, "title": "Evaluation of Simple Rules under Sticky Wages and Prices", "mn": "Энгийн дүрмүүдийн үнэлгээ", "page": 185 }
+    ]},
+    { "ch": 7, "title": "Unemployment in the New Keynesian Model", "mn": "Шинэ Кейнсийн загвар дахь ажилгүйдэл", "sections": [
+      { "s": 1, "title": "Introducing Unemployment in the New Keynesian Model", "mn": "Загварт ажилгүйдлийг оруулах нь", "page": 201 },
+      { "s": 2, "title": "Equilibrium", "mn": "Тэнцвэр", "page": 207 },
+      { "s": 3, "title": "Monetary Policy Design and Unemployment Fluctuations", "mn": "Бодлогын дизайн ба ажилгүйдлийн хэлбэлзэл", "page": 208 }
+    ]},
+    { "ch": 8, "title": "Monetary Policy in the Open Economy", "mn": "Нээлттэй эдийн засаг дахь мөнгөний бодлого", "sections": [
+      { "s": 1, "title": "A Small Open Economy Model", "mn": "Жижиг нээлттэй эдийн засгийн загвар", "page": 225 },
+      { "s": 2, "title": "Equilibrium", "mn": "Тэнцвэр", "page": 234 },
+      { "s": 3, "title": "Equilibrium Dynamics under an Interest Rate Rule", "mn": "Хүүгийн дүрмийн үеийн тэнцвэрийн динамик", "page": 239 },
+      { "s": 4, "title": "Optimal Monetary Policy: A Special Case", "mn": "Оновчтой бодлого: тусгай тохиолдол", "page": 244 },
+      { "s": 5, "title": "Simple Monetary Policy Rules for the Small Open Economy", "mn": "Жижиг нээлттэй эдийн засгийн энгийн дүрмүүд", "page": 250 }
+    ]},
+    { "ch": 9, "title": "Lessons, Extensions, and New Directions", "mn": "Сургамж, өргөтгөл, шинэ чиглэлүүд", "sections": [
+      { "s": 1, "title": "Extensions", "mn": "Өргөтгөлүүд", "page": 263 }
+    ]}
+  ]
+}

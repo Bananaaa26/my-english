@@ -54,13 +54,17 @@ function viewHome(view) {
       h('button.tile', { type: 'button', onclick: startEndless }, h('span.tile-ico', '∞'), h('span', 'Төгсгөлгүй горим')),
       h('button.tile', { type: 'button', onclick: startWriting }, h('span.tile-ico', '✍️'), h('span', 'Өнөөдрийн бичих'))));
 
-  const groups = [['friends', '📺 Friends'], ['gali', '📘 Galí (2015)'], ['lecture', '🎓 Лекц']];
-  groups.forEach(([type, name]) => {
-    const units = Content.units.filter(u => u.type === type);
-    if (!units.length) return;
+  // Friends & Galí: the last opened units + a picker for any episode / section
+  [['friends', '📺 Friends', '🎬 Анги сонгох (1–10-р улирал)', '#/pick/friends'],
+   ['gali', '📘 Galí (2015)', '📖 Бүлэг сонгох (1–9-р бүлэг)', '#/pick/gali']].forEach(([type, name, pickLabel, pickHash]) => {
     view.append(h('h2.sec', name));
-    units.forEach(u => view.append(unitCard(u)));
+    const recent = recentUnits(type, 2);
+    if (recent.length) view.append(h('div.sec-note', 'Сүүлд нээсэн'));
+    recent.forEach(u => view.append(unitCard(u)));
+    view.append(h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => go(pickHash) }, pickLabel));
   });
+  const lectures = Content.units.filter(u => u.type === 'lecture');
+  if (lectures.length) { view.append(h('h2.sec', '🎓 Лекц')); lectures.forEach(u => view.append(unitCard(u))); }
 
   const learned = SRS.learned().length;
   view.append(h('p.foot-note', '🗂 Item сан: ' + learned + ' / ' + Content.order.length + ' сурсан · давтах: ' + SRS.due().length));
@@ -84,6 +88,93 @@ function unitCard(u) {
     h('div.chev', '›'));
 }
 
+function recentUnits(type, n) {
+  const op = State.data.opened;
+  return Content.units.filter(u => u.type === type)
+    .map((u, i) => ({ u, i, t: op[u.key] || 0 }))
+    .sort((a, b) => (b.t - a.t) || (a.i - b.i))
+    .slice(0, n).map(x => x.u);
+}
+
+function unitDone(key, levels) {
+  return levels.every(lv => { const L = State.data.lessons[key + ':' + lv]; return L && L.done; });
+}
+
+/* ---------- pickers: any Friends episode, any Galí section ---------- */
+const FRIENDS_SEASONS = [24, 24, 25, 24, 24, 25, 24, 24, 24, 18];   // 236 episodes
+const pad2 = n => (n < 10 ? '0' : '') + n;
+
+function pickHead(view, kicker, title) {
+  view.append(h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/') }, '‹'),
+    h('div', h('div.page-kicker', kicker), h('h1.page-title', title))));
+}
+
+function viewPickFriends(view, season) {
+  season = Math.min(10, Math.max(1, season || State.data.pickSeason || 1));
+  State.data.pickSeason = season; State.save();
+  pickHead(view, '📺 Friends', 'Анги сонгох');
+  const chips = h('div.chips');
+  FRIENDS_SEASONS.forEach((_, i) => {
+    const s = i + 1;
+    const has = Content.units.some(u => u.type === 'friends' && u.data.season === s);
+    chips.append(h('button.chip' + (s === season ? '.on' : '') + (has ? '.has' : ''), {
+      type: 'button', onclick: () => go('#/pick/friends/' + s)
+    }, 'S' + s));
+  });
+  view.append(chips);
+  view.append(h('p.muted.small', 'Нил ягаан = бэлэн · ногоон = 3 түвшин дууссан · саарал = хараахан нэмэгдээгүй'));
+  const grid = h('div.ep-grid');
+  for (let e = 1; e <= FRIENDS_SEASONS[season - 1]; e++) {
+    const code = 's' + pad2(season) + 'e' + pad2(e), key = 'friends/' + code, u = Content.unit(key);
+    const label = 'S' + pad2(season) + 'E' + pad2(e);
+    const cls = !u ? '.none' : unitDone(key, [1, 2, 3]) ? '.done' : '.avail';
+    grid.append(h('button.ep' + cls, {
+      type: 'button', 'aria-label': label,
+      onclick: () => u ? go('#/u/' + key) : notReady(label, 'Friends ' + label + ' нэм')
+    }, h('span.ep-n', 'E' + e), u ? h('span.ep-t', unitDone(key, [1, 2, 3]) ? '✓' : '▶') : null));
+  }
+  view.append(grid);
+  const ready = Content.units.filter(u => u.type === 'friends' && u.data.season === season);
+  ready.forEach(u => view.append(unitCard(u)));
+}
+
+function viewPickGali(view) {
+  pickHead(view, '📘 Galí (2015)', 'Бүлэг сонгох');
+  view.append(h('p.muted.small', 'Нил ягаан = бэлэн · ногоон = 3 түвшин дууссан · саарал = хараахан нэмэгдээгүй'));
+  const toc = Content.galiToc;
+  if (!toc) return view.append(h('div.card', 'Агуулгын жагсаалт ачаалсангүй.'));
+  toc.chapters.forEach(c => {
+    const card = h('div.card.ch-card', h('div.ch-title', 'Ch' + c.ch + ' · ' + c.title), h('div.page-sub', c.mn));
+    c.sections.forEach(sec => {
+      const key = 'gali/ch' + pad2(c.ch) + '_s' + sec.s, u = Content.unit(key);
+      const label = c.ch + '.' + sec.s;
+      const cls = !u ? '.none' : unitDone(key, [1, 2, 3]) ? '.done' : '.avail';
+      card.append(h('button.sec-btn' + cls, {
+        type: 'button', onclick: () => u ? go('#/u/' + key) : notReady('Galí ' + label, 'Galí Ch' + label + ' нэм')
+      }, h('span.sec-n', label), h('span.sec-t', h('span', sec.title), h('span.sec-mn', sec.mn + ' · p.' + sec.page)),
+        h('span.sec-s', !u ? '' : unitDone(key, [1, 2, 3]) ? '✓' : '▶')));
+    });
+    view.append(card);
+  });
+}
+
+// Content is written by Claude Code from the transcript/book, so a missing unit becomes a request.
+function notReady(label, cmd) {
+  const sheet = h('div.sheet', { onclick: e => { if (e.target === sheet) close(); } },
+    h('div.sheet-card',
+      h('div.sheet-emoji', '🛠'),
+      h('h2', label + ' хараахан нэмэгдээгүй'),
+      h('p', 'Компьютер дээрх Claude Code-д доорх командыг бичвэл хэдэн минутын дотор нэмэгдэнэ (хэллэг, дасгал, дуу бүгд):'),
+      h('div.cmd', cmd),
+      h('button.btn.btn-primary.btn-block', {
+        type: 'button', onclick: () => copyText(cmd).then(ok => { toast(ok ? '📋 Хуулагдлаа: ' + cmd : cmd); close(); })
+      }, '📋 Командыг хуулах'),
+      h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => close() }, 'Хаах')));
+  function close() { sheet.classList.remove('show'); setTimeout(() => sheet.remove(), 250); }
+  document.body.appendChild(sheet);
+  requestAnimationFrame(() => sheet.classList.add('show'));
+}
+
 /* ---------- unit page ---------- */
 const LEVELS = {
   friends: [
@@ -104,8 +195,10 @@ function viewUnit(view, key) {
   const u = Content.unit(key);
   if (!u) return go('#/');
   const d = u.data;
+  State.data.opened[key] = Date.now(); State.save();
+  const back = u.type === 'friends' ? '#/pick/friends/' + d.season : u.type === 'gali' ? '#/pick/gali' : '#/';
   view.append(
-    h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/') }, '‹'),
+    h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go(back) }, '‹'),
       h('div', h('div.page-kicker', u.type === 'friends' ? 'Friends · ' + u.label : 'Galí · ' + u.label + ' · p.' + d.pages),
         h('h1.page-title', d.title), d.title_mn ? h('div.page-sub', d.title_mn) : null)),
     h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => go('#/list/' + key) }, '📖 Жагсаалтыг харах'));

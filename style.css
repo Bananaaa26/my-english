@@ -298,3 +298,46 @@ details.hint summary { cursor: pointer; min-height: 44px; display: flex; align-i
 .confetti { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 60; }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* ---------- pickers (Friends episodes, Galí sections) ---------- */
+.sec-note { font-size: 13px; color: var(--muted); margin: -4px 4px 8px; }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 10px; margin: 0 -16px; padding-left: 16px; padding-right: 16px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chips .chip { flex: none; min-width: 56px; min-height: 48px; }
+.chip.has { border-color: var(--primary); }
+.chip.on { background: var(--primary); color: var(--primary-ink); border-color: var(--primary); }
+.ep-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 10px 0 16px; }
+@media (min-width: 480px) { .ep-grid { grid-template-columns: repeat(6, 1fr); } }
+.ep {
+  min-height: 60px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-weight: 800; font-size: 17px;
+  touch-action: manipulation; transition: transform .08s;
+}
+.ep:active, .sec-btn:active { transform: scale(.96); }
+.ep.none { color: var(--muted); background: var(--card2); border-color: transparent; font-weight: 600; }
+.ep.avail { border-color: var(--primary); color: var(--primary); }
+.ep.done { border-color: var(--ok); background: var(--ok-bg); color: var(--ok); }
+.ep-t { font-size: 13px; }
+.ch-card { padding-bottom: 8px; }
+.ch-title { font-weight: 800; font-size: 17px; }
+.sec-btn {
+  width: 100%; display: flex; align-items: center; gap: 10px; text-align: left; min-height: 56px; margin-top: 8px;
+  padding: 8px 10px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); cursor: pointer; touch-action: manipulation;
+}
+.sec-btn.none { background: var(--card2); border-color: transparent; color: var(--muted); }
+.sec-btn.avail { border-color: var(--primary); }
+.sec-btn.done { border-color: var(--ok); background: var(--ok-bg); }
+.sec-n { flex: none; font-weight: 900; min-width: 34px; color: var(--primary); }
+.sec-btn.none .sec-n { color: var(--muted); }
+.sec-btn.done .sec-n, .sec-btn.done .sec-s { color: var(--ok); }
+.sec-t { flex: 1; display: flex; flex-direction: column; font-size: 15px; font-weight: 600; line-height: 1.3; }
+.sec-mn { font-size: 13px; color: var(--muted); font-weight: 400; }
+.sec-s { font-weight: 800; color: var(--primary); }
+.sheet { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 45; display: flex; align-items: flex-end; justify-content: center; opacity: 0; transition: opacity .25s; }
+.sheet.show { opacity: 1; }
+.sheet-card { background: var(--card); width: 100%; max-width: 640px; border-radius: 24px 24px 0 0; padding: 20px 18px calc(20px + var(--safe-b)); transform: translateY(40px); transition: transform .25s; }
+.sheet.show .sheet-card { transform: none; }
+.sheet-card h2 { margin: 4px 0 8px; font-size: 20px; }
+.sheet-card p { color: var(--muted); font-size: 16px; margin: 0 0 10px; }
+.sheet-emoji { font-size: 40px; }
+.cmd { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 18px; font-weight: 700; background: var(--card2); border-radius: 12px; padding: 12px 14px; margin-bottom: 12px; user-select: all; -webkit-user-select: all; }

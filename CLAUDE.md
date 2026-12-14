@@ -65,6 +65,11 @@ last `en` = `full` exactly. The app highlights new words automatically; `added` 
 **Lecture** `data/lecture/<name>.json` — `{"id","type":"lecture","title","date","items":[{"id":"l-<name>-01","term","mn","explain_mn","example"}]}` (10–15 terms from the slides).
 
 ## Content commands (the user says these in Mongolian)
+The app has pickers for every Friends episode (S1–S10, 236; `FRIENDS_SEASONS` in views.js) and every Galí
+section (`data/gali/toc.json`). Tapping a unit that has no data shows the exact command to copy, e.g.
+"Friends S05E10 нэм" or "Galí Ch2.2 нэм". Unit keys: `friends/s05e10`, `gali/ch02_s2` (file `data/gali/ch02_s2.json`).
+If `sources/friends/sXXeYY.txt` is missing, fetch a public transcript into `sources/friends/` (gitignored) yourself.
+
 - **"Friends S01E02 нэм"** → read `sources/friends/s01e02.txt` (or `.srt` for timestamps) → choose 12 phrases →
   write `data/friends/s01e02.json` → add the unit to `data/index.json` → run `python scripts/make_audio.py` → commit & push.
 - **"Galí Ch1.2 нэм"** → read that section from `sources/gali/` (book PDF page = book page + 14) →
