@@ -197,6 +197,196 @@
       "added": "2026-12-15"
     },
     {
+      "key": "friends/s06e01",
+      "type": "friends",
+      "file": "data/friends/s06e01.json",
+      "label": "S06E01",
+      "title": "The One After Vegas",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e02",
+      "type": "friends",
+      "file": "data/friends/s06e02.json",
+      "label": "S06E02",
+      "title": "The One Where Ross Hugs Rachel",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e03",
+      "type": "friends",
+      "file": "data/friends/s06e03.json",
+      "label": "S06E03",
+      "title": "The One with Ross's Denial",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e04",
+      "type": "friends",
+      "file": "data/friends/s06e04.json",
+      "label": "S06E04",
+      "title": "The One Where Joey Loses His Insurance",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e05",
+      "type": "friends",
+      "file": "data/friends/s06e05.json",
+      "label": "S06E05",
+      "title": "The One with Joey's Porsche",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e06",
+      "type": "friends",
+      "file": "data/friends/s06e06.json",
+      "label": "S06E06",
+      "title": "The One on the Last Night",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e07",
+      "type": "friends",
+      "file": "data/friends/s06e07.json",
+      "label": "S06E07",
+      "title": "The One Where Phoebe Runs",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e08",
+      "type": "friends",
+      "file": "data/friends/s06e08.json",
+      "label": "S06E08",
+      "title": "The One with Ross's Teeth",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e09",
+      "type": "friends",
+      "file": "data/friends/s06e09.json",
+      "label": "S06E09",
+      "title": "The One Where Ross Got High",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e10",
+      "type": "friends",
+      "file": "data/friends/s06e10.json",
+      "label": "S06E10",
+      "title": "The One with the Routine",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e11",
+      "type": "friends",
+      "file": "data/friends/s06e11.json",
+      "label": "S06E11",
+      "title": "The One with the Apothecary Table",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e12",
+      "type": "friends",
+      "file": "data/friends/s06e12.json",
+      "label": "S06E12",
+      "title": "The One with the Joke",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e13",
+      "type": "friends",
+      "file": "data/friends/s06e13.json",
+      "label": "S06E13",
+      "title": "The One with Rachel's Sister",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e14",
+      "type": "friends",
+      "file": "data/friends/s06e14.json",
+      "label": "S06E14",
+      "title": "The One Where Chandler Can't Cry",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e15",
+      "type": "friends",
+      "file": "data/friends/s06e15.json",
+      "label": "S06E15–16",
+      "title": "The One That Could Have Been",
+      "covers": [
+        "s06e16"
+      ],
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e17",
+      "type": "friends",
+      "file": "data/friends/s06e17.json",
+      "label": "S06E17",
+      "title": "The One with Unagi",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e18",
+      "type": "friends",
+      "file": "data/friends/s06e18.json",
+      "label": "S06E18",
+      "title": "The One Where Ross Dates a Student",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e19",
+      "type": "friends",
+      "file": "data/friends/s06e19.json",
+      "label": "S06E19",
+      "title": "The One with Joey's Fridge",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e20",
+      "type": "friends",
+      "file": "data/friends/s06e20.json",
+      "label": "S06E20",
+      "title": "The One with Mac and C.H.E.E.S.E.",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e21",
+      "type": "friends",
+      "file": "data/friends/s06e21.json",
+      "label": "S06E21",
+      "title": "The One Where Ross Meets Elizabeth's Dad",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e22",
+      "type": "friends",
+      "file": "data/friends/s06e22.json",
+      "label": "S06E22",
+      "title": "The One Where Paul's the Man",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e23",
+      "type": "friends",
+      "file": "data/friends/s06e23.json",
+      "label": "S06E23",
+      "title": "The One with the Ring",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s06e24",
+      "type": "friends",
+      "file": "data/friends/s06e24.json",
+      "label": "S06E24–25",
+      "title": "The One with the Proposal",
+      "covers": [
+        "s06e25"
+      ],
+      "added": "2026-12-15"
+    },
+    {
       "key": "gali/ch01_s1",
       "type": "gali",
       "file": "data/gali/ch01_s1.json",
