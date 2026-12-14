@@ -22,7 +22,8 @@ function cupSVG(p, full) {
     '<defs><clipPath id="cupClip"><path d="M24 40h62v32c0 18-14 32-31 32S24 90 24 72z"/></clipPath></defs>' +
     '<g class="steam"><path d="M44 30c-6-8 6-12 0-22"/><path d="M58 30c-6-8 6-12 0-22"/><path d="M72 30c-6-8 6-12 0-22"/></g>' +
     '<ellipse cx="55" cy="108" rx="44" ry="7" class="saucer"/>' +
-    '<rect x="24" y="40" width="62" height="' + (H + 4) + '" class="coffee" clip-path="url(#cupClip)" style="transform:translateY(' + off + 'px)"/>' +
+    // clip on the group so the clip area stays put while the coffee rises
+    '<g clip-path="url(#cupClip)"><rect x="24" y="40" width="62" height="' + (H + 4) + '" class="coffee" style="transform:translateY(' + off + 'px)"/></g>' +
     '<path d="M86 50h7a13 13 0 0 1 0 26h-8" class="cup-line"/>' +
     '<path d="M24 40h62v32c0 18-14 32-31 32S24 90 24 72z" class="cup-line"/>' +
     '</svg>';
