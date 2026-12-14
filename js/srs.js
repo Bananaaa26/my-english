@@ -45,9 +45,13 @@ const SRS = {
     return out.sort((a, b) => State.data.items[a].due < State.data.items[b].due ? -1 : 1);
   },
 
-  // New items, alternating between units so Friends and Galí both move forward.
+  // New items come only from units the user has opened (most recent first), alternating
+  // between them so Friends and Galí both move forward. Nothing opened yet → the first unit of each source.
   newPool() {
-    const lists = Content.units.map(u => u.itemIds.filter(id =>
+    const op = State.data.opened || {};
+    let units = Content.units.filter(u => op[u.key]).sort((a, b) => op[b.key] - op[a.key]);
+    if (!units.length) units = ['friends', 'gali'].map(t => Content.units.find(u => u.type === t)).filter(Boolean);
+    const lists = units.map(u => u.itemIds.filter(id =>
       !State.data.items[id] && AUTO_NEW_KINDS.indexOf(Content.get(id).kind) >= 0));
     const out = [];
     let more = true;

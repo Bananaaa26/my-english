@@ -10,6 +10,193 @@
       "added": "2026-12-15"
     },
     {
+      "key": "friends/s05e01",
+      "type": "friends",
+      "file": "data/friends/s05e01.json",
+      "label": "S05E01",
+      "title": "The One After Ross Says Rachel",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e02",
+      "type": "friends",
+      "file": "data/friends/s05e02.json",
+      "label": "S05E02",
+      "title": "The One With All The Kissing",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e03",
+      "type": "friends",
+      "file": "data/friends/s05e03.json",
+      "label": "S05E03",
+      "title": "The One Hundredth",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e04",
+      "type": "friends",
+      "file": "data/friends/s05e04.json",
+      "label": "S05E04",
+      "title": "The One Where Phoebe Hates PBS",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e05",
+      "type": "friends",
+      "file": "data/friends/s05e05.json",
+      "label": "S05E05",
+      "title": "The One With All the Kips",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e06",
+      "type": "friends",
+      "file": "data/friends/s05e06.json",
+      "label": "S05E06",
+      "title": "The One With The Yeti",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e07",
+      "type": "friends",
+      "file": "data/friends/s05e07.json",
+      "label": "S05E07",
+      "title": "The One Where Ross Moves In",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e08",
+      "type": "friends",
+      "file": "data/friends/s05e08.json",
+      "label": "S05E08",
+      "title": "The One With All the Thanksgivings",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e09",
+      "type": "friends",
+      "file": "data/friends/s05e09.json",
+      "label": "S05E09",
+      "title": "The One with Ross's Sandwich",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e10",
+      "type": "friends",
+      "file": "data/friends/s05e10.json",
+      "label": "S05E10",
+      "title": "The One with the Inappropriate Sister",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e11",
+      "type": "friends",
+      "file": "data/friends/s05e11.json",
+      "label": "S05E11",
+      "title": "The One with All the Resolutions",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e12",
+      "type": "friends",
+      "file": "data/friends/s05e12.json",
+      "label": "S05E12",
+      "title": "The One with Chandler's Work Laugh",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e13",
+      "type": "friends",
+      "file": "data/friends/s05e13.json",
+      "label": "S05E13",
+      "title": "The One with Joey's Bag",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e14",
+      "type": "friends",
+      "file": "data/friends/s05e14.json",
+      "label": "S05E14",
+      "title": "The One Where Everybody Finds Out",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e15",
+      "type": "friends",
+      "file": "data/friends/s05e15.json",
+      "label": "S05E15",
+      "title": "The One with the Girl Who Hits Joey",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e16",
+      "type": "friends",
+      "file": "data/friends/s05e16.json",
+      "label": "S05E16",
+      "title": "The One with the Cop",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e17",
+      "type": "friends",
+      "file": "data/friends/s05e17.json",
+      "label": "S05E17",
+      "title": "The One with Rachel's Inadvertent Kiss",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e18",
+      "type": "friends",
+      "file": "data/friends/s05e18.json",
+      "label": "S05E18",
+      "title": "The One Where Rachel Smokes",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e19",
+      "type": "friends",
+      "file": "data/friends/s05e19.json",
+      "label": "S05E19",
+      "title": "The One Where Ross Can't Flirt",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e20",
+      "type": "friends",
+      "file": "data/friends/s05e20.json",
+      "label": "S05E20",
+      "title": "The One with the Ride-Along",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e21",
+      "type": "friends",
+      "file": "data/friends/s05e21.json",
+      "label": "S05E21",
+      "title": "The One with the Ball",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e22",
+      "type": "friends",
+      "file": "data/friends/s05e22.json",
+      "label": "S05E22",
+      "title": "The One with Joey's Big Break",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s05e23",
+      "type": "friends",
+      "file": "data/friends/s05e23.json",
+      "label": "S05E23–24",
+      "title": "The One in Vegas",
+      "covers": [
+        "s05e24"
+      ],
+      "added": "2026-12-15"
+    },
+    {
       "key": "gali/ch01_s1",
       "type": "gali",
       "file": "data/gali/ch01_s1.json",

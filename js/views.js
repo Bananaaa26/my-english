@@ -125,7 +125,10 @@ function viewPickFriends(view, season) {
   view.append(h('p.muted.small', 'Нил ягаан = бэлэн · ногоон = 3 түвшин дууссан · саарал = хараахан нэмэгдээгүй'));
   const grid = h('div.ep-grid');
   for (let e = 1; e <= FRIENDS_SEASONS[season - 1]; e++) {
-    const code = 's' + pad2(season) + 'e' + pad2(e), key = 'friends/' + code, u = Content.unit(key);
+    const code = 's' + pad2(season) + 'e' + pad2(e);
+    // two-part episodes share one unit (e.g. S05E23–24)
+    const u = Content.unit('friends/' + code) || Content.units.find(x => x.covers && x.covers.indexOf(code) >= 0);
+    const key = u ? u.key : 'friends/' + code;
     const label = 'S' + pad2(season) + 'E' + pad2(e);
     const cls = !u ? '.none' : unitDone(key, [1, 2, 3]) ? '.done' : '.avail';
     grid.append(h('button.ep' + cls, {

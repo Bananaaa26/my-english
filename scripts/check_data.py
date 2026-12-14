@@ -1,0 +1,165 @@
+"""Validate content files and fill approximate times.
+
+Usage:  python scripts/check_data.py            (check all, write times)
+        python scripts/check_data.py s05e10     (only files whose name contains this)
+
+Checks
+- JSON shape, unique ids, in_quote / blank occur in their sentence, last layer == full
+- every Friends quote occurs in sources/friends/<episode>.txt, every Galí quote / full
+  sentence occurs in sources/gali/book.txt (letters+digits only; "…" splits fragments)
+- duplicate Friends phrases / Galí terms across files
+Fills  Friends "time" with "≈mm:ss" estimated from the quote's position in the transcript.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "sources"
+EP_MIN = 22.0                                   # minutes per episode (approx.)
+problems = []
+
+
+def norm(s: str) -> str:
+    s = s.lower().replace("ﬁ", "fi").replace("ﬂ", "fl").replace("ﬀ", "ff").replace("ﬃ", "ffi")
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def fragments(q: str):
+    return [norm(f) for f in re.split(r"…|\.\.\.", q) if len(norm(f)) >= 6]
+
+
+def find(text_n: str, quote: str, start=0):
+    """Position of the quote (all fragments in order) in normalised text, or -1.
+    Falls back to 5-word chunks with small gaps (page breaks, running heads, footnotes)."""
+    i = find_exact(text_n, quote, start)
+    if i >= 0:
+        return i
+    words = re.findall(r"[A-Za-z0-9]+", quote.replace("ﬁ", "fi").replace("ﬂ", "fl"))
+    chunks = [norm("".join(words[k:k + 5])) for k in range(0, len(words), 5)]
+    pos, first = start, -1
+    for c in chunks:
+        j = text_n.find(c, pos)
+        if j < 0 or (first >= 0 and j - pos > 3000):
+            return -1
+        if first < 0:
+            first = j
+        pos = j + len(c)
+    return first
+
+
+def find_exact(text_n: str, quote: str, start=0):
+    pos, first = start, -1
+    for f in fragments(quote):
+        i = text_n.find(f, pos)
+        if i < 0:
+            return -1
+        if first < 0:
+            first = i
+        pos = i + len(f)
+    return first
+
+
+def phrase_key(p: str) -> str:
+    return norm(re.sub(r"\([^)]*\)|\.\.\.|…", " ", p))
+
+
+def mmss(minutes: float) -> str:
+    m = max(0.0, minutes)
+    return "≈%02d:%02d" % (int(m), int(round((m - int(m)) * 60)) % 60)
+
+
+def check_friends(path, d, seen):
+    eid = d["id"]
+    tfile = next((p for p in [SRC / "friends" / f"{eid}.txt"] + sorted((SRC / "friends").glob(f"{eid}-*.txt")) if p.exists()), None)
+    tn = norm(tfile.read_text(encoding="utf-8")) if tfile else None
+    if not tn:
+        problems.append(f"{path.name}: no transcript in sources/friends/")
+    covers = d.get("covers") or []
+    if len(d["items"]) != 12:
+        problems.append(f"{path.name}: {len(d['items'])} items (want 12)")
+    for x in d["items"]:
+        for k in ("id", "phrase", "mn", "en_simple", "quote", "quote_mn", "in_quote", "speaker", "gender"):
+            if not x.get(k):
+                problems.append(f"{x.get('id')}: missing {k}")
+        if x["in_quote"].lower() not in x["quote"].lower():
+            problems.append(f"{x['id']}: in_quote not in quote")
+        key = phrase_key(x["phrase"])
+        if key in seen and seen[key] != x["id"]:
+            problems.append(f"{x['id']}: duplicate phrase '{x['phrase']}' (also {seen[key]})")
+        seen.setdefault(key, x["id"])
+        if tn:
+            i = find(tn, x["quote"])
+            if i < 0:
+                problems.append(f"{x['id']}: quote not found in transcript: {x['quote'][:70]}")
+            elif not x.get("time") or str(x["time"]).startswith("≈") or "≈" in str(x["time"]):
+                frac = i / len(tn)
+                if covers and frac >= 0.5:
+                    x["time"] = "E%s %s" % (covers[0][-2:], mmss((frac - 0.5) * 2 * EP_MIN))
+                elif covers:
+                    x["time"] = mmss(frac * 2 * EP_MIN)
+                else:
+                    x["time"] = mmss(frac * EP_MIN)
+
+
+def check_gali(path, d, seen, book_n):
+    ids = set()
+    for x in d.get("terms", []):
+        if x["in_quote"].lower() not in x["quote"].lower():
+            problems.append(f"{x['id']}: in_quote not in quote")
+        key = norm(x["term"])
+        if key in seen and seen[key] != x["id"]:
+            problems.append(f"{x['id']}: duplicate term '{x['term']}' (also {seen[key]})")
+        seen.setdefault(key, x["id"])
+        if book_n and find(book_n, x["quote"]) < 0:
+            problems.append(f"{x['id']}: quote not found in book: {x['quote'][:70]}")
+        ids.add(x["id"])
+    for x in d.get("patterns", []):
+        if x["blank"].lower() not in x["example"].lower():
+            problems.append(f"{x['id']}: blank not in example")
+    if len(d.get("layered", [])) > 3:
+        problems.append(f"{path.name}: more than 3 layered sentences")
+    for x in d.get("layered", []):
+        if not 2 <= len(x["layers"]) <= 4:
+            problems.append(f"{x['id']}: {len(x['layers'])} layers (want 2–4)")
+        if x["layers"][-1]["en"] != x["full"]:
+            problems.append(f"{x['id']}: last layer differs from full")
+        if book_n and find(book_n, x["full"]) < 0:
+            problems.append(f"{x['id']}: full sentence not found in book: {x['full'][:70]}")
+
+
+def main():
+    only = sys.argv[1] if len(sys.argv) > 1 else ""
+    book = SRC / "gali" / "book.txt"
+    book_n = norm(book.read_text(encoding="utf-8")) if book.exists() else None
+    all_ids, f_seen, g_seen = {}, {}, {}
+    files = sorted((ROOT / "data" / "friends").glob("s*.json")) + sorted((ROOT / "data" / "gali").glob("ch*.json"))
+    for path in files:
+        d = json.loads(path.read_text(encoding="utf-8"))
+        items = d.get("items", []) + d.get("terms", []) + d.get("patterns", []) + d.get("layered", [])
+        for x in items:
+            if x["id"] in all_ids:
+                problems.append(f"{x['id']}: id also in {all_ids[x['id']]}")
+            all_ids[x["id"]] = path.name
+        if only and only not in path.name:
+            # still register phrases for duplicate checks
+            for x in d.get("items", []):
+                f_seen.setdefault(phrase_key(x["phrase"]), x["id"])
+            for x in d.get("terms", []):
+                g_seen.setdefault(norm(x["term"]), x["id"])
+            continue
+        if d["type"] == "friends":
+            check_friends(path, d, f_seen)
+            path.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        else:
+            check_gali(path, d, g_seen, book_n)
+    print(f"{len(files)} files, {len(all_ids)} items checked")
+    for p in problems:
+        print("  ✗", p)
+    print("OK" if not problems else f"{len(problems)} problem(s)")
+    sys.exit(1 if problems else 0)
+
+
+if __name__ == "__main__":
+    main()

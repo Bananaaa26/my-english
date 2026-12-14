@@ -17,7 +17,7 @@
       "in_quote": "There's nothing to tell",
       "speaker": "Monica",
       "gender": "f",
-      "time": null
+      "time": "≈00:23"
     },
     {
       "id": "f-s01e01-02",
@@ -30,7 +30,7 @@
       "in_quote": "going out with",
       "speaker": "Joey",
       "gender": "m",
-      "time": null
+      "time": "≈00:26"
     },
     {
       "id": "f-s01e01-03",
@@ -43,7 +43,7 @@
       "in_quote": "Sounds like",
       "speaker": "Chandler",
       "gender": "m",
-      "time": null
+      "time": "≈00:50"
     },
     {
       "id": "f-s01e01-04",
@@ -56,7 +56,7 @@
       "in_quote": "moved her stuff out",
       "speaker": "Ross",
       "gender": "m",
-      "time": null
+      "time": "≈01:43"
     },
     {
       "id": "f-s01e01-05",
@@ -69,7 +69,7 @@
       "in_quote": "say that out loud",
       "speaker": "Chandler",
       "gender": "m",
-      "time": null
+      "time": "≈02:13"
     },
     {
       "id": "f-s01e01-06",
@@ -82,7 +82,7 @@
       "in_quote": "hitting on",
       "speaker": "Monica",
       "gender": "f",
-      "time": null
+      "time": "≈06:28"
     },
     {
       "id": "f-s01e01-07",
@@ -95,7 +95,7 @@
       "in_quote": "or something",
       "speaker": "Joey",
       "gender": "m",
-      "time": null
+      "time": "≈06:31"
     },
     {
       "id": "f-s01e01-08",
@@ -103,12 +103,12 @@
       "mn": "Тийм биш байх; эргэлзэж байна",
       "en_simple": "I don't think so.",
       "tip_mn": "No гэж шууд хэлэхээс зөөлөн хариулт. Will it rain? — I doubt it.",
-      "quote": "Oh, I doubt it. Mostly regional work.",
-      "quote_mn": "Өө, үгүй байх. Ихэвчлэн орон нутгийн тоглолт л даа.",
+      "quote": "I doubt it. Mostly regional work.",
+      "quote_mn": "Үгүй байх. Ихэвчлэн орон нутгийн тоглолт л даа.",
       "in_quote": "I doubt it",
       "speaker": "Joey",
       "gender": "m",
-      "time": null
+      "time": "≈15:20"
     },
     {
       "id": "f-s01e01-09",
@@ -121,7 +121,7 @@
       "in_quote": "Welcome to the real world",
       "speaker": "Monica",
       "gender": "f",
-      "time": null
+      "time": "≈19:44"
     },
     {
       "id": "f-s01e01-10",
@@ -134,7 +134,7 @@
       "in_quote": "I gotta get to work",
       "speaker": "Chandler",
       "gender": "m",
-      "time": null
+      "time": "≈15:05"
     },
     {
       "id": "f-s01e01-11",
@@ -147,7 +147,7 @@
       "in_quote": "Are you kidding?",
       "speaker": "Rachel",
       "gender": "f",
-      "time": null
+      "time": "≈17:41"
     },
     {
       "id": "f-s01e01-12",
@@ -155,12 +155,12 @@
       "mn": "(хэн нэгнийг) болзоонд урих",
       "en_simple": "to invite someone to go on a date",
       "tip_mn": "ask out (урих) → go out with (болзох). He asked me out! = Тэр намайг болзоонд урьсан!",
-      "quote": "Do you think it'd be okay if I asked you out?",
+      "quote": "Do you think it would be okay if I asked you out?",
       "quote_mn": "Би чамайг болзоонд урьвал зүгээр байх болов уу?",
       "in_quote": "asked you out",
       "speaker": "Ross",
       "gender": "m",
-      "time": null
+      "time": "≈20:44"
     }
   ]
 }

@@ -9,8 +9,8 @@ The app looks a text up in clips.json; texts without a clip fall back to the
 browser's built-in voice. The text keys must match what the app passes to
 Speech.say(), so clean_speak() mirrors cleanSpeak() in js/session.js.
 
-Voices: Friends lines use the speaker's gender (m -> Guy, f -> Jenny);
-Galí and lectures use Jenny.
+Voices: each main Friends character has a fixed voice (CHARACTER below), other
+speakers by gender; Galí and lectures use Ava.
 (Stage 2 adds earphone-mode episode files with Mongolian: mn-MN-YesuiNeural.)
 """
 import asyncio
@@ -25,8 +25,18 @@ import edge_tts
 ROOT = Path(__file__).resolve().parent.parent
 CLIPS = ROOT / "audio" / "clips"
 MANIFEST = ROOT / "audio" / "clips.json"
-VOICE_F = "en-US-JennyNeural"
-VOICE_M = "en-US-GuyNeural"
+VOICE_F = "en-US-MichelleNeural"      # other women
+VOICE_M = "en-US-ChristopherNeural"   # other men
+VOICE_BOOK = "en-US-AvaNeural"        # Galí and lectures (clear narrator)
+# one fixed voice per main character (generic neural voices, not imitations of the actors)
+CHARACTER = {
+    "ross": "en-US-GuyNeural", "joey": "en-US-AndrewNeural", "chandler": "en-US-BrianNeural",
+    "monica": "en-US-JennyNeural", "rachel": "en-US-AriaNeural", "phoebe": "en-US-EmmaNeural",
+}
+
+
+def friends_voice(x):
+    return CHARACTER.get(x.get("speaker", "").strip().lower()) or (VOICE_M if x.get("gender") == "m" else VOICE_F)
 
 
 def clean_speak(s: str) -> str:
@@ -45,7 +55,7 @@ def collect():
     index = json.loads((ROOT / "data" / "index.json").read_text(encoding="utf-8"))
     texts = {}
 
-    def add(text, voice=VOICE_F):
+    def add(text, voice=VOICE_BOOK):
         text = (text or "").strip()
         if text and text not in texts:
             texts[text] = voice
@@ -54,7 +64,7 @@ def collect():
         d = json.loads((ROOT / u["file"]).read_text(encoding="utf-8"))
         if u["type"] == "friends":
             for x in d["items"]:
-                v = VOICE_M if x.get("gender") == "m" else VOICE_F
+                v = friends_voice(x)
                 add(clean_speak(x["phrase"]), v)
                 add(x["quote"], v)
         elif u["type"] == "gali":
