@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "units": [
+    {
+      "key": "friends/s01e01",
+      "type": "friends",
+      "file": "data/friends/s01e01.json",
+      "label": "S01E01",
+      "title": "The One Where Monica Gets a Roommate (Pilot)",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch01_s1",
+      "type": "gali",
+      "file": "data/gali/ch01_s1.json",
+      "label": "Ch1.1",
+      "title": "Background: RBC Theory and Classical Monetary Models",
+      "added": "2026-12-15"
+    }
+  ]
+}

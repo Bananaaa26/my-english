@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Friends &amp; Galí English</title>
+  <meta name="theme-color" content="#FBF5EC">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="F&amp;G English">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hdr">
+    <div class="hdr-row">
+      <div class="brand">☕ <span>Friends &amp; Galí</span></div>
+      <div id="hdr-streak" class="hdr-streak">🔥 0</div>
+      <a href="#/settings" class="btn-icon" aria-label="Тохиргоо">⚙️</a>
+    </div>
+    <div class="hdr-row hdr-xp">
+      <span id="hdr-level" class="hdr-level">Lv1 · Gunther</span>
+      <div class="xpbar"><div id="hdr-xpbar" class="xpbar-fill"></div></div>
+      <span id="hdr-xp" class="hdr-xpnum">0 XP</span>
+    </div>
+  </header>
+
+  <main id="view" class="view">
+    <div class="loading"><div class="spinner"></div>Ачаалж байна…</div>
+  </main>
+
+  <noscript>Энэ апп JavaScript шаарддаг.</noscript>
+  <script src="js/util.js" defer></script>
+  <script src="js/store.js" defer></script>
+  <script src="js/srs.js" defer></script>
+  <script src="js/session.js" defer></script>
+  <script src="js/views.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

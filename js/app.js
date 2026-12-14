@@ -1,0 +1,65 @@
+/* app.js — start-up, theme, router, service worker */
+'use strict';
+
+const APP_VERSION = '1.0.0';
+
+function applyTheme() {
+  const t = State.data.settings.theme;
+  const dark = t === 'dark' || (t === 'auto' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.content = dark ? '#1C1520' : '#FBF5EC';
+}
+
+function route() {
+  const view = $('#view');
+  const hash = location.hash || '#/';
+  const inSession = hash === '#/session';
+  document.body.classList.toggle('in-session', inSession);
+  if (inSession) { if (Session.cur) return Session.render(); return go('#/'); }
+  if (Session.cur) Session.cur = null;            // left a session with the back button
+  view.innerHTML = '';
+  view.className = 'view fade-in';
+  void view.offsetWidth;
+  let m;
+  if ((m = hash.match(/^#\/u\/(.+)$/))) viewUnit(view, decodeURIComponent(m[1]));
+  else if ((m = hash.match(/^#\/list\/(.+)$/))) viewList(view, decodeURIComponent(m[1]));
+  else if (hash === '#/settings') viewSettings(view);
+  else viewHome(view);
+  updateHeaderStats();
+  window.scrollTo(0, 0);
+}
+
+async function init() {
+  State.load();
+  applyTheme();
+  if (window.matchMedia) {
+    const mq = matchMedia('(prefers-color-scheme: dark)');
+    (mq.addEventListener ? mq.addEventListener.bind(mq, 'change') : mq.addListener.bind(mq))(applyTheme);
+  }
+  Speech.init();
+  // iOS needs the first sound to start inside a tap
+  document.addEventListener('touchend', () => { if (State.data.settings.sound) Sfx.ensure(); }, { once: true, passive: true });
+
+  try {
+    await Content.load();
+  } catch (e) {
+    $('#view').innerHTML = '';
+    $('#view').append(h('div.card', h('h2', '⚠️ Контент ачаалж чадсангүй'),
+      h('p', 'Интернэт холболтоо шалгаад дахин оролдоно уу.'), h('p.muted.small', String(e.message || e)),
+      h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => location.reload() }, '🔄 Дахин ачаалах')));
+    return;
+  }
+  // a reload during a session lands on home
+  if (location.hash === '#/session') history.replaceState(null, '', '#/');
+  window.addEventListener('hashchange', route);
+  route();
+  // a new day may start while the app stays open
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !Session.cur) route(); });
+}
+
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+
+document.addEventListener('DOMContentLoaded', init);

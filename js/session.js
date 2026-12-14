@@ -1,0 +1,365 @@
+/* session.js — runs a sequence of questions (daily review, lesson, endless, writing) */
+'use strict';
+
+const Session = {
+  cur: null,
+
+  /* opts: {title, type:'review'|'lesson'|'endless'|'write', queue:[{id, mode, intro}], lessonKey,
+            noRetry, gen() for endless} */
+  start(opts) {
+    this.cur = {
+      opts, queue: opts.queue.slice(), i: 0,
+      first: {}, retried: {}, combo: 0, maxCombo: 0, xp: 0, asked: 0, okFirst: 0
+    };
+    if (opts.type === 'endless' && !this.cur.queue.length) this.cur.queue.push(opts.gen());
+    if (location.hash !== '#/session') location.hash = '#/session';
+    else this.render();
+  },
+
+  exit() {
+    if (!this.cur) return go('#/');
+    const c = this.cur;
+    if (c.opts.type === 'endless' && c.asked > 0) return this.finish();
+    if (c.asked === 0 || confirm('Сешнийг дуусгах уу? Хариулсан бүх зүйл хадгалагдсан.')) {
+      this.cur = null; go('#/');
+    }
+  },
+
+  render() {
+    const c = this.cur, view = $('#view');
+    if (!c) return go('#/');
+    if (c.i >= c.queue.length) {
+      if (c.opts.type === 'endless') c.queue.push(c.opts.gen());
+      else return this.finish();
+    }
+    const q = c.queue[c.i], item = Content.get(q.id);
+    const total = c.opts.type === 'endless' ? null : c.queue.length;
+    view.innerHTML = '';
+    const top = h('div.s-top',
+      h('button.btn-icon', { type: 'button', 'aria-label': 'Гарах', onclick: () => this.exit() }, '✕'),
+      total ? h('div.progress', h('div.progress-bar', { style: 'width:' + Math.round(c.i / total * 100) + '%' }))
+        : h('div.s-endless', '∞ ' + c.asked + ' асуулт'),
+      h('div.combo' + (c.combo >= 5 ? '.hot' : ''), c.combo >= 5 ? '🔥×2' : (c.combo ? c.combo + '✓' : '')));
+    const card = h('div.card.q-card.slide-in');
+    const foot = h('div.s-foot');
+    view.append(top, card, foot);
+    const ctx = { q, item, card, foot, done: (ok, extra) => this.answer(q, item, ok, ctx, extra) };
+    if (q.intro) return this.renderIntro(ctx);
+    (Q[q.mode] || Q.meaning)(ctx);
+  },
+
+  renderIntro(ctx) {
+    const { item, card, foot } = ctx;
+    card.append(h('div.badge.badge-new', 'ШИНЭ'), infoBlock(item, true));
+    foot.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => { this.cur.i++; this.render(); } }, 'Ойлголоо ▶'));
+  },
+
+  answer(q, item, ok, ctx, extra) {
+    const c = this.cur;
+    const firstTime = !c.first[q.id + q.mode];
+    if (firstTime) { c.first[q.id + q.mode] = true; c.asked++; if (ok) c.okFirst++; }
+    SRS.grade(q.id, ok);
+    Game.skill(q.mode);
+    if (q.mode === 'w2' && !(extra && extra.skipped)) Game.addWrite();
+    let gain = 0;
+    if (ok) {
+      c.combo++; c.maxCombo = Math.max(c.maxCombo, c.combo);
+      gain = 10 * (c.combo >= 5 ? 2 : 1);
+      c.xp += gain;
+      Game.addXP(gain);
+      Sfx.play('ok');
+    } else {
+      c.combo = 0;
+      Sfx.play('bad');
+      if (!c.opts.noRetry && !c.retried[q.id + q.mode]) {
+        c.retried[q.id + q.mode] = true;
+        c.queue.push({ id: q.id, mode: q.mode });
+      }
+    }
+    State.save();
+    if (navigator.vibrate) navigator.vibrate(ok ? 15 : [40, 40, 40]);
+
+    // feedback
+    const { card, foot } = ctx;
+    card.classList.add(ok ? 'is-ok' : 'is-bad');
+    const banner = h('div.fb-banner' + (ok ? '.ok' : '.bad'),
+      ok ? ('Зөв! +' + gain + ' XP' + (gain > 10 ? ' 🔥' : '')) : 'Буруу — дараа дахин асууна');
+    card.insertBefore(banner, card.firstChild);
+    if (!(extra && extra.noInfo)) card.append(h('div.fb-info', infoBlock(item, false)));
+    foot.innerHTML = '';
+    const next = h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => { c.i++; this.render(); } }, 'Цааш ▶');
+    foot.append(next);
+    if (c.opts.type === 'endless') foot.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => this.finish() }, 'Дуусгах'));
+    setTimeout(() => next.focus({ preventScroll: true }), 50);
+    updateHeaderStats();
+  },
+
+  finish() {
+    const c = this.cur, view = $('#view');
+    if (!c) return go('#/');
+    const o = c.opts;
+    const pct = c.asked ? Math.round(c.okFirst / c.asked * 100) : 0;
+    if (o.type === 'lesson' && o.lessonKey) {
+      const L = State.data.lessons[o.lessonKey] || { best: 0 };
+      L.best = Math.max(L.best || 0, pct); L.done = true; L.date = today();
+      State.data.lessons[o.lessonKey] = L;
+    }
+    State.save();
+    this.cur = null;
+    Sfx.play('done');
+    if (c.asked) confetti();
+    view.innerHTML = '';
+    const card = h('div.card.summary.slide-in',
+      h('div.summary-emoji', pct >= 80 ? '🎉' : pct >= 50 ? '👍' : '💪'),
+      h('h2', o.title + ' — дууслаа'),
+      h('div.summary-stats',
+        stat(pct + '%', 'эхний оролдлогоор зөв'),
+        stat('+' + c.xp, 'XP'),
+        stat(c.maxCombo, 'хамгийн урт combo')));
+    view.append(card);
+    if (o.onFinish) o.onFinish(view, c);
+    const btns = h('div.stack');
+    if (o.type === 'review') {
+      const left = SRS.todayCount();
+      if (left > 0) btns.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: startReview }, '▶ Дахиад (' + left + ' үлдсэн)'));
+    }
+    if (o.again) btns.append(h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: o.again }, '🔁 Дахин хийх'));
+    btns.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go(o.back || '#/') }, o.back ? '← Буцах' : '🏠 Нүүр хуудас'));
+    view.append(btns);
+    function stat(v, l) { return h('div.stat', h('div.stat-v', String(v)), h('div.stat-l', l)); }
+  }
+};
+
+/* ---------- info shown in intro cards & after answers ---------- */
+function infoBlock(it, big) {
+  const box = h('div.info' + (big ? '.big' : ''));
+  if (it.kind === 'w2') {
+    box.append(h('div.info-en', it.en, speakBtn(it.en)), h('div.info-mn', it.mn), h('div.info-src', it.src));
+    return box;
+  }
+  if (it.kind === 'layered') {
+    box.append(h('div.info-quote', it.full, speakBtn(it.full)), h('div.info-mn', it.mn), h('div.info-src', 'Galí, p.' + it.page));
+    return box;
+  }
+  box.append(h('div.info-en', it.en, speakBtn(cleanSpeak(it.en))), h('div.info-mn', it.mn));
+  if (it.en_simple) box.append(h('div.info-simple', '= ' + it.en_simple));
+  if (it.explain_mn) box.append(h('div.info-simple', it.explain_mn));
+  if (it.tip_mn && big) box.append(h('div.info-tip', '💡 ' + it.tip_mn));
+  const quote = it.quote || it.example;
+  if (quote) {
+    box.append(h('div.info-quote', '“' + quote + '”', speakBtn(quote)));
+    if (it.quote_mn || it.example_mn) box.append(h('div.info-quote-mn', it.quote_mn || it.example_mn));
+    if (it.speaker) box.append(h('div.info-src', '— ' + it.speaker + (it.time ? ' · ' + it.time : '')));
+    else if (it.page) box.append(h('div.info-src', 'Galí, p.' + it.page));
+  }
+  return box;
+}
+
+function cleanSpeak(s) {
+  return s.replace(/\([^)]*\)/g, ' ').replace(/\.\.\.|…/g, ' ').replace(/\b[XY]\b/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+/* ---------- distractors ---------- */
+function options(item, field, n) {
+  const mine = item[field];
+  const seen = {}; seen[mine.toLowerCase()] = 1;
+  let pool = Content.ofKind(item.kind).filter(x => x.id !== item.id);
+  pool = shuffle(pool).filter(x => {
+    const v = x[field]; if (!v || seen[v.toLowerCase()]) return false;
+    seen[v.toLowerCase()] = 1; return true;
+  });
+  return shuffle([mine].concat(pool.slice(0, n || 3).map(x => x[field])));
+}
+
+function clozeParts(it) {
+  if (it.kind === 'gali_pattern') return { sentence: it.example, part: it.blank, mn: it.example_mn, field: 'blank' };
+  return { sentence: it.quote, part: it.in_quote, mn: it.quote_mn || null, field: 'in_quote' };
+}
+
+/* ---------- multiple choice ---------- */
+function mc(ctx, prompt, opts, answer, cls) {
+  const { card } = ctx;
+  card.append(prompt);
+  const list = h('div.options');
+  let locked = false;
+  opts.forEach(text => {
+    const b = h('button.opt' + (cls ? '.' + cls : ''), { type: 'button' }, text);
+    b.addEventListener('click', () => {
+      if (locked) return; locked = true;
+      const ok = text === answer;
+      b.classList.add(ok ? 'ok' : 'bad');
+      list.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (x.textContent === answer) x.classList.add('ok'); });
+      ctx.done(ok);
+    });
+    list.append(b);
+  });
+  card.append(list);
+}
+
+function label(text) { return h('div.q-label', text); }
+
+/* ---------- question types ---------- */
+const Q = {
+  meaning(ctx) {
+    const it = ctx.item;
+    mc(ctx, h('div', label('Утга нь аль вэ?'), h('div.prompt-en', it.en, speakBtn(cleanSpeak(it.en)))),
+      options(it, 'mn'), it.mn, 'mn');
+  },
+
+  reverse(ctx) {
+    const it = ctx.item;
+    mc(ctx, h('div', label('Англиар аль нь вэ?'), h('div.prompt-mn', it.mn)), options(it, 'en'), it.en);
+  },
+
+  listen(ctx) {
+    const it = ctx.item, text = cleanSpeak(it.en);
+    let rate = 1;
+    const play = (r) => { rate = r || rate; Speech.say(text, rate); };
+    const prompt = h('div.listen-box', label('Сонсоод аль нь болохыг сонго'),
+      h('button.play-big', { type: 'button', 'aria-label': 'Тоглуулах', onclick: () => play() }, '🔊'),
+      h('div.speed',
+        h('button.chip', { type: 'button', onclick: () => play(0.7) }, '🐢 0.7x'),
+        h('button.chip', { type: 'button', onclick: () => play(1) }, '1.0x')));
+    mc(ctx, prompt, options(it, 'en'), it.en);
+    setTimeout(() => play(1), 250);
+  },
+
+  cloze(ctx) {
+    const it = ctx.item, c = clozeParts(it);
+    if (!c.sentence || !c.part) return Q.meaning(ctx);
+    const prompt = h('div', label('Хоосон зайг нөх'), h('div.prompt-quote', clozeNode(c.sentence, c.part)));
+    if (c.mn) prompt.append(hint(c.mn));
+    else if (it.page) prompt.append(h('div.info-src', 'Galí, p.' + it.page));
+    mc(ctx, prompt, options(it, c.field), c.part);
+  },
+
+  write(ctx) {
+    const it = ctx.item, c = clozeParts(it);
+    if (!c.sentence || !c.part) return Q.meaning(ctx);
+    const { card, foot } = ctx;
+    card.append(label('Хоосон зайд бич (' + it.mn + ')'), h('div.prompt-quote', clozeNode(c.sentence, c.part)));
+    if (c.mn) card.append(hint(c.mn));
+    const inp = h('input.text-in', { type: 'text', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false', placeholder: 'Энд бич…', enterkeyhint: 'done' });
+    card.append(inp);
+    const check = () => {
+      if (!inp.value.trim()) return inp.focus();
+      inp.disabled = true;
+      const res = compareText(c.part, inp.value);
+      if (!res.exact) card.append(diffView(res));
+      ctx.done(res.exact);
+    };
+    inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
+    foot.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: check }, 'Шалгах'),
+      h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { inp.value = ''; inp.disabled = true; card.append(diffView(compareText(c.part, ''))); ctx.done(false); } }, 'Мэдэхгүй байна'));
+    setTimeout(() => inp.focus(), 300);
+  },
+
+  // W2: write the English sentence from its Mongolian translation
+  w2(ctx) {
+    const it = ctx.item, { card, foot } = ctx;
+    card.append(label('✍️ Англиар бич (W2)'), h('div.prompt-mn', it.mn), h('div.info-src', it.src));
+    const ta = h('textarea.text-in', { rows: 4, autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', placeholder: 'English…' });
+    card.append(ta);
+    const firstWord = it.en.split(/\s+/).slice(0, 2).join(' ');
+    const hintBtn = h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { hintBtn.replaceWith(hint('Эхлэл: ' + firstWord + ' …', true)); } }, '💡 Эхлэлийг харах');
+    const check = () => {
+      if (!ta.value.trim()) return ta.focus();
+      ta.disabled = true;
+      const res = compareText(it.en, ta.value);
+      const dv = diffView(res);
+      card.append(dv);
+      setTimeout(() => dv.scrollIntoView({ behavior: 'smooth', block: 'center' }), 50);
+      foot.innerHTML = '';
+      if (res.accuracy >= 0.8) return ctx.done(true, { noInfo: true });
+      foot.append(
+        h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => ctx.done(true, { noInfo: true }) }, '✓ Утга нь зөв байсан — зөвд тооц'),
+        h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => ctx.done(false, { noInfo: true }) }, '✗ Буруу гэж тооцох'));
+    };
+    foot.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: check }, 'Шалгах'), hintBtn);
+  },
+
+  // Layered sentence: translate yourself → reveal layers → compare → self-rate
+  layers(ctx) {
+    const it = ctx.item, { card, foot } = ctx;
+    const saved = State.data.layered[it.id] || (State.data.layered[it.id] = { myMn: '', myEn: '' });
+    card.append(label('📘 Өгүүлбэр задлах · Galí p.' + it.page),
+      h('div.prompt-quote.sentence-full', it.full, speakBtn(it.full)));
+    const ta = h('textarea.text-in', { rows: 3, placeholder: 'Эхлээд өөрөө монгол руу орчуулж үз…' });
+    ta.value = saved.myMn || '';
+    ta.addEventListener('input', () => { saved.myMn = ta.value; State.save(); });
+    card.append(ta);
+    const steps = h('div.layers');
+    card.append(steps);
+    let shown = 0;
+    const N = it.layers.length;
+    const btn = h('button.btn.btn-primary.btn-block', { type: 'button' });
+    const setLabel = () => { btn.textContent = shown === 0 ? 'Харах: гол цөм ▶' : 'Харах (' + (shown + 1) + '/' + N + ') ▶'; };
+    btn.addEventListener('click', () => {
+      const L = it.layers[shown];
+      const words = shown === 0 ? tokenize(L.en).map(t => ({ raw: t.raw, isNew: false })) : addedWords(it.layers[shown - 1].en, L.en);
+      const en = h('div.layer-en', words.map(w => h('span' + (w.isNew ? '.added' : (shown === 0 ? '.core' : '')), w.raw + ' ')));
+      steps.append(h('div.layer.slide-in',
+        h('div.layer-n', shown === 0 ? 'Гол цөм' : 'Шат ' + (shown + 1) + (shown === N - 1 ? ' · бүтэн' : '')),
+        en, h('div.layer-mn', L.mn), L.added ? h('div.layer-added', '＋ ' + L.added) : null));
+      shown++;
+      if (shown < N) { setLabel(); btn.scrollIntoView({ behavior: 'smooth', block: 'end' }); return; }
+      btn.remove();
+      ta.disabled = true;
+      card.append(h('div.compare',
+        h('div.compare-col', h('div.q-label', 'Таны орчуулга'), h('div', saved.myMn.trim() || '(бичээгүй)')),
+        h('div.compare-col', h('div.q-label', 'Орчуулга'), h('div', it.layers[N - 1].mn))));
+      foot.append(
+        h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => { foot.innerHTML = ''; ctx.done(true, { noInfo: true }); } }, '👍 Ойлгосон'),
+        h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => { foot.innerHTML = ''; ctx.done(false, { noInfo: true }); } }, '🔁 Сайн ойлгоогүй — дахин давтъя'));
+      setTimeout(() => card.lastChild.scrollIntoView({ behavior: 'smooth', block: 'center' }), 50);
+    });
+    setLabel();
+    foot.append(btn);
+  }
+};
+
+function hint(text, open) {
+  const d = h('details.hint', open ? { open: true } : null, h('summary', '🇲🇳 Монгол орчуулга'), h('div', text));
+  return d;
+}
+
+/* ---------- session starters ---------- */
+function startReview() {
+  const due = SRS.due().slice(0, SESSION_MAX);
+  const queue = due.map(id => ({ id, mode: SRS.nextMode(id) }));
+  const room = Math.min(SESSION_MAX - queue.length, SRS.newLeftToday());
+  SRS.newPool().slice(0, Math.max(0, room)).forEach(id => {
+    queue.push({ id, intro: true });
+    queue.push({ id, mode: MODES[Content.get(id).kind][0] });
+  });
+  if (!queue.length) { toast('Өнөөдрийн давталт дууссан! ∞ горимоор үргэлжлүүлж болно 👏'); return; }
+  State.save();
+  Session.start({ title: 'Өнөөдрийн давталт', type: 'review', queue });
+}
+
+function startEndless() {
+  const pool = SRS.learned().filter(id => Content.get(id).kind !== 'layered');
+  if (pool.length < 4) { toast('Эхлээд хэдэн хичээл хийгээрэй (4+ item хэрэгтэй)'); return; }
+  let last = null;
+  Session.start({
+    title: '∞ Төгсгөлгүй горим', type: 'endless', queue: [],
+    gen() {
+      let id;
+      do { id = pick(pool); } while (id === last && pool.length > 1);
+      last = id;
+      return { id, mode: pick(MODES[Content.get(id).kind]) };
+    }
+  });
+}
+
+function startWriting() {
+  const t = today();
+  const all = Content.ofKind('w2');
+  const known = all.filter(w => State.data.items[w.base]);
+  const due = all.filter(w => State.data.items[w.id] && State.data.items[w.id].due <= t);
+  const fresh = known.filter(w => !State.data.items[w.id]);
+  const cand = due.length ? due : fresh.length ? fresh : known;
+  if (!cand.length) { toast('Эхлээд Friends Lv1 эсвэл Galí Lv3 хийгээрэй'); return; }
+  const w = pick(cand);
+  Session.start({ title: '✍️ Өнөөдрийн бичих', type: 'write', queue: [{ id: w.id, mode: 'w2' }], noRetry: true });
+}

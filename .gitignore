@@ -1,0 +1,14 @@
+# full transcripts and book text stay on this computer (copyright)
+sources/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.env
