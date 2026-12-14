@@ -1,231 +1,231 @@
 {
-  "id": "ch01_s1",
-  "type": "gali",
-  "chapter": 1,
-  "section": "1.1",
-  "title": "1.1 Background: RBC Theory and Classical Monetary Models",
-  "title_mn": "1.1 Суурь: RBC онол ба сонгодог мөнгөний загварууд",
-  "pages": "1–4",
-  "terms": [
+ "id": "ch01_s1",
+ "type": "gali",
+ "chapter": 1,
+ "section": "1.1",
+ "title": "1.1 Background: RBC Theory and Classical Monetary Models",
+ "title_mn": "1.1 Суурь: RBC онол ба сонгодог мөнгөний загварууд",
+ "pages": "1–4",
+ "terms": [
+  {
+   "id": "g-ch01s1-t01",
+   "term": "transmission mechanism",
+   "mn": "(мөнгөний бодлогын) дамжуулах механизм",
+   "explain_mn": "Бодлогын хүүгийн өөрчлөлт зээл, хөрөнгийн үнэ, хэрэглээ, хөрөнгө оруулалтаар дамжин ДНБ, ажил эрхлэлт, инфляцид хүрэх суваг.",
+   "quote": "A key goal of monetary theory is to provide us with an account of the mechanisms through which those effects arise, that is, the transmission mechanism of monetary policy.",
+   "in_quote": "transmission mechanism",
+   "page": 1
+  },
+  {
+   "id": "g-ch01s1-t02",
+   "term": "Real Business Cycle (RBC) theory",
+   "mn": "Бодит бизнесийн мөчлөгийн (RBC) онол",
+   "explain_mn": "Эдийн засгийн хэлбэлзлийг технологийн цочрол зэрэг бодит хүчин зүйлээр, төгс өрсөлдөөнтэй, уян үнэтэй орчинд тайлбарладаг онол.",
+   "quote": "The impact of the RBC revolution had both a methodological and a conceptual dimension.",
+   "in_quote": "RBC",
+   "page": 2
+  },
+  {
+   "id": "g-ch01s1-t03",
+   "term": "dynamic stochastic general equilibrium (DSGE) model",
+   "mn": "динамик стохастик ерөнхий тэнцвэрийн (DSGE) загвар",
+   "explain_mn": "Өрх, пүүсүүд цаг хугацааны туршид оновчтой шийдвэр гаргаж, санамсаргүй цочролд хариу үзүүлэх, бүх зах зээл зэрэг тэнцвэрждэг загвар.",
+   "quote": "From a methodological point of view, RBC theory established firmly the use of dynamic stochastic general equilibrium (DSGE) models as a central tool for macroeconomic analysis.",
+   "in_quote": "dynamic stochastic general equilibrium",
+   "page": 2
+  },
+  {
+   "id": "g-ch01s1-t04",
+   "term": "rational expectations",
+   "mn": "рационал (оновчтой) хүлээлт",
+   "explain_mn": "Хүмүүс байгаа бүх мэдээлэл, загварын бүтцийг ашиглан ирээдүйг системтэй алдаагүйгээр таамагладаг гэсэн таамаглал.",
+   "quote": "Ad hoc assumptions on the formation of expectations gave way to rational expectations.",
+   "in_quote": "rational expectations",
+   "page": 2
+  },
+  {
+   "id": "g-ch01s1-t05",
+   "term": "calibration",
+   "mn": "калибровк (параметрийн утга тохируулах)",
+   "explain_mn": "Загварын параметрүүдэд бодит өгөгдөл, өмнөх судалгаанд тулгуурлан утга оноож, загварыг бодит эдийн засагтай ойртуулах арга.",
+   "quote": "In addition, RBC economists stressed the importance of the quantitative aspects of modeling, as reflected in the central role given to the calibration, simulation, and evaluation of their models.",
+   "in_quote": "calibration",
+   "page": 2
+  },
+  {
+   "id": "g-ch01s1-t06",
+   "term": "technology shock",
+   "mn": "технологийн цочрол",
+   "explain_mn": "Нийт хүчин зүйлийн бүтээмжийн (TFP) гэнэтийн өөрчлөлт; RBC онолд хэлбэлзлийн гол эх үүсвэр гэж үздэг.",
+   "quote": "The importance of technology shocks as a source of economic fluctuations.",
+   "in_quote": "technology shocks",
+   "page": 3
+  },
+  {
+   "id": "g-ch01s1-t07",
+   "term": "exogenous",
+   "mn": "гадаад (загварын гаднаас өгөгдсөн)",
+   "explain_mn": "Загвар дотроо тайлбарлагддаггүй, гаднаас өгөгдсөн хувьсагч эсвэл цочрол; эсрэг утга нь endogenous (дотоод).",
+   "quote": "…even when variations in total factor productivity … are assumed to be the only exogenous driving force.",
+   "in_quote": "exogenous",
+   "page": 3
+  },
+  {
+   "id": "g-ch01s1-t08",
+   "term": "stabilization policy",
+   "mn": "тогтворжуулах бодлого",
+   "explain_mn": "Мөчлөгийн хэлбэлзлийг (уналт, хэт халалт) зөөлрүүлэх зорилготой мөнгөний болон төсвийн бодлого.",
+   "quote": "That view had an important corollary: stabilization policies may not be necessary or desirable, and they could even be counterproductive.",
+   "in_quote": "stabilization policies",
+   "page": 3
+  },
+  {
+   "id": "g-ch01s1-t09",
+   "term": "neutrality (of monetary policy)",
+   "mn": "(мөнгөний бодлогын) саармаг байдал",
+   "explain_mn": "Мөнгөний бодлого зөвхөн нэрлэсэн хувьсагчид (үнэ) нөлөөлж, бодит хувьсагчид (гарц, ажил эрхлэлт) нөлөөлөхгүй байх шинж.",
+   "quote": "As discussed in chapter 2, the resulting framework, which we refer to as the classical monetary model, generally predicts neutrality (or near neutrality) of monetary policy with respect to real variables.",
+   "in_quote": "neutrality",
+   "page": 4
+  },
+  {
+   "id": "g-ch01s1-t10",
+   "term": "Friedman rule",
+   "mn": "Фридманы дүрэм",
+   "explain_mn": "Богино хугацааны нэрлэсэн хүүг тогтмол тэг түвшинд барих бодлого; сонгодог загварт оновчтой бодлого болж гардаг.",
+   "quote": "Thus, those models generally yield as a normative implication the optimality of the Friedman rule—a policy that requires that central banks keep the short-term nominal rate constant at a zero level.",
+   "in_quote": "Friedman rule",
+   "page": 4
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch01s1-p01",
+   "pattern": "From a ... point of view, ...",
+   "mn": "... талаас нь авч үзвэл, ...",
+   "example": "From a theoretical point of view, the model is simple but useful.",
+   "example_mn": "Онолын талаас нь авч үзвэл, энэ загвар энгийн боловч хэрэгтэй.",
+   "blank": "point of view",
+   "page": 2
+  },
+  {
+   "id": "g-ch01s1-p02",
+   "pattern": "X gave way to Y",
+   "mn": "X нь Y-ээр солигдсон (Y-д байраа тавьж өгсөн)",
+   "example": "In many countries, fixed exchange rates gave way to inflation targeting.",
+   "example_mn": "Олон оронд тогтмол ханшийн горим инфляцийн зорилтот горимоор солигдсон.",
+   "blank": "gave way to",
+   "page": 2
+  },
+  {
+   "id": "g-ch01s1-p03",
+   "pattern": "X is in (stark) contrast with Y",
+   "mn": "X нь Y-ээс эрс ялгаатай (эсрэгээрээ)",
+   "example": "This result is in stark contrast with the predictions of the classical model.",
+   "example_mn": "Энэ үр дүн сонгодог загварын таамаглалаас эрс ялгаатай.",
+   "blank": "in stark contrast with",
+   "page": 3
+  },
+  {
+   "id": "g-ch01s1-p04",
+   "pattern": "X is at odds with Y",
+   "mn": "X нь Y-тэй зөрчилддөг (нийцэхгүй)",
+   "example": "The prediction of the model is at odds with the empirical evidence.",
+   "example_mn": "Загварын таамаглал эмпирик нотолгоотой зөрчилддөг.",
+   "blank": "at odds with",
+   "page": 4
+  },
+  {
+   "id": "g-ch01s1-p05",
+   "pattern": "X can be viewed as Y",
+   "mn": "X-ийг Y гэж үзэж болно",
+   "example": "A rise in the policy rate can be viewed as a tightening of monetary policy.",
+   "example_mn": "Бодлогын хүүг өсгөхийг мөнгөний бодлогыг чангаруулсан гэж үзэж болно.",
+   "blank": "can be viewed as",
+   "page": 4
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch01s1-l01",
+   "page": 2,
+   "full": "During the years following the seminal papers of Kydland and Prescott (1982) and Prescott (1986), Real Business Cycle (RBC) theory provided the main reference framework for the analysis of economic fluctuations, and became to a large extent the core of macroeconomics.",
+   "layers": [
     {
-      "id": "g-ch01s1-t01",
-      "term": "transmission mechanism",
-      "mn": "(мөнгөний бодлогын) дамжуулах механизм",
-      "explain_mn": "Бодлогын хүүгийн өөрчлөлт зээл, хөрөнгийн үнэ, хэрэглээ, хөрөнгө оруулалтаар дамжин ДНБ, ажил эрхлэлт, инфляцид хүрэх суваг.",
-      "quote": "A key goal of monetary theory is to provide us with an account of the mechanisms through which those effects arise, that is, the transmission mechanism of monetary policy.",
-      "in_quote": "transmission mechanism",
-      "page": 1
+     "en": "RBC theory provided the framework.",
+     "mn": "RBC онол үндсэн хүрээг бий болгосон.",
+     "added": "гол цөм: RBC theory (хэн) + provided (юу хийсэн) + the framework (юуг)"
     },
     {
-      "id": "g-ch01s1-t02",
-      "term": "Real Business Cycle (RBC) theory",
-      "mn": "Бодит бизнесийн мөчлөгийн (RBC) онол",
-      "explain_mn": "Эдийн засгийн хэлбэлзлийг технологийн цочрол зэрэг бодит хүчин зүйлээр, төгс өрсөлдөөнтэй, уян үнэтэй орчинд тайлбарладаг онол.",
-      "quote": "The impact of the RBC revolution had both a methodological and a conceptual dimension.",
-      "in_quote": "RBC",
-      "page": 2
+     "en": "RBC theory provided the main reference framework for the analysis of economic fluctuations.",
+     "mn": "RBC онол эдийн засгийн хэлбэлзлийг шинжлэх гол жишиг хүрээ болсон.",
+     "added": "main reference · for the analysis of economic fluctuations"
     },
     {
-      "id": "g-ch01s1-t03",
-      "term": "dynamic stochastic general equilibrium (DSGE) model",
-      "mn": "динамик стохастик ерөнхий тэнцвэрийн (DSGE) загвар",
-      "explain_mn": "Өрх, пүүсүүд цаг хугацааны туршид оновчтой шийдвэр гаргаж, санамсаргүй цочролд хариу үзүүлэх, бүх зах зээл зэрэг тэнцвэрждэг загвар.",
-      "quote": "From a methodological point of view, RBC theory established firmly the use of dynamic stochastic general equilibrium (DSGE) models as a central tool for macroeconomic analysis.",
-      "in_quote": "dynamic stochastic general equilibrium",
-      "page": 2
+     "en": "Real Business Cycle (RBC) theory provided the main reference framework for the analysis of economic fluctuations, and became to a large extent the core of macroeconomics.",
+     "mn": "Бодит бизнесийн мөчлөгийн (RBC) онол эдийн засгийн хэлбэлзлийг шинжлэх гол жишиг хүрээ болж, ихээхэн хэмжээгээр макро эдийн засгийн цөм болсон.",
+     "added": "Real Business Cycle · and became to a large extent the core of macroeconomics"
     },
     {
-      "id": "g-ch01s1-t04",
-      "term": "rational expectations",
-      "mn": "рационал (оновчтой) хүлээлт",
-      "explain_mn": "Хүмүүс байгаа бүх мэдээлэл, загварын бүтцийг ашиглан ирээдүйг системтэй алдаагүйгээр таамагладаг гэсэн таамаглал.",
-      "quote": "Ad hoc assumptions on the formation of expectations gave way to rational expectations.",
-      "in_quote": "rational expectations",
-      "page": 2
-    },
-    {
-      "id": "g-ch01s1-t05",
-      "term": "calibration",
-      "mn": "калибровк (параметрийн утга тохируулах)",
-      "explain_mn": "Загварын параметрүүдэд бодит өгөгдөл, өмнөх судалгаанд тулгуурлан утга оноож, загварыг бодит эдийн засагтай ойртуулах арга.",
-      "quote": "In addition, RBC economists stressed the importance of the quantitative aspects of modeling, as reflected in the central role given to the calibration, simulation, and evaluation of their models.",
-      "in_quote": "calibration",
-      "page": 3
-    },
-    {
-      "id": "g-ch01s1-t06",
-      "term": "technology shock",
-      "mn": "технологийн цочрол",
-      "explain_mn": "Нийт хүчин зүйлийн бүтээмжийн (TFP) гэнэтийн өөрчлөлт; RBC онолд хэлбэлзлийн гол эх үүсвэр гэж үздэг.",
-      "quote": "The importance of technology shocks as a source of economic fluctuations.",
-      "in_quote": "technology shocks",
-      "page": 3
-    },
-    {
-      "id": "g-ch01s1-t07",
-      "term": "exogenous",
-      "mn": "гадаад (загварын гаднаас өгөгдсөн)",
-      "explain_mn": "Загвар дотроо тайлбарлагддаггүй, гаднаас өгөгдсөн хувьсагч эсвэл цочрол; эсрэг утга нь endogenous (дотоод).",
-      "quote": "…even when variations in total factor productivity … are assumed to be the only exogenous driving force.",
-      "in_quote": "exogenous",
-      "page": 3
-    },
-    {
-      "id": "g-ch01s1-t08",
-      "term": "stabilization policy",
-      "mn": "тогтворжуулах бодлого",
-      "explain_mn": "Мөчлөгийн хэлбэлзлийг (уналт, хэт халалт) зөөлрүүлэх зорилготой мөнгөний болон төсвийн бодлого.",
-      "quote": "That view had an important corollary: stabilization policies may not be necessary or desirable, and they could even be counterproductive.",
-      "in_quote": "stabilization policies",
-      "page": 3
-    },
-    {
-      "id": "g-ch01s1-t09",
-      "term": "neutrality (of monetary policy)",
-      "mn": "(мөнгөний бодлогын) саармаг байдал",
-      "explain_mn": "Мөнгөний бодлого зөвхөн нэрлэсэн хувьсагчид (үнэ) нөлөөлж, бодит хувьсагчид (гарц, ажил эрхлэлт) нөлөөлөхгүй байх шинж.",
-      "quote": "As discussed in chapter 2, the resulting framework, which we refer to as the classical monetary model, generally predicts neutrality (or near neutrality) of monetary policy with respect to real variables.",
-      "in_quote": "neutrality",
-      "page": 4
-    },
-    {
-      "id": "g-ch01s1-t10",
-      "term": "Friedman rule",
-      "mn": "Фридманы дүрэм",
-      "explain_mn": "Богино хугацааны нэрлэсэн хүүг тогтмол тэг түвшинд барих бодлого; сонгодог загварт оновчтой бодлого болж гардаг.",
-      "quote": "Thus, those models generally yield as a normative implication the optimality of the Friedman rule—a policy that requires that central banks keep the short-term nominal rate constant at a zero level.",
-      "in_quote": "Friedman rule",
-      "page": 4
+     "en": "During the years following the seminal papers of Kydland and Prescott (1982) and Prescott (1986), Real Business Cycle (RBC) theory provided the main reference framework for the analysis of economic fluctuations, and became to a large extent the core of macroeconomics.",
+     "mn": "Кидланд, Прескотт (1982), Прескотт (1986) нарын үндэс суурь тавьсан өгүүллүүдийн дараах жилүүдэд Бодит бизнесийн мөчлөгийн (RBC) онол эдийн засгийн хэлбэлзлийг шинжлэх гол жишиг хүрээ болж, ихээхэн хэмжээгээр макро эдийн засгийн цөм болсон.",
+     "added": "During the years following the seminal papers of ... (хэзээ)"
     }
-  ],
-  "patterns": [
+   ]
+  },
+  {
+   "id": "g-ch01s1-l02",
+   "page": 3,
+   "full": "Thus, the bulk of economic fluctuations observed in industrialized countries could be interpreted as an equilibrium outcome resulting from the economy's response to exogenous variations in real forces (most importantly, technology), in an environment characterized by perfect competition and frictionless markets.",
+   "layers": [
     {
-      "id": "g-ch01s1-p01",
-      "pattern": "From a ... point of view, ...",
-      "mn": "... талаас нь авч үзвэл, ...",
-      "example": "From a theoretical point of view, the model is simple but useful.",
-      "example_mn": "Онолын талаас нь авч үзвэл, энэ загвар энгийн боловч хэрэгтэй.",
-      "blank": "point of view",
-      "page": 2
+     "en": "The fluctuations could be interpreted as an equilibrium outcome.",
+     "mn": "Хэлбэлзлийг тэнцвэрийн үр дүн гэж тайлбарлаж болно.",
+     "added": "гол цөм: The fluctuations (юу) + could be interpreted as (гэж тайлбарлаж болно) + an equilibrium outcome"
     },
     {
-      "id": "g-ch01s1-p02",
-      "pattern": "X gave way to Y",
-      "mn": "X нь Y-ээр солигдсон (Y-д байраа тавьж өгсөн)",
-      "example": "In many countries, fixed exchange rates gave way to inflation targeting.",
-      "example_mn": "Олон оронд тогтмол ханшийн горим инфляцийн зорилтот горимоор солигдсон.",
-      "blank": "gave way to",
-      "page": 2
+     "en": "The bulk of economic fluctuations observed in industrialized countries could be interpreted as an equilibrium outcome.",
+     "mn": "Аж үйлдвэржсэн орнуудад ажиглагддаг эдийн засгийн хэлбэлзлийн дийлэнхийг тэнцвэрийн үр дүн гэж тайлбарлаж болно.",
+     "added": "the bulk of (дийлэнх) · observed in industrialized countries"
     },
     {
-      "id": "g-ch01s1-p03",
-      "pattern": "X is in (stark) contrast with Y",
-      "mn": "X нь Y-ээс эрс ялгаатай (эсрэгээрээ)",
-      "example": "This result is in stark contrast with the predictions of the classical model.",
-      "example_mn": "Энэ үр дүн сонгодог загварын таамаглалаас эрс ялгаатай.",
-      "blank": "in stark contrast with",
-      "page": 3
+     "en": "The bulk of economic fluctuations observed in industrialized countries could be interpreted as an equilibrium outcome resulting from the economy's response to exogenous variations in real forces (most importantly, technology).",
+     "mn": "Аж үйлдвэржсэн орнуудад ажиглагддаг эдийн засгийн хэлбэлзлийн дийлэнхийг бодит хүчин зүйлсийн (юуны түрүүнд технологийн) гадаад өөрчлөлтөд эдийн засгийн үзүүлсэн хариу үйлдлээс үүдэлтэй тэнцвэрийн үр дүн гэж тайлбарлаж болно.",
+     "added": "resulting from the economy's response to exogenous variations in real forces"
     },
     {
-      "id": "g-ch01s1-p04",
-      "pattern": "X is at odds with Y",
-      "mn": "X нь Y-тэй зөрчилддөг (нийцэхгүй)",
-      "example": "The prediction of the model is at odds with the empirical evidence.",
-      "example_mn": "Загварын таамаглал эмпирик нотолгоотой зөрчилддөг.",
-      "blank": "at odds with",
-      "page": 4
-    },
-    {
-      "id": "g-ch01s1-p05",
-      "pattern": "X can be viewed as Y",
-      "mn": "X-ийг Y гэж үзэж болно",
-      "example": "A rise in the policy rate can be viewed as a tightening of monetary policy.",
-      "example_mn": "Бодлогын хүүг өсгөхийг мөнгөний бодлогыг чангаруулсан гэж үзэж болно.",
-      "blank": "can be viewed as",
-      "page": 4
+     "en": "Thus, the bulk of economic fluctuations observed in industrialized countries could be interpreted as an equilibrium outcome resulting from the economy's response to exogenous variations in real forces (most importantly, technology), in an environment characterized by perfect competition and frictionless markets.",
+     "mn": "Тиймээс аж үйлдвэржсэн орнуудад ажиглагддаг эдийн засгийн хэлбэлзлийн дийлэнхийг төгс өрсөлдөөнтэй, ямар ч саад тотгоргүй (frictionless) зах зээлтэй орчинд бодит хүчин зүйлсийн (юуны түрүүнд технологийн) гадаад өөрчлөлтөд эдийн засгийн үзүүлсэн хариу үйлдлээс үүдэлтэй тэнцвэрийн үр дүн гэж тайлбарлаж болох байв.",
+     "added": "Thus · in an environment characterized by perfect competition and frictionless markets (ямар орчинд)"
     }
-  ],
-  "layered": [
+   ]
+  },
+  {
+   "id": "g-ch01s1-l03",
+   "page": 4,
+   "full": "That finding is at odds with the widely held belief (certainly among central bankers) in the power of that policy to influence output and employment developments, at least in the short run.",
+   "layers": [
     {
-      "id": "g-ch01s1-l01",
-      "page": 2,
-      "full": "During the years following the seminal papers of Kydland and Prescott (1982) and Prescott (1986), Real Business Cycle (RBC) theory provided the main reference framework for the analysis of economic fluctuations, and became to a large extent the core of macroeconomics.",
-      "layers": [
-        {
-          "en": "RBC theory provided the framework.",
-          "mn": "RBC онол үндсэн хүрээг бий болгосон.",
-          "added": "гол цөм: RBC theory (хэн) + provided (юу хийсэн) + the framework (юуг)"
-        },
-        {
-          "en": "RBC theory provided the main reference framework for the analysis of economic fluctuations.",
-          "mn": "RBC онол эдийн засгийн хэлбэлзлийг шинжлэх гол жишиг хүрээ болсон.",
-          "added": "main reference · for the analysis of economic fluctuations"
-        },
-        {
-          "en": "Real Business Cycle (RBC) theory provided the main reference framework for the analysis of economic fluctuations, and became to a large extent the core of macroeconomics.",
-          "mn": "Бодит бизнесийн мөчлөгийн (RBC) онол эдийн засгийн хэлбэлзлийг шинжлэх гол жишиг хүрээ болж, ихээхэн хэмжээгээр макро эдийн засгийн цөм болсон.",
-          "added": "Real Business Cycle · and became to a large extent the core of macroeconomics"
-        },
-        {
-          "en": "During the years following the seminal papers of Kydland and Prescott (1982) and Prescott (1986), Real Business Cycle (RBC) theory provided the main reference framework for the analysis of economic fluctuations, and became to a large extent the core of macroeconomics.",
-          "mn": "Кидланд, Прескотт (1982), Прескотт (1986) нарын үндэс суурь тавьсан өгүүллүүдийн дараах жилүүдэд Бодит бизнесийн мөчлөгийн (RBC) онол эдийн засгийн хэлбэлзлийг шинжлэх гол жишиг хүрээ болж, ихээхэн хэмжээгээр макро эдийн засгийн цөм болсон.",
-          "added": "During the years following the seminal papers of ... (хэзээ)"
-        }
-      ]
+     "en": "That finding is at odds with the belief.",
+     "mn": "Тэр дүгнэлт нэгэн итгэл үнэмшилтэй зөрчилддөг.",
+     "added": "гол цөм: That finding + is at odds with (зөрчилддөг) + the belief"
     },
     {
-      "id": "g-ch01s1-l02",
-      "page": 3,
-      "full": "Thus, the bulk of economic fluctuations observed in industrialized countries could be interpreted as an equilibrium outcome resulting from the economy's response to exogenous variations in real forces (most importantly, technology), in an environment characterized by perfect competition and frictionless markets.",
-      "layers": [
-        {
-          "en": "The fluctuations could be interpreted as an equilibrium outcome.",
-          "mn": "Хэлбэлзлийг тэнцвэрийн үр дүн гэж тайлбарлаж болно.",
-          "added": "гол цөм: The fluctuations (юу) + could be interpreted as (гэж тайлбарлаж болно) + an equilibrium outcome"
-        },
-        {
-          "en": "The bulk of economic fluctuations observed in industrialized countries could be interpreted as an equilibrium outcome.",
-          "mn": "Аж үйлдвэржсэн орнуудад ажиглагддаг эдийн засгийн хэлбэлзлийн дийлэнхийг тэнцвэрийн үр дүн гэж тайлбарлаж болно.",
-          "added": "the bulk of (дийлэнх) · observed in industrialized countries"
-        },
-        {
-          "en": "The bulk of economic fluctuations observed in industrialized countries could be interpreted as an equilibrium outcome resulting from the economy's response to exogenous variations in real forces (most importantly, technology).",
-          "mn": "Аж үйлдвэржсэн орнуудад ажиглагддаг эдийн засгийн хэлбэлзлийн дийлэнхийг бодит хүчин зүйлсийн (юуны түрүүнд технологийн) гадаад өөрчлөлтөд эдийн засгийн үзүүлсэн хариу үйлдлээс үүдэлтэй тэнцвэрийн үр дүн гэж тайлбарлаж болно.",
-          "added": "resulting from the economy's response to exogenous variations in real forces"
-        },
-        {
-          "en": "Thus, the bulk of economic fluctuations observed in industrialized countries could be interpreted as an equilibrium outcome resulting from the economy's response to exogenous variations in real forces (most importantly, technology), in an environment characterized by perfect competition and frictionless markets.",
-          "mn": "Тиймээс аж үйлдвэржсэн орнуудад ажиглагддаг эдийн засгийн хэлбэлзлийн дийлэнхийг төгс өрсөлдөөнтэй, ямар ч саад тотгоргүй (frictionless) зах зээлтэй орчинд бодит хүчин зүйлсийн (юуны түрүүнд технологийн) гадаад өөрчлөлтөд эдийн засгийн үзүүлсэн хариу үйлдлээс үүдэлтэй тэнцвэрийн үр дүн гэж тайлбарлаж болох байв.",
-          "added": "Thus · in an environment characterized by perfect competition and frictionless markets (ямар орчинд)"
-        }
-      ]
+     "en": "That finding is at odds with the widely held belief in the power of that policy.",
+     "mn": "Тэр дүгнэлт тухайн бодлогын хүч чадалд итгэх өргөн тархсан итгэл үнэмшилтэй зөрчилддөг.",
+     "added": "widely held (өргөн тархсан) · in the power of that policy"
     },
     {
-      "id": "g-ch01s1-l03",
-      "page": 4,
-      "full": "That finding is at odds with the widely held belief (certainly among central bankers) in the power of that policy to influence output and employment developments, at least in the short run.",
-      "layers": [
-        {
-          "en": "That finding is at odds with the belief.",
-          "mn": "Тэр дүгнэлт нэгэн итгэл үнэмшилтэй зөрчилддөг.",
-          "added": "гол цөм: That finding + is at odds with (зөрчилддөг) + the belief"
-        },
-        {
-          "en": "That finding is at odds with the widely held belief in the power of that policy.",
-          "mn": "Тэр дүгнэлт тухайн бодлогын хүч чадалд итгэх өргөн тархсан итгэл үнэмшилтэй зөрчилддөг.",
-          "added": "widely held (өргөн тархсан) · in the power of that policy"
-        },
-        {
-          "en": "That finding is at odds with the widely held belief in the power of that policy to influence output and employment developments, at least in the short run.",
-          "mn": "Тэр дүгнэлт тухайн бодлого ядаж богино хугацаанд гарц, ажил эрхлэлтийн өөрчлөлтөд нөлөөлж чадна гэсэн өргөн тархсан итгэл үнэмшилтэй зөрчилддөг.",
-          "added": "to influence output and employment developments · at least in the short run"
-        },
-        {
-          "en": "That finding is at odds with the widely held belief (certainly among central bankers) in the power of that policy to influence output and employment developments, at least in the short run.",
-          "mn": "Тэр дүгнэлт тухайн бодлого ядаж богино хугацаанд гарц, ажил эрхлэлтийн өөрчлөлтөд нөлөөлж чадна гэсэн (төв банкируудын дунд бол лавтай) өргөн тархсан итгэл үнэмшилтэй зөрчилддөг.",
-          "added": "(certainly among central bankers) — оруулсан тайлбар"
-        }
-      ]
+     "en": "That finding is at odds with the widely held belief in the power of that policy to influence output and employment developments, at least in the short run.",
+     "mn": "Тэр дүгнэлт тухайн бодлого ядаж богино хугацаанд гарц, ажил эрхлэлтийн өөрчлөлтөд нөлөөлж чадна гэсэн өргөн тархсан итгэл үнэмшилтэй зөрчилддөг.",
+     "added": "to influence output and employment developments · at least in the short run"
+    },
+    {
+     "en": "That finding is at odds with the widely held belief (certainly among central bankers) in the power of that policy to influence output and employment developments, at least in the short run.",
+     "mn": "Тэр дүгнэлт тухайн бодлого ядаж богино хугацаанд гарц, ажил эрхлэлтийн өөрчлөлтөд нөлөөлж чадна гэсэн (төв банкируудын дунд бол лавтай) өргөн тархсан итгэл үнэмшилтэй зөрчилддөг.",
+     "added": "(certainly among central bankers) — оруулсан тайлбар"
     }
-  ]
+   ]
+  }
+ ]
 }

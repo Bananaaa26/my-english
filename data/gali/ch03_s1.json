@@ -1,0 +1,221 @@
+{
+ "id": "ch03_s1",
+ "type": "gali",
+ "chapter": 3,
+ "section": "3.1",
+ "title": "3.1 Households",
+ "title_mn": "3.1 Өрхүүд",
+ "pages": "52–54",
+ "terms": [
+  {
+   "id": "g-ch03s1-t01",
+   "term": "imperfect competition",
+   "mn": "төгс бус өрсөлдөөн",
+   "explain_mn": "Пүүс бүр ялгаатай бараа үйлдвэрлэж, үнээ өөрөө тогтоодог (үнэ хүлээн авагч биш) зах зээл.",
+   "quote": "First, imperfect competition in the goods market is introduced by assuming that each firm produces a differentiated good for which it sets the price (instead of taking the price as given), given a demand constraint.",
+   "in_quote": "imperfect competition",
+   "page": 52
+  },
+  {
+   "id": "g-ch03s1-t02",
+   "term": "price stickiness",
+   "mn": "үнийн хатуу байдал",
+   "explain_mn": "Үе бүрт зөвхөн хэсэг пүүс үнээ шинэчилж чаддаг; үнэ цочролд удаан дасан зохицоно.",
+   "quote": "Second, a form of price stickiness is introduced by assuming that only a fraction of firms can reset their prices in any given period.",
+   "in_quote": "price stickiness",
+   "page": 52
+  },
+  {
+   "id": "g-ch03s1-t03",
+   "term": "Calvo price setting",
+   "mn": "Калвогийн үнэ тогтоолт",
+   "explain_mn": "Пүүс бүр үе бүрт тогтмол магадлалаар (1−θ) үнээ шинэчлэх боломж олдог, сүүлд хэзээ өөрчилснөөс үл хамаарна.",
+   "quote": "In particular, and following much of the literature, a model of staggered price setting due to Calvo (1983) and characterized by random price durations is adopted.",
+   "in_quote": "staggered price setting due to Calvo",
+   "page": 52
+  },
+  {
+   "id": "g-ch03s1-t04",
+   "term": "workhorse model",
+   "mn": "үндсэн ажлын загвар",
+   "explain_mn": "Тухайн салбарт хамгийн өргөн ашиглагддаг суурь загвар; NK загвар бол мөнгөний бодлогын шинжилгээний үндсэн загвар.",
+   "quote": "As discussed in chapter 1, that model has become in recent years the workhorse for the analysis of monetary policy, fluctuations, and welfare.",
+   "in_quote": "workhorse",
+   "page": 52
+  },
+  {
+   "id": "g-ch03s1-t05",
+   "term": "consumption index",
+   "mn": "хэрэглээний индекс",
+   "explain_mn": "Олон ялгаатай барааны хэрэглээг CES функцээр нэгтгэсэн нийт хэрэглээний хэмжүүр C_t.",
+   "quote": "where Ct is now a consumption index given by",
+   "in_quote": "consumption index",
+   "page": 52
+  },
+  {
+   "id": "g-ch03s1-t06",
+   "term": "continuum of goods",
+   "mn": "барааны тасралтгүй олонлог",
+   "explain_mn": "Бараануудыг [0,1] интервалын цэг бүрээр индексжүүлсэн хязгааргүй олон бараа; нэг пүүс нийт эдийн засагт өчүүхэн.",
+   "quote": "A continuum of goods represented by the interval [0, 1] is assumed.",
+   "in_quote": "continuum of goods",
+   "page": 53
+  },
+  {
+   "id": "g-ch03s1-t07",
+   "term": "aggregate price index",
+   "mn": "нэгтгэсэн үнийн индекс",
+   "explain_mn": "Бүх барааны үнийг нэгтгэсэн, нэг нэгж хэрэглээний индексийн хамгийн бага өртөг P_t.",
+   "quote": "for all i ∈ [0, 1], where Pt ≡ … is an aggregate price index.",
+   "in_quote": "aggregate price index",
+   "page": 53
+  },
+  {
+   "id": "g-ch03s1-t08",
+   "term": "cashless limit",
+   "mn": "бэлэн мөнгөгүй хязгаар",
+   "explain_mn": "Мөнгөний ашигт байдалд эзлэх жин тэг рүү тэмүүлэх хязгаарын тохиолдол; NK загварыг ингэж тайлбарлаж болно.",
+   "quote": "Note that monetary holdings are not modeled explicitly, so one can think of the present framework as the cashless limit of an economy with money in the utility function, with the latter being additively separable.",
+   "in_quote": "cashless limit",
+   "page": 53
+  },
+  {
+   "id": "g-ch03s1-t09",
+   "term": "quadratic costs of price adjustment",
+   "mn": "үнэ өөрчлөх квадрат зардал (Ротемберг)",
+   "explain_mn": "Үнийг их өөрчлөх тусам зардал квадратаар өсдөг гэж үздэг загвар; Калвотой ижил инфляцийн динамик өгдөг.",
+   "quote": "The resulting inflation dynamics can also be derived under the assumption of quadratic costs of price adjustment.",
+   "in_quote": "quadratic costs of price adjustment",
+   "page": 52
+  },
+  {
+   "id": "g-ch03s1-t10",
+   "term": "short-term nominal interest rate",
+   "mn": "богино хугацааны нэрлэсэн хүү",
+   "explain_mn": "Нэг үеийн бондын өгөөж (i = −log Q); NK загварт төв банкны бодлогын хэрэгсэл.",
+   "quote": "where it ≡ −log Qt is the short-term nominal interest rate and ρ ≡ −log β is the discount rate",
+   "in_quote": "short-term nominal interest rate",
+   "page": 54
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch03s1-p01",
+   "pattern": "X involves two main departures from Y",
+   "mn": "X нь Y-ээс хоёр гол ялгаатай",
+   "example": "The new model involves two main departures from the classical framework.",
+   "example_mn": "Шинэ загвар сонгодог хүрээнээс хоёр гол ялгаатай.",
+   "blank": "departures from",
+   "page": 52
+  },
+  {
+   "id": "g-ch03s1-p02",
+   "pattern": "following much of the literature, ...",
+   "mn": "уран зохиолын (судалгааны) ихэнхийг дагаж, ...",
+   "example": "Following much of the literature, we adopt the Calvo model of price setting.",
+   "example_mn": "Судалгааны ихэнхийг дагаж, бид Калвогийн үнэ тогтоолтын загварыг ашиглана.",
+   "blank": "Following much of the literature",
+   "page": 52
+  },
+  {
+   "id": "g-ch03s1-p03",
+   "pattern": "X requires that Y be modified",
+   "mn": "X нь Y-ийг өөрчлөхийг шаарддаг",
+   "example": "The new assumption requires that the budget constraint be modified slightly.",
+   "example_mn": "Шинэ таамаглал төсвийн хязгаарлалтыг бага зэрэг өөрчлөхийг шаарддаг.",
+   "blank": "be modified",
+   "page": 52
+  },
+  {
+   "id": "g-ch03s1-p04",
+   "pattern": "one can think of X as Y",
+   "mn": "X-ийг Y гэж ойлгож болно",
+   "example": "One can think of the model as a limiting case of a money economy.",
+   "example_mn": "Энэ загварыг мөнгөтэй эдийн засгийн хязгаарын тохиолдол гэж ойлгож болно.",
+   "blank": "think of",
+   "page": 53
+  },
+  {
+   "id": "g-ch03s1-p05",
+   "pattern": "X is supplemented with Y",
+   "mn": "X-ийг Y-ээр нөхөн баяжуулна",
+   "example": "The budget constraint is supplemented with a solvency condition.",
+   "example_mn": "Төсвийн хязгаарлалтыг төлбөрийн чадварын нөхцөлөөр нөхнө.",
+   "blank": "is supplemented with",
+   "page": 53
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch03s1-l01",
+   "page": 52,
+   "full": "First, imperfect competition in the goods market is introduced by assuming that each firm produces a differentiated good for which it sets the price (instead of taking the price as given), given a demand constraint.",
+   "layers": [
+    {
+     "en": "Imperfect competition is introduced.",
+     "mn": "Төгс бус өрсөлдөөнийг нэвтрүүлнэ.",
+     "added": "гол цөм: Imperfect competition + is introduced (оруулна)"
+    },
+    {
+     "en": "Imperfect competition in the goods market is introduced by assuming that each firm produces a differentiated good.",
+     "mn": "Пүүс бүр ялгаатай бараа үйлдвэрлэдэг гэж үзэх замаар барааны зах зээлд төгс бус өрсөлдөөнийг нэвтрүүлнэ.",
+     "added": "in the goods market · by assuming that ... (ямар замаар)"
+    },
+    {
+     "en": "Imperfect competition in the goods market is introduced by assuming that each firm produces a differentiated good for which it sets the price.",
+     "mn": "Пүүс бүр үнээ өөрөө тогтоодог ялгаатай бараа үйлдвэрлэдэг гэж үзэх замаар төгс бус өрсөлдөөнийг нэвтрүүлнэ.",
+     "added": "for which it sets the price (ямар бараа)"
+    },
+    {
+     "en": "First, imperfect competition in the goods market is introduced by assuming that each firm produces a differentiated good for which it sets the price (instead of taking the price as given), given a demand constraint.",
+     "mn": "Нэгдүгээрт, пүүс бүр эрэлтийн хязгаарлалт өгөгдсөн нөхцөлд үнээ (өгөгдсөн гэж хүлээн авахын оронд) өөрөө тогтоодог ялгаатай бараа үйлдвэрлэдэг гэж үзэх замаар барааны зах зээлд төгс бус өрсөлдөөнийг нэвтрүүлнэ.",
+     "added": "First · (instead of taking the price as given) · given a demand constraint"
+    }
+   ]
+  },
+  {
+   "id": "g-ch03s1-l02",
+   "page": 52,
+   "full": "As discussed in chapter 1, that model has become in recent years the workhorse for the analysis of monetary policy, fluctuations, and welfare.",
+   "layers": [
+    {
+     "en": "That model has become the workhorse.",
+     "mn": "Тэр загвар үндсэн ажлын хэрэгсэл болсон.",
+     "added": "гол цөм: That model + has become + the workhorse"
+    },
+    {
+     "en": "That model has become in recent years the workhorse for the analysis of monetary policy.",
+     "mn": "Сүүлийн жилүүдэд тэр загвар мөнгөний бодлогын шинжилгээний үндсэн хэрэгсэл болсон.",
+     "added": "in recent years · for the analysis of monetary policy"
+    },
+    {
+     "en": "As discussed in chapter 1, that model has become in recent years the workhorse for the analysis of monetary policy, fluctuations, and welfare.",
+     "mn": "1-р бүлэгт өгүүлсэнчлэн, сүүлийн жилүүдэд тэр загвар мөнгөний бодлого, хэлбэлзэл, сайн сайхны шинжилгээний үндсэн хэрэгсэл болсон.",
+     "added": "As discussed in chapter 1 · fluctuations, and welfare"
+    }
+   ]
+  },
+  {
+   "id": "g-ch03s1-l03",
+   "page": 53,
+   "full": "In addition to the consumption/savings and labor supply decisions already analyzed in chapter 2, the household now must decide how to allocate its consumption expenditures among the different goods.",
+   "layers": [
+    {
+     "en": "The household must decide how to allocate its expenditures.",
+     "mn": "Өрх зардлаа хэрхэн хуваарилахаа шийдэх ёстой.",
+     "added": "гол цөм: The household + must decide + how to allocate ..."
+    },
+    {
+     "en": "The household now must decide how to allocate its consumption expenditures among the different goods.",
+     "mn": "Одоо өрх хэрэглээний зардлаа өөр өөр барааны хооронд хэрхэн хуваарилахаа шийдэх ёстой.",
+     "added": "now · consumption · among the different goods"
+    },
+    {
+     "en": "In addition to the consumption/savings and labor supply decisions already analyzed in chapter 2, the household now must decide how to allocate its consumption expenditures among the different goods.",
+     "mn": "2-р бүлэгт шинжилсэн хэрэглээ/хадгаламж ба хөдөлмөрийн нийлүүлэлтийн шийдвэрээс гадна, одоо өрх хэрэглээний зардлаа өөр өөр барааны хооронд хэрхэн хуваарилахаа шийдэх ёстой.",
+     "added": "In addition to ... already analyzed in chapter 2 (-аас гадна)"
+    }
+   ]
+  }
+ ]
+}

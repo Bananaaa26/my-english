@@ -1,0 +1,226 @@
+{
+ "id": "ch02_s4",
+ "type": "gali",
+ "chapter": 2,
+ "section": "2.4",
+ "title": "2.4 Monetary Policy and Price Level Determination",
+ "title_mn": "2.4 Мөнгөний бодлого ба үнийн түвшин тодорхойлогдох нь",
+ "pages": "24–31",
+ "terms": [
+  {
+   "id": "g-ch02s4-t01",
+   "term": "Fisherian equation",
+   "mn": "Фишерийн тэгшитгэл",
+   "explain_mn": "Нэрлэсэн хүү = хүлээгдэж буй инфляци + бодит хүү (i = E[π] + r).",
+   "quote": "Throughout use is made of the Fisherian equation",
+   "in_quote": "Fisherian equation",
+   "page": 24
+  },
+  {
+   "id": "g-ch02s4-t02",
+   "term": "perfect foresight steady state",
+   "mn": "төгс урьдчилан харалттай тогтвортой төлөв",
+   "explain_mn": "Цочролгүй, ирээдүйг яг мэддэг үед бүх хувьсагч тогтмол байх төлөв; энд i = ρ + π.",
+   "quote": "Thus it follows from (22) that in the perfect foresight steady state the nominal rate and inflation will be related by",
+   "in_quote": "perfect foresight steady state",
+   "page": 25
+  },
+  {
+   "id": "g-ch02s4-t03",
+   "term": "nonexplosive equilibrium path",
+   "mn": "тэсрэлтгүй (хязгаарлагдмал) тэнцвэрийн зам",
+   "explain_mn": "Тогтвортой төлөвийн ойр орчноос гарахгүй, хязгааргүй өсөхгүй тэнцвэрийн зам; шинжилгээг зөвхөн эдгээрээр хязгаарлана.",
+   "quote": "In what follows the analysis is restricted to nonexplosive equilibrium paths for inflation and the nominal interest rate, that is, equilibrium paths that remain within a bounded neighborhood of the steady state, for sufficiently small fluctuations in the exogenous driving forces.",
+   "in_quote": "nonexplosive equilibrium paths",
+   "page": 25
+  },
+  {
+   "id": "g-ch02s4-t04",
+   "term": "monetary policy shock",
+   "mn": "мөнгөний бодлогын цочрол",
+   "explain_mn": "Бодлогын дүрмээс гадуурх санамсаргүй, түр зуурын хазайлт; бодлогын нөлөөг судлахад ашигладаг.",
+   "quote": "Henceforth, the stochastic component {vt} in the policy rule under consideration is referred to as a monetary policy shock.",
+   "in_quote": "monetary policy shock",
+   "page": 25
+  },
+  {
+   "id": "g-ch02s4-t05",
+   "term": "implicit inflation target",
+   "mn": "далд инфляцийн зорилт",
+   "explain_mn": "Бодлогын дүрэм урт хугацаанд хүргэх тогтвортой төлөвийн инфляци; ил зарлаагүй ч дүрмээс гарна.",
+   "quote": "Note that π = i − ρ is the steady state inflation (or the implicit long-run inflation target) associated with the rule above.",
+   "in_quote": "implicit long-run inflation target",
+   "page": 25
+  },
+  {
+   "id": "g-ch02s4-t06",
+   "term": "sunspot shocks",
+   "mn": "нарны толбоны (суурь үндэсгүй) цочрол",
+   "explain_mn": "Эдийн засгийн суурь хүчин зүйлтэй холбоогүй, зөвхөн хүлээлтээр дамжин хэлбэлзэл үүсгэх цочрол.",
+   "quote": "Shocks such as ξt are often referred to in the literature as sunspot shocks.",
+   "in_quote": "sunspot shocks",
+   "page": 26
+  },
+  {
+   "id": "g-ch02s4-t07",
+   "term": "indeterminate equilibrium",
+   "mn": "тодорхойгүй (олон шийдтэй) тэнцвэр",
+   "explain_mn": "Загвар нэг цорын ганц шийдгүй, суурь бус хүчин зүйлс хэлбэлзэл үүсгэж болох тэнцвэр.",
+   "quote": "An equilibrium in which such nonfundamental factors may cause fluctuations in one or more variables is referred to as an indeterminate equilibrium.",
+   "in_quote": "indeterminate equilibrium",
+   "page": 26
+  },
+  {
+   "id": "g-ch02s4-t08",
+   "term": "interest rate rule",
+   "mn": "хүүгийн дүрэм",
+   "explain_mn": "Төв банк нэрлэсэн хүүг инфляци (ба бусад хувьсагч) зорилтоосоо хазайхад системтэйгээр өөрчлөх дүрэм.",
+   "quote": "Suppose that the central bank adjusts the nominal interest rate in response to deviations of inflation from a target π, according to the interest rate rule",
+   "in_quote": "interest rate rule",
+   "page": 26
+  },
+  {
+   "id": "g-ch02s4-t09",
+   "term": "solving forward",
+   "mn": "урагш шийдэх (ирээдүйн утгуудаар илэрхийлэх)",
+   "explain_mn": "Ялгаварт тэгшитгэлийг ирээдүй рүү давтан орлуулж, хувьсагчийг ирээдүйн хүлээгдэж буй гадаад хувьсагчдын нийлбэрээр илэрхийлэх арга.",
+   "quote": "That solution can be obtained by solving (24) forward, which yields",
+   "in_quote": "solving (24) forward",
+   "page": 27
+  },
+  {
+   "id": "g-ch02s4-t10",
+   "term": "Taylor principle",
+   "mn": "Тейлорын зарчим",
+   "explain_mn": "Инфляци 1 пп өсөхөд нэрлэсэн хүүг 1 пп-ээс илүү өсгөх (φπ > 1) нөхцөл; тэнцвэрийг цорын ганц (тодорхой) болгоно.",
+   "quote": "More specifically, the condition for a determinate price level, φπ > 1, requires that the central bank adjusts nominal interest rates more than one-for-one in response to any change in inflation, a property known as the Taylor principle.",
+   "in_quote": "Taylor principle",
+   "page": 28
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch02s4-p01",
+   "pattern": "For concreteness, let us assume ...",
+   "mn": "Тодорхой болгохын тулд ... гэж үзье",
+   "example": "For concreteness, let us assume that the shock follows an AR(1) process.",
+   "example_mn": "Тодорхой болгохын тулд цочролыг AR(1) процесс дагана гэж үзье.",
+   "blank": "For concreteness",
+   "page": 25
+  },
+  {
+   "id": "g-ch02s4-p02",
+   "pattern": "Even if one views X as Y, ...",
+   "mn": "X-ийг Y гэж үзсэн ч гэсэн, ...",
+   "example": "Even if one views these shocks as small, their analysis is still useful.",
+   "example_mn": "Эдгээр цочролыг бага гэж үзсэн ч тэдгээрийн шинжилгээ хэрэгтэй хэвээр.",
+   "blank": "Even if one views",
+   "page": 25
+  },
+  {
+   "id": "g-ch02s4-p03",
+   "pattern": "X if and only if Y",
+   "mn": "Y үед, зөвхөн Y үед л X",
+   "example": "A liquidity effect is present if and only if the shock is persistent enough.",
+   "example_mn": "Цочрол хангалттай удаан үргэлжлэх үед л хөрвөх чадварын нөлөө илэрнэ.",
+   "blank": "if and only if",
+   "page": 27
+  },
+  {
+   "id": "g-ch02s4-p04",
+   "pattern": "Without loss of generality, ...",
+   "mn": "Ерөнхий байдлыг алдагдуулахгүйгээр, ...",
+   "example": "Without loss of generality, set the real rate equal to zero.",
+   "example_mn": "Ерөнхий байдлыг алдагдуулахгүйгээр бодит хүүг тэгтэй тэнцүү гэж авъя.",
+   "blank": "Without loss of generality",
+   "page": 30
+  },
+  {
+   "id": "g-ch02s4-p05",
+   "pattern": "X is no less desirable than Y",
+   "mn": "X нь Y-ээс огт дутахгүй (адил) зохистой",
+   "example": "In this model, a volatile inflation path is no less desirable than a stable one.",
+   "example_mn": "Энэ загварт хэлбэлзэлтэй инфляци тогтвортойгоос огт дутахгүй.",
+   "blank": "no less desirable than",
+   "page": 30
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch02s4-l01",
+   "page": 25,
+   "full": "It should be interpreted as a random, transitory deviation from the \"usual\" conduct of monetary policy as anticipated by the public, due to a change in the policymaker's preferences, a response to an unusual unanticipated event, or, simply, an error in the implementation of monetary policy.",
+   "layers": [
+    {
+     "en": "It should be interpreted as a deviation.",
+     "mn": "Үүнийг хазайлт гэж тайлбарлах ёстой.",
+     "added": "гол цөм: It + should be interpreted as (гэж тайлбарлах ёстой) + a deviation"
+    },
+    {
+     "en": "It should be interpreted as a random, transitory deviation from the \"usual\" conduct of monetary policy.",
+     "mn": "Үүнийг мөнгөний бодлогын \"ердийн\" явуулгаас санамсаргүй, түр зуурын хазайлт гэж тайлбарлах ёстой.",
+     "added": "random, transitory · from the \"usual\" conduct of monetary policy"
+    },
+    {
+     "en": "It should be interpreted as a random, transitory deviation from the \"usual\" conduct of monetary policy as anticipated by the public, due to a change in the policymaker's preferences.",
+     "mn": "Үүнийг бодлого боловсруулагчийн хүсэл сонирхол өөрчлөгдсөнөөс үүдэн, олон нийтийн хүлээж буй \"ердийн\" бодлогын явуулгаас санамсаргүй, түр зуурын хазайлт гэж тайлбарлах ёстой.",
+     "added": "as anticipated by the public · due to a change in the policymaker's preferences (шалтгаан 1)"
+    },
+    {
+     "en": "It should be interpreted as a random, transitory deviation from the \"usual\" conduct of monetary policy as anticipated by the public, due to a change in the policymaker's preferences, a response to an unusual unanticipated event, or, simply, an error in the implementation of monetary policy.",
+     "mn": "Үүнийг бодлого боловсруулагчийн хүсэл сонирхлын өөрчлөлт, ер бусын гэнэтийн үйл явдалд үзүүлсэн хариу, эсвэл зүгээр л бодлогын хэрэгжилтийн алдаанаас үүдэн, олон нийтийн хүлээж буй \"ердийн\" бодлогын явуулгаас санамсаргүй, түр зуурын хазайлт гэж тайлбарлах ёстой.",
+     "added": "a response to an unusual unanticipated event · or, simply, an error in the implementation (шалтгаан 2, 3)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch02s4-l02",
+   "page": 25,
+   "full": "Even if one views those shocks as empirically unimportant, the analysis of their effects helps uncover how monetary policy interventions are transmitted to the economy under different sets of assumptions about the structure of the latter.",
+   "layers": [
+    {
+     "en": "The analysis of their effects helps uncover how interventions are transmitted.",
+     "mn": "Тэдгээрийн нөлөөний шинжилгээ арга хэмжээ хэрхэн дамждагийг илрүүлэхэд тусална.",
+     "added": "гол цөм: The analysis + helps uncover (илрүүлэхэд тусална) + how ..."
+    },
+    {
+     "en": "The analysis of their effects helps uncover how monetary policy interventions are transmitted to the economy.",
+     "mn": "Тэдгээрийн нөлөөний шинжилгээ мөнгөний бодлогын арга хэмжээ эдийн засагт хэрхэн дамждагийг илрүүлэхэд тусална.",
+     "added": "monetary policy · to the economy"
+    },
+    {
+     "en": "Even if one views those shocks as empirically unimportant, the analysis of their effects helps uncover how monetary policy interventions are transmitted to the economy under different sets of assumptions about the structure of the latter.",
+     "mn": "Эдгээр цочролыг эмпирик талаасаа ач холбогдолгүй гэж үзсэн ч тэдгээрийн нөлөөний шинжилгээ нь эдийн засгийн бүтцийн талаарх өөр өөр таамаглалын дор мөнгөний бодлогын арга хэмжээ эдийн засагт хэрхэн дамждагийг илрүүлэхэд тусалдаг.",
+     "added": "Even if one views ... as empirically unimportant · under different sets of assumptions about the structure of the latter"
+    }
+   ]
+  },
+  {
+   "id": "g-ch02s4-l03",
+   "page": 30,
+   "full": "Hence, in response to an exogenous monetary policy shock, and as long as ρm > 0 (the empirically relevant case, given the observed positive autocorrelation of money growth), the price level should respond more than one-for-one with the increase in the money supply, a prediction that contrasts starkly with the sluggish response of the price level observed in empirical estimates of the effects of monetary policy shocks as discussed in chapter 1.",
+   "layers": [
+    {
+     "en": "The price level should respond more than one-for-one with the increase in the money supply.",
+     "mn": "Үнийн түвшин мөнгөний нийлүүлэлтийн өсөлтөөс илүү хурдтай (1:1-ээс их) хариу үзүүлэх ёстой.",
+     "added": "гол цөм: The price level + should respond + more than one-for-one with ..."
+    },
+    {
+     "en": "Hence, in response to an exogenous monetary policy shock, and as long as ρm > 0, the price level should respond more than one-for-one with the increase in the money supply.",
+     "mn": "Тиймээс гадаад мөнгөний бодлогын цочролд, ρm > 0 л бол, үнийн түвшин мөнгөний нийлүүлэлтийн өсөлтөөс илүү хариу үзүүлэх ёстой.",
+     "added": "Hence · in response to an exogenous monetary policy shock · as long as ρm > 0 (нөхцөл)"
+    },
+    {
+     "en": "Hence, in response to an exogenous monetary policy shock, and as long as ρm > 0, the price level should respond more than one-for-one with the increase in the money supply, a prediction that contrasts starkly with the sluggish response of the price level.",
+     "mn": "Тиймээс ... үнийн түвшин мөнгөний нийлүүлэлтийн өсөлтөөс илүү хариу үзүүлэх ёстой бөгөөд энэ таамаглал үнийн түвшний удаан хариу үйлдэлтэй эрс зөрчилддөг.",
+     "added": "a prediction that contrasts starkly with (эрс зөрчилддөг таамаглал)"
+    },
+    {
+     "en": "Hence, in response to an exogenous monetary policy shock, and as long as ρm > 0 (the empirically relevant case, given the observed positive autocorrelation of money growth), the price level should respond more than one-for-one with the increase in the money supply, a prediction that contrasts starkly with the sluggish response of the price level observed in empirical estimates of the effects of monetary policy shocks as discussed in chapter 1.",
+     "mn": "Тиймээс гадаад мөнгөний бодлогын цочролд, ρm > 0 л бол (мөнгөний өсөлтийн эерэг автокорреляцийг харгалзвал эмпирик хувьд хамааралтай тохиолдол), үнийн түвшин мөнгөний нийлүүлэлтийн өсөлтөөс илүү хариу үзүүлэх ёстой бөгөөд энэ нь 1-р бүлэгт авч үзсэн бодлогын цочролын нөлөөний эмпирик үнэлгээнд ажиглагдсан үнийн түвшний удаан хариу үйлдэлтэй эрс зөрчилддөг.",
+     "added": "(the empirically relevant case, ...) · observed in empirical estimates ... as discussed in chapter 1"
+    }
+   ]
+  }
+ ]
+}

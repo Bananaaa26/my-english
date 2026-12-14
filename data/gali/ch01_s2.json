@@ -1,0 +1,221 @@
+{
+ "id": "ch01_s2",
+ "type": "gali",
+ "chapter": 1,
+ "section": "1.2",
+ "title": "1.2 The New Keynesian Model: Main Elements and Features",
+ "title_mn": "1.2 Шинэ Кейнсийн загвар: гол элемент, онцлогууд",
+ "pages": "5–10",
+ "terms": [
+  {
+   "id": "g-ch01s2-t01",
+   "term": "monopolistic competition",
+   "mn": "монополь өрсөлдөөн",
+   "explain_mn": "Пүүс бүр өөрийн ялгаатай бүтээгдэхүүний үнийг өөрөө тогтоодог, гэхдээ олон өрсөлдөгчтэй зах зээл; NK загварын үнэ тогтоох суурь.",
+   "quote": "Prices and/or wages are set by private economic agents in order to maximize their objectives, as opposed to being determined by an anonymous Walrasian auctioneer seeking to clear all markets.",
+   "in_quote": "set by private economic agents",
+   "page": 5
+  },
+  {
+   "id": "g-ch01s2-t02",
+   "term": "nominal rigidities",
+   "mn": "нэрлэсэн хатуу байдал (үнэ, цалин удаан өөрчлөгдөх)",
+   "explain_mn": "Үнэ, цалин цочролд шууд дасан зохицож чадахгүй байх; мөнгөний бодлого бодит нөлөөтэй байх гол шалтгаан.",
+   "quote": "The presence of nominal rigidities and the implied real effects of monetary policy are two distinctive ingredients of New Keynesian models.",
+   "in_quote": "nominal rigidities",
+   "page": 6
+  },
+  {
+   "id": "g-ch01s2-t03",
+   "term": "sticky wages",
+   "mn": "хатуу (удаан өөрчлөгддөг) цалин",
+   "explain_mn": "Нэрлэсэн цалин гэрээ, хэлэлцээрийн улмаас удаан шинэчлэгддэг байх; хөдөлмөрийн зах зээл дээрх нэрлэсэн хатуу байдал.",
+   "quote": "The same kind of friction applies to workers—or the unions that represent them—in the presence of sticky wages.",
+   "in_quote": "sticky wages",
+   "page": 5
+  },
+  {
+   "id": "g-ch01s2-t04",
+   "term": "natural equilibrium",
+   "mn": "байгалийн тэнцвэр",
+   "explain_mn": "Нэрлэсэн хатуу байдал байхгүй (үнэ бүрэн уян) үед бий болох тэнцвэр; урт хугацаанд эдийн засаг үүн рүү буцна.",
+   "quote": "In the long run, however, all prices and wages adjust, and the economy reverts back to its natural equilibrium, that is, the equilibrium that would prevail in the absence of nominal rigidities.",
+   "in_quote": "natural equilibrium",
+   "page": 6
+  },
+  {
+   "id": "g-ch01s2-t05",
+   "term": "menu costs",
+   "mn": "цэсийн зардал (үнэ өөрчлөх зардал)",
+   "explain_mn": "Үнэ өөрчлөхөд гардаг жижиг зардал (шинэ үнийн хуудас хэвлэх г.м.); бага ч гэсэн үнийг хатуу болгож чадна.",
+   "quote": "The emphasis of much of that work was instead on providing microfoundations, based on the presence of small menu costs, for the stickiness of prices and the resulting monetary non-neutralities.",
+   "in_quote": "menu costs",
+   "page": 6
+  },
+  {
+   "id": "g-ch01s2-t06",
+   "term": "staggered contracts",
+   "mn": "ээлжилсэн (давхцаагүй) гэрээнүүд",
+   "explain_mn": "Цалин, үнийн гэрээнүүд нэг зэрэг биш, өөр өөр хугацаанд шинэчлэгдэх; мөнгөний бодлогын нөлөөг удаан үргэлжлүүлдэг.",
+   "quote": "Other papers emphasized the persistent effects of monetary policy on output, and the role that staggered contracts played in generating that persistence.",
+   "in_quote": "staggered contracts",
+   "page": 6
+  },
+  {
+   "id": "g-ch01s2-t07",
+   "term": "Lucas critique",
+   "mn": "Лукасын шүүмжлэл",
+   "explain_mn": "Бодлого өөрчлөгдөхөд хүмүүсийн хүлээлт, зан төлөв өөрчлөгдөх тул хуучин өгөгдлөөс тооцсон хялбаршуулсан хамаарлаар бодлогыг үнэлж болохгүй гэсэн санаа.",
+   "quote": "Furthermore, those models are arguably suited for the analysis and comparison of alternative monetary regimes without being subject to the Lucas critique.",
+   "in_quote": "Lucas critique",
+   "page": 6
+  },
+  {
+   "id": "g-ch01s2-t08",
+   "term": "downward nominal wage rigidity",
+   "mn": "нэрлэсэн цалингийн доош хатуу байдал",
+   "explain_mn": "Пүүсүүд нэрлэсэн цалинг бууруулахаас зайлсхийдэг тул цалин өсөхөөсөө илүү буурахдаа хатуу байх үзэгдэл.",
+   "quote": "The multicountry study of Dickens et al. (2007) uncovers evidence of significant downward nominal and real wage rigidities in most of the countries in their sample.",
+   "in_quote": "downward nominal",
+   "page": 8
+  },
+  {
+   "id": "g-ch01s2-t09",
+   "term": "structural vector autoregression (SVAR)",
+   "mn": "бүтцийн вектор авторегресс (SVAR)",
+   "explain_mn": "Олон хувьсагчийн хугацааны цуваа загвар; таних нөхцөл тавьж гадаад бодлогын цочролыг ялгаж, түүний нөлөөг тооцдог.",
+   "quote": "While alternative approaches have been pursued in order to meet that challenge, much of the recent literature has relied on time series econometrics techniques and, in particular, on structural (or identified) vector autoregressions.",
+   "in_quote": "vector autoregressions",
+   "page": 8
+  },
+  {
+   "id": "g-ch01s2-t10",
+   "term": "liquidity effect",
+   "mn": "хөрвөх чадварын нөлөө",
+   "explain_mn": "Мөнгөний нийлүүлэлт буурахад нэрлэсэн хүү өсөх (сөрөг хамт хөдөлгөөн) үзэгдэл; сонгодог загварын таамаглалтай зөрчилддөг.",
+   "quote": "The observed negative comovement between money supply and nominal interest rates is known as the \"liquidity effect.\"",
+   "in_quote": "liquidity effect",
+   "page": 10
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch01s2-p01",
+   "pattern": "Despite ..., there are ...",
+   "mn": "...-ыг үл харгалзан ... байдаг",
+   "example": "Despite their different assumptions, there are important similarities between the two models.",
+   "example_mn": "Өөр өөр таамаглалтай ч гэсэн хоёр загварын хооронд чухал ижил төстэй тал бий.",
+   "blank": "Despite",
+   "page": 5
+  },
+  {
+   "id": "g-ch01s2-p02",
+   "pattern": "..., as opposed to ...",
+   "mn": "..., ...-аас ялгаатай нь",
+   "example": "Prices are set by firms, as opposed to being determined by the market as a whole.",
+   "example_mn": "Үнийг зах зээл бүхэлдээ бус, пүүсүүд өөрсдөө тогтоодог.",
+   "blank": "as opposed to",
+   "page": 5
+  },
+  {
+   "id": "g-ch01s2-p03",
+   "pattern": "X makes room for Y",
+   "mn": "X нь Y-д боломж (орон зай) нээдэг",
+   "example": "Price stickiness makes room for an active role of monetary policy.",
+   "example_mn": "Үнийн хатуу байдал мөнгөний бодлогын идэвхтэй үүрэгт орон зай нээдэг.",
+   "blank": "makes room for",
+   "page": 6
+  },
+  {
+   "id": "g-ch01s2-p04",
+   "pattern": "X called into question Y",
+   "mn": "X нь Y-д эргэлзээ төрүүлсэн",
+   "example": "The new data called into question the conventional view of price setting.",
+   "example_mn": "Шинэ өгөгдөл үнэ тогтоолтын уламжлалт үзэлд эргэлзээ төрүүлсэн.",
+   "blank": "called into question",
+   "page": 7
+  },
+  {
+   "id": "g-ch01s2-p05",
+   "pattern": "It is worth mentioning that ...",
+   "mn": "...-ыг дурдах нь зүйтэй",
+   "example": "It is worth mentioning that services show the largest degree of price rigidity.",
+   "example_mn": "Үйлчилгээний үнэ хамгийн их хатуу байдгийг дурдах нь зүйтэй.",
+   "blank": "It is worth mentioning that",
+   "page": 7
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch01s2-l01",
+   "page": 5,
+   "full": "The New Keynesian modeling approach, however, combines the DSGE structure characteristic of RBC models with assumptions that depart from those found in classical monetary models.",
+   "layers": [
+    {
+     "en": "The approach combines the DSGE structure with assumptions.",
+     "mn": "Энэ хандлага DSGE бүтцийг таамаглалуудтай хослуулдаг.",
+     "added": "гол цөм: The approach (юу) + combines (хослуулдаг) + X with Y"
+    },
+    {
+     "en": "The New Keynesian modeling approach combines the DSGE structure characteristic of RBC models with assumptions.",
+     "mn": "Шинэ Кейнсийн загварчлалын хандлага RBC загварт хэвшсэн DSGE бүтцийг таамаглалуудтай хослуулдаг.",
+     "added": "New Keynesian modeling · characteristic of RBC models (ямар бүтэц)"
+    },
+    {
+     "en": "The New Keynesian modeling approach, however, combines the DSGE structure characteristic of RBC models with assumptions that depart from those found in classical monetary models.",
+     "mn": "Гэвч Шинэ Кейнсийн загварчлалын хандлага RBC загварт хэвшсэн DSGE бүтцийг сонгодог мөнгөний загваруудынхаас ялгаатай таамаглалуудтай хослуулдаг.",
+     "added": "however · that depart from those found in classical monetary models (ямар таамаглал)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch01s2-l02",
+   "page": 8,
+   "full": "Thus, simple correlations of interest rates (or the money supply) on output or other real variables cannot be used as evidence of non-neutralities, for the direction of causality may go, fully or in part, from movements in the real variable (resulting from nonmonetary forces) to the monetary variable.",
+   "layers": [
+    {
+     "en": "Simple correlations cannot be used as evidence.",
+     "mn": "Энгийн корреляцийг нотолгоо болгон ашиглаж болохгүй.",
+     "added": "гол цөм: Simple correlations + cannot be used as (ашиглаж болохгүй) + evidence"
+    },
+    {
+     "en": "Simple correlations of interest rates on output cannot be used as evidence of non-neutralities.",
+     "mn": "Хүү ба үйлдвэрлэлийн хоорондох энгийн корреляцийг мөнгөний бодит нөлөөний нотолгоо болгож болохгүй.",
+     "added": "of interest rates on output · of non-neutralities"
+    },
+    {
+     "en": "Simple correlations of interest rates on output cannot be used as evidence of non-neutralities, for the direction of causality may go from the real variable to the monetary variable.",
+     "mn": "Хүү ба үйлдвэрлэлийн энгийн корреляцийг нотолгоо болгож болохгүй, учир нь шалтгаан-үр дагаврын чиглэл бодит хувьсагчаас мөнгөний хувьсагч руу байж болно.",
+     "added": "for (учир нь) the direction of causality may go from ... to ..."
+    },
+    {
+     "en": "Thus, simple correlations of interest rates (or the money supply) on output or other real variables cannot be used as evidence of non-neutralities, for the direction of causality may go, fully or in part, from movements in the real variable (resulting from nonmonetary forces) to the monetary variable.",
+     "mn": "Тиймээс хүү (эсвэл мөнгөний нийлүүлэлт) ба үйлдвэрлэл эсвэл бусад бодит хувьсагчийн энгийн корреляцийг мөнгөний бодит нөлөөний нотолгоо болгож болохгүй, учир нь шалтгаан-үр дагаврын чиглэл бүрэн буюу хэсэгчлэн бодит хувьсагчийн (мөнгөний бус хүчин зүйлээс үүдсэн) хөдөлгөөнөөс мөнгөний хувьсагч руу чиглэж болно.",
+     "added": "Thus · (or the money supply) · or other real variables · fully or in part · (resulting from nonmonetary forces)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch01s2-l03",
+   "page": 10,
+   "full": "That estimated sluggish response of prices to the policy tightening is generally interpreted as evidence of substantial price rigidities.",
+   "layers": [
+    {
+     "en": "That response is interpreted as evidence.",
+     "mn": "Тэр хариу үйлдлийг нотолгоо гэж тайлбарладаг.",
+     "added": "гол цөм: That response + is interpreted as (гэж тайлбарлагддаг) + evidence"
+    },
+    {
+     "en": "That estimated sluggish response of prices to the policy tightening is interpreted as evidence.",
+     "mn": "Бодлогын чангаралтад үнийн үзүүлсэн тооцоолсон удаан хариу үйлдлийг нотолгоо гэж тайлбарладаг.",
+     "added": "estimated sluggish (тооцоолсон удаан) · of prices to the policy tightening"
+    },
+    {
+     "en": "That estimated sluggish response of prices to the policy tightening is generally interpreted as evidence of substantial price rigidities.",
+     "mn": "Бодлогын чангаралтад үнийн үзүүлсэн тооцоолсон удаан хариу үйлдлийг ерөнхийдөө үнийн ихээхэн хатуу байдлын нотолгоо гэж тайлбарладаг.",
+     "added": "generally · of substantial price rigidities"
+    }
+   ]
+  }
+ ]
+}

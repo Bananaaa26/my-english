@@ -1,0 +1,216 @@
+{
+ "id": "ch03_s3",
+ "type": "gali",
+ "chapter": 3,
+ "section": "3.3",
+ "title": "3.3 Equilibrium",
+ "title_mn": "3.3 Тэнцвэр",
+ "pages": "57–64",
+ "terms": [
+  {
+   "id": "g-ch03s3-t01",
+   "term": "demand shifter",
+   "mn": "эрэлтийн шилжүүлэгч (цочрол)",
+   "explain_mn": "Хүү өөрчлөгдөөгүй ч нийт эрэлтийг шилжүүлдэг гадаад хүчин зүйл; энд сонголтын цочрол z.",
+   "quote": "Combining the latter with (12) yields an expression for current (log) output as a function of the latter's expected one-period-ahead value, the real interest rate, and the demand shifter:",
+   "in_quote": "demand shifter",
+   "page": 58
+  },
+  {
+   "id": "g-ch03s3-t02",
+   "term": "price dispersion",
+   "mn": "үнийн тархалт",
+   "explain_mn": "Пүүсүүдийн үнийн хоорондын ялгаа; үнэ хатуу үед инфляци үүнийг нэмэгдүүлж нөөцийн буруу хуваарилалт үүсгэнэ.",
+   "quote": "where dt ≡ … is a measure of price (and, hence, output) dispersion across firms.",
+   "in_quote": "dispersion across firms",
+   "page": 59
+  },
+  {
+   "id": "g-ch03s3-t03",
+   "term": "constant returns to scale",
+   "mn": "масштабын тогтмол өгөөж",
+   "explain_mn": "Бүх орцыг хоёр дахин нэмэхэд гарц яг хоёр дахин өсөх технологи; энд α = 0 үед ахиу зардал бүх пүүст ижил.",
+   "quote": "Notice that under the assumption of constant returns to scale (α = 0), marginal cost is independent of the level of production and, hence, it is common across firms",
+   "in_quote": "constant returns to scale",
+   "page": 60
+  },
+  {
+   "id": "g-ch03s3-t04",
+   "term": "recursive equation",
+   "mn": "рекурсив тэгшитгэл",
+   "explain_mn": "Хувьсагчийн өнөөгийн утгыг өөрийнх нь ирээдүйн (эсвэл өмнөх) утгаар илэрхийлсэн тэгшитгэл; хязгааргүй нийлбэрийг товчилно.",
+   "quote": "The above expression for p∗t can be rewritten as a recursive equation:",
+   "in_quote": "recursive equation",
+   "page": 60
+  },
+  {
+   "id": "g-ch03s3-t05",
+   "term": "real marginal cost",
+   "mn": "бодит ахиу зардал",
+   "explain_mn": "Нэрлэсэн ахиу зардлыг үнийн түвшинд харьцуулсан хэмжээ (mc = ψ − p); NKPC-д инфляцийн хөдөлгөгч хүч.",
+   "quote": "Defining the (log) average real marginal cost as mct = ψt − pt and noting that mct = −µt we can write (17) as:",
+   "in_quote": "real marginal cost",
+   "page": 61
+  },
+  {
+   "id": "g-ch03s3-t06",
+   "term": "market power",
+   "mn": "зах зээлийн эрх мэдэл",
+   "explain_mn": "Пүүс үнийг ахиу зардлаас дээгүүр тогтоох чадвар; монополь өрсөлдөөнд гарцыг үр ашигтай түвшнээс доош буулгадаг.",
+   "quote": "The presence of market power by firms has the effect of lowering the average level of output, without affecting its response to changes in technology.",
+   "in_quote": "market power",
+   "page": 62
+  },
+  {
+   "id": "g-ch03s3-t07",
+   "term": "natural level of output",
+   "mn": "гарцын байгалийн түвшин",
+   "explain_mn": "Үнэ бүрэн уян байх үеийн тэнцвэрийн гарц (y^n); мөнгөний бодлогоос хамаарахгүй.",
+   "quote": "Defining the natural level of output, denoted by ynt, as the equilibrium level of output under flexible prices, and evaluating (18) at the flexible price equilibrium yields:",
+   "in_quote": "natural level of output",
+   "page": 62
+  },
+  {
+   "id": "g-ch03s3-t08",
+   "term": "markup gap",
+   "mn": "нэмэгдлийн зөрүү",
+   "explain_mn": "Дундаж нэмэгдлийн хүссэн нэмэгдлээс хазайх хазайлт; гарцын зөрүүтэй пропорциональ (эсрэг тэмдэгтэй).",
+   "quote": "that is, the markup gap is proportional to the log deviation of output from its flexible price counterpart.",
+   "in_quote": "markup gap",
+   "page": 62
+  },
+  {
+   "id": "g-ch03s3-t09",
+   "term": "dynamic IS equation (DIS)",
+   "mn": "динамик IS тэгшитгэл",
+   "explain_mn": "Гарцын зөрүүг түүний ирээдүйн хүлээгдэж буй утга ба бодит хүүгийн байгалийн хүүнээс хазайлттай холбоно; Эйлерийн тэгшитгэлээс гарна.",
+   "quote": "Henceforth (23) is referred to as the dynamic IS equation (or DIS, for short).",
+   "in_quote": "dynamic IS equation",
+   "page": 63
+  },
+  {
+   "id": "g-ch03s3-t10",
+   "term": "nonpolicy block",
+   "mn": "бодлогын бус блок",
+   "explain_mn": "NKPC, DIS ба байгалийн хүүгийн процессоос бүрдэх, бодлогын дүрэм нэмж байж хаагддаг загварын хэсэг.",
+   "quote": "Equations (22) and (23), together with an equilibrium process for the natural rate rnt (given by (24) under the assumptions made above), constitute the nonpolicy block of the basic New Keynesian model.",
+   "in_quote": "nonpolicy block",
+   "page": 63
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch03s3-p01",
+   "pattern": "X has little in common with Y",
+   "mn": "X нь Y-тэй төдийлөн төстэй зүйлгүй",
+   "example": "The mechanism in this model has little in common with the classical one.",
+   "example_mn": "Энэ загварын механизм сонгодог загварынхтай төдийлөн төстэй зүйлгүй.",
+   "blank": "has little in common with",
+   "page": 61
+  },
+  {
+   "id": "g-ch03s3-p02",
+   "pattern": "in light of ...",
+   "mn": "...-ыг харгалзан",
+   "example": "Firms adjust their prices in light of expected cost conditions.",
+   "example_mn": "Пүүсүүд хүлээгдэж буй зардлын нөхцөлийг харгалзан үнээ өөрчилдөг.",
+   "blank": "in light of",
+   "page": 61
+  },
+  {
+   "id": "g-ch03s3-p03",
+   "pattern": "By contrast, ...",
+   "mn": "Үүний эсрэгээр, ...",
+   "example": "By contrast, in the classical economy prices adjust instantly.",
+   "example_mn": "Үүний эсрэгээр, сонгодог эдийн засагт үнэ шууд дасан зохицдог.",
+   "blank": "By contrast",
+   "page": 61
+  },
+  {
+   "id": "g-ch03s3-p04",
+   "pattern": "X has the effect of -ing ...",
+   "mn": "X нь ...-х нөлөөтэй",
+   "example": "Higher markups have the effect of lowering average output.",
+   "example_mn": "Өндөр нэмэгдэл дундаж гарцыг бууруулах нөлөөтэй.",
+   "blank": "have the effect of",
+   "page": 62
+  },
+  {
+   "id": "g-ch03s3-p05",
+   "pattern": "In order to close the model, ...",
+   "mn": "Загварыг хаахын (бүрэн болгохын) тулд ...",
+   "example": "In order to close the model, we need a rule for the nominal interest rate.",
+   "example_mn": "Загварыг бүрэн болгохын тулд нэрлэсэн хүүгийн дүрэм хэрэгтэй.",
+   "blank": "In order to close the model",
+   "page": 64
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch03s3-l01",
+   "page": 61,
+   "full": "Thus, in the present model, inflation results from the aggregate consequences of purposeful price-setting decisions by firms, which adjust their prices in light of current and anticipated cost conditions.",
+   "layers": [
+    {
+     "en": "Inflation results from price-setting decisions.",
+     "mn": "Инфляци үнэ тогтоох шийдвэрүүдээс үүсдэг.",
+     "added": "гол цөм: Inflation + results from (-аас үүсдэг) + decisions"
+    },
+    {
+     "en": "Inflation results from the aggregate consequences of purposeful price-setting decisions by firms.",
+     "mn": "Инфляци пүүсүүдийн зорилготой үнэ тогтоох шийдвэрүүдийн нэгдсэн үр дагавраас үүсдэг.",
+     "added": "the aggregate consequences of · purposeful · by firms"
+    },
+    {
+     "en": "Thus, in the present model, inflation results from the aggregate consequences of purposeful price-setting decisions by firms, which adjust their prices in light of current and anticipated cost conditions.",
+     "mn": "Тиймээс энэ загварт инфляци нь одоогийн болон хүлээгдэж буй зардлын нөхцөлийг харгалзан үнээ өөрчилдөг пүүсүүдийн зорилготой үнэ тогтоох шийдвэрүүдийн нэгдсэн үр дагавраас үүсдэг.",
+     "added": "Thus, in the present model · which adjust their prices in light of current and anticipated cost conditions"
+    }
+   ]
+  },
+  {
+   "id": "g-ch03s3-l02",
+   "page": 61,
+   "full": "Thus, inflation will be positive when firms expect average markups to be below their desired level µ, for in that case firms that have the opportunity to reset prices will, on average, choose a price above the economy's average price level in order to realign their markup closer to its desired level.",
+   "layers": [
+    {
+     "en": "Inflation will be positive when firms expect average markups to be below their desired level.",
+     "mn": "Пүүсүүд дундаж нэмэгдэл хүссэн түвшнээс доогуур байна гэж хүлээж байвал инфляци эерэг байна.",
+     "added": "гол цөм: Inflation will be positive + when ... (хэзээ)"
+    },
+    {
+     "en": "Inflation will be positive when firms expect average markups to be below their desired level, for in that case firms will choose a price above the economy's average price level.",
+     "mn": "... инфляци эерэг байна, учир нь тэр үед пүүсүүд эдийн засгийн дундаж үнээс дээгүүр үнэ сонгоно.",
+     "added": "for in that case (учир нь тэр үед) firms will choose a price above ..."
+    },
+    {
+     "en": "Thus, inflation will be positive when firms expect average markups to be below their desired level µ, for in that case firms that have the opportunity to reset prices will, on average, choose a price above the economy's average price level in order to realign their markup closer to its desired level.",
+     "mn": "Тиймээс пүүсүүд дундаж нэмэгдэл хүссэн µ түвшнээс доогуур байна гэж хүлээж байвал инфляци эерэг байна, учир нь тэр үед үнээ шинэчлэх боломжтой пүүсүүд нэмэгдлээ хүссэн түвшинд нь ойртуулахын тулд дунджаар эдийн засгийн дундаж үнээс дээгүүр үнэ сонгоно.",
+     "added": "that have the opportunity to reset prices · on average · in order to realign their markup closer to its desired level (зорилго)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch03s3-l03",
+   "page": 64,
+   "full": "Thus, and in contrast with the baseline classical model analyzed in chapter 2, the presence of sticky prices implies that the equilibrium path of real variables cannot be determined independently of monetary policy.",
+   "layers": [
+    {
+     "en": "Sticky prices imply that real variables cannot be determined independently of monetary policy.",
+     "mn": "Хатуу үнэ нь бодит хувьсагчдыг мөнгөний бодлогоос хамааралгүйгээр тодорхойлох боломжгүй гэсэн үг.",
+     "added": "гол цөм: Sticky prices + imply that (гэсэн үг) + ..."
+    },
+    {
+     "en": "The presence of sticky prices implies that the equilibrium path of real variables cannot be determined independently of monetary policy.",
+     "mn": "Хатуу үнэ байгаа нь бодит хувьсагчдын тэнцвэрийн замыг мөнгөний бодлогоос хамааралгүйгээр тодорхойлох боломжгүй гэсэн үг.",
+     "added": "The presence of · the equilibrium path of"
+    },
+    {
+     "en": "Thus, and in contrast with the baseline classical model analyzed in chapter 2, the presence of sticky prices implies that the equilibrium path of real variables cannot be determined independently of monetary policy.",
+     "mn": "Тиймээс 2-р бүлэгт шинжилсэн сонгодог загвараас ялгаатай нь хатуу үнэ байгаа нь бодит хувьсагчдын тэнцвэрийн замыг мөнгөний бодлогоос хамааралгүйгээр тодорхойлох боломжгүй гэсэн үг.",
+     "added": "Thus, and in contrast with the baseline classical model analyzed in chapter 2"
+    }
+   ]
+  }
+ ]
+}

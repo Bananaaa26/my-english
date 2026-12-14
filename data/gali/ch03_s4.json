@@ -1,0 +1,221 @@
+{
+ "id": "ch03_s4",
+ "type": "gali",
+ "chapter": 3,
+ "section": "3.4",
+ "title": "3.4 Equilibrium Dynamics under Alternative Monetary Policy Rules",
+ "title_mn": "3.4 Өөр өөр бодлогын дүрмийн үеийн тэнцвэрийн динамик",
+ "pages": "64–80",
+ "terms": [
+  {
+   "id": "g-ch03s4-t01",
+   "term": "contractionary monetary policy shock",
+   "mn": "агшаах (хумих) мөнгөний бодлогын цочрол",
+   "explain_mn": "Нэрлэсэн хүүг гэнэт өсгөдөг цочрол; эсрэгээрээ expansionary — тэлэх цочрол.",
+   "quote": "interpreted as a contractionary (expansionary) monetary policy shock, leading to a rise (decline) in the nominal interest rate",
+   "in_quote": "contractionary",
+   "page": 64
+  },
+  {
+   "id": "g-ch03s4-t02",
+   "term": "Taylor rule",
+   "mn": "Тейлорын дүрэм",
+   "explain_mn": "Бодлогын хүүг инфляци ба гарцын зөрүүнд системтэй хариу өгөх энгийн дүрэм; Greenspan үеийн ФРС-ийн бодлогыг сайн тайлбарладаг.",
+   "quote": "The specification of interest rate rule (26) is broadly consistent with the rule proposed by Taylor (1993, 1999) as a good description of Fed monetary policy under the tenure of Chairman Greenspan, and widely known as the \"Taylor rule.\"",
+   "in_quote": "Taylor rule",
+   "page": 64
+  },
+  {
+   "id": "g-ch03s4-t03",
+   "term": "non-predetermined variable",
+   "mn": "урьдчилан тогтоогдоогүй (үсрэх) хувьсагч",
+   "explain_mn": "Тухайн үед шууд дасан зохицож чаддаг (жишээ нь инфляци, гарцын зөрүү) хувьсагч; өмнөх үеэс тогтоогдсон хөрөнгийн нөөцөөс ялгаатай.",
+   "quote": "Given that both the output gap and inflation are non-predetermined variables, the solution to (27) is locally unique, if and only if, AT has both eigenvalues within the unit circle.",
+   "in_quote": "non-predetermined variables",
+   "page": 65
+  },
+  {
+   "id": "g-ch03s4-t04",
+   "term": "method of undetermined coefficients",
+   "mn": "тодорхойгүй коэффициентийн арга",
+   "explain_mn": "Шийдийг шугаман хэлбэртэй (y = ψ·u) гэж таамаглаад тэгшитгэлд орлуулж коэффициентийг олох арга.",
+   "quote": "The method of undetermined coefficients can be used in order to solve for the economy's response to different exogenous shocks, under the assumption of a unique equilibrium.",
+   "in_quote": "method of undetermined coefficients",
+   "page": 65
+  },
+  {
+   "id": "g-ch03s4-t05",
+   "term": "necessary and sufficient condition",
+   "mn": "зайлшгүй бөгөөд хүрэлцээтэй нөхцөл",
+   "explain_mn": "Үр дүн биелэхэд заавал байх (зайлшгүй) бас дангаараа хангалттай (хүрэлцээтэй) нөхцөл.",
+   "quote": "Under the assumption of non-negative coefficients (φπ, φy) it can be shown that a necessary and sufficient condition for uniqueness is given by",
+   "in_quote": "necessary and sufficient condition",
+   "page": 65
+  },
+  {
+   "id": "g-ch03s4-t06",
+   "term": "basis point",
+   "mn": "суурь пункт (0.01%)",
+   "explain_mn": "Хүүгийн өөрчлөлтийг хэмжих нэгж; 100 суурь пункт = 1 хувийн пункт.",
+   "quote": "The shock takes the form of an increase of 25 basis points in εvt, which, in the absence of a further change induced by the response of inflation or the output gap, would imply an increase of 100 basis points in the annualized nominal rate, on impact.",
+   "in_quote": "basis points",
+   "page": 68
+  },
+  {
+   "id": "g-ch03s4-t07",
+   "term": "overshoot",
+   "mn": "хэтрүүлэн хариу үзүүлэх (шилжих)",
+   "explain_mn": "Хувьсагч шинэ урт хугацааны түвшнээсээ түр хугацаанд хэтэрч, дараа нь буцаж ирэх.",
+   "quote": "Note also that the negative response of the price level to the tightening of monetary policy builds up gradually, and is much more muted in the short run than that of the money supply, which instead overshoots its new permanent plateau.",
+   "in_quote": "overshoots",
+   "page": 68
+  },
+  {
+   "id": "g-ch03s4-t08",
+   "term": "impulse response",
+   "mn": "импульсийн хариу үйлдэл",
+   "explain_mn": "Нэг цочролын дараа хувьсагч цаг хугацааны туршид хэрхэн хариу үзүүлэхийг харуулах зам.",
+   "quote": "Nevertheless, and as emphasized in Christiano, Eichenbaum, and Evans (2005), among others, matching some of the quantitative features of the empirical impulse responses requires that the basic New Keynesian model be enriched in a variety of dimensions.",
+   "in_quote": "impulse responses",
+   "page": 69
+  },
+  {
+   "id": "g-ch03s4-t09",
+   "term": "discount factor shock",
+   "mn": "дисконтын хүчин зүйлийн цочрол",
+   "explain_mn": "Өрх ирээдүйтэй харьцуулахад өнөөдрийг хэр үнэлэхийг өөрчлөх цочрол; z буурахад хэрэглээ, эрэлт буурна.",
+   "quote": "Figure 3.2 displays the dynamic responses of different macro variables to a discount factor shock, in the form of a decrease in zt.",
+   "in_quote": "discount factor shock",
+   "page": 70
+  },
+  {
+   "id": "g-ch03s4-t10",
+   "term": "monetary targeting",
+   "mn": "мөнгөний нийлүүлэлтийн зорилт",
+   "explain_mn": "Төв банк мөнгөний нийлүүлэлтийн өсөлтийг зорилт болгох горим; үнийн түвшинд зорилт тавихтай дүйцэх нөлөөтэй.",
+   "quote": "Intuitively, the reason for the different effects of the discount rate shock under the monetary targeting rule is that the latter is effectively equivalent to an interest rate rule that targets the price level (as opposed to inflation).",
+   "in_quote": "monetary targeting",
+   "page": 79
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch03s4-p01",
+   "pattern": "X is broadly consistent with Y",
+   "mn": "X нь Y-тэй ерөнхийдөө нийцдэг",
+   "example": "The estimated rule is broadly consistent with the Taylor rule.",
+   "example_mn": "Үнэлсэн дүрэм Тейлорын дүрэмтэй ерөнхийдөө нийцдэг.",
+   "blank": "broadly consistent with",
+   "page": 64
+  },
+  {
+   "id": "g-ch03s4-p02",
+   "pattern": "X more than offsets Y",
+   "mn": "X нь Y-ийг давж нөхнө",
+   "example": "The fall in inflation more than offsets the direct effect of the shock.",
+   "example_mn": "Инфляцийн бууралт цочролын шууд нөлөөг давж нөхнө.",
+   "blank": "more than offsets",
+   "page": 67
+  },
+  {
+   "id": "g-ch03s4-p03",
+   "pattern": "..., on impact",
+   "mn": "..., цочролын эхний мөчид",
+   "example": "Output falls by half a percent on impact.",
+   "example_mn": "Цочролын эхний мөчид гарц хагас хувиар буурна.",
+   "blank": "on impact",
+   "page": 68
+  },
+  {
+   "id": "g-ch03s4-p04",
+   "pattern": "X falls short of Y",
+   "mn": "X нь Y-д хүрэхгүй (дутна)",
+   "example": "The response of output falls short of the technology response.",
+   "example_mn": "Гарцын хариу үйлдэл технологийн өөрчлөлтөд хүрэхгүй.",
+   "blank": "falls short of",
+   "page": 72
+  },
+  {
+   "id": "g-ch03s4-p05",
+   "pattern": "At first sight, ...",
+   "mn": "Анх харахад, ...",
+   "example": "At first sight, the two responses look similar.",
+   "example_mn": "Анх харахад хоёр хариу үйлдэл төстэй харагдана.",
+   "blank": "At first sight",
+   "page": 78
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch03s4-l01",
+   "page": 67,
+   "full": "But even in that case, the increase in vt has a contractionary effect on output, because the latter is inversely related to the real rate, which goes up unambiguously, as seen above.",
+   "layers": [
+    {
+     "en": "The increase in vt has a contractionary effect on output.",
+     "mn": "v-ийн өсөлт гарцад агшаах нөлөөтэй.",
+     "added": "гол цөм: The increase + has a contractionary effect on + output"
+    },
+    {
+     "en": "The increase in vt has a contractionary effect on output, because the latter is inversely related to the real rate.",
+     "mn": "v-ийн өсөлт гарцад агшаах нөлөөтэй, учир нь гарц бодит хүүтэй урвуу хамааралтай.",
+     "added": "because the latter is inversely related to the real rate"
+    },
+    {
+     "en": "But even in that case, the increase in vt has a contractionary effect on output, because the latter is inversely related to the real rate, which goes up unambiguously, as seen above.",
+     "mn": "Гэвч тэр тохиолдолд ч v-ийн өсөлт гарцад агшаах нөлөөтэй, учир нь гарц бодит хүүтэй урвуу хамааралтай бөгөөд дээр харсанчлан бодит хүү эргэлзээгүй өсдөг.",
+     "added": "But even in that case · which goes up unambiguously, as seen above"
+    }
+   ]
+  },
+  {
+   "id": "g-ch03s4-l02",
+   "page": 68,
+   "full": "In order to bring about the observed rise in the nominal interest rate, the central bank must engineer a large short-run reduction in the money supply.",
+   "layers": [
+    {
+     "en": "The central bank must engineer a reduction in the money supply.",
+     "mn": "Төв банк мөнгөний нийлүүлэлтийг бууруулах ёстой.",
+     "added": "гол цөм: The central bank + must engineer (зохион байгуулах ёстой) + a reduction"
+    },
+    {
+     "en": "The central bank must engineer a large short-run reduction in the money supply.",
+     "mn": "Төв банк мөнгөний нийлүүлэлтийг богино хугацаанд их хэмжээгээр бууруулах ёстой.",
+     "added": "large short-run"
+    },
+    {
+     "en": "In order to bring about the observed rise in the nominal interest rate, the central bank must engineer a large short-run reduction in the money supply.",
+     "mn": "Ажиглагдсан нэрлэсэн хүүгийн өсөлтийг бий болгохын тулд төв банк мөнгөний нийлүүлэлтийг богино хугацаанд их хэмжээгээр бууруулах ёстой.",
+     "added": "In order to bring about the observed rise in the nominal interest rate (зорилго)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch03s4-l03",
+   "page": 77,
+   "full": "Note, however, that the rise in the nominal rate does not prevent the real rate from declining persistently (due to higher expected inflation), leading in turn to an expansion in aggregate demand and output, as implied by (25), and, as a result, a persistent rise in inflation, which follows from (22).",
+   "layers": [
+    {
+     "en": "The rise in the nominal rate does not prevent the real rate from declining.",
+     "mn": "Нэрлэсэн хүүгийн өсөлт бодит хүүг буурахаас сэргийлж чадахгүй.",
+     "added": "гол цөм: X does not prevent Y from -ing (X нь Y-ийг ...-хаас сэргийлэхгүй)"
+    },
+    {
+     "en": "The rise in the nominal rate does not prevent the real rate from declining persistently (due to higher expected inflation).",
+     "mn": "Нэрлэсэн хүүгийн өсөлт бодит хүүг (хүлээгдэж буй инфляци өссөний улмаас) удаан буурахаас сэргийлж чадахгүй.",
+     "added": "persistently · (due to higher expected inflation)"
+    },
+    {
+     "en": "The rise in the nominal rate does not prevent the real rate from declining persistently (due to higher expected inflation), leading in turn to an expansion in aggregate demand and output.",
+     "mn": "... бодит хүү удаан буурч, улмаар нийт эрэлт, гарц тэлнэ.",
+     "added": "leading in turn to an expansion in aggregate demand and output"
+    },
+    {
+     "en": "Note, however, that the rise in the nominal rate does not prevent the real rate from declining persistently (due to higher expected inflation), leading in turn to an expansion in aggregate demand and output, as implied by (25), and, as a result, a persistent rise in inflation, which follows from (22).",
+     "mn": "Гэхдээ нэрлэсэн хүүгийн өсөлт бодит хүүг (хүлээгдэж буй инфляци өссөний улмаас) удаан буурахаас сэргийлж чадахгүй бөгөөд энэ нь (25)-д заасанчлан нийт эрэлт, гарцыг тэлж, үр дүнд нь (22)-оос гарахчлан инфляцийг удаан өсгөнө.",
+     "added": "Note, however · as implied by (25) · and, as a result, a persistent rise in inflation, which follows from (22)"
+    }
+   ]
+  }
+ ]
+}

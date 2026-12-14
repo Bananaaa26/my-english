@@ -1,0 +1,216 @@
+{
+ "id": "ch03_s2",
+ "type": "gali",
+ "chapter": 3,
+ "section": "3.2",
+ "title": "3.2 Firms",
+ "title_mn": "3.2 Пүүсүүд",
+ "pages": "55–57",
+ "terms": [
+  {
+   "id": "g-ch03s2-t01",
+   "term": "isoelastic demand schedule",
+   "mn": "тогтмол мэдрэмжтэй эрэлтийн муруй",
+   "explain_mn": "Үнийн мэдрэмж (ϵ) бүх цэгт ижил байх эрэлт: C(i) = (P(i)/P)^(−ϵ)·C.",
+   "quote": "All firms face an identical isoelastic demand schedule given by (1), and take the aggregate price level Pt and aggregate consumption index Ct as given.",
+   "in_quote": "isoelastic demand schedule",
+   "page": 55
+  },
+  {
+   "id": "g-ch03s2-t02",
+   "term": "average duration of a price",
+   "mn": "үнийн дундаж үргэлжлэх хугацаа",
+   "explain_mn": "Нэг үнэ өөрчлөгдөхгүй байх дундаж хугацаа = 1/(1−θ); жишээ нь θ = 0.75 бол 4 улирал.",
+   "quote": "As a result, the average duration of a price is given by",
+   "in_quote": "average duration of a price",
+   "page": 55
+  },
+  {
+   "id": "g-ch03s2-t03",
+   "term": "index of price stickiness (θ)",
+   "mn": "үнийн хатуу байдлын индекс (θ)",
+   "explain_mn": "Үе бүрт үнээ өөрчилж чадахгүй пүүсийн хувь; θ их байх тусам үнэ илүү хатуу.",
+   "quote": "In this context, θ becomes a natural index of price stickiness.",
+   "in_quote": "index of price stickiness",
+   "page": 55
+  },
+  {
+   "id": "g-ch03s2-t04",
+   "term": "weighted average",
+   "mn": "жигнэсэн дундаж",
+   "explain_mn": "Элемент бүрийг өөрийн жингээр үржүүлж нэмсэн дундаж; энд жин нь үнээ өөрчилсөн/өөрчлөөгүй пүүсийн хувь.",
+   "quote": "i.e., the current price level is a weighted average of last period's price level and the newly set price, all in logs, with the weights given by the fraction of firms that do not and do adjust prices, respectively.",
+   "in_quote": "weighted average",
+   "page": 56
+  },
+  {
+   "id": "g-ch03s2-t05",
+   "term": "reoptimizing firm",
+   "mn": "дахин оновчлох (үнээ шинэчлэх) пүүс",
+   "explain_mn": "Тухайн үед үнээ өөрчлөх боломж олдсон, ирээдүйн ашгийн өнөөгийн үнэ цэнийг максимумчлах үнийг сонгодог пүүс.",
+   "quote": "A firm reoptimizing in period t will choose the price P∗t that maximizes the current market value of the profits generated while that price remains effective.",
+   "in_quote": "reoptimizing",
+   "page": 56
+  },
+  {
+   "id": "g-ch03s2-t06",
+   "term": "stochastic discount factor",
+   "mn": "стохастик дисконтын хүчин зүйл",
+   "explain_mn": "Ирээдүйн мөнгөн урсгалыг өнөөдрийн үнэ цэнэд шилжүүлэх, ахиу ашигт байдлын харьцаанд суурилсан санамсаргүй хүчин зүйл.",
+   "quote": "… is the stochastic discount factor, Ct(·) is the (nominal) cost function, and Yt+k|t denotes output in period t + k for a firm that last reset its price in period t.",
+   "in_quote": "stochastic discount factor",
+   "page": 56
+  },
+  {
+   "id": "g-ch03s2-t07",
+   "term": "price markup",
+   "mn": "үнийн нэмэгдэл (маржин)",
+   "explain_mn": "Үнийг ахиу зардлаас хэр өндөр тогтоосныг харуулах харьцаа (P/MC); монополь эрх мэдлийн хэмжүүр.",
+   "quote": "That assumption, which is maintained throughout the analysis below, requires, in turn, that the average price markup is sufficiently large and/or that the shifts in demand resulting from a variety of shocks are not too large.",
+   "in_quote": "price markup",
+   "page": 56
+  },
+  {
+   "id": "g-ch03s2-t08",
+   "term": "desired (frictionless) markup",
+   "mn": "хүссэн (саадгүй) нэмэгдэл",
+   "explain_mn": "Үнэ бүрэн уян үед пүүсийн тогтоох нэмэгдэл M = ϵ/(ϵ−1); эрэлтийн мэдрэмжээс хамаарна.",
+   "quote": "Henceforth, M is often referred to as the \"desired,\" \"natural,\" or \"frictionless\" markup.",
+   "in_quote": "frictionless",
+   "page": 57
+  },
+  {
+   "id": "g-ch03s2-t09",
+   "term": "log-linearization",
+   "mn": "лог-шугаманчлал",
+   "explain_mn": "Шугаман бус тэгшитгэлийг тогтвортой төлөвийн орчимд логарифм хазайлтаар нэгдүгээр эрэмбийн ойролцоолох арга.",
+   "quote": "Next, the optimal price setting condition (10) is log-linearized around the perfect foresight zero inflation steady state.",
+   "in_quote": "log-linearized",
+   "page": 57
+  },
+  {
+   "id": "g-ch03s2-t10",
+   "term": "forward-looking price setting",
+   "mn": "ирээдүй рүү харсан үнэ тогтоолт",
+   "explain_mn": "Үнэ хатуу үед пүүс зөвхөн өнөөдрийн биш ирээдүйн хүлээгдэж буй ахиу зардлыг харгалзан үнээ тогтоодог.",
+   "quote": "Hence, and to the extent that prices are sticky (θ > 0), firms set prices in a forward-looking way.",
+   "in_quote": "forward-looking",
+   "page": 57
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch03s2-p01",
+   "pattern": "X results from the fact that Y",
+   "mn": "X нь Y-ээс үүдэлтэй",
+   "example": "Inflation results from the fact that some firms raise their prices.",
+   "example_mn": "Инфляци нь зарим пүүс үнээ өсгөдгөөс үүдэлтэй.",
+   "blank": "results from the fact that",
+   "page": 56
+  },
+  {
+   "id": "g-ch03s2-p02",
+   "pattern": "The previous equations make clear that ...",
+   "mn": "Өмнөх тэгшитгэлүүд ...-ыг тодорхой харуулж байна",
+   "example": "The previous equations make clear that expectations matter for inflation.",
+   "example_mn": "Өмнөх тэгшитгэлүүд хүлээлт инфляцид чухал гэдгийг тодорхой харуулж байна.",
+   "blank": "make clear that",
+   "page": 56
+  },
+  {
+   "id": "g-ch03s2-p03",
+   "pattern": "..., with the weights given by ...",
+   "mn": "..., жин нь ...-ээр өгөгдөнө",
+   "example": "Inflation is an average of sectoral rates, with the weights given by their shares.",
+   "example_mn": "Инфляци нь салбарын түвшнүүдийн дундаж бөгөөд жин нь тэдгээрийн эзлэх хувиар өгөгдөнө.",
+   "blank": "with the weights given by",
+   "page": 56
+  },
+  {
+   "id": "g-ch03s2-p04",
+   "pattern": "In the limiting case of X, Y collapses to Z",
+   "mn": "X хязгаарын тохиолдолд Y нь Z болж хялбарчлагдана",
+   "example": "In the limiting case of flexible prices, the condition collapses to a constant markup rule.",
+   "example_mn": "Уян үнийн хязгаарын тохиолдолд нөхцөл тогтмол нэмэгдлийн дүрэм болж хялбарчлагдана.",
+   "blank": "collapses to",
+   "page": 57
+  },
+  {
+   "id": "g-ch03s2-p05",
+   "pattern": "which allows us to interpret X as Y",
+   "mn": "энэ нь X-ийг Y гэж тайлбарлах боломж олгоно",
+   "example": "The parameter equals the markup, which allows us to interpret it as a measure of market power.",
+   "example_mn": "Параметр нэмэгдэлтэй тэнцүү бөгөөд энэ нь түүнийг зах зээлийн эрх мэдлийн хэмжүүр гэж тайлбарлах боломж олгоно.",
+   "blank": "allows us to interpret",
+   "page": 57
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch03s2-l01",
+   "page": 55,
+   "full": "Following the formalism proposed in Calvo (1983), each firm may reset its price only with probability 1−θ in any given period, independent of the time elapsed since it last adjusted its price.",
+   "layers": [
+    {
+     "en": "Each firm may reset its price only with probability 1−θ.",
+     "mn": "Пүүс бүр үнээ зөвхөн 1−θ магадлалтайгаар шинэчилж чадна.",
+     "added": "гол цөм: Each firm + may reset its price + only with probability 1−θ"
+    },
+    {
+     "en": "Each firm may reset its price only with probability 1−θ in any given period, independent of the time elapsed since it last adjusted its price.",
+     "mn": "Пүүс бүр аль ч үед, сүүлд үнээ өөрчилснөөс хойш хэр хугацаа өнгөрснөөс үл хамааран, үнээ зөвхөн 1−θ магадлалтайгаар шинэчилж чадна.",
+     "added": "in any given period · independent of the time elapsed since ..."
+    },
+    {
+     "en": "Following the formalism proposed in Calvo (1983), each firm may reset its price only with probability 1−θ in any given period, independent of the time elapsed since it last adjusted its price.",
+     "mn": "Калвогийн (1983) санал болгосон аргачлалыг дагаж, пүүс бүр аль ч үед, сүүлд үнээ өөрчилснөөс хойш хэр хугацаа өнгөрснөөс үл хамааран, үнээ зөвхөн 1−θ магадлалтайгаар шинэчилж чадна.",
+     "added": "Following the formalism proposed in Calvo (1983)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch03s2-l02",
+   "page": 56,
+   "full": "The previous equations make clear that, in the present setup, variations in the price level result from the fact that firms reoptimizing in any given period choose a price that differs from the economy's average price in the previous period.",
+   "layers": [
+    {
+     "en": "Variations in the price level result from the fact that firms choose a different price.",
+     "mn": "Үнийн түвшний өөрчлөлт пүүсүүд өөр үнэ сонгодгоос үүдэлтэй.",
+     "added": "гол цөм: Variations + result from the fact that + firms choose ..."
+    },
+    {
+     "en": "Variations in the price level result from the fact that firms reoptimizing in any given period choose a price that differs from the economy's average price in the previous period.",
+     "mn": "Үнийн түвшний өөрчлөлт нь тухайн үед үнээ шинэчилж буй пүүсүүд өмнөх үеийн дундаж үнээс өөр үнэ сонгодгоос үүдэлтэй.",
+     "added": "reoptimizing in any given period · that differs from the economy's average price in the previous period"
+    },
+    {
+     "en": "The previous equations make clear that, in the present setup, variations in the price level result from the fact that firms reoptimizing in any given period choose a price that differs from the economy's average price in the previous period.",
+     "mn": "Өмнөх тэгшитгэлүүдээс харахад, энэ тохиргоонд үнийн түвшний өөрчлөлт нь тухайн үед үнээ шинэчилж буй пүүсүүд өмнөх үеийн дундаж үнээс өөр үнэ сонгодгоос үүдэлтэй нь тодорхой байна.",
+     "added": "The previous equations make clear that · in the present setup"
+    }
+   ]
+  },
+  {
+   "id": "g-ch03s2-l03",
+   "page": 57,
+   "full": "In particular, they choose a price that corresponds to their desired markup over a weighted average of their current and expected (nominal) marginal costs, with the weights being proportional to the probability of the price remaining effective at each horizon, θk, times the cumulative discount factor, βk.",
+   "layers": [
+    {
+     "en": "They choose a price that corresponds to their desired markup.",
+     "mn": "Тэд хүссэн нэмэгдэлдээ тохирох үнийг сонгоно.",
+     "added": "гол цөм: They + choose a price + that corresponds to their desired markup"
+    },
+    {
+     "en": "They choose a price that corresponds to their desired markup over a weighted average of their current and expected (nominal) marginal costs.",
+     "mn": "Тэд одоогийн ба хүлээгдэж буй (нэрлэсэн) ахиу зардлынхаа жигнэсэн дундаж дээр хүссэн нэмэгдлээ нэмсэн үнийг сонгоно.",
+     "added": "over a weighted average of their current and expected (nominal) marginal costs"
+    },
+    {
+     "en": "In particular, they choose a price that corresponds to their desired markup over a weighted average of their current and expected (nominal) marginal costs, with the weights being proportional to the probability of the price remaining effective at each horizon, θk, times the cumulative discount factor, βk.",
+     "mn": "Тухайлбал, тэд одоогийн ба хүлээгдэж буй ахиу зардлын жигнэсэн дундаж дээр хүссэн нэмэгдлээ нэмсэн үнийг сонгох бөгөөд жин нь тухайн үнэ хугацаа бүрт хүчинтэй үлдэх магадлал θ^k-г хуримтлагдсан дисконтын хүчин зүйл β^k-ээр үржүүлсэнтэй пропорциональ.",
+     "added": "In particular · with the weights being proportional to ... θk, times ... βk"
+    }
+   ]
+  }
+ ]
+}

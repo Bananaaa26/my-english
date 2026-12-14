@@ -1,0 +1,167 @@
+{
+ "id": "ch02_s2",
+ "type": "gali",
+ "chapter": 2,
+ "section": "2.2",
+ "title": "2.2 Firms",
+ "title_mn": "2.2 Пүүсүүд",
+ "pages": "22–23",
+ "terms": [
+  {
+   "id": "g-ch02s2-t01",
+   "term": "homogeneous good",
+   "mn": "нэгэн төрлийн бараа",
+   "explain_mn": "Бүх пүүсийн үйлдвэрлэсэн бараа яг адилхан (ялгаагүй) гэсэн таамаглал; төгс өрсөлдөөнд тохирно.",
+   "quote": "A large number of identical firms are assumed to operate in the economy, producing a homogeneous consumption good.",
+   "in_quote": "homogeneous consumption good",
+   "page": 22
+  },
+  {
+   "id": "g-ch02s2-t02",
+   "term": "production function",
+   "mn": "үйлдвэрлэлийн функц",
+   "explain_mn": "Орцыг (энд хөдөлмөр, технологи) гарцтай холбох функц: Y = A·N^(1−α).",
+   "quote": "The representative firm's technology is described by the production function",
+   "in_quote": "production function",
+   "page": 22
+  },
+  {
+   "id": "g-ch02s2-t03",
+   "term": "AR(1) process",
+   "mn": "нэгдүгээр эрэмбийн авторегресс процесс",
+   "explain_mn": "Хувьсагчийн өнөөдрийн утга өмнөх үеийнхээ хэсэг (ρ) дээр шинэ санамсаргүй цочрол нэмсэнтэй тэнцүү: a_t = ρa_{t−1} + ε_t.",
+   "quote": "where At represents the level of technology, and at ≡ log At evolves over time according to an exogenous AR(1) process",
+   "in_quote": "AR(1) process",
+   "page": 22
+  },
+  {
+   "id": "g-ch02s2-t04",
+   "term": "price taker",
+   "mn": "үнэ хүлээн авагч",
+   "explain_mn": "Зах зээлийн үнэ, цалинд нөлөөлж чадахгүй, тэдгээрийг өгөгдсөн гэж үзэн шийдвэр гаргадаг пүүс (төгс өрсөлдөөн).",
+   "quote": "subject to (12), taking the price and wage as given.",
+   "in_quote": "taking the price and wage as given",
+   "page": 22
+  },
+  {
+   "id": "g-ch02s2-t05",
+   "term": "marginal product of labor",
+   "mn": "хөдөлмөрийн ахиу бүтээгдэхүүн",
+   "explain_mn": "Нэг нэмэлт ажилчин (цаг) нэмэгдэхэд гарц хэр өсөхийг харуулна; оновчтой үед бодит цалинтай тэнцүү.",
+   "quote": "that is, the firm hires labor up to the point where its marginal product equals the real wage.",
+   "in_quote": "marginal product",
+   "page": 23
+  },
+  {
+   "id": "g-ch02s2-t06",
+   "term": "marginal cost",
+   "mn": "ахиу зардал",
+   "explain_mn": "Нэг нэмэлт нэгж гарц үйлдвэрлэх зардал; төгс өрсөлдөөнд үнэтэй тэнцүү байна.",
+   "quote": "Equivalently, the marginal cost … must be equated to the price Pt.",
+   "in_quote": "marginal cost",
+   "page": 23
+  },
+  {
+   "id": "g-ch02s2-t07",
+   "term": "labor demand schedule",
+   "mn": "хөдөлмөрийн эрэлтийн муруй (хамаарал)",
+   "explain_mn": "Технологийн түвшин өгөгдсөн үед бодит цалин бүрт пүүс хэдий хэмжээний хөдөлмөр эрэлтлэхийг харуулах хамаарал.",
+   "quote": "which can be interpreted as a labor demand schedule, mapping the real wage into the quantity of labor demanded, given the level of technology.",
+   "in_quote": "labor demand schedule",
+   "page": 23
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch02s2-p01",
+   "pattern": "X is described by Y",
+   "mn": "X-ийг Y-ээр илэрхийлнэ (тодорхойлно)",
+   "example": "The firm's technology is described by a Cobb-Douglas production function.",
+   "example_mn": "Пүүсийн технологийг Кобб-Дугласын үйлдвэрлэлийн функцээр илэрхийлнэ.",
+   "blank": "is described by",
+   "page": 22
+  },
+  {
+   "id": "g-ch02s2-p02",
+   "pattern": "X evolves over time according to Y",
+   "mn": "X нь цаг хугацааны туршид Y-ийн дагуу өөрчлөгдөнө",
+   "example": "Productivity evolves over time according to an autoregressive process.",
+   "example_mn": "Бүтээмж цаг хугацааны туршид авторегресс процессын дагуу өөрчлөгдөнө.",
+   "blank": "evolves over time according to",
+   "page": 22
+  },
+  {
+   "id": "g-ch02s2-p03",
+   "pattern": "taking X as given",
+   "mn": "X-ийг өгөгдсөн гэж үзэн",
+   "example": "Each household chooses its consumption, taking prices as given.",
+   "example_mn": "Өрх бүр үнийг өгөгдсөн гэж үзэн хэрэглээгээ сонгоно.",
+   "blank": "taking prices as given",
+   "page": 22
+  },
+  {
+   "id": "g-ch02s2-p04",
+   "pattern": "up to the point where ...",
+   "mn": "...-тэй тэнцэх хүртэл",
+   "example": "The firm produces up to the point where marginal cost equals the price.",
+   "example_mn": "Пүүс ахиу зардал үнэтэй тэнцэх хүртэл үйлдвэрлэнэ.",
+   "blank": "up to the point where",
+   "page": 23
+  },
+  {
+   "id": "g-ch02s2-p05",
+   "pattern": "Equivalently, ...",
+   "mn": "Өөрөөр (тэнцүү утгаар) хэлбэл, ...",
+   "example": "Equivalently, the real wage must equal the marginal product of labor.",
+   "example_mn": "Өөрөөр хэлбэл, бодит цалин хөдөлмөрийн ахиу бүтээгдэхүүнтэй тэнцүү байх ёстой.",
+   "blank": "Equivalently",
+   "page": 23
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch02s2-l01",
+   "page": 22,
+   "full": "A large number of identical firms are assumed to operate in the economy, producing a homogeneous consumption good.",
+   "layers": [
+    {
+     "en": "Firms are assumed to operate in the economy.",
+     "mn": "Эдийн засагт пүүсүүд үйл ажиллагаа явуулдаг гэж үзнэ.",
+     "added": "гол цөм: Firms + are assumed to operate (ажилладаг гэж үзнэ)"
+    },
+    {
+     "en": "A large number of identical firms are assumed to operate in the economy.",
+     "mn": "Эдийн засагт олон тооны ижил пүүс үйл ажиллагаа явуулдаг гэж үзнэ.",
+     "added": "A large number of identical (хэдэн, ямар)"
+    },
+    {
+     "en": "A large number of identical firms are assumed to operate in the economy, producing a homogeneous consumption good.",
+     "mn": "Эдийн засагт нэгэн төрлийн хэрэглээний бараа үйлдвэрлэдэг олон тооны ижил пүүс үйл ажиллагаа явуулдаг гэж үзнэ.",
+     "added": "producing a homogeneous consumption good (юу хийдэг)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch02s2-l02",
+   "page": 23,
+   "full": "which can be interpreted as a labor demand schedule, mapping the real wage into the quantity of labor demanded, given the level of technology.",
+   "layers": [
+    {
+     "en": "which can be interpreted as a labor demand schedule.",
+     "mn": "үүнийг хөдөлмөрийн эрэлтийн муруй гэж тайлбарлаж болно.",
+     "added": "гол цөм: which + can be interpreted as (гэж тайлбарлаж болно)"
+    },
+    {
+     "en": "which can be interpreted as a labor demand schedule, mapping the real wage into the quantity of labor demanded.",
+     "mn": "үүнийг бодит цалинг эрэлтлэгдэх хөдөлмөрийн хэмжээтэй харгалзуулдаг хөдөлмөрийн эрэлтийн муруй гэж тайлбарлаж болно.",
+     "added": "mapping X into Y (X-ийг Y-тэй харгалзуулах)"
+    },
+    {
+     "en": "which can be interpreted as a labor demand schedule, mapping the real wage into the quantity of labor demanded, given the level of technology.",
+     "mn": "үүнийг технологийн түвшин өгөгдсөн үед бодит цалинг эрэлтлэгдэх хөдөлмөрийн хэмжээтэй харгалзуулдаг хөдөлмөрийн эрэлтийн муруй гэж тайлбарлаж болно.",
+     "added": "given the level of technology (нөхцөл)"
+    }
+   ]
+  }
+ ]
+}

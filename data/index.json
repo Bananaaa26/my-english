@@ -393,6 +393,94 @@
       "label": "Ch1.1",
       "title": "Background: RBC Theory and Classical Monetary Models",
       "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch01_s2",
+      "type": "gali",
+      "file": "data/gali/ch01_s2.json",
+      "label": "Ch1.2",
+      "title": "The New Keynesian Model: Main Elements and Features",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch01_s3",
+      "type": "gali",
+      "file": "data/gali/ch01_s3.json",
+      "label": "Ch1.3",
+      "title": "Organization of the Book",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch02_s1",
+      "type": "gali",
+      "file": "data/gali/ch02_s1.json",
+      "label": "Ch2.1",
+      "title": "Households",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch02_s2",
+      "type": "gali",
+      "file": "data/gali/ch02_s2.json",
+      "label": "Ch2.2",
+      "title": "Firms",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch02_s3",
+      "type": "gali",
+      "file": "data/gali/ch02_s3.json",
+      "label": "Ch2.3",
+      "title": "Equilibrium",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch02_s4",
+      "type": "gali",
+      "file": "data/gali/ch02_s4.json",
+      "label": "Ch2.4",
+      "title": "Monetary Policy and Price Level Determination",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch02_s5",
+      "type": "gali",
+      "file": "data/gali/ch02_s5.json",
+      "label": "Ch2.5",
+      "title": "Money in the Utility Function",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch03_s1",
+      "type": "gali",
+      "file": "data/gali/ch03_s1.json",
+      "label": "Ch3.1",
+      "title": "Households",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch03_s2",
+      "type": "gali",
+      "file": "data/gali/ch03_s2.json",
+      "label": "Ch3.2",
+      "title": "Firms",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch03_s3",
+      "type": "gali",
+      "file": "data/gali/ch03_s3.json",
+      "label": "Ch3.3",
+      "title": "Equilibrium",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "gali/ch03_s4",
+      "type": "gali",
+      "file": "data/gali/ch03_s4.json",
+      "label": "Ch3.4",
+      "title": "Equilibrium Dynamics under Alternative Monetary Policy Rules",
+      "added": "2026-12-15"
     }
   ]
 }

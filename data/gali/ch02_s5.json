@@ -1,0 +1,221 @@
+{
+ "id": "ch02_s5",
+ "type": "gali",
+ "chapter": 2,
+ "section": "2.5",
+ "title": "2.5 Money in the Utility Function",
+ "title_mn": "2.5 Ашигт байдлын функц дэх мөнгө",
+ "pages": "31–40",
+ "terms": [
+  {
+   "id": "g-ch02s5-t01",
+   "term": "numéraire",
+   "mn": "нумерер (тооцооны жишиг нэгж)",
+   "explain_mn": "Бусад бүх үнийг илэрхийлэх жишиг бараа буюу нэгж; энд мөнгө зөвхөн энэ үүрэгтэй.",
+   "quote": "In the model developed in the previous sections, and in much of the recent monetary literature, the only role played by money is to serve as a numéraire, that is, a unit of account in which prices, wages, and securities payoffs are stated.",
+   "in_quote": "numéraire",
+   "page": 31
+  },
+  {
+   "id": "g-ch02s5-t02",
+   "term": "cashless economy",
+   "mn": "бэлэн мөнгөгүй эдийн засаг",
+   "explain_mn": "Мөнгө зөвхөн тооцооны нэгж, хэн ч мөнгө хадгалдаггүй гэж үздэг загварын эдийн засаг; номын ихэнх бүлэгт ашиглана.",
+   "quote": "Economies with that characteristic are often referred to as cashless economies.",
+   "in_quote": "cashless economies",
+   "page": 31
+  },
+  {
+   "id": "g-ch02s5-t03",
+   "term": "transactions service (of money)",
+   "mn": "мөнгөний гүйлгээний үйлчилгээ",
+   "explain_mn": "Мөнгө бусад хөрөнгөөс ялгаатай нь худалдан авалт хийхэд хялбар болгодог; MIU загварт энэ ашгийг ашигт байдлын функцэд оруулдаг.",
+   "quote": "The assumption that real money holdings (or real balances), Mt/Pt, enter the utility function is a convenient way of formalizing the notion that, in contrast with other assets, money provides a \"transactions service\" that households value.",
+   "in_quote": "transactions service",
+   "page": 31
+  },
+  {
+   "id": "g-ch02s5-t04",
+   "term": "opportunity cost (of holding money)",
+   "mn": "мөнгө хадгалахын боломжит өртөг",
+   "explain_mn": "Мөнгөө хүүтэй бонд биш бэлнээр хадгалснаар алдаж буй хүүгийн орлого; ойролцоогоор нэрлэсэн хүүтэй тэнцүү.",
+   "quote": "Thus, the implicit price for the services of money roughly corresponds to the nominal interest rate, that is, the opportunity cost of holding financial wealth in terms of monetary assets, instead of interest-bearing bonds.",
+   "in_quote": "opportunity cost",
+   "page": 32
+  },
+  {
+   "id": "g-ch02s5-t05",
+   "term": "separable utility",
+   "mn": "салангид (тусгаарлагдах) ашигт байдал",
+   "explain_mn": "Мөнгө нь хэрэглээ, хөдөлмөрийн ахиу ашигт байдалд нөлөөлдөггүй функц; тэгвэл мөнгөний бодлого саармаг хэвээр.",
+   "quote": "In particular, whether the utility function is separable or not in real balances determines the extent to which the neutrality properties derived above for the cashless economy carry over to the economy with money in the utility function.",
+   "in_quote": "separable",
+   "page": 33
+  },
+  {
+   "id": "g-ch02s5-t06",
+   "term": "money demand equation",
+   "mn": "мөнгөний эрэлтийн тэгшитгэл",
+   "explain_mn": "Бодит мөнгөний эрэлтийг хэрэглээ (орлого) ба нэрлэсэн хүүтэй холбосон хамаарал: m − p = c − ηi.",
+   "quote": "The introduction of money in the utility function allows a money demand equation to be derived from the household's optimal behavior.",
+   "in_quote": "money demand equation",
+   "page": 34
+  },
+  {
+   "id": "g-ch02s5-t07",
+   "term": "elasticity of substitution",
+   "mn": "орлуулалтын мэдрэмж (уян хатан байдал)",
+   "explain_mn": "Хоёр зүйлийн (энд хэрэглээ ба бодит мөнгө) харьцангуй үнэ өөрчлөгдөхөд тэдгээрийн харьцаа хэр их өөрчлөгдөхийг хэмжинэ.",
+   "quote": "with ν representing the (inverse) elasticity of substitution between consumption and real balances, and ϑ the relative weight of real balances in utility.",
+   "in_quote": "elasticity of substitution",
+   "page": 35
+  },
+  {
+   "id": "g-ch02s5-t08",
+   "term": "Euler equation",
+   "mn": "Эйлерийн тэгшитгэл",
+   "explain_mn": "Өнөөдрийн ба маргаашийн хэрэглээний ахиу ашигт байдлыг хүүгээр холбосон цаг хоорондын оновчлолын нөхцөл.",
+   "quote": "In the general case, however, both the labor supply equation (37) and the Euler equation (38) depend on the level of real balances",
+   "in_quote": "Euler equation",
+   "page": 35
+  },
+  {
+   "id": "g-ch02s5-t09",
+   "term": "monetary base",
+   "mn": "мөнгөний суурь (M0)",
+   "explain_mn": "Төв банкны гаргасан бэлэн мөнгө ба банкуудын нөөцийн нийлбэр; хамгийн нарийн мөнгөний хэмжүүр.",
+   "quote": "Thus, and focusing on postwar U.S. data, km ≃ 0.3 if the monetary base is taken to be the relevant measure of money.",
+   "in_quote": "monetary base",
+   "page": 38
+  },
+  {
+   "id": "g-ch02s5-t10",
+   "term": "social planner",
+   "mn": "нийгмийн төлөвлөгч",
+   "explain_mn": "Зах зээлгүйгээр бүх нөөцийг шууд хуваарилж, төлөөлөх өрхийн сайн сайхныг максимумчилдаг төсөөллийн этгээд; үр ашигтай хуваарилалтыг тодорхойлоход ашиглана.",
+   "quote": "The problem of a hypothetical social planner seeking to maximize the utility of the representative household is presented and solved.",
+   "in_quote": "social planner",
+   "page": 40
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch02s5-p01",
+   "pattern": "X carry over to Y",
+   "mn": "X нь Y-д мөн хамаарна (хүчинтэй хэвээр)",
+   "example": "The neutrality result does not carry over to the model with nonseparable utility.",
+   "example_mn": "Саармаг байдлын үр дүн салангид бус ашигт байдалтай загварт хүчинтэй хэвээр үлдэхгүй.",
+   "blank": "carry over to",
+   "page": 33
+  },
+  {
+   "id": "g-ch02s5-p02",
+   "pattern": "to the extent that ...",
+   "mn": "... хэмжээгээр, ... л бол",
+   "example": "Policy affects output to the extent that it changes the nominal interest rate.",
+   "example_mn": "Бодлого нэрлэсэн хүүг өөрчилж буй хэмжээгээрээ гарцад нөлөөлнө.",
+   "blank": "to the extent that",
+   "page": 36
+  },
+  {
+   "id": "g-ch02s5-p03",
+   "pattern": "get a sense of ...",
+   "mn": "...-ын талаар ойлголттой болох",
+   "example": "It is useful to get a sense of the magnitude of the multiplier.",
+   "example_mn": "Үржүүлэгчийн хэмжээний талаар ойлголттой болох нь хэрэгтэй.",
+   "blank": "get a sense of",
+   "page": 38
+  },
+  {
+   "id": "g-ch02s5-p04",
+   "pattern": "X is a key determinant of Y",
+   "mn": "X нь Y-ийг тодорхойлох гол хүчин зүйл",
+   "example": "The size of money holdings is a key determinant of the strength of non-neutralities.",
+   "example_mn": "Мөнгөний хадгаламжийн хэмжээ нь саармаг бус байдлын хүчийг тодорхойлох гол хүчин зүйл.",
+   "blank": "a key determinant of",
+   "page": 38
+  },
+  {
+   "id": "g-ch02s5-p05",
+   "pattern": "X is (more) in line with Y",
+   "mn": "X нь Y-тэй (илүү) нийцэж байна",
+   "example": "The larger value is more in line with the empirical estimates.",
+   "example_mn": "Илүү том утга нь эмпирик үнэлгээтэй илүү нийцэж байна.",
+   "blank": "in line with",
+   "page": 38
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch02s5-l01",
+   "page": 32,
+   "full": "Thus, the implicit price for the services of money roughly corresponds to the nominal interest rate, that is, the opportunity cost of holding financial wealth in terms of monetary assets, instead of interest-bearing bonds.",
+   "layers": [
+    {
+     "en": "The implicit price corresponds to the nominal interest rate.",
+     "mn": "Далд үнэ нь нэрлэсэн хүүтэй тохирно.",
+     "added": "гол цөм: The implicit price + corresponds to (тохирно) + the nominal interest rate"
+    },
+    {
+     "en": "Thus, the implicit price for the services of money roughly corresponds to the nominal interest rate.",
+     "mn": "Тиймээс мөнгөний үйлчилгээний далд үнэ ойролцоогоор нэрлэсэн хүүтэй тохирно.",
+     "added": "Thus · for the services of money · roughly (ойролцоогоор)"
+    },
+    {
+     "en": "Thus, the implicit price for the services of money roughly corresponds to the nominal interest rate, that is, the opportunity cost of holding financial wealth in terms of monetary assets, instead of interest-bearing bonds.",
+     "mn": "Тиймээс мөнгөний үйлчилгээний далд үнэ ойролцоогоор нэрлэсэн хүүтэй, өөрөөр хэлбэл санхүүгийн баялгаа хүүтэй бонд биш мөнгөн хөрөнгө хэлбэрээр хадгалахын боломжит өртөгтэй тохирно.",
+     "added": "that is, the opportunity cost of ... instead of interest-bearing bonds (тайлбар)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch02s5-l02",
+   "page": 36,
+   "full": "In particular, to the extent that different monetary policy rules have different implications for the path of the nominal rate (as will generally be the case), they will also have different effects on real balances and—through the latter's influence on the marginal utility of consumption—on the position of the labor supply schedule and, hence, on employment and output.",
+   "layers": [
+    {
+     "en": "They will also have different effects on real balances.",
+     "mn": "Тэд бодит мөнгөний үлдэгдэлд мөн өөр өөр нөлөө үзүүлнэ.",
+     "added": "гол цөм: They + will have + different effects on real balances"
+    },
+    {
+     "en": "To the extent that different monetary policy rules have different implications for the path of the nominal rate, they will also have different effects on real balances.",
+     "mn": "Өөр өөр бодлогын дүрэм нэрлэсэн хүүгийн замд өөр өөр нөлөөтэй л бол бодит мөнгөний үлдэгдэлд мөн өөр өөр нөлөө үзүүлнэ.",
+     "added": "to the extent that ... (… л бол)"
+    },
+    {
+     "en": "To the extent that different monetary policy rules have different implications for the path of the nominal rate, they will also have different effects on real balances and on the position of the labor supply schedule and, hence, on employment and output.",
+     "mn": "... бодит мөнгөний үлдэгдэл, хөдөлмөрийн нийлүүлэлтийн муруйн байрлал, улмаар ажил эрхлэлт, гарцад өөр өөр нөлөө үзүүлнэ.",
+     "added": "and on the position of the labor supply schedule · and, hence, on employment and output"
+    },
+    {
+     "en": "In particular, to the extent that different monetary policy rules have different implications for the path of the nominal rate (as will generally be the case), they will also have different effects on real balances and—through the latter's influence on the marginal utility of consumption—on the position of the labor supply schedule and, hence, on employment and output.",
+     "mn": "Тухайлбал, өөр өөр бодлогын дүрэм нэрлэсэн хүүгийн замд өөр өөр нөлөөтэй л бол (ерөнхийдөө тийм байдаг) тэд бодит мөнгөний үлдэгдэлд, мөн түүний хэрэглээний ахиу ашигт байдалд үзүүлэх нөлөөгөөр дамжин хөдөлмөрийн нийлүүлэлтийн муруйн байрлал, улмаар ажил эрхлэлт, гарцад өөр өөр нөлөө үзүүлнэ.",
+     "added": "In particular · (as will generally be the case) · —through the latter's influence on the marginal utility of consumption— (суваг)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch02s5-l03",
+   "page": 40,
+   "full": "The analysis above has revealed important weaknesses regarding the empirical plausibility of the classical model's monetary transmission mechanism.",
+   "layers": [
+    {
+     "en": "The analysis has revealed weaknesses.",
+     "mn": "Шинжилгээ сул талуудыг илрүүлсэн.",
+     "added": "гол цөм: The analysis + has revealed + weaknesses"
+    },
+    {
+     "en": "The analysis above has revealed important weaknesses regarding the empirical plausibility of the model.",
+     "mn": "Дээрх шинжилгээ загварын эмпирик үнэмшилтэй холбоотой чухал сул талуудыг илрүүлсэн.",
+     "added": "above · important · regarding the empirical plausibility of ..."
+    },
+    {
+     "en": "The analysis above has revealed important weaknesses regarding the empirical plausibility of the classical model's monetary transmission mechanism.",
+     "mn": "Дээрх шинжилгээ сонгодог загварын мөнгөний бодлогын дамжуулах механизмын эмпирик үнэмшилтэй холбоотой чухал сул талуудыг илрүүлсэн.",
+     "added": "the classical model's monetary transmission mechanism"
+    }
+   ]
+  }
+ ]
+}

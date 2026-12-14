@@ -1,0 +1,226 @@
+{
+ "id": "ch02_s1",
+ "type": "gali",
+ "chapter": 2,
+ "section": "2.1",
+ "title": "2.1 Households",
+ "title_mn": "2.1 Өрхүүд",
+ "pages": "18–22",
+ "terms": [
+  {
+   "id": "g-ch02s1-t01",
+   "term": "representative household",
+   "mn": "төлөөлөх өрх",
+   "explain_mn": "Бүх өрх ижил гэж үзэж, нэг өрхийн оновчлолоор нийт эдийн засгийн өрхийн зан төлөвийг илэрхийлэх таамаглал.",
+   "quote": "The representative household seeks to maximize the objective function:",
+   "in_quote": "representative household",
+   "page": 18
+  },
+  {
+   "id": "g-ch02s1-t02",
+   "term": "discount factor",
+   "mn": "дисконтын хүчин зүйл (β)",
+   "explain_mn": "Ирээдүйн ашигт байдлыг өнөөдрийнхөөс хэр бага үнэлэхийг харуулах 0–1 хоорондох параметр; β өндөр бол өрх тэвчээртэй.",
+   "quote": "Parameter β ∈ (0, 1) is the discount factor.",
+   "in_quote": "discount factor",
+   "page": 18
+  },
+  {
+   "id": "g-ch02s1-t03",
+   "term": "marginal utility of consumption",
+   "mn": "хэрэглээний ахиу ашигт байдал",
+   "explain_mn": "Хэрэглээг нэг нэгжээр нэмэхэд ашигт байдал хэр нэмэгдэхийг харуулна; эерэг, буурах (эсвэл өсөхгүй) гэж үздэг.",
+   "quote": "In words, the marginal utility of consumption Uc,t is assumed to be positive and nonincreasing, while the marginal disutility of labor, −Un,t, is positive and nondecreasing.",
+   "in_quote": "marginal utility of consumption",
+   "page": 18
+  },
+  {
+   "id": "g-ch02s1-t04",
+   "term": "flow budget constraint",
+   "mn": "үеийн (урсгал) төсвийн хязгаарлалт",
+   "explain_mn": "Үе бүрт өрхийн зарлага (хэрэглээ + бонд худалдан авалт) орлогоос (бонд, цалин, ногдол ашиг) хэтрэхгүй гэсэн нөхцөл.",
+   "quote": "Maximization of (1) is subject to a sequence of flow budget constraints given by",
+   "in_quote": "flow budget constraints",
+   "page": 18
+  },
+  {
+   "id": "g-ch02s1-t05",
+   "term": "one-period riskless discount bond",
+   "mn": "нэг үеийн эрсдэлгүй дисконт бонд",
+   "explain_mn": "Өнөөдөр Q үнээр худалдаж аваад дараагийн үед яг 1 нэгж мөнгө төлөх бонд; загварын цорын ганц санхүүгийн хөрөнгө.",
+   "quote": "Bt represents the quantity of one-period nominally riskless discount bonds purchased in period t, and maturing in period t + 1.",
+   "in_quote": "riskless discount bonds",
+   "page": 18
+  },
+  {
+   "id": "g-ch02s1-t06",
+   "term": "solvency constraint (no-Ponzi condition)",
+   "mn": "төлбөрийн чадварын хязгаарлалт (Понзигүй нөхцөл)",
+   "explain_mn": "Өрх хуучин өрөө шинэ өрөөр эцэс төгсгөлгүй төлөх (Понзи схем) боломжгүй гэсэн хязгаарлалт.",
+   "quote": "In addition to (2), it is assumed that the household is subject to a solvency constraint that prevents it from engaging in Ponzi-type schemes.",
+   "in_quote": "solvency constraint",
+   "page": 19
+  },
+  {
+   "id": "g-ch02s1-t07",
+   "term": "transversality condition",
+   "mn": "трансверсаль (хязгаарын) нөхцөл",
+   "explain_mn": "Хязгааргүй хугацааны оновчлолд эцсийн үед ашиглагдаагүй хөрөнгө үлдээхгүй байх нөхцөл; оновчтой төлөвлөгөөний шаардлага.",
+   "quote": "Finally, transversality condition (6) is also a requirement of an optimal plan",
+   "in_quote": "transversality condition",
+   "page": 20
+  },
+  {
+   "id": "g-ch02s1-t08",
+   "term": "Frisch labor supply elasticity",
+   "mn": "Фришийн хөдөлмөрийн нийлүүлэлтийн мэдрэмж",
+   "explain_mn": "Хэрэглээний ахиу ашигт байдлыг тогтмол барихад бодит цалин 1% өсөхөд ажлын цаг хэдэн хувиар өсөхийг харуулна; ϕ нь түүний урвуу.",
+   "quote": "Parameter ϕ is the inverse (Frisch) labor supply elasticity.",
+   "in_quote": "labor supply elasticity",
+   "page": 21
+  },
+  {
+   "id": "g-ch02s1-t09",
+   "term": "labor supply schedule",
+   "mn": "хөдөлмөрийн нийлүүлэлтийн муруй (хамаарал)",
+   "explain_mn": "Бодит цалин бүрт өрх хэдий хэмжээний хөдөлмөр нийлүүлэхийг харуулах хамаарал (w − p = σc + ϕn).",
+   "quote": "The previous condition can be interpreted as a competitive labor supply schedule, determining the quantity of labor supplied as a function of the real wage, given the marginal utility of consumption (which is a function of consumption only, under the above assumption on utility).",
+   "in_quote": "labor supply schedule",
+   "page": 21
+  },
+  {
+   "id": "g-ch02s1-t10",
+   "term": "interest semielasticity of money demand",
+   "mn": "мөнгөний эрэлтийн хүүгийн хагас мэдрэмж (η)",
+   "explain_mn": "Нэрлэсэн хүү 1 нэгж (жишээ нь 1 пп) өсөхөд бодит мөнгөний эрэлт хэдэн хувиар буурахыг харуулна.",
+   "quote": "where η ≥ 0 denotes the interest semielasticity of money demand.",
+   "in_quote": "interest semielasticity of money demand",
+   "page": 22
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch02s1-p01",
+   "pattern": "X is assumed to be Y",
+   "mn": "X-ийг Y гэж үзнэ (таамаглана)",
+   "example": "The utility function is assumed to be continuous and twice differentiable.",
+   "example_mn": "Ашигт байдлын функцийг тасралтгүй, хоёр удаа дифференциалчлагдах гэж үзнэ.",
+   "blank": "is assumed to be",
+   "page": 18
+  },
+  {
+   "id": "g-ch02s1-p02",
+   "pattern": "Maximization of X is subject to Y",
+   "mn": "X-ийг Y хязгаарлалтын дор максимумчилна",
+   "example": "Maximization of lifetime utility is subject to a budget constraint in every period.",
+   "example_mn": "Насан туршийн ашигт байдлыг үе бүрийн төсвийн хязгаарлалтын дор максимумчилна.",
+   "blank": "is subject to",
+   "page": 18
+  },
+  {
+   "id": "g-ch02s1-p03",
+   "pattern": "In words, ...",
+   "mn": "Энгийн үгээр хэлбэл, ...",
+   "example": "In words, households prefer to smooth consumption over time.",
+   "example_mn": "Энгийн үгээр хэлбэл, өрхүүд хэрэглээгээ цаг хугацааны туршид жигд байлгахыг илүүд үздэг.",
+   "blank": "In words",
+   "page": 18
+  },
+  {
+   "id": "g-ch02s1-p04",
+   "pattern": "It can be shown that ...",
+   "mn": "...-ыг харуулж болно",
+   "example": "It can be shown that the condition always holds in equilibrium.",
+   "example_mn": "Энэ нөхцөл тэнцвэрт үргэлж биелдгийг харуулж болно.",
+   "blank": "It can be shown that",
+   "page": 20
+  },
+  {
+   "id": "g-ch02s1-p05",
+   "pattern": "henceforth, X is referred to as Y",
+   "mn": "цаашид X-ийг Y гэж нэрлэнэ",
+   "example": "Henceforth, the log of the gross yield is referred to as the nominal interest rate.",
+   "example_mn": "Цаашид нийт өгөөжийн логарифмыг нэрлэсэн хүү гэж нэрлэнэ.",
+   "blank": "is referred to as",
+   "page": 22
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch02s1-l01",
+   "page": 18,
+   "full": "Given the assumption of a representative household, this has no consequences for equilibrium outcomes, since no assets would be traded in equilibrium anyway.",
+   "layers": [
+    {
+     "en": "This has no consequences for equilibrium outcomes.",
+     "mn": "Энэ нь тэнцвэрийн үр дүнд ямар ч нөлөөгүй.",
+     "added": "гол цөм: This + has no consequences for (-д нөлөөгүй) + equilibrium outcomes"
+    },
+    {
+     "en": "Given the assumption of a representative household, this has no consequences for equilibrium outcomes.",
+     "mn": "Төлөөлөх өрхийн таамаглалыг харгалзвал энэ нь тэнцвэрийн үр дүнд ямар ч нөлөөгүй.",
+     "added": "Given the assumption of ... (… -ыг харгалзвал)"
+    },
+    {
+     "en": "Given the assumption of a representative household, this has no consequences for equilibrium outcomes, since no assets would be traded in equilibrium anyway.",
+     "mn": "Төлөөлөх өрхийн таамаглалыг харгалзвал энэ нь тэнцвэрийн үр дүнд ямар ч нөлөөгүй, учир нь тэнцвэрт ямар ч хөрөнгө арилжаалагдахгүй.",
+     "added": "since (учир нь) no assets would be traded in equilibrium anyway"
+    }
+   ]
+  },
+  {
+   "id": "g-ch02s1-l02",
+   "page": 19,
+   "full": "If the household is following an optimal plan to begin with, it should not be possible to raise utility by departing from that plan, without violating the budget constraint.",
+   "layers": [
+    {
+     "en": "It should not be possible to raise utility.",
+     "mn": "Ашигт байдлыг нэмэгдүүлэх боломжгүй байх ёстой.",
+     "added": "гол цөм: It should not be possible + to raise utility"
+    },
+    {
+     "en": "It should not be possible to raise utility by departing from that plan.",
+     "mn": "Тэр төлөвлөгөөнөөс хазайснаар ашигт байдлыг нэмэгдүүлэх боломжгүй байх ёстой.",
+     "added": "by departing from that plan (юугаар)"
+    },
+    {
+     "en": "If the household is following an optimal plan to begin with, it should not be possible to raise utility by departing from that plan.",
+     "mn": "Хэрэв өрх анхнаасаа оновчтой төлөвлөгөөг дагаж байгаа бол тэр төлөвлөгөөнөөс хазайснаар ашигт байдлыг нэмэгдүүлэх боломжгүй байх ёстой.",
+     "added": "If the household is following an optimal plan to begin with (нөхцөл)"
+    },
+    {
+     "en": "If the household is following an optimal plan to begin with, it should not be possible to raise utility by departing from that plan, without violating the budget constraint.",
+     "mn": "Хэрэв өрх анхнаасаа оновчтой төлөвлөгөөг дагаж байгаа бол төсвийн хязгаарлалтыг зөрчихгүйгээр тэр төлөвлөгөөнөөс хазайж ашигт байдлыг нэмэгдүүлэх боломжгүй байх ёстой.",
+     "added": "without violating the budget constraint"
+    }
+   ]
+  },
+  {
+   "id": "g-ch02s1-l03",
+   "page": 20,
+   "full": "It can be shown that if (3) were to hold with strict inequality, it would be feasible for the household to increase its current consumption by a discrete amount without the need to reduce it in the future, which would be inconsistent with optimality, as long as utility is strictly increasing in consumption (as assumed here).",
+   "layers": [
+    {
+     "en": "It would be feasible for the household to increase its current consumption.",
+     "mn": "Өрх одоогийн хэрэглээгээ нэмэгдүүлэх боломжтой болно.",
+     "added": "гол цөм: It would be feasible for X to ... (X ...-х боломжтой)"
+    },
+    {
+     "en": "If (3) were to hold with strict inequality, it would be feasible for the household to increase its current consumption without the need to reduce it in the future.",
+     "mn": "Хэрэв (3) хатуу тэнцэтгэл бишээр биелбэл өрх ирээдүйд бууруулах шаардлагагүйгээр одоогийн хэрэглээгээ нэмэгдүүлэх боломжтой болно.",
+     "added": "If (3) were to hold with strict inequality · without the need to reduce it in the future"
+    },
+    {
+     "en": "It can be shown that if (3) were to hold with strict inequality, it would be feasible for the household to increase its current consumption by a discrete amount without the need to reduce it in the future, which would be inconsistent with optimality.",
+     "mn": "Хэрэв (3) хатуу тэнцэтгэл бишээр биелбэл өрх ирээдүйд бууруулахгүйгээр одоогийн хэрэглээгээ тодорхой хэмжээгээр нэмэх боломжтой болох бөгөөд энэ нь оновчтой байдалтай нийцэхгүй гэдгийг харуулж болно.",
+     "added": "It can be shown that · by a discrete amount · which would be inconsistent with optimality"
+    },
+    {
+     "en": "It can be shown that if (3) were to hold with strict inequality, it would be feasible for the household to increase its current consumption by a discrete amount without the need to reduce it in the future, which would be inconsistent with optimality, as long as utility is strictly increasing in consumption (as assumed here).",
+     "mn": "Хэрэв (3) хатуу тэнцэтгэл бишээр биелбэл өрх ирээдүйд бууруулахгүйгээр одоогийн хэрэглээгээ тодорхой хэмжээгээр нэмэх боломжтой болох бөгөөд ашигт байдал хэрэглээнээс хатуу өсдөг л бол (энд үзсэнчлэн) энэ нь оновчтой байдалтай нийцэхгүй гэдгийг харуулж болно.",
+     "added": "as long as utility is strictly increasing in consumption (as assumed here)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "ch02_s3",
+ "type": "gali",
+ "chapter": 2,
+ "section": "2.3",
+ "title": "2.3 Equilibrium",
+ "title_mn": "2.3 Тэнцвэр",
+ "pages": "23–24",
+ "terms": [
+  {
+   "id": "g-ch02s3-t01",
+   "term": "goods market clearing condition",
+   "mn": "барааны зах зээлийн тэнцвэрийн нөхцөл",
+   "explain_mn": "Үйлдвэрлэсэн бүх бараа эрэлтээр (энд зөвхөн хэрэглээгээр) шингээгдэх нөхцөл: y = c.",
+   "quote": "Accordingly, the goods market clearing condition is given by",
+   "in_quote": "goods market clearing condition",
+   "page": 23
+  },
+  {
+   "id": "g-ch02s3-t02",
+   "term": "real interest rate",
+   "mn": "бодит хүү",
+   "explain_mn": "Нэрлэсэн хүүнээс хүлээгдэж буй инфляцийг хассан хүү: r = i − E[π].",
+   "quote": "Furthermore, given the equilibrium process for output, (10) can be used to determine the implied real interest rate",
+   "in_quote": "real interest rate",
+   "page": 23
+  },
+  {
+   "id": "g-ch02s3-t03",
+   "term": "equilibrium real wage",
+   "mn": "тэнцвэрийн бодит цалин",
+   "explain_mn": "Хөдөлмөрийн эрэлт, нийлүүлэлт тэнцэх үеийн цалин/үнийн харьцаа (ω = w − p).",
+   "quote": "Finally, the equilibrium real wage, ωt ≡ wt − pt, is given by",
+   "in_quote": "equilibrium real wage",
+   "page": 24
+  },
+  {
+   "id": "g-ch02s3-t04",
+   "term": "real variables",
+   "mn": "бодит хувьсагчид",
+   "explain_mn": "Гарц, ажил эрхлэлт, бодит цалин, бодит хүү зэрэг үнийн түвшнээс хамаарахгүй хувьсагчид.",
+   "quote": "In other words, monetary policy is neutral with respect to those real variables.",
+   "in_quote": "real variables",
+   "page": 24
+  },
+  {
+   "id": "g-ch02s3-t05",
+   "term": "preference shock",
+   "mn": "сонголтын (хүсэл сонирхлын) цочрол",
+   "explain_mn": "Өрхийн цаг хугацааны сонголтыг (хэрэглээний ахиу ашигт байдлыг) өөрчилдөг гадаад цочрол (z).",
+   "quote": "In the simple model, output, employment, and the real wage fluctuate in response to variations in technology, though they are invariant to preference shocks.",
+   "in_quote": "preference shocks",
+   "page": 24
+  },
+  {
+   "id": "g-ch02s3-t06",
+   "term": "income effect",
+   "mn": "орлогын нөлөө",
+   "explain_mn": "Цалин өсөж баяжихад өрх чөлөөт цагийг илүү хүсэж бага ажиллах хандлага; σ түүний хүчийг хэмжинэ.",
+   "quote": "On the other hand, the sign of the employment is ambiguous, depending on whether σ (which measures the strength of the income effect on labor supply) is larger or smaller than one.",
+   "in_quote": "income effect",
+   "page": 24
+  },
+  {
+   "id": "g-ch02s3-t07",
+   "term": "substitution effect",
+   "mn": "орлуулах нөлөө",
+   "explain_mn": "Цалин өсөхөд чөлөөт цаг илүү үнэтэй болж, өрх илүү их ажиллах хандлага.",
+   "quote": "When σ < 1, the substitution effect on labor supply resulting from a higher real wage dominates the negative effect caused by a smaller marginal utility of consumption, leading to an increase in employment.",
+   "in_quote": "substitution effect",
+   "page": 24
+  },
+  {
+   "id": "g-ch02s3-t08",
+   "term": "nominal variables",
+   "mn": "нэрлэсэн хувьсагчид",
+   "explain_mn": "Инфляци, нэрлэсэн хүү, үнийн түвшин, нэрлэсэн цалин зэрэг мөнгөн нэгжээр хэмжигддэг хувьсагчид; сонгодог загварт зөвхөн эдгээрт мөнгөний бодлого нөлөөлнө.",
+   "quote": "What about nominal variables, like inflation or the nominal interest rate?",
+   "in_quote": "nominal variables",
+   "page": 24
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch02s3-p01",
+   "pattern": "X abstracts from Y",
+   "mn": "X нь Y-ийг үл тооцдог (хасаж үздэг)",
+   "example": "The baseline model abstracts from investment and government purchases.",
+   "example_mn": "Үндсэн загвар хөрөнгө оруулалт, засгийн газрын худалдан авалтыг үл тооцдог.",
+   "blank": "abstracts from",
+   "page": 23
+  },
+  {
+   "id": "g-ch02s3-p02",
+   "pattern": "In other words, ...",
+   "mn": "Өөрөөр хэлбэл, ...",
+   "example": "In other words, money has no effect on output.",
+   "example_mn": "Өөрөөр хэлбэл, мөнгө гарцад нөлөөгүй.",
+   "blank": "In other words",
+   "page": 24
+  },
+  {
+   "id": "g-ch02s3-p03",
+   "pattern": "..., depending on whether ...",
+   "mn": "...-аас хамааран ...",
+   "example": "Employment may rise or fall, depending on whether sigma is larger than one.",
+   "example_mn": "Сигма нэгээс их эсэхээс хамааран ажил эрхлэлт өсөж эсвэл буурч болно.",
+   "blank": "depending on whether",
+   "page": 24
+  },
+  {
+   "id": "g-ch02s3-p04",
+   "pattern": "The converse is true whenever ...",
+   "mn": "...-д эсрэгээрээ байна",
+   "example": "Employment rises when sigma is small; the converse is true whenever sigma is large.",
+   "example_mn": "Сигма бага үед ажил эрхлэлт өсдөг; сигма их үед эсрэгээрээ.",
+   "blank": "the converse is true",
+   "page": 24
+  },
+  {
+   "id": "g-ch02s3-p05",
+   "pattern": "X and Y exactly cancel one another",
+   "mn": "X, Y хоёр бие биеэ яг нөхөн арилгана",
+   "example": "With log utility, the two effects exactly cancel one another.",
+   "example_mn": "Логарифм ашигт байдлын үед хоёр нөлөө бие биеэ яг нөхөн арилгана.",
+   "blank": "exactly cancel one another",
+   "page": 24
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch02s3-l01",
+   "page": 24,
+   "full": "When σ < 1, the substitution effect on labor supply resulting from a higher real wage dominates the negative effect caused by a smaller marginal utility of consumption, leading to an increase in employment.",
+   "layers": [
+    {
+     "en": "The substitution effect dominates the negative effect.",
+     "mn": "Орлуулах нөлөө сөрөг нөлөөг давамгайлна.",
+     "added": "гол цөм: The substitution effect + dominates (давамгайлна) + the negative effect"
+    },
+    {
+     "en": "The substitution effect on labor supply resulting from a higher real wage dominates the negative effect caused by a smaller marginal utility of consumption.",
+     "mn": "Бодит цалин өсөхөөс үүдэх хөдөлмөрийн нийлүүлэлтийн орлуулах нөлөө хэрэглээний ахиу ашигт байдал буурснаас үүдэх сөрөг нөлөөг давамгайлна.",
+     "added": "resulting from a higher real wage · caused by a smaller marginal utility of consumption"
+    },
+    {
+     "en": "When σ < 1, the substitution effect on labor supply resulting from a higher real wage dominates the negative effect caused by a smaller marginal utility of consumption, leading to an increase in employment.",
+     "mn": "σ < 1 үед бодит цалин өсөхөөс үүдэх орлуулах нөлөө хэрэглээний ахиу ашигт байдал буурснаас үүдэх сөрөг нөлөөг давамгайлж, ажил эрхлэлт өснө.",
+     "added": "When σ < 1 (нөхцөл) · leading to an increase in employment (үр дүн)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch02s3-l02",
+   "page": 24,
+   "full": "When the utility of consumption is logarithmic (σ = 1), employment remains unchanged in the face of technology variations, for substitution and income effects exactly cancel one another.",
+   "layers": [
+    {
+     "en": "Employment remains unchanged.",
+     "mn": "Ажил эрхлэлт өөрчлөгдөхгүй.",
+     "added": "гол цөм: Employment + remains unchanged"
+    },
+    {
+     "en": "Employment remains unchanged in the face of technology variations.",
+     "mn": "Технологийн өөрчлөлтийн үед ажил эрхлэлт өөрчлөгдөхгүй.",
+     "added": "in the face of technology variations"
+    },
+    {
+     "en": "When the utility of consumption is logarithmic (σ = 1), employment remains unchanged in the face of technology variations, for substitution and income effects exactly cancel one another.",
+     "mn": "Хэрэглээний ашигт байдал логарифм (σ = 1) үед технологийн өөрчлөлтөд ажил эрхлэлт өөрчлөгдөхгүй, учир нь орлуулах ба орлогын нөлөө бие биеэ яг нөхдөг.",
+     "added": "When ... is logarithmic (σ = 1) · for (учир нь) substitution and income effects exactly cancel one another"
+    }
+   ]
+  },
+  {
+   "id": "g-ch02s3-l03",
+   "page": 24,
+   "full": "Finally, and under the assumptions on the processes followed by at and zt, the real interest rate goes down in response to a positive technology shock, but rises in the wake of an increase in zt.",
+   "layers": [
+    {
+     "en": "The real interest rate goes down.",
+     "mn": "Бодит хүү буурна.",
+     "added": "гол цөм: The real interest rate + goes down"
+    },
+    {
+     "en": "The real interest rate goes down in response to a positive technology shock, but rises in the wake of an increase in zt.",
+     "mn": "Технологийн эерэг цочролд бодит хүү буурдаг, харин z өсөхөд өсдөг.",
+     "added": "in response to a positive technology shock · but rises in the wake of an increase in zt"
+    },
+    {
+     "en": "Finally, and under the assumptions on the processes followed by at and zt, the real interest rate goes down in response to a positive technology shock, but rises in the wake of an increase in zt.",
+     "mn": "Эцэст нь, a ба z-ийн процессын талаарх таамаглалын дор технологийн эерэг цочролд бодит хүү буурдаг, харин z өсөхөд өсдөг.",
+     "added": "Finally, and under the assumptions on the processes followed by at and zt"
+    }
+   ]
+  }
+ ]
+}

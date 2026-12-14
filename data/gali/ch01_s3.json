@@ -1,0 +1,221 @@
+{
+ "id": "ch01_s3",
+ "type": "gali",
+ "chapter": 1,
+ "section": "1.3",
+ "title": "1.3 Organization of the Book",
+ "title_mn": "1.3 Номын бүтэц",
+ "pages": "10–13",
+ "terms": [
+  {
+   "id": "g-ch01s3-t01",
+   "term": "unit of account",
+   "mn": "тооцооны нэгж",
+   "explain_mn": "Бүх бараа, үйлчилгээ, хөрөнгийн үнийг илэрхийлдэг нэгж; номын ихэнх загварт мөнгө зөвхөн энэ үүрэгтэй.",
+   "quote": "In the baseline model used in the first part of chapter 2, as in the rest of the book, \"money\" is just the unit of account, that is, the unit in terms of which prices of goods, labor services, and financial assets are quoted.",
+   "in_quote": "unit of account",
+   "page": 11
+  },
+  {
+   "id": "g-ch01s3-t02",
+   "term": "real balances",
+   "mn": "бодит мөнгөний үлдэгдэл (M/P)",
+   "explain_mn": "Нэрлэсэн мөнгийг үнийн түвшинд хуваасан хэмжээ, өөрөөр хэлбэл мөнгөөр худалдан авах чадвар.",
+   "quote": "In the second part of chapter 2, however, an explicit motive to hold money is introduced by assuming that real balances are an additional argument in households' utility function, and its implications are examined under the alternative assumptions of separability and nonseparability of real balances.",
+   "in_quote": "real balances",
+   "page": 11
+  },
+  {
+   "id": "g-ch01s3-t03",
+   "term": "New Keynesian Phillips curve (NKPC)",
+   "mn": "Шинэ Кейнсийн Филлипсийн муруй",
+   "explain_mn": "Өнөөдрийн инфляцийг ирээдүйн хүлээгдэж буй инфляци ба гарцын зөрүүтэй холбодог тэгшитгэл (π_t = βE_tπ_{t+1} + κ·ỹ_t).",
+   "quote": "The log-linearization of the optimality conditions of households and firms, combined with some market clearing conditions, leads to the canonical representation of the model's equilibrium, which includes the New Keynesian Phillips curve, a dynamic IS equation, and a description of monetary policy.",
+   "in_quote": "New Keynesian Phillips curve",
+   "page": 11
+  },
+  {
+   "id": "g-ch01s3-t04",
+   "term": "output gap",
+   "mn": "гарцын зөрүү (ДНБ-ий зөрүү)",
+   "explain_mn": "Бодит гарц ба байгалийн (уян үнийн үеийн) гарцын логарифм зөрүү; эерэг бол эдийн засаг хэт халсан.",
+   "quote": "The output gap is defined as the log deviation between output and the natural level of output, where the latter corresponds to the equilibrium level of output in the absence of nominal rigidities.",
+   "in_quote": "output gap",
+   "page": 12
+  },
+  {
+   "id": "g-ch01s3-t05",
+   "term": "natural rate of interest",
+   "mn": "байгалийн хүүгийн түвшин",
+   "explain_mn": "Үнэ бүрэн уян байх үеийн тэнцвэрийн бодит хүү; бодлогын хүүг үүнтэй харьцуулж бодлогын чиг хандлагыг үнэлдэг.",
+   "quote": "Similarly, the natural rate of interest refers to the equilibrium, real interest rate in the absence of nominal rigidities.",
+   "in_quote": "natural rate of interest",
+   "page": 12
+  },
+  {
+   "id": "g-ch01s3-t06",
+   "term": "strict inflation targeting",
+   "mn": "хатуу инфляцийн зорилт",
+   "explain_mn": "Үнийн түвшинг бүрэн тогтворжуулахыг (инфляцийг үргэлж зорилтод барих) эрхэмлэдэг бодлого; үндсэн NK загварт оновчтой.",
+   "quote": "In particular, it shows that, under some assumptions, it is optimal to pursue a policy that fully stabilizes the price level (\"strict inflation targeting\") and discuss alternative ways in which that policy can be implemented (optimal interest rate rules).",
+   "in_quote": "strict inflation targeting",
+   "page": 12
+  },
+  {
+   "id": "g-ch01s3-t07",
+   "term": "divine coincidence",
+   "mn": "тэнгэрлэг давхцал",
+   "explain_mn": "Инфляцийг тогтворжуулахад гарцын зөрүү мөн автоматаар тогтворждог, тиймээс хоёрын хооронд сонголт (tradeoff) байхгүй байх шинж.",
+   "quote": "A common criticism of the analysis of optimal monetary policy contained in chapter 4 is the absence of a tradeoff between inflation stabilization and output gap stabilization, a property that has come to be known as \"the divine coincidence.\"",
+   "in_quote": "divine coincidence",
+   "page": 12
+  },
+  {
+   "id": "g-ch01s3-t08",
+   "term": "discretion and commitment",
+   "mn": "үзэмж (дискреци) ба амлалт",
+   "explain_mn": "Үзэмж: төв банк үе бүрт дахин оновчилно; амлалт: ирээдүйн бодлогоо урьдчилан амлаж, хүлээлтийг удирдана. Амлалт илүү үр дүнтэй.",
+   "quote": "In that context, and following the analysis in Clarida, Galí, and Gertler (1999), the optimal monetary policy is derived under two alternative assumptions, discretion and commitment, emphasizing the key role played by the forward-looking nature of inflation as a source of the gains from commitment.",
+   "in_quote": "discretion and commitment",
+   "page": 12
+  },
+  {
+   "id": "g-ch01s3-t09",
+   "term": "zero lower bound (ZLB)",
+   "mn": "тэг доод хязгаар",
+   "explain_mn": "Нэрлэсэн хүүг тэгээс доош бууруулах боломжгүй (бараг) байх хязгаарлалт; хямралын үед төв банкны гарыг хүлж болно.",
+   "quote": "The final section in the chapter discusses the challenges and tradeoffs generated by the presence of a zero lower bound on the nominal interest rate, which may become binding in the face of an adverse demand shock.",
+   "in_quote": "zero lower bound",
+   "page": 12
+  },
+  {
+   "id": "g-ch01s3-t10",
+   "term": "exchange rate peg",
+   "mn": "тогтмол ханшийн уялдаа (peg)",
+   "explain_mn": "Үндэсний валютын ханшийг өөр валюттай тогтмол харьцаагаар барих горим; жижиг нээлттэй эдийн засагт оновчгүй гэж Галí харуулдаг.",
+   "quote": "Thus, in general, policies that seek to stabilize the nominal exchange rate, including the limiting case of an exchange rate peg, are shown to be suboptimal.",
+   "in_quote": "exchange rate peg",
+   "page": 13
+  }
+ ],
+ "patterns": [
+  {
+   "id": "g-ch01s3-p01",
+   "pattern": "X is characterized by Y",
+   "mn": "X нь Y-ээр тодорхойлогддог (Y шинжтэй)",
+   "example": "The classical economy is characterized by flexible prices and perfect competition.",
+   "example_mn": "Сонгодог эдийн засаг уян үнэ, төгс өрсөлдөөнөөр тодорхойлогддог.",
+   "blank": "is characterized by",
+   "page": 11
+  },
+  {
+   "id": "g-ch01s3-p02",
+   "pattern": "X is shown to ...",
+   "mn": "X нь ... гэдэг нь харуулагдсан",
+   "example": "The effect is shown to be quantitatively small.",
+   "example_mn": "Энэ нөлөө тоон хувьд бага болох нь харуулагдсан.",
+   "blank": "is shown to",
+   "page": 11
+  },
+  {
+   "id": "g-ch01s3-p03",
+   "pattern": "strike the right balance between X and Y",
+   "mn": "X ба Y-ийн хооронд зөв тэнцвэр олох",
+   "example": "The central bank must strike the right balance between inflation and employment.",
+   "example_mn": "Төв банк инфляци ба ажил эрхлэлтийн хооронд зөв тэнцвэр олох ёстой.",
+   "blank": "strike the right balance between",
+   "page": 13
+  },
+  {
+   "id": "g-ch01s3-p04",
+   "pattern": "in the wake of ...",
+   "mn": "...-ын дараа, ...-ын улмаас",
+   "example": "Interest rates fell sharply in the wake of the financial crisis.",
+   "example_mn": "Санхүүгийн хямралын дараа хүү огцом буурсан.",
+   "blank": "in the wake of",
+   "page": 12
+  },
+  {
+   "id": "g-ch01s3-p05",
+   "pattern": "..., a property that has come to be known as X",
+   "mn": "..., энэ шинжийг X гэж нэрлэх болсон",
+   "example": "Inflation responds to expected future gaps, a property that has come to be known as forward-lookingness.",
+   "example_mn": "Инфляци ирээдүйн хүлээгдэж буй зөрүүд хариу үйлдэл үзүүлдэг; энэ шинжийг урагш харсан байдал гэж нэрлэх болсон.",
+   "blank": "has come to be known as",
+   "page": 12
+  }
+ ],
+ "layered": [
+  {
+   "id": "g-ch01s3-l01",
+   "page": 12,
+   "full": "The relevance of the zero lower bound has become evident in the wake of the recent economic and financial crisis, when central banks' efforts to stimulate the economy through reductions in the short-term policy rate eventually hit that constraint, forcing them to rely on a variety of unconventional measures.",
+   "layers": [
+    {
+     "en": "The relevance of the zero lower bound has become evident.",
+     "mn": "Тэг доод хязгаарын ач холбогдол тодорхой болсон.",
+     "added": "гол цөм: The relevance (юу) + has become evident (тодорхой болсон)"
+    },
+    {
+     "en": "The relevance of the zero lower bound has become evident in the wake of the recent economic and financial crisis.",
+     "mn": "Саяхны эдийн засаг, санхүүгийн хямралын дараа тэг доод хязгаарын ач холбогдол тодорхой болсон.",
+     "added": "in the wake of the recent economic and financial crisis (хэзээ)"
+    },
+    {
+     "en": "The relevance of the zero lower bound has become evident in the wake of the recent economic and financial crisis, when central banks' efforts to stimulate the economy eventually hit that constraint.",
+     "mn": "Саяхны хямралын дараа, төв банкуудын эдийн засгийг сэргээх оролдлого эцэстээ тэр хязгаарт тулахад тэг доод хязгаарын ач холбогдол тодорхой болсон.",
+     "added": "when central banks' efforts to stimulate the economy eventually hit that constraint"
+    },
+    {
+     "en": "The relevance of the zero lower bound has become evident in the wake of the recent economic and financial crisis, when central banks' efforts to stimulate the economy through reductions in the short-term policy rate eventually hit that constraint, forcing them to rely on a variety of unconventional measures.",
+     "mn": "Саяхны эдийн засаг, санхүүгийн хямралын дараа, төв банкууд богино хугацааны бодлогын хүүг бууруулж эдийн засгийг сэргээх оролдлого эцэстээ тэр хязгаарт тулж, олон төрлийн уламжлалт бус арга хэмжээнд найдахад хүрсэн үед тэг доод хязгаарын ач холбогдол тодорхой болсон.",
+     "added": "through reductions in the short-term policy rate · forcing them to rely on a variety of unconventional measures (үр дагавар)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch01s3-l02",
+   "page": 13,
+   "full": "The presence of sticky nominal wages, and the consequent variations in wage markups, render a policy aimed at fully stabilizing price inflation suboptimal.",
+   "layers": [
+    {
+     "en": "Sticky wages render a policy suboptimal.",
+     "mn": "Хатуу цалин бодлогыг оновчгүй болгодог.",
+     "added": "гол цөм: Sticky wages + render (болгодог) + a policy + suboptimal — render X Y = X-ийг Y болгох"
+    },
+    {
+     "en": "The presence of sticky nominal wages renders a policy aimed at fully stabilizing price inflation suboptimal.",
+     "mn": "Хатуу нэрлэсэн цалин байгаа нь үнийн инфляцийг бүрэн тогтворжуулахад чиглэсэн бодлогыг оновчгүй болгодог.",
+     "added": "The presence of · aimed at fully stabilizing price inflation (ямар бодлого)"
+    },
+    {
+     "en": "The presence of sticky nominal wages, and the consequent variations in wage markups, render a policy aimed at fully stabilizing price inflation suboptimal.",
+     "mn": "Хатуу нэрлэсэн цалин болон түүнээс үүдэх цалингийн нэмэгдлийн хэлбэлзэл нь үнийн инфляцийг бүрэн тогтворжуулахад чиглэсэн бодлогыг оновчгүй болгодог.",
+     "added": "and the consequent variations in wage markups (хоёр дахь субъект → render)"
+    }
+   ]
+  },
+  {
+   "id": "g-ch01s3-l03",
+   "page": 13,
+   "full": "Second, and under certain assumptions, the optimal policy consists in fully stabilizing domestic inflation, while accommodating the changes in the exchange rate (and, as a result, in CPI inflation) necessary to bring about desirable changes in the relative price of domestic goods.",
+   "layers": [
+    {
+     "en": "The optimal policy consists in stabilizing inflation.",
+     "mn": "Оновчтой бодлого нь инфляцийг тогтворжуулахаас бүрддэг.",
+     "added": "гол цөм: The optimal policy + consists in (-аас бүрдэнэ) + stabilizing inflation"
+    },
+    {
+     "en": "The optimal policy consists in fully stabilizing domestic inflation, while accommodating the changes in the exchange rate.",
+     "mn": "Оновчтой бодлого нь ханшийн өөрчлөлтийг зөвшөөрөхийн зэрэгцээ дотоодын инфляцийг бүрэн тогтворжуулах явдал.",
+     "added": "fully · domestic · while accommodating the changes in the exchange rate"
+    },
+    {
+     "en": "Second, and under certain assumptions, the optimal policy consists in fully stabilizing domestic inflation, while accommodating the changes in the exchange rate (and, as a result, in CPI inflation) necessary to bring about desirable changes in the relative price of domestic goods.",
+     "mn": "Хоёрдугаарт, тодорхой таамаглалын дор оновчтой бодлого нь дотоодын барааны харьцангуй үнийн хүссэн өөрчлөлтийг бий болгоход шаардлагатай ханшийн (улмаар CPI инфляцийн) өөрчлөлтийг зөвшөөрөхийн зэрэгцээ дотоодын инфляцийг бүрэн тогтворжуулах явдал юм.",
+     "added": "Second, and under certain assumptions · (and, as a result, in CPI inflation) · necessary to bring about desirable changes in the relative price of domestic goods"
+    }
+   ]
+  }
+ ]
+}
