@@ -162,5 +162,157 @@
       "gender": "f",
       "time": "≈10:37"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e18-h01",
+      "line": "Y'know, I think I'm gonna give it a go.",
+      "sounds": "Y'know, I think I'm gonna giv'id a go.",
+      "rule": "flap",
+      "tip_mn": "give it a → «гивидэ».",
+      "mn": "Мэдэж байна уу, би оролдоод үзье гэж бодож байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "gave",
+        "got"
+      ],
+      "time": "≈11:47"
+    },
+    {
+      "id": "f-s01e18-h02",
+      "line": "You guys, we gotta play that at our regular game.",
+      "sounds": "You guys, we gadda play thad'at our regular game.",
+      "rule": "flap",
+      "tip_mn": "gotta → «гада», that at → «зэдэт».",
+      "mn": "Залуусаа, бид үүнийг ердийн тоглолтондоо тоглох ёстой.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "got",
+        "played"
+      ],
+      "time": "≈12:11"
+    },
+    {
+      "id": "f-s01e18-h03",
+      "line": "Get your hands out of there!",
+      "sounds": "Getcher hands outta there!",
+      "rule": "of",
+      "tip_mn": "get your → «гэчэр», out of → «аудэ».",
+      "mn": "Гараа тэндээс ав!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "hand",
+        "their"
+      ],
+      "time": "≈16:29"
+    },
+    {
+      "id": "f-s01e18-h04",
+      "line": "Do you really want a job with Popular Mechanics?",
+      "sounds": "D'ya really wanna job with Popular Mechanics?",
+      "rule": "link",
+      "tip_mn": "want a → «уанэ».",
+      "mn": "Чи «Popular Mechanics»-т ажилламаар байна уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "won't",
+        "jobs"
+      ],
+      "time": "≈00:21"
+    },
+    {
+      "id": "f-s01e18-h05",
+      "line": "Can you believe what a jerk Ross was being?",
+      "sounds": "C'n ya believe whadda jerk Ross was bein'?",
+      "rule": "flap",
+      "tip_mn": "what a → «уадэ», being → «бийин».",
+      "mn": "Росс ямар муухай ааштай байсныг итгэх үү?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "can't",
+        "work"
+      ],
+      "time": "≈08:28"
+    },
+    {
+      "id": "f-s01e18-h06",
+      "line": "I'm gonna pay for that tonight.",
+      "sounds": "I'm gonna pay fer that tonight.",
+      "rule": "weak",
+      "tip_mn": "for → «фэр».",
+      "mn": "Өнөө орой үүнийхээ төлөөсийг төлнө дөө.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "four",
+        "play"
+      ],
+      "time": "≈10:29"
+    },
+    {
+      "id": "f-s01e18-h07",
+      "line": "Alright, well, I'm gonna order a pizza.",
+      "sounds": "Alright, well, I'm gonna order'a pizza.",
+      "rule": "link",
+      "tip_mn": "order a → «ордэрэ».",
+      "mn": "За, би пицца захиална.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "other",
+        "pizzas"
+      ],
+      "time": "≈14:02"
+    },
+    {
+      "id": "f-s01e18-h08",
+      "line": "Y'know, there's gonna be lots of other stuff.",
+      "sounds": "Y'know, there's gonna be lotsa other stuff.",
+      "rule": "of",
+      "tip_mn": "lots of → «латсэ».",
+      "mn": "Мэдэж байна уу, өөр олон зүйл гарч ирнэ.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "lot",
+        "stop"
+      ],
+      "time": "≈17:39"
+    },
+    {
+      "id": "f-s01e18-h09",
+      "line": "Oh, guys, you should've seen him.",
+      "sounds": "Oh, guys, ya shoulda seen'im.",
+      "rule": "coulda",
+      "tip_mn": "should've → «шүдэ», seen him → «сийним».",
+      "mn": "Залуусаа, та нар түүнийг харах ёстой байсан юм.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "should",
+        "seem"
+      ],
+      "time": "≈03:11"
+    },
+    {
+      "id": "f-s01e18-h10",
+      "line": "Uh, Rach, do you want me to shuffle those?",
+      "sounds": "Uh, Rach, d'ya wan' me da shuffle those?",
+      "rule": "you",
+      "tip_mn": "do you → «дъя», want me → t гээгдэнэ.",
+      "mn": "Рэйч, би холиод өгөх үү?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "shovel"
+      ],
+      "time": "≈11:43"
+    }
   ]
 }

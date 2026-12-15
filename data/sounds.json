@@ -1,0 +1,95 @@
+{
+  "intro_mn": "Жинхэнэ ярианд үгс тусдаа биш, нийлж, богиносож, зарим нь бараг алга болдог. Үгээ мэддэг мөртлөө сонсоод танихгүй байгаагийн гол шалтгаан энэ. Доорх 10 дүрмийг мэдвэл Friends-ийн яриа хамаагүй ойлгомжтой болно.",
+  "rules": [
+    {
+      "id": "gonna", "n": 1, "name": "gonna · wanna · gotta", "title_mn": "Хэллэгийн богиносголт",
+      "explain_mn": "Байнга хэрэглэгддэг хоёр үг нэг үг болдог: going to → gonna «гана», want to → wanna «уана», got to → gotta «гада», have to → hafta «хафта», let me → lemme «лэмми», give me → gimme «гимми».",
+      "examples": [
+        {"en": "I don't want to be single, okay?", "sounds": "I don' wanna be single, okay?"},
+        {"en": "You gotta do it, man.", "sounds": "You gadda do it, man."},
+        {"en": "C'mere, gimme the rice.", "sounds": "C'mere, gimme the rice."}
+      ]
+    },
+    {
+      "id": "you", "n": 2, "name": "didja · getcha · doncha", "title_mn": "you өмнөх үгтэйгээ нийлэх",
+      "explain_mn": "d + you → «жу/жа» (did you → didja, could you → couldja), t + you → «чу/ча» (get you → getcha, don't you → doncha, what you → whatcha). what are you / what do you → whaddaya «уадая».",
+      "examples": [
+        {"en": "How did you get through it?", "sounds": "How'dja ged through it?"},
+        {"en": "Don't you have a laundry room in your building?", "sounds": "Doncha have a laundry room in yer buildin'?"},
+        {"en": "So what are you gonna do?", "sounds": "So whaddaya gonna do?"}
+      ]
+    },
+    {
+      "id": "flap", "n": 3, "name": "t → «д»", "title_mn": "Эгшгийн дундах t зөөлөрнө",
+      "explain_mn": "Америк англид хоёр эгшгийн дундах t (үгийн дотор ч, хоёр үгийн заагт ч) зөөлөн «д» шиг сонсогдоно: get up → «гэдап», let it → «лэдит», little → «лидл», a lot of → «элада».",
+      "examples": [
+        {"en": "Or else I'm just gonna get up and go to work.", "sounds": "Or else I'm jus' gonna ged up 'n go da work."},
+        {"en": "Would you let it go?", "sounds": "Wouldja leddit go?"},
+        {"en": "Let me put it this way.", "sounds": "Lemme puddit this way."}
+      ]
+    },
+    {
+      "id": "drop", "n": 4, "name": "dunno · goin'", "title_mn": "t, d, g гээгдэх",
+      "explain_mn": "Үгийн төгсгөлийн t, d бараг сонсогдохгүй (just → «жас», don't → «доун», great → «грэй»). -ing → -in' (going → «гоуин», nothing → «насин»). don't know → dunno «данноу».",
+      "examples": [
+        {"en": "I don't know what I'm gonna do.", "sounds": "I dunno whad I'm gonna do."},
+        {"en": "You're gonna make a great dad.", "sounds": "Yer gonna make a grea' dad."},
+        {"en": "You guys are always hanging out in my apartment!", "sounds": "Ya guys are always hangin' oud in my apartment!"}
+      ]
+    },
+    {
+      "id": "h", "n": 5, "name": "tell'im · ask'er", "title_mn": "h унах",
+      "explain_mn": "him, her, his, he, have өгүүлбэрийн дунд h-гүйгээр хэлэгдэж, өмнөх үгтэй нийлдэг: tell him → «тэлим», call her → «колэр», with him → «уизим». them → 'em «эм».",
+      "examples": [
+        {"en": "So are you gonna tell him?", "sounds": "So are ya gonna tell'im?"},
+        {"en": "You have to tell her!", "sounds": "Ya hafta tell'er!"},
+        {"en": "Let them see what a great guy you still are.", "sounds": "Led'em see whadda grea' guy ya still are."}
+      ]
+    },
+    {
+      "id": "link", "n": 6, "name": "check‿up‿on", "title_mn": "Үгс холбогдох",
+      "explain_mn": "Гийгүүлэгчээр төгссөн үгийн дараа эгшгээр эхэлсэн үг ирвэл хоёулаа нэг үг шиг нийлнэ: check up on → «чэкапон», keep an eye on → «кийпэнайон», speak up → «спийкап». Үгсийн хооронд зай сонсогдохгүй.",
+      "examples": [
+        {"en": "You're gonna keep an eye on us?", "sounds": "Yer gonna keep'an eye on us?"},
+        {"en": "I'm gonna go check up on your friend.", "sounds": "I'm gonna go check'up on yer friend."},
+        {"en": "Could you speak up please?", "sounds": "Couldja speak up please?"}
+      ]
+    },
+    {
+      "id": "of", "n": 7, "name": "kinda · outta · lotta", "title_mn": "of → «э»",
+      "explain_mn": "of бараг «э» болж өмнөх үгтэйгээ нийлдэг: kind of → kinda, out of → outta «аудэ», a lot of → «элада», lots of → lotsa.",
+      "examples": [
+        {"en": "You're out of order!", "sounds": "You're outta order!"},
+        {"en": "Get your hands out of there!", "sounds": "Getcher hands outta there!"},
+        {"en": "Well, what kind of food is he looking for?", "sounds": "Well, whad kinda food iz'e lookin' for?"}
+      ]
+    },
+    {
+      "id": "weak", "n": 8, "name": "to → tə, and → n", "title_mn": "Жижиг үгсийн сул хэлбэр",
+      "explain_mn": "Өргөлтгүй жижиг үгс маш богино, бүдэг: to → «тэ/дэ», and → «н», for → «фэр», or → «эр», you → «я», your/you're → «ер», a → «э». Чухал үгс л тод сонсогддог тул жижиг үгсийг утгаар нь нөхөж ойлгоно.",
+      "examples": [
+        {"en": "And thank you for giving it to me.", "sounds": "'N thankya fer givin' it da me."},
+        {"en": "You're gonna break the pact.", "sounds": "Yer gonna break the pact."},
+        {"en": "Wanna come over and join us?", "sounds": "Wanna come over'n join us?"}
+      ]
+    },
+    {
+      "id": "can", "n": 9, "name": "can ↔ can't", "title_mn": "can, can't-ийг ялгах",
+      "explain_mn": "can (чадна) — сул, богино «кэн». can't (чадахгүй) — урт, хүчтэй «кээн(т)», төгсгөлийн t бараг сонсогдохгүй. Тиймээс t-г биш, эгшгийн урт, хүчийг сонсож ялгана.",
+      "examples": [
+        {"en": "But a man can change.", "sounds": "Bud a man c'n change."},
+        {"en": "I can't, I gotta go.", "sounds": "I can', I gadda go."},
+        {"en": "I can't call her, I left a message!", "sounds": "I can' call'er, I lefta message!"}
+      ]
+    },
+    {
+      "id": "coulda", "n": 10, "name": "shoulda · coulda · woulda", "title_mn": "should have → shoulda",
+      "explain_mn": "should have, could have, would have, must have-ийн have бараг алга болж «э» болно: «шүдэ», «күдэ», «вүдэ», «мастэ». Өнгөрсөн цагийн харамсал, таамаг илэрхийлнэ.",
+      "examples": [
+        {"en": "I never should have broken up with her.", "sounds": "I never shoulda broken up with'er."},
+        {"en": "You would've liked it.", "sounds": "Ya woulda liked it."},
+        {"en": "This must have cost him a fortune.", "sounds": "This musta cost'im a fortune."}
+      ]
+    }
+  ]
+}

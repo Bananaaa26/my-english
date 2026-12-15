@@ -162,5 +162,156 @@
       "gender": "f",
       "time": "≈20:23"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e03-h01",
+      "line": "But, I gotta tell you, I am a little relieved.",
+      "sounds": "Bud, I gadda tellya, I am a liddle relieved.",
+      "rule": "flap",
+      "tip_mn": "gotta → «гада», little → «лидл»: t → д.",
+      "mn": "Гэхдээ үнэнийг хэлэхэд, би жаахан тайвширлаа.",
+      "speaker": "Alan",
+      "gender": "m",
+      "traps": [
+        "got",
+        "lit"
+      ],
+      "time": "≈20:54"
+    },
+    {
+      "id": "f-s01e03-h02",
+      "line": "Look, do you wanna get this part, or not?",
+      "sounds": "Look, d'ya wanna ged this part, 'r not?",
+      "rule": "you",
+      "tip_mn": "do you → «дъя». or → «эр».",
+      "mn": "Хараач, чи энэ дүрийг авмаар байна уу, үгүй юу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "want",
+        "pert"
+      ],
+      "time": "≈02:53"
+    },
+    {
+      "id": "f-s01e03-h03",
+      "line": "I'm gonna go change, I've got a date.",
+      "sounds": "I'm gonna go change, I've godda date.",
+      "rule": "flap",
+      "tip_mn": "got a → «гада»: t → д, a нийлнэ.",
+      "mn": "Би хувцсаа солиод ирье, болзоотой.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "gotta",
+        "data"
+      ],
+      "time": "≈06:11"
+    },
+    {
+      "id": "f-s01e03-h04",
+      "line": "Just give me a chance to figure that out.",
+      "sounds": "Jus' gimme a chance da figure tha'out.",
+      "rule": "gonna",
+      "tip_mn": "give me → gimme, just-ийн t гээгдэнэ.",
+      "mn": "Үүнийг ойлгох боломжийг л надад өгөөч.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "gave",
+        "chant"
+      ],
+      "time": "≈06:43"
+    },
+    {
+      "id": "f-s01e03-h05",
+      "line": "You know what I like most about him, though?",
+      "sounds": "Y'know whad I like most abou'im, though?",
+      "rule": "h",
+      "tip_mn": "about him → «эбаутим»: h унана. what I → «уадай».",
+      "mn": "Түүний юу нь надад хамгийн их таалагддаг гэж санана?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "them"
+      ],
+      "time": "≈10:47"
+    },
+    {
+      "id": "f-s01e03-h06",
+      "line": "You know I'm gonna be doing that at parties, right?",
+      "sounds": "Y'know I'm gonna be doin' thad at parties, righ'?",
+      "rule": "drop",
+      "tip_mn": "doing → «дуин», that at → «зэдэт».",
+      "mn": "Үүнийг үдэшлэгүүд дээр хийх нь мэдээж биз дээ?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "do",
+        "party"
+      ],
+      "time": "≈10:41"
+    },
+    {
+      "id": "f-s01e03-h07",
+      "line": "I personally could have a gallon of Alan.",
+      "sounds": "I personally coulda gallon 'a Alan.",
+      "rule": "coulda",
+      "tip_mn": "could have a → «күдэ»: have бараг сонсогдохгүй. of → «э».",
+      "mn": "Би лав Аланыг галлоноор нь ч «ууж» чадна.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "good",
+        "gallons"
+      ],
+      "time": "≈12:01"
+    },
+    {
+      "id": "f-s01e03-h08",
+      "line": "Well, then can we meet him?",
+      "sounds": "Well, then c'n we meed'im?",
+      "rule": "h",
+      "tip_mn": "can сул «кэн»; meet him → «мийдим».",
+      "mn": "За тэгвэл бид түүнтэй уулзаж болох уу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "can't",
+        "them"
+      ],
+      "time": "≈06:47"
+    },
+    {
+      "id": "f-s01e03-h09",
+      "line": "No, I want you to have it.",
+      "sounds": "No, I wancha da have it.",
+      "rule": "you",
+      "tip_mn": "want you → «уанчу»: t + y → «ч». to → «дэ».",
+      "mn": "Үгүй ээ, чамд байгаасай гэж хүсэж байна.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "won't",
+        "had"
+      ],
+      "time": "≈12:47"
+    },
+    {
+      "id": "f-s01e03-h10",
+      "line": "We're talking about someone that I'm going out with?",
+      "sounds": "We're talkin' aboud someone thad I'm goin' ou'with?",
+      "rule": "drop",
+      "tip_mn": "-ing → «-ин»: talkin', goin'. about someone → t → д.",
+      "mn": "Бид миний болзож буй хүний тухай ярьж байна уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "talk",
+        "go"
+      ],
+      "time": "≈09:50"
+    }
   ]
 }

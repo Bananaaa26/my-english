@@ -98,7 +98,7 @@ function goalRow(ico, text, done) {
 }
 
 function unitCard(u) {
-  const levels = [1, 2, 3];
+  const levels = hasHear(u) ? [1, 2, 3, 4] : [1, 2, 3];
   const learned = u.itemIds.filter(id => State.data.items[id]).length;
   return h('button.card.unit-card', { type: 'button', onclick: () => go('#/u/' + u.key) },
     h('div.unit-label', u.label),
@@ -110,6 +110,8 @@ function unitCard(u) {
       }), h('span.unit-count', learned + '/' + u.itemIds.length))),
     h('div.chev', '›'));
 }
+
+function hasHear(u) { return u.type === 'friends' && !!(u.data.listening && u.data.listening.length); }
 
 function recentUnits(type, n) {
   const op = State.data.opened;
@@ -207,7 +209,8 @@ const LEVELS = {
     { lv: 1, name: 'Мэдэх', desc: 'Хэллэг → монгол утга (4 сонголт)', ico: '💡' },
     { lv: 2, name: 'Таних', desc: 'Сонсоод аль хэллэг болохыг сонгох', ico: '🎧' },
     { lv: 3, name: 'Контекст', desc: 'Ангид гарсан өгүүлбэрт хоосон зай нөхөх', ico: '🎬' },
-    { lv: 4, name: 'Хэлэх', desc: 'Сонсоод давтах, бичлэг хийх', ico: '🎙', locked: 'Үе шат 2' }
+    { lv: 4, name: 'Сонсож ойлгох', desc: 'Ангийн жинхэнэ мөрийг сонсоод үгсээр бүрдүүлэх → яг яаж сонсогддогийг мэдэх', ico: '🎧', needs: 'hear' },
+    { lv: 5, name: 'Хэлэх', desc: 'Сонсоод давтах, бичлэг хийх', ico: '🎙', locked: 'Үе шат 2' }
   ],
   gali: [
     { lv: 1, name: 'Нэр томьёо', desc: 'Нэр томьёоны утгыг сонгох', ico: '🔤' },
@@ -240,13 +243,15 @@ function viewUnit(view, key) {
 
   (LEVELS[u.type] || []).forEach(L => {
     const rec = State.data.lessons[key + ':' + L.lv];
-    view.append(h('button.card.level-card' + (L.locked ? '.locked' : '') + (rec && rec.done ? '.done' : ''), {
-      type: 'button', onclick: () => L.locked ? toast('🔒 ' + L.locked + '-д нэмэгдэнэ') : startLesson(key, L.lv)
+    const locked = L.locked || (L.needs === 'hear' && !hasHear(u) ? 'soon' : null);
+    view.append(h('button.card.level-card' + (locked ? '.locked' : '') + (L.needs ? '.level-new' : '') + (rec && rec.done ? '.done' : ''), {
+      type: 'button', onclick: () => locked === 'soon' ? toast('🎧 Одоогоор зөвхөн 1-р улиралд байгаа') : locked ? toast('🔒 ' + locked + '-д нэмэгдэнэ') : startLesson(key, L.lv)
     },
       h('div.level-ico', L.ico),
       h('div.level-body', h('div.level-name', 'Lv' + L.lv + ' · ' + L.name), h('div.level-desc', L.desc)),
-      h('div.level-state', L.locked ? '🔒' : rec && rec.done ? rec.best + '%' : '▶')));
+      h('div.level-state', locked ? '🔒' : rec && rec.done ? rec.best + '%' : '▶')));
   });
+  if (hasHear(u)) view.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/sounds') }, '👂 Ярианы 10 дууны дүрэм'));
 
   if (u.type === 'friends') {
     const favId = State.data.fav[key], fav = favId && Content.get(favId);
@@ -279,7 +284,8 @@ function startLesson(key, lv) {
   let queue, title, noRetry = false, onFinish = null;
   if (u.type === 'friends') {
     const mode = { 1: 'meaning', 2: 'listen', 3: 'cloze' }[lv];
-    queue = shuffle(ofKind('friends')).map(id => ({ id, mode }));
+    queue = lv === 4 ? shuffle(ofKind('hear')).map(id => ({ id, mode: 'dictate' }))
+      : shuffle(ofKind('friends')).map(id => ({ id, mode }));
     title = u.label + ' Lv' + lv;
     if (lv === 3) onFinish = (view) => { if (!State.data.fav[key]) favPicker(view, key); };
   } else if (u.type === 'gali') {
@@ -314,7 +320,7 @@ function viewList(view, key) {
     ? [['gali_term', 'Нэр томьёо'], ['gali_pattern', 'Академик загвар'], ['layered', 'Задлах өгүүлбэр']]
     : u.type === 'lecture'
       ? [['lecture', 'Нэр томьёо'], ['insight', 'Логик тайлбар'], ['myth', 'Үнэн / Худал']]
-      : [['friends', null]];
+      : [['friends', null], ['hear', '🎧 Сонсголын мөрүүд (Lv4)']];
   sections.forEach(([kind, name]) => {
     if (name) view.append(h('h2.sec', name));
     u.itemIds.filter(id => Content.get(id).kind === kind).forEach(id => {
@@ -324,6 +330,18 @@ function viewList(view, key) {
       view.append(card);
     });
   });
+}
+
+/* ---------- the 10 sound rules of spoken English (#/sounds) ---------- */
+function viewSounds(view) {
+  const S = Content.sounds;
+  view.append(h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => history.length > 1 ? history.back() : go('#/') }, '‹'),
+    h('div', h('div.page-kicker', '🎧 Friends Lv4'), h('h1.page-title', '👂 Ярианы 10 дууны дүрэм'))));
+  if (!S) return view.append(h('div.card', 'Дүрмүүдийг ачаалж чадсангүй.'));
+  view.append(h('p.muted', S.intro_mn));
+  S.rules.forEach(r => view.append(h('div.card.rule-card',
+    h('div.rule-head', h('span.rule-n', String(r.n)), h('div', h('div.rule-name', r.name), h('div.page-sub', r.title_mn))),
+    h('p', r.explain_mn), ruleExamples(r))));
 }
 
 /* ---------- profile (name + picture; progress itself always stays on this phone) ---------- */

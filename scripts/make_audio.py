@@ -67,6 +67,8 @@ def collect():
                 v = friends_voice(x)
                 add(clean_speak(x["phrase"]), v)
                 add(x["quote"], v)
+            for x in d.get("listening", []):      # Lv4 listening lines (also the examples in data/sounds.json)
+                add(x["line"], friends_voice(x))
         elif u["type"] == "gali":
             for x in d.get("terms", []):
                 add(clean_speak(x["term"]))

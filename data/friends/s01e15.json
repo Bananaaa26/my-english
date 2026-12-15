@@ -162,5 +162,154 @@
       "gender": "f",
       "time": "≈18:48"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e15-h01",
+      "line": "I don't know what I want to do.",
+      "sounds": "I dunno whad I wanna do.",
+      "rule": "drop",
+      "tip_mn": "don't know → dunno, what I → «уадай», want to → wanna.",
+      "mn": "Би юу хийхийг хүсч байгаагаа мэдэхгүй байна.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "now"
+      ],
+      "time": "≈02:45"
+    },
+    {
+      "id": "f-s01e15-h02",
+      "line": "Let me, let me get you some wine!",
+      "sounds": "Lemme, lemme getcha some wine!",
+      "rule": "you",
+      "tip_mn": "let me → lemme, get you → «гэчэ».",
+      "mn": "Би, би чамд дарс авчиръя!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "white"
+      ],
+      "time": "≈16:56"
+    },
+    {
+      "id": "f-s01e15-h03",
+      "line": "You know, I don't know what I'm looking for.",
+      "sounds": "Y'know, I dunno whad I'm lookin' for.",
+      "rule": "drop",
+      "tip_mn": "dunno; looking → «лүкин».",
+      "mn": "Мэдэж байна уу, би юу хайж байгаагаа мэдэхгүй байна.",
+      "speaker": "Steve",
+      "gender": "m",
+      "traps": [
+        "look",
+        "four"
+      ],
+      "time": "≈17:46"
+    },
+    {
+      "id": "f-s01e15-h04",
+      "line": "You want to see her again, right?",
+      "sounds": "Ya wanna see'er again, righ'?",
+      "rule": "h",
+      "tip_mn": "see her → «сийэр».",
+      "mn": "Чи түүнтэй дахиад уулзмаар байна, тийм үү?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "sea",
+        "hurt"
+      ],
+      "time": "≈11:42"
+    },
+    {
+      "id": "f-s01e15-h05",
+      "line": "Well, what kind of food is he looking for?",
+      "sounds": "Well, whad kinda food iz'e lookin' for?",
+      "rule": "of",
+      "tip_mn": "kind of → kinda, is he → «изи».",
+      "mn": "Тэр ямар хоол хайж байгаа юм бэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "good"
+      ],
+      "time": "≈03:28"
+    },
+    {
+      "id": "f-s01e15-h06",
+      "line": "Helen, could you come in here for a moment?",
+      "sounds": "Helen, couldja come in here fer a moment?",
+      "rule": "you",
+      "tip_mn": "could you → «күджү», for a → «фэрэ».",
+      "mn": "Хэлен, энд түр орж ирнэ үү?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "can",
+        "hear"
+      ],
+      "time": "≈14:45"
+    },
+    {
+      "id": "f-s01e15-h07",
+      "line": "You don't want to work for a guy like that.",
+      "sounds": "Ya don' wanna work fer a guy like that.",
+      "rule": "weak",
+      "tip_mn": "for a → «фэрэ».",
+      "mn": "Ийм хүний төлөө ажиллах хэрэггүй.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "walk",
+        "four"
+      ],
+      "time": "≈19:51"
+    },
+    {
+      "id": "f-s01e15-h08",
+      "line": "You guys wanna try and catch a late movie or something?",
+      "sounds": "You guys wanna try'n catch a late movie 'r somethin'?",
+      "rule": "weak",
+      "tip_mn": "and → «н», or → «эр», something → «самсин».",
+      "mn": "Та нар оройн кино үзэх үү?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "cat",
+        "let"
+      ],
+      "time": "≈20:47"
+    },
+    {
+      "id": "f-s01e15-h09",
+      "line": "What are you going to make?",
+      "sounds": "Whaddaya gonna make?",
+      "rule": "you",
+      "tip_mn": "what are you → «уадая».",
+      "mn": "Чи юу хийх гэж байна? (хоол)",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "want",
+        "made"
+      ],
+      "time": "≈05:15"
+    },
+    {
+      "id": "f-s01e15-h10",
+      "line": "He's not going to hurt you!",
+      "sounds": "He's nod gonna hurtcha!",
+      "rule": "you",
+      "tip_mn": "hurt you → «хөрчу». not → «над».",
+      "mn": "Тэр чамд юу ч хийхгүй!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "heart"
+      ],
+      "time": "≈07:03"
+    }
   ]
 }

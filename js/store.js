@@ -9,7 +9,7 @@ function defaultState() {
     v: 1,
     created: today(),
     profile: { name: '', avatar: '' },   // shown on home; progress stays on this phone
-    settings: { theme: 'auto', newPerDay: 15, sound: true, rank: true, autoplay: true },
+    settings: { theme: 'auto', newPerDay: 15, sound: true, rank: true, autoplay: true, dictType: 'tiles' },
     xp: 0,
     items: {},     // id -> {s, due, n, ok, bad, m, added, last}
     days: {},      // 'YYYY-MM-DD' -> {xp, newN, writeN, sk:{listen,speak,read,write}, goal}
@@ -118,6 +118,7 @@ const State = {
 const Content = {
   units: [],        // [{key, type, label, title, data, itemIds}]
   galiToc: null,    // data/gali/toc.json: every chapter & section (for the picker)
+  sounds: null,     // data/sounds.json: the 10 sound rules of spoken English (Friends Lv4)
   items: {},        // id -> item
   order: [],        // ids in content order
 
@@ -128,6 +129,7 @@ const Content = {
     this.units = units.filter(Boolean);
     this.units.forEach(u => this.register(u));
     this.galiToc = await fetchJSON('data/gali/toc.json').catch(() => null);
+    this.sounds = await fetchJSON('data/sounds.json').catch(() => null);
   },
 
   add(item) {
@@ -145,6 +147,8 @@ const Content = {
         push(Object.assign({ kind: 'friends', unit: u.key, en: x.phrase }, x));
         this.add({ id: 'w2:' + x.id, kind: 'w2', unit: u.key, base: x.id, en: x.quote, mn: x.quote_mn, src: 'Friends · ' + x.speaker });
       });
+      // Lv4 listening: real short lines of the episode (hear → rebuild → see how it really sounds)
+      (d.listening || []).forEach(x => push(Object.assign({ kind: 'hear', unit: u.key, en: x.line }, x)));
     } else if (u.type === 'gali') {
       (d.terms || []).forEach(x => push(Object.assign({ kind: 'gali_term', unit: u.key, en: x.term }, x)));
       (d.patterns || []).forEach(x => push(Object.assign({ kind: 'gali_pattern', unit: u.key, en: x.pattern }, x)));

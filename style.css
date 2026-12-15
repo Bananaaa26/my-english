@@ -414,3 +414,29 @@ details.hint summary { cursor: pointer; min-height: 44px; display: flex; align-i
 .code-box { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 26px; font-weight: 800; letter-spacing: 2px; text-align: center;
   padding: 14px 8px; margin: 6px 0 8px; border-radius: 14px; background: var(--added); color: var(--primary); user-select: all; -webkit-user-select: all; }
 .code-in { font-size: 22px; text-align: center; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 14px; }
+
+/* ---------- Friends Lv4: listen and rebuild ---------- */
+.dict-line { min-height: 64px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px; margin: 12px 0;
+  border: 2px dashed var(--line); border-radius: 14px; background: var(--card2); }
+.dict-ph { color: var(--muted); font-size: 15px; }
+.dict-bank { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 8px; }
+.dict-bank.locked { opacity: .45; pointer-events: none; }
+.tile-w { min-height: 46px; padding: 8px 14px; border-radius: 12px; border: 2px solid var(--line); border-bottom-width: 4px;
+  background: var(--card); color: var(--text); font: inherit; font-size: 18px; font-weight: 600; cursor: pointer; touch-action: manipulation; }
+.tile-w:active { transform: translateY(2px); }
+.tile-w.used { visibility: hidden; }
+.tile-w.in { border-color: var(--primary); }
+.dict-switch { text-align: center; }
+.btn-small { min-height: 40px; padding: 6px 14px; font-size: 15px; }
+.sounds-like { font-style: italic; font-weight: 800; font-size: 20px; color: var(--primary); margin: 4px 0 8px; }
+.sounds-like.small { font-size: 15px; font-weight: 700; margin: 2px 0 0; }
+.hear-reveal .speed { justify-content: flex-start; }
+.rule-btn { margin: 10px 0 6px; font-size: 16px; min-height: 48px; }
+.rule-ex { text-align: left; margin: 6px 0 14px; }
+.rule-ex-row { display: flex; align-items: center; gap: 8px; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.rule-ex-en { font-weight: 700; }
+.rule-head { display: flex; gap: 12px; align-items: center; }
+.rule-n { width: 40px; height: 40px; flex: none; border-radius: 50%; background: var(--primary); color: var(--primary-ink);
+  display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 18px; }
+.rule-name { font-weight: 900; font-size: 18px; }
+.ask-card { max-height: 88vh; overflow-y: auto; }

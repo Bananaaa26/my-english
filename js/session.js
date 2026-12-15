@@ -171,6 +171,13 @@ function infoBlock(it, big) {
     if (it.ref) box.append(h('div.info-src', it.ref));
     return box;
   }
+  if (it.kind === 'hear') {
+    box.append(h('div.info-quote', it.line, speakBtn(it.line)),
+      h('div.sounds-like', '👂 ', it.sounds), h('div.info-mn', it.mn),
+      h('div.info-tip', '💡 ' + it.tip_mn), ruleButton(it.rule),
+      h('div.info-src', '— ' + it.speaker + (it.time ? ' · ' + it.time : '')));
+    return box;
+  }
   if (it.kind === 'layered') {
     box.append(h('div.info-quote', it.full, speakBtn(it.full)), h('div.info-mn', it.mn), h('div.info-src', 'Galí, p.' + it.page));
     return box;
@@ -446,6 +453,123 @@ Object.assign(Q, {
     card.append(list);
   }
 });
+
+/* ---------- Friends Lv4: listen to a real line and rebuild it ---------- */
+// word tiles: no punctuation; lower case except I/I'm…, names used to address someone ("Ross,") and words inside the line
+function lineTiles(line) {
+  return line.replace(/[—–]/g, ' ').split(/\s+/).filter(Boolean).map((w, i, all) => {
+    const bare = w.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g, '');
+    if (!bare) return null;
+    const keepCap = /^I('|$)/.test(bare) || (i > 0 && /^[A-Z]/.test(bare)) || (i === 0 && /,$/.test(w) && all.length > 2);
+    return keepCap ? bare : bare.toLowerCase();
+  }).filter(Boolean);
+}
+
+Object.assign(Q, {
+  dictate(ctx) {
+    const it = ctx.item, { card, foot } = ctx;
+    const typing = State.data.settings.dictType === 'type';
+    let rate = 1;
+    const play = (r) => { rate = r || rate; Speech.say(it.line, rate); };
+    card.append(h('div.listen-box', label('🎧 Сонсоод юу гэснийг бүрдүүл'),
+      h('button.play-big', { type: 'button', 'aria-label': 'Тоглуулах', onclick: () => play() }, '🔊'),
+      h('div.speed',
+        h('button.chip', { type: 'button', onclick: () => play(0.7) }, '🐢 0.7x'),
+        h('button.chip', { type: 'button', onclick: () => play(1) }, '1.0x')),
+      h('div.info-src', '— ' + it.speaker)));
+
+    let getAnswer, lock, hasAnswer;
+    const checkBtn = h('button.btn.btn-primary.btn-block', { type: 'button', disabled: true, onclick: () => check() }, 'Шалгах');
+    if (!typing) {
+      const line = h('div.dict-line', h('span.dict-ph', 'Үгсийг сонссон дарааллаар нь дар'));
+      const bank = h('div.dict-bank');
+      const picked = [];
+      const refresh = () => {
+        line.innerHTML = '';
+        if (!picked.length) line.append(h('span.dict-ph', 'Үгсийг сонссон дарааллаар нь дар'));
+        picked.forEach((p, k) => line.append(h('button.tile-w.in', {
+          type: 'button', onclick: () => { if (locked) return; p.btn.classList.remove('used'); picked.splice(k, 1); refresh(); }
+        }, p.w)));
+        checkBtn.disabled = !picked.length;
+      };
+      let locked = false;
+      shuffle(lineTiles(it.line).concat(it.traps || [])).forEach(w => {
+        const b = h('button.tile-w', { type: 'button' }, w);
+        b.addEventListener('click', () => {
+          if (locked || b.classList.contains('used')) return;
+          b.classList.add('used'); picked.push({ w, btn: b }); refresh();
+          if (State.data.settings.sound) Sfx.play('tap');
+        });
+        bank.append(b);
+      });
+      card.append(line, bank);
+      getAnswer = () => picked.map(p => p.w).join(' ');
+      lock = () => { locked = true; bank.classList.add('locked'); };
+    } else {
+      const ta = h('textarea.text-in', { rows: 2, autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false', placeholder: 'Сонссоноо англиар бич…' });
+      ta.addEventListener('input', () => { checkBtn.disabled = !ta.value.trim(); });
+      card.append(ta);
+      getAnswer = () => ta.value;
+      lock = () => { ta.disabled = true; };
+    }
+    const switchBtn = h('button.btn.btn-ghost.btn-small', {
+      type: 'button', onclick: () => { State.data.settings.dictType = typing ? 'tiles' : 'type'; State.save(); Session.render(); }
+    }, typing ? '🧩 Үгээр бүрдүүлэх' : '⌨️ Бичиж оруулах');
+    card.append(h('div.dict-switch', switchBtn));
+
+    function check(giveUp) {
+      lock(); switchBtn.remove();
+      const res = compareText(it.line, giveUp ? '' : getAnswer());
+      const ok = !giveUp && (res.exact || (typing && res.accuracy >= 0.85));
+      if (!res.exact) card.append(diffView(res));
+      const rev = hearReveal(it);
+      card.append(rev);
+      foot.innerHTML = '';
+      ctx.done(ok, { noInfo: true });
+      setTimeout(() => rev.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 120);
+    }
+    foot.append(checkBtn, h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => check(true) }, 'Сонсогдсонгүй — хариуг харах'));
+    play(1);   // inside the tap that opened the question (iOS)
+  }
+});
+
+// after answering: how the line really sounds, why, and where it is in the episode
+function hearReveal(it) {
+  return h('div.fb-info.hear-reveal',
+    h('div.q-label', '👂 Яг ингэж сонсогддог'),
+    h('div.sounds-like', it.sounds),
+    h('div.speed',
+      h('button.chip', { type: 'button', onclick: () => Speech.say(it.line, 0.7) }, '🐢 0.7x'),
+      h('button.chip', { type: 'button', onclick: () => Speech.say(it.line, 1) }, '🔊 1.0x')),
+    h('div.info-en', it.line), h('div.info-mn', it.mn),
+    h('div.info-tip', '💡 ' + it.tip_mn),
+    ruleButton(it.rule),
+    h('p.small.muted', '🗣 Одоо дуутай нь зэрэг чангаар дагаж хэлээрэй (2–3 удаа).'),
+    h('div.info-src', '📺 Жинхэнэ ангид: ' + (it.time || '') + ' · ' + it.speaker));
+}
+
+function soundRule(id) { return Content.sounds && Content.sounds.rules.find(r => r.id === id); }
+
+function ruleButton(id) {
+  const r = soundRule(id);
+  if (!r) return null;
+  return h('button.btn.btn-secondary.btn-block.rule-btn', { type: 'button', onclick: (e) => { e.stopPropagation(); showRule(id); } },
+    '📖 Дүрэм ' + r.n + ': ' + r.name);
+}
+
+// one sound rule in a bottom sheet (stays inside the session)
+function showRule(id) {
+  const r = soundRule(id);
+  if (!r) return;
+  askSheet({ emoji: '👂', title: r.n + '. ' + r.title_mn, text: r.explain_mn, extra: ruleExamples(r),
+    buttons: [{ label: 'Ойлголоо 👍', cls: 'primary', value: 'ok' }] });
+}
+
+function ruleExamples(r) {
+  return h('div.rule-ex', r.examples.map(e => h('div.rule-ex-row',
+    h('div', h('div.rule-ex-en', e.en), h('div.sounds-like.small', '👂 ' + e.sounds)),
+    speakBtn(e.en))));
+}
 
 function hint(text, open) {
   const d = h('details.hint', open ? { open: true } : null, h('summary', '🇲🇳 Монгол орчуулга'), h('div', text));

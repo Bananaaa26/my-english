@@ -162,5 +162,157 @@
       "gender": "m",
       "time": "≈02:49"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e02-h01",
+      "line": "All right, you guys, I kinda gotta clean up now.",
+      "sounds": "A'righ', you guys, I kinda gadda clean up now.",
+      "rule": "of",
+      "tip_mn": "kind of → kinda, got to → gotta «гада».",
+      "mn": "За, залуусаа, би одоо цэвэрлэх хэрэгтэй юм шиг байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "kind",
+        "got"
+      ],
+      "time": "≈12:25"
+    },
+    {
+      "id": "f-s01e02-h02",
+      "line": "So what are you gonna do?",
+      "sounds": "So whaddaya gonna do?",
+      "rule": "you",
+      "tip_mn": "what are you → «уадая»: гурван үг нэг болно.",
+      "mn": "Тэгээд чи яах гэж байна?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "want",
+        "going"
+      ],
+      "time": "≈07:47"
+    },
+    {
+      "id": "f-s01e02-h03",
+      "line": "Ross, could you come and help me with the spaghetti, please?",
+      "sounds": "Ross, couldja come 'n help me with the spaghetti, please?",
+      "rule": "you",
+      "tip_mn": "could you → «күджү»: d + y → «ж». and → «н».",
+      "mn": "Росс, ирээд спагеттид туслаач.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "can",
+        "hold"
+      ],
+      "time": "≈09:06"
+    },
+    {
+      "id": "f-s01e02-h04",
+      "line": "Robbie's gonna be here for hours.",
+      "sounds": "Robbie's gonna be here fer hours.",
+      "rule": "weak",
+      "tip_mn": "for → «фэр» (сул). hours-ийн h дуудагдахгүй: «аурз».",
+      "mn": "Робби энд хэдэн цаг болно.",
+      "speaker": "Barry",
+      "gender": "m",
+      "traps": [
+        "four",
+        "ours"
+      ],
+      "time": "≈15:31"
+    },
+    {
+      "id": "f-s01e02-h05",
+      "line": "You're gonna be an aunt.",
+      "sounds": "You're gonna be'n aunt.",
+      "rule": "link",
+      "tip_mn": "be an aunt → «бийэнаант»: an дараагийн эгшигтэй нийлнэ.",
+      "mn": "Чи нагац эгч болох нь.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "ant",
+        "going"
+      ],
+      "time": "≈21:20"
+    },
+    {
+      "id": "f-s01e02-h06",
+      "line": "It's not gonna be Helen Geller.",
+      "sounds": "It's nod gonna be Helen Geller.",
+      "rule": "flap",
+      "tip_mn": "not gonna → «надгана»: not-ийн t сул «д» болно.",
+      "mn": "Хелен Геллер болохгүй ээ.",
+      "speaker": "Carol",
+      "gender": "f",
+      "traps": [
+        "nod",
+        "going"
+      ],
+      "time": "≈18:41"
+    },
+    {
+      "id": "f-s01e02-h07",
+      "line": "Listen, I really wanted to thank you.",
+      "sounds": "Lissen, I really wanida thankya.",
+      "rule": "drop",
+      "tip_mn": "listen-ий t дуудагдахгүй. wanted to → «уанидэ»: nt-ийн t гээгдэнэ.",
+      "mn": "Сонсооч, би чамд үнэхээр талархмаар байсан юм.",
+      "speaker": "Barry",
+      "gender": "m",
+      "traps": [
+        "want",
+        "thinking"
+      ],
+      "time": "≈17:45"
+    },
+    {
+      "id": "f-s01e02-h08",
+      "line": "And thank you for giving it to me.",
+      "sounds": "'N thankya fer givin' it da me.",
+      "rule": "weak",
+      "tip_mn": "and → «н», for → «фэр», giving → «гивин», to → «дэ».",
+      "mn": "Бас надад өгсөнд баярлалаа.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "four",
+        "give"
+      ],
+      "time": "≈18:18"
+    },
+    {
+      "id": "f-s01e02-h09",
+      "line": "Y'know, when, like, important decisions have to be made?",
+      "sounds": "Y'know, when, like, important decisions hafta be made?",
+      "rule": "gonna",
+      "tip_mn": "have to → «хафта». y'know = you know.",
+      "mn": "Ийм ээ, чухал шийдвэр гаргах ёстой үед гэх мэт?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "half",
+        "decision"
+      ],
+      "time": "≈16:08"
+    },
+    {
+      "id": "f-s01e02-h10",
+      "line": "Forty thousand dollars is a lot of money!",
+      "sounds": "Forty thousand dollars is a lodda money!",
+      "rule": "of",
+      "tip_mn": "a lot of → «элада». forty → «фордий» (t → д).",
+      "mn": "Дөчин мянган доллар их мөнгө шүү!",
+      "speaker": "Mr. Geller",
+      "gender": "m",
+      "traps": [
+        "lots",
+        "fourteen"
+      ],
+      "time": "≈09:50"
+    }
   ]
 }

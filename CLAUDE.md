@@ -29,7 +29,7 @@ js/cloud.js    automatic server backup: whole progress as one JSON string at /ba
                same Firebase DB; secret 12-char recovery code in State.data.cloud.code (Settings shows it; welcome screen and
                Settings can restore from a code). State.save() → Cloud.schedule() (15 s debounce), flush on app hide.
                DB rules: firebase-rules.json (paste into Firebase console → Realtime Database → Rules).
-js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules)
+js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules, #/sounds)
                #/rules (viewRules in views.js) explains XP/levels/goal/rank; opened by tapping the header level bar.
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
 scripts/make_icons.py, scripts/make_audio.py (edge-tts clips; requirements.txt)
@@ -53,6 +53,7 @@ Data files under `data/` are network-first, so new content appears without a cac
 | lecture | lecture term | meaning, listen, reverse |
 | insight | lecture logic card (question → steps → English key sentence) | explain (self-rated), order (tap steps in order) |
 | myth | lecture true/false statement (common mistakes) | truefalse |
+| hear | Friends Lv4 listening line (`listening` in the episode file; only Season 1 so far) | dictate (hear → rebuild with word tiles or typing → "sounds like" + sound rule) |
 
 ## Data schemas
 **data/index.json** — `{version, units:[{key:"friends/s01e02", type:"friends", file:"data/friends/s01e02.json", label:"S01E02", title, added:"YYYY-MM-DD"}]}`. Order = display order.
@@ -64,6 +65,12 @@ Data files under `data/` are network-first, so new content appears without a cac
    "quote":"one sentence from the episode","quote_mn":"...","in_quote":"exact substring of quote to blank",
    "speaker":"Joey","gender":"m","time":"mm:ss"}]}
 ```
+Optional `"listening":[{"id":"f-s01e02-h01","line":"real short line (3–12 words)","sounds":"How'dja ged through it?",
+"rule":"you","tip_mn":"...","mn":"...","speaker","gender","traps":["confusable word"],"time"}]` — 10 per episode = Friends Lv4
+(🎧 Сонсож ойлгох). The user knows the words but cannot catch them in fast speech, so pick lines rich in connected speech
+(wanna/gonna, did you → didja, t → d, dropped h, linking …). `rule` = one id of `data/sounds.json` (10 sound rules, page #/sounds:
+gonna, you, flap, drop, h, link, of, weak, can, coulda). check_data verifies each line is in the transcript and fills `time`;
+make_audio voices it. Traps that occur in the line are useless — leave them out.
 12 items per episode. `in_quote` must occur in `quote` (case-insensitive). `covers` (optional) = later episode codes
 that this file also covers (two-part episodes, e.g. s06e15 covers s06e16); the picker opens this unit for them.
 `time` is an approximate "≈mm:ss" written by check_data.py from the quote's position (transcripts have no timestamps).
@@ -139,6 +146,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] Stage 1: base, PWA, item bank, SRS, home, Friends Lv1–3, Galí Lv1–3, XP/streak/goal, export/import, S01E01 + Galí 1.1
 - [x] Natural-voice clips (make_audio.py, per-character voices) — pulled forward from stage 2 at the user's request
 - [x] Episode/section pickers; content: Friends S01E01 + all of S05 and S06; Galí all 34 sections (ch1–9)
+- [x] Friends Lv4 listening (connected speech, 10 sound rules) for Season 1 — the user asked for Friends only, S1 first
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

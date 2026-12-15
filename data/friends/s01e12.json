@@ -162,5 +162,157 @@
       "gender": "f",
       "time": "≈14:20"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e12-h01",
+      "line": "Don't you want to know about the sex?",
+      "sounds": "Doncha wanna know aboud the sex?",
+      "rule": "you",
+      "tip_mn": "don't you → «доунча».",
+      "mn": "Хүйсийг нь мэдмээр байгаа биз дээ?",
+      "speaker": "Carol",
+      "gender": "f",
+      "traps": [
+        "done",
+        "now"
+      ],
+      "time": "≈05:10"
+    },
+    {
+      "id": "f-s01e12-h02",
+      "line": "You have to tell her!",
+      "sounds": "Ya hafta tell'er!",
+      "rule": "h",
+      "tip_mn": "have to → «хафта», tell her → «тэлэр».",
+      "mn": "Чи түүнд хэлэх ёстой!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "half",
+        "hurt"
+      ],
+      "time": "≈11:56"
+    },
+    {
+      "id": "f-s01e12-h03",
+      "line": "I can't believe you don't want to know.",
+      "sounds": "I can' believe ya don' wanna know.",
+      "rule": "can",
+      "tip_mn": "can't → «кээн», t бараг алга.",
+      "mn": "Чамайг мэдэхийг хүсэхгүй байгаад итгэж чадахгүй нь.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "can",
+        "now"
+      ],
+      "time": "≈09:29"
+    },
+    {
+      "id": "f-s01e12-h04",
+      "line": "Ross, did you really read all these baby books?",
+      "sounds": "Ross, didja really read all these baby books?",
+      "rule": "you",
+      "tip_mn": "did you → «дижа».",
+      "mn": "Росс, чи эдгээр хүүхдийн номыг үнэхээр бүгдийг уншсан уу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "red",
+        "this"
+      ],
+      "time": "≈01:01"
+    },
+    {
+      "id": "f-s01e12-h05",
+      "line": "So what's it gonna be?",
+      "sounds": "So whadsid gonna be?",
+      "rule": "flap",
+      "tip_mn": "what's it → «уадсит».",
+      "mn": "Тэгээд аль нь байх вэ?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "want",
+        "going"
+      ],
+      "time": "≈09:49"
+    },
+    {
+      "id": "f-s01e12-h06",
+      "line": "Should I not have told you?",
+      "sounds": "Should I nod'a told ya?",
+      "rule": "coulda",
+      "tip_mn": "not have → «надэ»: have бараг алга.",
+      "mn": "Би чамд хэлэх ёсгүй байсан юм уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "tell",
+        "shoot"
+      ],
+      "time": "≈16:30"
+    },
+    {
+      "id": "f-s01e12-h07",
+      "line": "What do you want me to do with a dozen lasagnas?",
+      "sounds": "Whaddaya wan' me da do with a dozen lasagnas?",
+      "rule": "you",
+      "tip_mn": "what do you → «уадая».",
+      "mn": "Арван хоёр лазаньяг би яах юм бэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "doesn't",
+        "won't"
+      ],
+      "time": "≈01:36"
+    },
+    {
+      "id": "f-s01e12-h08",
+      "line": "Oh, boy scouts could have camped under there.",
+      "sounds": "Oh, boy scouts coulda camped under there.",
+      "rule": "coulda",
+      "tip_mn": "could have → «күдэ».",
+      "mn": "Тэнд скаутууд майхан барьж хонохоор байсан.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "camp",
+        "their"
+      ],
+      "time": "≈11:37"
+    },
+    {
+      "id": "f-s01e12-h09",
+      "line": "She is gonna hate me.",
+      "sounds": "She is gonna hay' me.",
+      "rule": "drop",
+      "tip_mn": "hate me → t гээгдэнэ: «хэй(т) ми».",
+      "mn": "Тэр намайг үзэн ядах нь.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "hit",
+        "going"
+      ],
+      "time": "≈12:13"
+    },
+    {
+      "id": "f-s01e12-h10",
+      "line": "You guys are always hanging out in my apartment!",
+      "sounds": "Ya guys are always hangin' oud in my apartment!",
+      "rule": "drop",
+      "tip_mn": "hanging → «хэнгин», out in → «аудин».",
+      "mn": "Та нар үргэлж миний байранд л цуглардаг!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "hang",
+        "apart"
+      ],
+      "time": "≈21:42"
+    }
   ]
 }

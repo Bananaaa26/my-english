@@ -162,5 +162,157 @@
       "gender": "m",
       "time": "≈12:45"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e11-h01",
+      "line": "Chandler, I gotta tell you, I love your mom's books!",
+      "sounds": "Chandler, I gadda tellya, I love yer mom's books!",
+      "rule": "flap",
+      "tip_mn": "gotta → «гада», your → «ер».",
+      "mn": "Чандлер, ээжийн чинь номууд надад их таалагддаг шүү!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "got",
+        "moms"
+      ],
+      "time": "≈03:05"
+    },
+    {
+      "id": "f-s01e11-h02",
+      "line": "So are you gonna tell him?",
+      "sounds": "So are ya gonna tell'im?",
+      "rule": "h",
+      "tip_mn": "tell him → «тэлим».",
+      "mn": "Тэгээд чи түүнд хэлэх үү?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "tall",
+        "them"
+      ],
+      "time": "≈11:11"
+    },
+    {
+      "id": "f-s01e11-h03",
+      "line": "Yeah, but did you see the dents in his knuckles?",
+      "sounds": "Yeah, bud didja see the dents in'is knuckles?",
+      "rule": "h",
+      "tip_mn": "did you → «дижа», his → «из».",
+      "mn": "Тийм ээ, гэхдээ хурууных нь үеийн хонхорхойг харсан уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "sea",
+        "dance"
+      ],
+      "time": "≈01:42"
+    },
+    {
+      "id": "f-s01e11-h04",
+      "line": "But a man can change.",
+      "sounds": "Bud a man c'n change.",
+      "rule": "can",
+      "tip_mn": "can → сул «кэн» (can't бол урт «кээнт»).",
+      "mn": "Гэхдээ хүн өөрчлөгдөж чадна.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "can't",
+        "men"
+      ],
+      "time": "≈06:38"
+    },
+    {
+      "id": "f-s01e11-h05",
+      "line": "Y'know, we don't have to watch this.",
+      "sounds": "Y'know, we don' hafta watch this.",
+      "rule": "gonna",
+      "tip_mn": "have to → «хафта».",
+      "mn": "Бид үүнийг үзэх албагүй шүү дээ.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "half",
+        "wash"
+      ],
+      "time": "≈02:48"
+    },
+    {
+      "id": "f-s01e11-h06",
+      "line": "Only you could've picked this place.",
+      "sounds": "Only you coulda picked this place.",
+      "rule": "coulda",
+      "tip_mn": "could've → «күдэ».",
+      "mn": "Ийм газрыг зөвхөн чи л сонгож чадна.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "could",
+        "plays"
+      ],
+      "time": "≈06:08"
+    },
+    {
+      "id": "f-s01e11-h07",
+      "line": "Ross, how could you let this happen?",
+      "sounds": "Ross, how couldja led this happen?",
+      "rule": "you",
+      "tip_mn": "could you → «күджү», let this → t сул.",
+      "mn": "Росс, чи яаж үүнийг болгочихов?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "can",
+        "open"
+      ],
+      "time": "≈10:12"
+    },
+    {
+      "id": "f-s01e11-h08",
+      "line": "Do you come here a lot?",
+      "sounds": "D'ya come here a lot?",
+      "rule": "link",
+      "tip_mn": "here a lot → «хийрэлат».",
+      "mn": "Чи энд олон ирдэг үү?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "came",
+        "hear"
+      ],
+      "time": "≈11:50"
+    },
+    {
+      "id": "f-s01e11-h09",
+      "line": "You gotta let me slam the door!",
+      "sounds": "Ya gadda lemme slam the door!",
+      "rule": "gonna",
+      "tip_mn": "gotta → «гада», let me → lemme.",
+      "mn": "Надад хаалгыг тас хаалгаач!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "got",
+        "slim"
+      ],
+      "time": "≈13:42"
+    },
+    {
+      "id": "f-s01e11-h10",
+      "line": "Well, what do you want me to say?",
+      "sounds": "Well, whaddaya wan' me da say?",
+      "rule": "you",
+      "tip_mn": "what do you → «уадая», want me → t гээгдэнэ.",
+      "mn": "За, намайг юу гэж хэлүүлмээр байна?",
+      "speaker": "Coma Guy",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "said"
+      ],
+      "time": "≈18:10"
+    }
   ]
 }

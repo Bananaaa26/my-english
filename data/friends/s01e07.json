@@ -162,5 +162,157 @@
       "gender": "m",
       "time": "≈05:35"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e07-h01",
+      "line": "I want to call my apartment and check on my grandma.",
+      "sounds": "I wanna call my apartment 'n check on my grandma.",
+      "rule": "gonna",
+      "tip_mn": "want to → wanna, and → «н».",
+      "mn": "Байр руугаа залгаж эмээгээ шалгамаар байна.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "won't",
+        "cheek"
+      ],
+      "time": "≈01:40"
+    },
+    {
+      "id": "f-s01e07-h02",
+      "line": "But you know, I'll tell you something.",
+      "sounds": "Bud y'know, I'll tellya somethin'.",
+      "rule": "drop",
+      "tip_mn": "you know → «йэноу», something → «самсин».",
+      "mn": "Гэхдээ, би чамд нэг юм хэлье.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "tall",
+        "some"
+      ],
+      "time": "≈06:54"
+    },
+    {
+      "id": "f-s01e07-h03",
+      "line": "Do you want any help?",
+      "sounds": "D'ya wanna-ny help?",
+      "rule": "you",
+      "tip_mn": "do you → «дъя»; want any → «уанэни».",
+      "mn": "Тусламж хэрэгтэй юу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "many"
+      ],
+      "time": "≈09:45"
+    },
+    {
+      "id": "f-s01e07-h04",
+      "line": "Would you like to call somebody?",
+      "sounds": "Wouldja like da call somebody?",
+      "rule": "you",
+      "tip_mn": "would you → «вүджү», to → «дэ».",
+      "mn": "Хэн нэгэн рүү залгамаар байна уу?",
+      "speaker": "Jill",
+      "gender": "f",
+      "traps": [
+        "liked",
+        "some"
+      ],
+      "time": "≈03:54"
+    },
+    {
+      "id": "f-s01e07-h05",
+      "line": "I have no idea what you just said.",
+      "sounds": "I have no idea whatcha jus' said.",
+      "rule": "you",
+      "tip_mn": "what you → «уачу»: t + y → «ч».",
+      "mn": "Чиний юу хэлснийг огт ойлгосонгүй.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "know",
+        "sad"
+      ],
+      "time": "≈04:28"
+    },
+    {
+      "id": "f-s01e07-h06",
+      "line": "It's never gonna happen.",
+      "sounds": "It's never gonna happen.",
+      "rule": "gonna",
+      "tip_mn": "going to → gonna «гана».",
+      "mn": "Энэ хэзээ ч болохгүй.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "going",
+        "open"
+      ],
+      "time": "≈07:42"
+    },
+    {
+      "id": "f-s01e07-h07",
+      "line": "Are you going to do it?",
+      "sounds": "Are ya gonna do it?",
+      "rule": "weak",
+      "tip_mn": "you → «я», going to → «гана».",
+      "mn": "Чи үүнийг хийх үү?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "doing",
+        "our"
+      ],
+      "time": "≈09:42"
+    },
+    {
+      "id": "f-s01e07-h08",
+      "line": "I don't think that's going to be you.",
+      "sounds": "I don' think tha's gonna be you.",
+      "rule": "drop",
+      "tip_mn": "don't, that's-ийн t гээгдэнэ.",
+      "mn": "Энэ чи байх гэж бодохгүй байна.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "thing",
+        "bee"
+      ],
+      "time": "≈07:22"
+    },
+    {
+      "id": "f-s01e07-h09",
+      "line": "Paolo, I want you to meet my friends.",
+      "sounds": "Paolo, I wancha da meet my friends.",
+      "rule": "you",
+      "tip_mn": "want you → «уанчу», to → «дэ».",
+      "mn": "Паоло, чамайг найзуудтайгаа танилцуулъя.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "won't",
+        "met"
+      ],
+      "time": "≈14:58"
+    },
+    {
+      "id": "f-s01e07-h10",
+      "line": "You know, did you ride mopeds?",
+      "sounds": "Y'know, didja ride mopeds?",
+      "rule": "you",
+      "tip_mn": "did you → «дижа».",
+      "mn": "Чи мопед унадаг байсан уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "write",
+        "do"
+      ],
+      "time": "≈18:16"
+    }
   ]
 }

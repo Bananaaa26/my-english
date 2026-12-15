@@ -162,5 +162,157 @@
       "gender": "f",
       "time": "≈16:17"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e17-h01",
+      "line": "Dad, before I was born, did you freak out at all?",
+      "sounds": "Dad, before I was born, didja freak oud'at all?",
+      "rule": "flap",
+      "tip_mn": "did you → «дижа», out at all → «аудэдол».",
+      "mn": "Аав аа, намайг төрөхөөс өмнө та сандарч байсан уу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "freaked",
+        "tall"
+      ],
+      "time": "≈06:29"
+    },
+    {
+      "id": "f-s01e17-h02",
+      "line": "So, um, are you gonna call him?",
+      "sounds": "So, um, are ya gonna call'im?",
+      "rule": "h",
+      "tip_mn": "call him → «колим».",
+      "mn": "Тэгээд чи түүн рүү залгах уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "called",
+        "them"
+      ],
+      "time": "≈15:06"
+    },
+    {
+      "id": "f-s01e17-h03",
+      "line": "His father tried to put you out of business!",
+      "sounds": "His father tried da putcha outta business!",
+      "rule": "of",
+      "tip_mn": "put you → «пучу», out of → «аудэ».",
+      "mn": "Түүний аав чиний бизнесийг дампууруулах гэж оролдсон!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "busy",
+        "try"
+      ],
+      "time": "≈11:48"
+    },
+    {
+      "id": "f-s01e17-h04",
+      "line": "Would you excuse me for a second?",
+      "sounds": "Wouldja excuse me fer a second?",
+      "rule": "you",
+      "tip_mn": "would you → «вүджү», for a → «фэрэ».",
+      "mn": "Түр уучлаарай, нэг минут?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "accuse",
+        "seconds"
+      ],
+      "time": "≈11:04"
+    },
+    {
+      "id": "f-s01e17-h05",
+      "line": "Don't you hate it when people aren't there for you?",
+      "sounds": "Doncha hade it when people aren' there fer ya?",
+      "rule": "you",
+      "tip_mn": "don't you → «доунча», hate it → «хэйдит».",
+      "mn": "Хэрэгтэй үед чинь хүмүүс хажууд байдаггүй нь муухай биш гэж үү?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "hat",
+        "their"
+      ],
+      "time": "≈13:14"
+    },
+    {
+      "id": "f-s01e17-h06",
+      "line": "Fill this out and bring it back to me.",
+      "sounds": "Fill this oud'n bring it back da me.",
+      "rule": "flap",
+      "tip_mn": "out and → «аудэн», bring it → «брингит».",
+      "mn": "Үүнийг бөглөөд над руу буцааж авчираарай.",
+      "speaker": "Nurse",
+      "gender": "f",
+      "traps": [
+        "feel",
+        "bag"
+      ],
+      "time": "≈00:34"
+    },
+    {
+      "id": "f-s01e17-h07",
+      "line": "Why, how much is this gonna cost?",
+      "sounds": "Why, how much is this gonna cost?",
+      "rule": "gonna",
+      "tip_mn": "going to → gonna.",
+      "mn": "Энэ хэд болох вэ?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "coast",
+        "going"
+      ],
+      "time": "≈01:01"
+    },
+    {
+      "id": "f-s01e17-h08",
+      "line": "You're gonna make a great dad.",
+      "sounds": "Yer gonna make a grea' dad.",
+      "rule": "drop",
+      "tip_mn": "great-ийн t гээгдэнэ: «грэй(т)».",
+      "mn": "Чи гайхалтай аав болно.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "grade",
+        "dead"
+      ],
+      "time": "≈02:48"
+    },
+    {
+      "id": "f-s01e17-h09",
+      "line": "Why don't you try the hummus?",
+      "sounds": "Why doncha try the hummus?",
+      "rule": "you",
+      "tip_mn": "don't you → «доунча».",
+      "mn": "Хуммус амсаад үзэхгүй юу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "tray",
+        "done"
+      ],
+      "time": "≈09:54"
+    },
+    {
+      "id": "f-s01e17-h10",
+      "line": "So you don't wanna go to Williamsburg?",
+      "sounds": "So ya don' wanna go da Williamsburg?",
+      "rule": "gonna",
+      "tip_mn": "don't want to → «доун уана».",
+      "mn": "Тэгэхээр чи Уильямсбург явмааргүй байна уу?",
+      "speaker": "Mr. Geller",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "goes"
+      ],
+      "time": "≈07:24"
+    }
   ]
 }

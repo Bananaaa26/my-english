@@ -162,5 +162,155 @@
       "gender": "m",
       "time": "≈17:49"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e16-h01",
+      "line": "Let me put it this way.",
+      "sounds": "Lemme puddit this way.",
+      "rule": "flap",
+      "tip_mn": "put it → «пудит». let me → lemme.",
+      "mn": "Ингэж хэлье л дээ.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "but"
+      ],
+      "time": "≈10:23"
+    },
+    {
+      "id": "f-s01e16-h02",
+      "line": "So, is this just gonna be you and Carol?",
+      "sounds": "So, is this jus' gonna be you'n Carol?",
+      "rule": "weak",
+      "tip_mn": "and → «н».",
+      "mn": "Тэгэхээр зөвхөн чи Кэрол хоёр байх юм уу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "going",
+        "care"
+      ],
+      "time": "≈02:57"
+    },
+    {
+      "id": "f-s01e16-h03",
+      "line": "So Pheebs, what do you want for your birthday?",
+      "sounds": "So Pheebs, whaddaya want fer yer birthday?",
+      "rule": "you",
+      "tip_mn": "what do you → «уадая», for your → «фэр ер».",
+      "mn": "Фийбс, төрсөн өдрөөрөө юу авмаар байна?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "four",
+        "you're"
+      ],
+      "time": "≈10:15"
+    },
+    {
+      "id": "f-s01e16-h04",
+      "line": "Could you try this on?",
+      "sounds": "Couldja try this on?",
+      "rule": "link",
+      "tip_mn": "could you → «күджү», this on → «зисон».",
+      "mn": "Үүнийг өмсөөд үзэх үү?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "can",
+        "tray"
+      ],
+      "time": "≈13:11"
+    },
+    {
+      "id": "f-s01e16-h05",
+      "line": "How am I gonna raise a kid?",
+      "sounds": "How'm I gonna raise a kid?",
+      "rule": "link",
+      "tip_mn": "how am I → «хаумай», raise a → «рэйзэ».",
+      "mn": "Би яаж хүүхэд өсгөх юм бэ?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "race",
+        "kit"
+      ],
+      "time": "≈17:28"
+    },
+    {
+      "id": "f-s01e16-h06",
+      "line": "Oh, Pheebs, I'm sorry, I've got to go.",
+      "sounds": "Oh, Pheebs, I'm sorry, I've godda go.",
+      "rule": "flap",
+      "tip_mn": "got to → «гада».",
+      "mn": "Фийбс, уучлаарай, би явах ёстой.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "goes"
+      ],
+      "time": "≈02:50"
+    },
+    {
+      "id": "f-s01e16-h07",
+      "line": "Would you like to have dinner sometime?",
+      "sounds": "Wouldja like da have dinner sometime?",
+      "rule": "you",
+      "tip_mn": "would you → «вүджү», to → «дэ».",
+      "mn": "Хэзээ нэгэн цагт хамт оройн хоол идэх үү?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "liked",
+        "some"
+      ],
+      "time": "≈10:07"
+    },
+    {
+      "id": "f-s01e16-h08",
+      "line": "Phoebe, could you do me a favour?",
+      "sounds": "Phoebe, couldja do me a favor?",
+      "rule": "you",
+      "tip_mn": "could you → «күджү».",
+      "mn": "Фийби, надад нэг тус хийж өгөх үү?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "can",
+        "flavour"
+      ],
+      "time": "≈13:10"
+    },
+    {
+      "id": "f-s01e16-h09",
+      "line": "I just wanna make sure it fits.",
+      "sounds": "I jus' wanna make sure it fits.",
+      "rule": "gonna",
+      "tip_mn": "want to → wanna, just → «жас».",
+      "mn": "Таарч байгаа эсэхийг л шалгамаар байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "fit",
+        "shore"
+      ],
+      "time": "≈13:13"
+    },
+    {
+      "id": "f-s01e16-h10",
+      "line": "I'm gonna be a father.",
+      "sounds": "I'm gonna be a father.",
+      "rule": "weak",
+      "tip_mn": "going to → «гана», a → «э».",
+      "mn": "Би аав болох нь.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "farther",
+        "going"
+      ],
+      "time": "≈17:13"
+    }
   ]
 }

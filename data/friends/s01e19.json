@@ -162,5 +162,156 @@
       "gender": "m",
       "time": "≈04:15"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e19-h01",
+      "line": "Well, I mean, do you think you can ever have both?",
+      "sounds": "Well, I mean, d'ya think ya c'n ever have both?",
+      "rule": "can",
+      "tip_mn": "can → сул «кэн».",
+      "mn": "Хоёуланг нь зэрэг авч болно гэж бодож байна уу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "can't",
+        "boat"
+      ],
+      "time": "≈02:33"
+    },
+    {
+      "id": "f-s01e19-h02",
+      "line": "Do you know anything about fixing radiators?",
+      "sounds": "D'ya know anything aboud fixin' radiators?",
+      "rule": "drop",
+      "tip_mn": "fixing → «фиксин», about → t → д.",
+      "mn": "Радиатор засах талаар юм мэдэх үү?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "fix",
+        "now"
+      ],
+      "time": "≈13:36"
+    },
+    {
+      "id": "f-s01e19-h03",
+      "line": "Or we can leave it on for now, that's fine.",
+      "sounds": "Or we c'n leave'id on fer now, that's fine.",
+      "rule": "link",
+      "tip_mn": "leave it on → «ливидон».",
+      "mn": "Эсвэл одоохондоо асаалттай орхиж болно, зүгээр.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "live",
+        "can't"
+      ],
+      "time": "≈19:58"
+    },
+    {
+      "id": "f-s01e19-h04",
+      "line": "Well, what'm I gonna do?",
+      "sounds": "Well, whaddam I gonna do?",
+      "rule": "flap",
+      "tip_mn": "what am I → «уадамай».",
+      "mn": "За, би одоо яах вэ?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "want",
+        "going"
+      ],
+      "time": "≈07:35"
+    },
+    {
+      "id": "f-s01e19-h05",
+      "line": "We have got to start locking that door!",
+      "sounds": "We have gadda start lockin' that door!",
+      "rule": "flap",
+      "tip_mn": "got to → «гада», locking → «локин».",
+      "mn": "Бид тэр хаалгыг цоожилж эхлэх ёстой!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "lock"
+      ],
+      "time": "≈21:06"
+    },
+    {
+      "id": "f-s01e19-h06",
+      "line": "C'mere, gimme the rice.",
+      "sounds": "C'mere, gimme the rice.",
+      "rule": "gonna",
+      "tip_mn": "come here → c'mere, give me → gimme.",
+      "mn": "Нааш ир, будаагаа өг.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "race",
+        "give"
+      ],
+      "time": "≈01:37"
+    },
+    {
+      "id": "f-s01e19-h07",
+      "line": "Hey, y'know what you should do?",
+      "sounds": "Hey, y'know whatcha should do?",
+      "rule": "you",
+      "tip_mn": "what you → «уачу».",
+      "mn": "Хөөе, чи юу хийх ёстойг мэдэх үү?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "want",
+        "shoot"
+      ],
+      "time": "≈04:55"
+    },
+    {
+      "id": "f-s01e19-h08",
+      "line": "Marcel, did you poo in the shoe?",
+      "sounds": "Marcel, didja poo in the shoe?",
+      "rule": "you",
+      "tip_mn": "did you → «дижа».",
+      "mn": "Марсел, чи гутал руу баасчихсан уу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "show",
+        "do"
+      ],
+      "time": "≈05:29"
+    },
+    {
+      "id": "f-s01e19-h09",
+      "line": "How could you lose him?",
+      "sounds": "How couldja lose'im?",
+      "rule": "h",
+      "tip_mn": "could you → «күджү», lose him → «лүзим».",
+      "mn": "Чи түүнийг яаж алдчихав?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "loose",
+        "them"
+      ],
+      "time": "≈06:20"
+    },
+    {
+      "id": "f-s01e19-h10",
+      "line": "He's gonna be home any minute!",
+      "sounds": "He's gonna be home'any minute!",
+      "rule": "link",
+      "tip_mn": "home any → «хоумэни».",
+      "mn": "Тэр одоо л гэртээ ирнэ!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "many",
+        "going"
+      ],
+      "time": "≈07:22"
+    }
   ]
 }

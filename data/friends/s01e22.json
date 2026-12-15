@@ -162,5 +162,155 @@
       "gender": "m",
       "time": "≈07:24"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e22-h01",
+      "line": "Joey, get out of the fridge.",
+      "sounds": "Joey, ged outta the fridge.",
+      "rule": "of",
+      "tip_mn": "get out of → «гэдаудэ».",
+      "mn": "Жой, хөргөгчнөөс гар.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "got",
+        "bridge"
+      ],
+      "time": "≈21:10"
+    },
+    {
+      "id": "f-s01e22-h02",
+      "line": "Am I out of control?",
+      "sounds": "Am I outta control?",
+      "rule": "of",
+      "tip_mn": "out of → «аудэ».",
+      "mn": "Би хэтэрхий туйлширч байна уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "other",
+        "controls"
+      ],
+      "time": "≈05:25"
+    },
+    {
+      "id": "f-s01e22-h03",
+      "line": "Let them see what a great guy you still are.",
+      "sounds": "Led'em see whadda grea' guy ya still are.",
+      "rule": "h",
+      "tip_mn": "them → «'эм», what a → «уадэ».",
+      "mn": "Чи одоо ч ямар сайхан залуу гэдгийг тэдэнд харуул.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "grey"
+      ],
+      "time": "≈15:06"
+    },
+    {
+      "id": "f-s01e22-h04",
+      "line": "One more, and then I have to go.",
+      "sounds": "One more, 'n then I hafta go.",
+      "rule": "weak",
+      "tip_mn": "and → «н», have to → «хафта».",
+      "mn": "Нэг удаа, тэгээд би явах ёстой.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "won",
+        "half"
+      ],
+      "time": "≈14:28"
+    },
+    {
+      "id": "f-s01e22-h05",
+      "line": "You have to give 'em something, you know.",
+      "sounds": "Ya hafta give'em somethin', y'know.",
+      "rule": "h",
+      "tip_mn": "them → «'эм» (h-гүй, сул).",
+      "mn": "Тэдэнд нэг юм өгөх хэрэгтэй шүү дээ.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "gave",
+        "him"
+      ],
+      "time": "≈19:13"
+    },
+    {
+      "id": "f-s01e22-h06",
+      "line": "Well, now, I actually have to get to work.",
+      "sounds": "Well, now, I actually hafta ged da work.",
+      "rule": "flap",
+      "tip_mn": "have to → «хафта», get to → «гэдэ».",
+      "mn": "За, одоо би ажилдаа явах хэрэгтэй.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "half",
+        "got"
+      ],
+      "time": "≈04:40"
+    },
+    {
+      "id": "f-s01e22-h07",
+      "line": "So, did you shave your legs?",
+      "sounds": "So, didja shave yer legs?",
+      "rule": "you",
+      "tip_mn": "did you → «дижа», your → «ер».",
+      "mn": "Тэгэхээр чи хөлөө хуссан уу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "save",
+        "lags"
+      ],
+      "time": "≈05:52"
+    },
+    {
+      "id": "f-s01e22-h08",
+      "line": "Unless you wanna stay over?",
+      "sounds": "Unless ya wanna stay over?",
+      "rule": "gonna",
+      "tip_mn": "want to → wanna.",
+      "mn": "Хэрэв хонох гэж байгаа бол өөр хэрэг шүү?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "less"
+      ],
+      "time": "≈09:08"
+    },
+    {
+      "id": "f-s01e22-h09",
+      "line": "How could you not tell me?",
+      "sounds": "How couldja nod tell me?",
+      "rule": "you",
+      "tip_mn": "could you → «күджү», not → «над».",
+      "mn": "Чи яаж надад хэлэлгүй байж чадав?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "can",
+        "tall"
+      ],
+      "time": "≈11:24"
+    },
+    {
+      "id": "f-s01e22-h10",
+      "line": "I think you've gotta face it.",
+      "sounds": "I think ya've gadda face it.",
+      "rule": "flap",
+      "tip_mn": "gotta → «гада», face it → «фэйсит».",
+      "mn": "Чи үүнийг хүлээн зөвшөөрөх ёстой гэж бодож байна.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "got",
+        "faces"
+      ],
+      "time": "≈15:57"
+    }
   ]
 }

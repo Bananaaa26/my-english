@@ -162,5 +162,157 @@
       "gender": "f",
       "time": "≈04:23"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e09-h01",
+      "line": "Listen, uh, you wanna go get a drink or something?",
+      "sounds": "Lissen, uh, ya wanna go gedda drink 'r somethin'?",
+      "rule": "flap",
+      "tip_mn": "get a → «гэдэ», or → «эр».",
+      "mn": "Сонсооч, чи нэг юм уумаар байна уу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "got",
+        "drunk"
+      ],
+      "time": "≈09:07"
+    },
+    {
+      "id": "f-s01e09-h02",
+      "line": "Do you know which one you're gonna be?",
+      "sounds": "D'ya know which one yer gonna be?",
+      "rule": "you",
+      "tip_mn": "do you → «дъя», you're → «ер».",
+      "mn": "Аль нь болохоо мэдэх үү?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "witch",
+        "won"
+      ],
+      "time": "≈02:51"
+    },
+    {
+      "id": "f-s01e09-h03",
+      "line": "Just get out of my way and stop moping.",
+      "sounds": "Jus' ged outta my way 'n stop mopin'.",
+      "rule": "of",
+      "tip_mn": "get out of → «гэдаудэ», and → «н».",
+      "mn": "Замаас минь зайл, гунихраа боль.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "got",
+        "mapping"
+      ],
+      "time": "≈10:43"
+    },
+    {
+      "id": "f-s01e09-h04",
+      "line": "I can't, I gotta go.",
+      "sounds": "I can', I gadda go.",
+      "rule": "can",
+      "tip_mn": "can't → «кээн(т)»: урт, t бараг сонсогдохгүй.",
+      "mn": "Чадахгүй нь, би явах хэрэгтэй.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "can",
+        "got"
+      ],
+      "time": "≈13:19"
+    },
+    {
+      "id": "f-s01e09-h05",
+      "line": "Thanks, you can just put it on the table.",
+      "sounds": "Thanks, ya c'n jus' puddid on the table.",
+      "rule": "flap",
+      "tip_mn": "can → «кэн», put it on → «пудидон».",
+      "mn": "Баярлалаа, ширээн дээр тавьчих.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "can't",
+        "but"
+      ],
+      "time": "≈06:56"
+    },
+    {
+      "id": "f-s01e09-h06",
+      "line": "Would you just open it?",
+      "sounds": "Wouldja jus' open it?",
+      "rule": "you",
+      "tip_mn": "would you → «вүджү».",
+      "mn": "Зүгээр л онгойлгооч?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "wood",
+        "opened"
+      ],
+      "time": "≈07:08"
+    },
+    {
+      "id": "f-s01e09-h07",
+      "line": "You don't have to do it just because Susan does it.",
+      "sounds": "Ya don' hafta do it jus' 'cause Susan does it.",
+      "rule": "gonna",
+      "tip_mn": "have to → «хафта», because → «кәз».",
+      "mn": "Сюзан хийж байгаа болохоор чи заавал хийх албагүй.",
+      "speaker": "Carol",
+      "gender": "f",
+      "traps": [
+        "half",
+        "cause"
+      ],
+      "time": "≈14:09"
+    },
+    {
+      "id": "f-s01e09-h08",
+      "line": "Why do you guys have so many keys in there anyway?",
+      "sounds": "Why d'ya guys have so many keys in there anyway?",
+      "rule": "you",
+      "tip_mn": "do you → «дъя».",
+      "mn": "Та нар тэнд яагаад ийм олон түлхүүртэй юм бэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "kiss",
+        "their"
+      ],
+      "time": "≈16:56"
+    },
+    {
+      "id": "f-s01e09-h09",
+      "line": "Ok, I'll tell you what.",
+      "sounds": "Ok, I'll tellya what.",
+      "rule": "you",
+      "tip_mn": "tell you → «тэлья». «I'll tell you what» = ингэе л дээ (санал гаргахад).",
+      "mn": "За, ингэе.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "told",
+        "want"
+      ],
+      "time": "≈03:13"
+    },
+    {
+      "id": "f-s01e09-h10",
+      "line": "Hey, Rach, did you make your money?",
+      "sounds": "Hey, Rach, didja make yer money?",
+      "rule": "you",
+      "tip_mn": "did you → «дижа», your → «ер».",
+      "mn": "Рэйч, мөнгөө олсон уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "made",
+        "many"
+      ],
+      "time": "≈06:43"
+    }
   ]
 }

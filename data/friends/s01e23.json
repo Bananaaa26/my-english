@@ -162,5 +162,155 @@
       "gender": "f",
       "time": "≈08:16"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e23-h01",
+      "line": "It is nice to meet you.",
+      "sounds": "It is nice da meetcha.",
+      "rule": "you",
+      "tip_mn": "meet you → «мийчу».",
+      "mn": "Танилцсандаа баяртай байна.",
+      "speaker": "Dr. Franzblau",
+      "gender": "m",
+      "traps": [
+        "meat"
+      ],
+      "time": "≈03:25"
+    },
+    {
+      "id": "f-s01e23-h02",
+      "line": "I'm gonna be in the waitin' room, handing out cigars.",
+      "sounds": "I'm gonna be in the waitin' room, handin' out cigars.",
+      "rule": "drop",
+      "tip_mn": "waitin' = waiting, handing → «хэндин».",
+      "mn": "Би хүлээлгийн өрөөнд тамхи тарааж сууна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "wait",
+        "hand"
+      ],
+      "time": "≈00:47"
+    },
+    {
+      "id": "f-s01e23-h03",
+      "line": "Did you go home and change?",
+      "sounds": "Didja go home'n change?",
+      "rule": "you",
+      "tip_mn": "did you → «дижа», and → «н».",
+      "mn": "Чи гэртээ очоод хувцсаа сольсон уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "do",
+        "changed"
+      ],
+      "time": "≈06:15"
+    },
+    {
+      "id": "f-s01e23-h04",
+      "line": "It's gonna be ok, just remember, we're doing this for Jordie.",
+      "sounds": "It's gonna be ok, jus' remember, we're doin' this fer Jordie.",
+      "rule": "weak",
+      "tip_mn": "for → «фэр», doing → «дуин».",
+      "mn": "Зүгээр дээ, санаж бай, бид үүнийг Жордигийн төлөө хийж байгаа.",
+      "speaker": "Susan",
+      "gender": "f",
+      "traps": [
+        "four",
+        "going"
+      ],
+      "time": "≈08:12"
+    },
+    {
+      "id": "f-s01e23-h05",
+      "line": "I'm gonna go check up on your friend.",
+      "sounds": "I'm gonna go check'up on yer friend.",
+      "rule": "link",
+      "tip_mn": "check up on → «чэкапон».",
+      "mn": "Би найзыг тань шалгаад ирье.",
+      "speaker": "Dr. Franzblau",
+      "gender": "m",
+      "traps": [
+        "cheque",
+        "you're"
+      ],
+      "time": "≈14:11"
+    },
+    {
+      "id": "f-s01e23-h06",
+      "line": "Do we have to know about that?",
+      "sounds": "Do we hafta know aboud that?",
+      "rule": "gonna",
+      "tip_mn": "have to → «хафта».",
+      "mn": "Бид үүнийг мэдэх ёстой юм уу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "half",
+        "now"
+      ],
+      "time": "≈00:41"
+    },
+    {
+      "id": "f-s01e23-h07",
+      "line": "Joey, what are you gonna do when you have a baby?",
+      "sounds": "Joey, whaddaya gonna do when ya have a baby?",
+      "rule": "you",
+      "tip_mn": "what are you → «уадая».",
+      "mn": "Жой, хүүхэдтэй болохоороо чи яах вэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "want",
+        "babies"
+      ],
+      "time": "≈00:43"
+    },
+    {
+      "id": "f-s01e23-h08",
+      "line": "You have to pick your moments.",
+      "sounds": "Ya hafta pick yer moments.",
+      "rule": "weak",
+      "tip_mn": "have to → «хафта», your → «ер».",
+      "mn": "Зөв мөчөө сонгох хэрэгтэй.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "half",
+        "you're"
+      ],
+      "time": "≈01:18"
+    },
+    {
+      "id": "f-s01e23-h09",
+      "line": "Let me get the father.",
+      "sounds": "Lemme get the father.",
+      "rule": "gonna",
+      "tip_mn": "let me → lemme.",
+      "mn": "Аавыг нь дуудъя.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "farther"
+      ],
+      "time": "≈04:31"
+    },
+    {
+      "id": "f-s01e23-h10",
+      "line": "No no, you don't have to fly back, really.",
+      "sounds": "No no, ya don' hafta fly back, really.",
+      "rule": "gonna",
+      "tip_mn": "have to → «хафта».",
+      "mn": "Үгүй ээ, чи буцаж нисэх хэрэггүй ээ, үнэхээр.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "half",
+        "flew"
+      ],
+      "time": "≈12:44"
+    }
   ]
 }

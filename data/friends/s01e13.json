@@ -162,5 +162,157 @@
       "gender": "f",
       "time": "≈20:36"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e13-h01",
+      "line": "Did you not get a good enough look the other day?",
+      "sounds": "Didja nod gedda good enough look the other day?",
+      "rule": "flap",
+      "tip_mn": "not get a → «надгэдэ».",
+      "mn": "Өнгөрсөн өдөр сайн хараагүй юм уу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "got",
+        "looked"
+      ],
+      "time": "≈06:29"
+    },
+    {
+      "id": "f-s01e13-h02",
+      "line": "No, I'm sorry, we're all out of those.",
+      "sounds": "No, I'm sorry, we're all outta those.",
+      "rule": "of",
+      "tip_mn": "out of → outta.",
+      "mn": "Уучлаарай, тэр нь бүгд дууссан.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "other",
+        "dose"
+      ],
+      "time": "≈02:01"
+    },
+    {
+      "id": "f-s01e13-h03",
+      "line": "And I'll tell you something else.",
+      "sounds": "'N I'll tellya somethin' else.",
+      "rule": "weak",
+      "tip_mn": "and → «н», tell you → «тэлья».",
+      "mn": "Бас нэг юм хэлье.",
+      "speaker": "Mrs. Tribbiani",
+      "gender": "f",
+      "traps": [
+        "told",
+        "also"
+      ],
+      "time": "≈17:42"
+    },
+    {
+      "id": "f-s01e13-h04",
+      "line": "You're gonna keep an eye on us?",
+      "sounds": "Yer gonna keep'an eye on us?",
+      "rule": "link",
+      "tip_mn": "keep an eye on → «кийпэнайон».",
+      "mn": "Чи биднийг хянах гэж байна уу?",
+      "speaker": "Mr. Tribbiani",
+      "gender": "m",
+      "traps": [
+        "keeping",
+        "use"
+      ],
+      "time": "≈11:35"
+    },
+    {
+      "id": "f-s01e13-h05",
+      "line": "Starting tomorrow, you gotta make a change.",
+      "sounds": "Stardin' tomorrow, ya gadda make a change.",
+      "rule": "flap",
+      "tip_mn": "starting → «стардин», gotta → «гада».",
+      "mn": "Маргаашаас эхлээд чи өөрчлөгдөх ёстой.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "start",
+        "got"
+      ],
+      "time": "≈12:11"
+    },
+    {
+      "id": "f-s01e13-h06",
+      "line": "I don't wanna hear it!",
+      "sounds": "I don' wanna hear it!",
+      "rule": "gonna",
+      "tip_mn": "don't want to → «доун уана».",
+      "mn": "Би сонсохыг хүсэхгүй байна!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "here",
+        "want"
+      ],
+      "time": "≈12:32"
+    },
+    {
+      "id": "f-s01e13-h07",
+      "line": "I just met you, I don't know you from Adam.",
+      "sounds": "I jus' met you, I dunno ya from Adam.",
+      "rule": "drop",
+      "tip_mn": "don't know you → «данноуя». «don't know you from Adam» = огт танихгүй.",
+      "mn": "Би чамтай дөнгөж танилцлаа, чамайг огт танихгүй.",
+      "speaker": "Roger",
+      "gender": "m",
+      "traps": [
+        "meet",
+        "atom"
+      ],
+      "time": "≈03:20"
+    },
+    {
+      "id": "f-s01e13-h08",
+      "line": "What did you think?",
+      "sounds": "Whadja think?",
+      "rule": "you",
+      "tip_mn": "what did you → «уаджа».",
+      "mn": "Чи юу гэж бодсон юм?",
+      "speaker": "Mrs. Tribbiani",
+      "gender": "f",
+      "traps": [
+        "thing",
+        "want"
+      ],
+      "time": "≈16:51"
+    },
+    {
+      "id": "f-s01e13-h09",
+      "line": "Then you gotta come clean with Ma!",
+      "sounds": "Then ya gadda come clean with Ma!",
+      "rule": "gonna",
+      "tip_mn": "gotta → «гада». come clean = үнэнээ хэлэх.",
+      "mn": "Тэгвэл чи ээжид үнэнээ хэлэх ёстой!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "got",
+        "came"
+      ],
+      "time": "≈12:25"
+    },
+    {
+      "id": "f-s01e13-h10",
+      "line": "You should've heard some of his cover stories.",
+      "sounds": "Ya shoulda heard some'a his cover stories.",
+      "rule": "coulda",
+      "tip_mn": "should've → «шүдэ», of → «э».",
+      "mn": "Түүний зохиодог шалтгаануудыг чи сонсох ёстой байсан юм.",
+      "speaker": "Mrs. Tribbiani",
+      "gender": "f",
+      "traps": [
+        "should",
+        "hard"
+      ],
+      "time": "≈16:54"
+    }
   ]
 }

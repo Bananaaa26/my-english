@@ -162,5 +162,155 @@
       "gender": "m",
       "time": "≈20:44"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e01-h01",
+      "line": "Let me get you some coffee.",
+      "sounds": "Lemme getcha some coffee.",
+      "rule": "you",
+      "tip_mn": "let me → «лэмми», get you → «гэчэ»: t + y нийлж «ч» болно.",
+      "mn": "Чамд кофе авчиръя.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "yes"
+      ],
+      "time": "≈01:46"
+    },
+    {
+      "id": "f-s01e01-h02",
+      "line": "Lemme tell you something, Ross.",
+      "sounds": "Lemme tellya something, Ross.",
+      "rule": "gonna",
+      "tip_mn": "lemme = let me. tell you → «тэлья»: you сул «я» болно.",
+      "mn": "Росс, би чамд нэг юм хэлье.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "let",
+        "your"
+      ],
+      "time": "≈11:55"
+    },
+    {
+      "id": "f-s01e01-h03",
+      "line": "Or else I'm just gonna get up and go to work.",
+      "sounds": "Or else I'm jus' gonna ged up 'n go da work.",
+      "rule": "flap",
+      "tip_mn": "get up → «гэдап»: хоёр эгшгийн дундах t «д» болно. and → «н», to → «дэ».",
+      "mn": "Эс бөгөөс би зүгээр л босоод ажилдаа явна.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "going",
+        "got"
+      ],
+      "time": "≈16:18"
+    },
+    {
+      "id": "f-s01e01-h04",
+      "line": "There's gotta be something wrong with him!",
+      "sounds": "There's gadda be something wrong with'im!",
+      "rule": "h",
+      "tip_mn": "gotta → «гада». with him → «уизим»: h унаж, өмнөх үгтэй нийлнэ.",
+      "mn": "Түүнд ямар нэг гажиг байх ёстой!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "got",
+        "them"
+      ],
+      "time": "≈00:28"
+    },
+    {
+      "id": "f-s01e01-h05",
+      "line": "Oh, I wish I could, but I don't want to.",
+      "sounds": "Oh, I wish I could, bud I don' wanna.",
+      "rule": "gonna",
+      "tip_mn": "want to → wanna. don't-ийн t бараг сонсогдохгүй.",
+      "mn": "Өө, чадах сан, гэхдээ хүсэхгүй байна.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "won't",
+        "cold"
+      ],
+      "time": "≈08:28"
+    },
+    {
+      "id": "f-s01e01-h06",
+      "line": "You're feeling a lot of pain right now.",
+      "sounds": "You're feelin' a lodda pain righ' now.",
+      "rule": "of",
+      "tip_mn": "a lot of → «элада»: t → д, of → «э». feeling → «филин».",
+      "mn": "Чи яг одоо их өвдөж байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "lots",
+        "feel"
+      ],
+      "time": "≈02:34"
+    },
+    {
+      "id": "f-s01e01-h07",
+      "line": "Can I tell you what the answer is?",
+      "sounds": "C'n I tellya whadda answer is?",
+      "rule": "can",
+      "tip_mn": "Асуултын эхэнд can сул: «кэн». what the → «уада».",
+      "mn": "Хариулт нь юу болохыг хэлэх үү?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "can't",
+        "that"
+      ],
+      "time": "≈02:37"
+    },
+    {
+      "id": "f-s01e01-h08",
+      "line": "I don't want to be single, okay?",
+      "sounds": "I don' wanna be single, okay?",
+      "rule": "gonna",
+      "tip_mn": "don't want to → «доун уана»: t-үүд гээгдэнэ.",
+      "mn": "Би ганц бие байхыг хүсэхгүй байна, за юу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "signal"
+      ],
+      "time": "≈02:44"
+    },
+    {
+      "id": "f-s01e01-h09",
+      "line": "How did you get through it?",
+      "sounds": "How'dja ged through it?",
+      "rule": "you",
+      "tip_mn": "did you → «дижа»: d + y нийлж «ж» болно. get through → «гэд срү».",
+      "mn": "Чи үүнийг яаж даван туулсан бэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "do",
+        "true"
+      ],
+      "time": "≈10:09"
+    },
+    {
+      "id": "f-s01e01-h10",
+      "line": "Ross, let me ask you a question.",
+      "sounds": "Ross, lemme ask'ya question.",
+      "rule": "link",
+      "tip_mn": "ask you a → «ааскъюэ»: үгс тасралтгүй нийлнэ. let me → lemme.",
+      "mn": "Росс, чамаас нэг юм асууя.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "asked"
+      ],
+      "time": "≈09:43"
+    }
   ]
 }

@@ -162,5 +162,157 @@
       "gender": "m",
       "time": "≈02:48"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e14-h01",
+      "line": "If you wanna put a label on it.",
+      "sounds": "If ya wanna pudda label on it.",
+      "rule": "flap",
+      "tip_mn": "put a → «пудэ»; label on it → «лэйбэлонит».",
+      "mn": "Хэрвээ нэр өгөх л юм бол.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "but",
+        "able"
+      ],
+      "time": "≈12:16"
+    },
+    {
+      "id": "f-s01e14-h02",
+      "line": "I cut you out of all my pictures.",
+      "sounds": "I cutcha outta all my pictures.",
+      "rule": "you",
+      "tip_mn": "cut you → «качу», out of → «аудэ».",
+      "mn": "Би чамайг бүх зурагнаасаа хайчилж хаясан.",
+      "speaker": "Janice",
+      "gender": "f",
+      "traps": [
+        "cute",
+        "picture"
+      ],
+      "time": "≈07:16"
+    },
+    {
+      "id": "f-s01e14-h03",
+      "line": "So, um, what do you do for a living?",
+      "sounds": "So, um, whaddaya do fer a livin'?",
+      "rule": "you",
+      "tip_mn": "what do you → «уадая», for → «фэр».",
+      "mn": "Та ямар ажил хийдэг вэ?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "four",
+        "leaving"
+      ],
+      "time": "≈14:47"
+    },
+    {
+      "id": "f-s01e14-h04",
+      "line": "Why do you think we keep ending up together?",
+      "sounds": "Why d'ya think we keep endin' up together?",
+      "rule": "drop",
+      "tip_mn": "ending up → «эндинап».",
+      "mn": "Бид яагаад үргэлж эргээд хамт болчихдог гэж бодож байна?",
+      "speaker": "Janice",
+      "gender": "f",
+      "traps": [
+        "keeping",
+        "end"
+      ],
+      "time": "≈18:04"
+    },
+    {
+      "id": "f-s01e14-h05",
+      "line": "No, no, no, don't you dare bail on me.",
+      "sounds": "No, no, no, doncha dare bail on me.",
+      "rule": "you",
+      "tip_mn": "don't you → «доунча».",
+      "mn": "Үгүй, үгүй, намайг орхих гэж бүү зүрхлээрэй.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "done",
+        "there"
+      ],
+      "time": "≈02:29"
+    },
+    {
+      "id": "f-s01e14-h06",
+      "line": "Wanna come over and join us?",
+      "sounds": "Wanna come over'n join us?",
+      "rule": "weak",
+      "tip_mn": "and → «н».",
+      "mn": "Ирээд бидэнтэй нийлэх үү?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "came",
+        "use"
+      ],
+      "time": "≈15:46"
+    },
+    {
+      "id": "f-s01e14-h07",
+      "line": "Don't you remember why you dumped the guy?",
+      "sounds": "Doncha remember why ya dumped the guy?",
+      "rule": "you",
+      "tip_mn": "don't you → «доунча».",
+      "mn": "Тэр залууг яагаад хаясанаа санахгүй байна уу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "done",
+        "dump"
+      ],
+      "time": "≈01:53"
+    },
+    {
+      "id": "f-s01e14-h08",
+      "line": "Well well, look what you brought.",
+      "sounds": "Well well, look whatcha brought.",
+      "rule": "you",
+      "tip_mn": "what you → «уачу».",
+      "mn": "Хөөх, юу авчирсныг чинь хар даа.",
+      "speaker": "Lorraine",
+      "gender": "f",
+      "traps": [
+        "bought",
+        "looked"
+      ],
+      "time": "≈03:40"
+    },
+    {
+      "id": "f-s01e14-h09",
+      "line": "You don't have to explain.",
+      "sounds": "Ya don' hafta explain.",
+      "rule": "gonna",
+      "tip_mn": "have to → «хафта».",
+      "mn": "Чи тайлбарлах албагүй.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "half",
+        "plain"
+      ],
+      "time": "≈16:49"
+    },
+    {
+      "id": "f-s01e14-h10",
+      "line": "You just don't know you know it.",
+      "sounds": "Ya jus' dunno ya know it.",
+      "rule": "drop",
+      "tip_mn": "don't know → dunno.",
+      "mn": "Чи зүгээр л мэдэж байгаагаа мэдэхгүй байна.",
+      "speaker": "Janice",
+      "gender": "f",
+      "traps": [
+        "no",
+        "now"
+      ],
+      "time": "≈18:29"
+    }
   ]
 }

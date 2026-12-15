@@ -12,9 +12,10 @@ const MODES = {
   w2: ['w2'],
   lecture: ['meaning', 'listen', 'reverse'],
   insight: ['explain', 'order'],      // lecture logic card: explain it, then put the steps in order
-  myth: ['truefalse']
+  myth: ['truefalse'],
+  hear: ['dictate']                   // Friends Lv4 listening line: hear it, rebuild it
 };
-const MODE_SKILL = { meaning: 'read', reverse: 'read', cloze: 'read', layers: 'read', explain: 'read', order: 'read', truefalse: 'read', listen: 'listen', write: 'write', w2: 'write', speak: 'speak' };
+const MODE_SKILL = { meaning: 'read', reverse: 'read', cloze: 'read', layers: 'read', explain: 'read', order: 'read', truefalse: 'read', listen: 'listen', dictate: 'listen', write: 'write', w2: 'write', speak: 'speak' };
 // kinds that enter the bank automatically as "new" in the daily review
 const AUTO_NEW_KINDS = ['friends', 'gali_term', 'gali_pattern', 'lecture', 'insight', 'myth'];
 // kinds that are asked straight away (no "new" card first: it would give the answer away)

@@ -162,5 +162,155 @@
       "gender": "f",
       "time": "≈03:21"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e05-h01",
+      "line": "Why do you have to break up with her?",
+      "sounds": "Why d'ya hafta break up with'er?",
+      "rule": "h",
+      "tip_mn": "do you → «дъя», have to → «хафта», with her → «уизэр».",
+      "mn": "Чи яагаад түүнээс заавал салах ёстой гэж?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "half",
+        "hurt"
+      ],
+      "time": "≈01:47"
+    },
+    {
+      "id": "f-s01e05-h02",
+      "line": "I've gotta tell you, Bob is terrific.",
+      "sounds": "I've gadda tellya, Bob is terrific.",
+      "rule": "flap",
+      "tip_mn": "gotta → «гада», tell you → «тэлья».",
+      "mn": "Үнэнийг хэлэхэд Боб гайхалтай.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "got",
+        "terrible"
+      ],
+      "time": "≈13:00"
+    },
+    {
+      "id": "f-s01e05-h03",
+      "line": "I never should have broken up with her.",
+      "sounds": "I never shoulda broken up with'er.",
+      "rule": "coulda",
+      "tip_mn": "should have → «шүдэ». with her → «уизэр».",
+      "mn": "Би түүнээс хэзээ ч салах ёсгүй байсан.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "hurt"
+      ],
+      "time": "≈06:25"
+    },
+    {
+      "id": "f-s01e05-h04",
+      "line": "Yeah, but it's not gonna last.",
+      "sounds": "Yeah, bud it's nod gonna last.",
+      "rule": "flap",
+      "tip_mn": "but it's → «бадитс», not gonna → «надгана».",
+      "mn": "Тийм ээ, гэхдээ удаан үргэлжлэхгүй.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "lost",
+        "gone"
+      ],
+      "time": "≈13:48"
+    },
+    {
+      "id": "f-s01e05-h05",
+      "line": "Can I get you another latte?",
+      "sounds": "C'n I getcha another latte?",
+      "rule": "you",
+      "tip_mn": "get you → «гэчэ»; latte → «лаадэй» (t → д).",
+      "mn": "Танд дахиад нэг латте авчрах уу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "can't",
+        "other"
+      ],
+      "time": "≈09:59"
+    },
+    {
+      "id": "f-s01e05-h06",
+      "line": "Don't you have a laundry room in your building?",
+      "sounds": "Doncha have a laundry room in yer buildin'?",
+      "rule": "you",
+      "tip_mn": "don't you → «доунча»: t + y → «ч». your → «ер».",
+      "mn": "Танай байранд угаалгын өрөө байхгүй юу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "done",
+        "you're"
+      ],
+      "time": "≈04:16"
+    },
+    {
+      "id": "f-s01e05-h07",
+      "line": "I don't wanna seem too eager.",
+      "sounds": "I don' wanna seem too eager.",
+      "rule": "gonna",
+      "tip_mn": "don't want to → «доун уана».",
+      "mn": "Хэт их хүсэж байгаа юм шиг харагдмааргүй байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "seen",
+        "two"
+      ],
+      "time": "≈03:30"
+    },
+    {
+      "id": "f-s01e05-h08",
+      "line": "Would you let it go?",
+      "sounds": "Wouldja leddit go?",
+      "rule": "flap",
+      "tip_mn": "let it → «лэдит»: t → д, үгс нийлнэ.",
+      "mn": "Боль л доо! (Үүнийг орхи л доо.)",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "led"
+      ],
+      "time": "≈00:17"
+    },
+    {
+      "id": "f-s01e05-h09",
+      "line": "He wants to give me a Mercedes convertible.",
+      "sounds": "He wansta gimme a Mercedes convertible.",
+      "rule": "gonna",
+      "tip_mn": "wants to → «уанстэ», give me → gimme.",
+      "mn": "Тэр надад Мерседес кабриолет бэлэглэх гэж байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "want",
+        "gave"
+      ],
+      "time": "≈02:39"
+    },
+    {
+      "id": "f-s01e05-h10",
+      "line": "So, where did you guys grow up?",
+      "sounds": "So, where'dja guys grow up?",
+      "rule": "you",
+      "tip_mn": "where did you → «уэрджа».",
+      "mn": "Та нар хаана өссөн бэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "were",
+        "grew"
+      ],
+      "time": "≈13:08"
+    }
   ]
 }

@@ -162,5 +162,156 @@
       "gender": "f",
       "time": "≈09:51"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e06-h01",
+      "line": "Uh, listen, I just wanna thank you for this great opportunity.",
+      "sounds": "Uh, lissen, I jus' wanna thankya fer this grea' opportunity.",
+      "rule": "weak",
+      "tip_mn": "for → «фэр»; just, great-ийн t гээгдэнэ.",
+      "mn": "Энэ гайхалтай боломжийн төлөө танд баярлалаа гэж хэлмээр байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "want",
+        "four"
+      ],
+      "time": "≈15:05"
+    },
+    {
+      "id": "f-s01e06-h02",
+      "line": "But I'm not gonna do that.",
+      "sounds": "Bud I'm nod gonna do that.",
+      "rule": "flap",
+      "tip_mn": "but I'm → «бадайм», not gonna → «надгана».",
+      "mn": "Гэхдээ би тэгэхгүй.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "going",
+        "done"
+      ],
+      "time": "≈14:50"
+    },
+    {
+      "id": "f-s01e06-h03",
+      "line": "Oh please, could she be more out of my league?",
+      "sounds": "Oh please, could she be more outta my league?",
+      "rule": "of",
+      "tip_mn": "out of → outta «аудэ».",
+      "mn": "Өө, тэр надаас хэтэрхий өндөр түвшний хүн шүү.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "leg"
+      ],
+      "time": "≈02:15"
+    },
+    {
+      "id": "f-s01e06-h04",
+      "line": "You're out of order!",
+      "sounds": "You're outta order!",
+      "rule": "of",
+      "tip_mn": "out of → «аудэ».",
+      "mn": "Чи дэг журам зөрчиж байна!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "other",
+        "odor"
+      ],
+      "time": "≈11:43"
+    },
+    {
+      "id": "f-s01e06-h05",
+      "line": "Look at it this way: you dumped her.",
+      "sounds": "Look'ad it this way: you dumped'er.",
+      "rule": "link",
+      "tip_mn": "look at it → «лүкэдит»; dumped her → «дампдэр».",
+      "mn": "Ингэж бод л доо: чи түүнийг хаясан шүү дээ.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "dump",
+        "hurt"
+      ],
+      "time": "≈19:16"
+    },
+    {
+      "id": "f-s01e06-h06",
+      "line": "Didn't you listen to the story?",
+      "sounds": "Didncha lissen da the story?",
+      "rule": "you",
+      "tip_mn": "didn't you → «диднча». listen-ий t дуудагдахгүй.",
+      "mn": "Чи түүхийг сонсоогүй юм уу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "did",
+        "store"
+      ],
+      "time": "≈07:06"
+    },
+    {
+      "id": "f-s01e06-h07",
+      "line": "How could you get involved with a woman like this?",
+      "sounds": "How couldja ged involved with a woman like this?",
+      "rule": "you",
+      "tip_mn": "could you → «күджү».",
+      "mn": "Чи яаж ийм эмэгтэйтэй холбогдчихов оо?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "can",
+        "women"
+      ],
+      "time": "≈07:13"
+    },
+    {
+      "id": "f-s01e06-h08",
+      "line": "I don't think you wanna go in there!",
+      "sounds": "I don' think ya wanna go in there!",
+      "rule": "gonna",
+      "tip_mn": "you → «я», want to → wanna.",
+      "mn": "Тийшээ орохыг хүсэхгүй байх аа!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "want",
+        "their"
+      ],
+      "time": "≈13:28"
+    },
+    {
+      "id": "f-s01e06-h09",
+      "line": "Maybe they wanna sign me!",
+      "sounds": "Maybe they wanna sign me!",
+      "rule": "gonna",
+      "tip_mn": "want to → wanna.",
+      "mn": "Магадгүй тэд надтай гэрээ хиймээр байгаа юм байлгүй!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "sing",
+        "want"
+      ],
+      "time": "≈04:27"
+    },
+    {
+      "id": "f-s01e06-h10",
+      "line": "I'm gonna go to bed, guys.",
+      "sounds": "I'm gonna go da bed, guys.",
+      "rule": "weak",
+      "tip_mn": "to → «дэ».",
+      "mn": "Би унтлаа, залуусаа.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "bad",
+        "going"
+      ],
+      "time": "≈21:04"
+    }
   ]
 }

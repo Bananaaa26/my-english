@@ -162,5 +162,156 @@
       "gender": "m",
       "time": "≈02:39"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e04-h01",
+      "line": "Would you look at her?",
+      "sounds": "Wouldja look ad'er?",
+      "rule": "you",
+      "tip_mn": "would you → «вүджү»; at her → «эдэр»: h унана.",
+      "mn": "Түүнийг хараач!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "hurt"
+      ],
+      "time": "≈01:08"
+    },
+    {
+      "id": "f-s01e04-h02",
+      "line": "I think you have to draw him out.",
+      "sounds": "I think ya hafta draw'im out.",
+      "rule": "h",
+      "tip_mn": "have to → «хафта», him → «им».",
+      "mn": "Чи түүнийг ярилцуулж нээх хэрэгтэй гэж бодож байна.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "half",
+        "them"
+      ],
+      "time": "≈16:40"
+    },
+    {
+      "id": "f-s01e04-h03",
+      "line": "There was a whole bunch of stuff we could've done tonight!",
+      "sounds": "There was a whole bunch'a stuff we coulda done tonight!",
+      "rule": "coulda",
+      "tip_mn": "could've → «күдэ»; of → «э».",
+      "mn": "Өнөө орой бидний хийж болох олон зүйл байсан!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "could",
+        "ton"
+      ],
+      "time": "≈17:59"
+    },
+    {
+      "id": "f-s01e04-h04",
+      "line": "Look, they just wanna see if you're okay.",
+      "sounds": "Look, they jus' wanna see if you're okay.",
+      "rule": "gonna",
+      "tip_mn": "want to → wanna; just-ийн t гээгдэнэ.",
+      "mn": "Хараач, тэд зүгээр л чамайг гайгүй эсэхийг мэдмээр байгаа юм.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "want",
+        "sea"
+      ],
+      "time": "≈08:53"
+    },
+    {
+      "id": "f-s01e04-h05",
+      "line": "Well, how long do you think it'll be?",
+      "sounds": "Well, how long d'ya think it'll be?",
+      "rule": "you",
+      "tip_mn": "do you → «дъя»; it'll → «идл».",
+      "mn": "За, хэр удах бол?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "the",
+        "tell"
+      ],
+      "time": "≈13:05"
+    },
+    {
+      "id": "f-s01e04-h06",
+      "line": "Hey, Joey, what would you do if you were omnipotent?",
+      "sounds": "Hey, Joey, whad wouldja do if ya were omnipotent?",
+      "rule": "you",
+      "tip_mn": "what would you → «уадвуджу».",
+      "mn": "Жой, чи бүхнийг чадагч байсан бол юу хийх байсан бэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "want",
+        "where"
+      ],
+      "time": "≈00:42"
+    },
+    {
+      "id": "f-s01e04-h07",
+      "line": "I mean, half the time we don't know where we're going.",
+      "sounds": "I mean, half the time we dunno where we're goin'.",
+      "rule": "drop",
+      "tip_mn": "don't know → dunno «данноу». going → «гоуин».",
+      "mn": "Ер нь бид ихэнхдээ хаашаа явж байгаагаа мэддэггүй.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "now",
+        "were"
+      ],
+      "time": "≈11:06"
+    },
+    {
+      "id": "f-s01e04-h08",
+      "line": "You gotta do it, man.",
+      "sounds": "You gadda do it, man.",
+      "rule": "gonna",
+      "tip_mn": "got to → gotta «гада».",
+      "mn": "Чи үүнийг хийх ёстой, найз минь.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "got",
+        "done"
+      ],
+      "time": "≈20:21"
+    },
+    {
+      "id": "f-s01e04-h09",
+      "line": "Was he wearing a stunning blue suit?",
+      "sounds": "Was'e wearin' a stunning blue suit?",
+      "rule": "h",
+      "tip_mn": "was he → «уази»: h унана. wearing → «уэрин».",
+      "mn": "Тэр гайхалтай цэнхэр костюм өмссөн байсан уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "where",
+        "sweet"
+      ],
+      "time": "≈14:20"
+    },
+    {
+      "id": "f-s01e04-h10",
+      "line": "Could you please tell me what this is in reference to?",
+      "sounds": "Couldja please tell me whad this is in reference da?",
+      "rule": "you",
+      "tip_mn": "could you → «күджү»; төгсгөлийн to → «дэ».",
+      "mn": "Энэ юуны талаар болохыг хэлж өгнө үү?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "can",
+        "tells"
+      ],
+      "time": "≈08:36"
+    }
   ]
 }

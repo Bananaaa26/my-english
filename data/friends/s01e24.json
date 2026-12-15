@@ -162,5 +162,156 @@
       "gender": "m",
       "time": "≈01:40"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e24-h01",
+      "line": "How long did you think this barbecue was gonna last?",
+      "sounds": "How long didja think this barbecue was gonna last?",
+      "rule": "you",
+      "tip_mn": "did you → «дижа».",
+      "mn": "Энэ шарсан махны үдэшлэг хэр удна гэж бодсон юм бэ?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "lost",
+        "thing"
+      ],
+      "time": "≈03:27"
+    },
+    {
+      "id": "f-s01e24-h02",
+      "line": "You must just want to kiss him all over!",
+      "sounds": "Ya mus' jus' wanna kiss'im all over!",
+      "rule": "h",
+      "tip_mn": "kiss him → «кисим», must just → t-үүд гээгдэнэ.",
+      "mn": "Чи түүнийг үнсэж үнсэж байхыг хүсэж байгаа байх!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "kissed",
+        "them"
+      ],
+      "time": "≈00:28"
+    },
+    {
+      "id": "f-s01e24-h03",
+      "line": "Yeah, but if it's good news, you should tell him now.",
+      "sounds": "Yeah, bud if it's good news, ya should tell'im now.",
+      "rule": "h",
+      "tip_mn": "tell him → «тэлим».",
+      "mn": "Тийм ээ, гэхдээ сайн мэдээ бол түүнд одоо хэл.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "told",
+        "know"
+      ],
+      "time": "≈10:55"
+    },
+    {
+      "id": "f-s01e24-h04",
+      "line": "Well, now we've gotta find something fun for you!",
+      "sounds": "Well, now we've gadda find somethin' fun fer you!",
+      "rule": "flap",
+      "tip_mn": "gotta → «гада», for → «фэр».",
+      "mn": "За, одоо бид чамд хөгжилтэй зүйл олох хэрэгтэй!",
+      "speaker": "Melanie",
+      "gender": "f",
+      "traps": [
+        "got",
+        "four"
+      ],
+      "time": "≈13:22"
+    },
+    {
+      "id": "f-s01e24-h05",
+      "line": "Do you guys know who Carl is?",
+      "sounds": "D'ya guys know who Carl is?",
+      "rule": "you",
+      "tip_mn": "do you → «дъя».",
+      "mn": "Та нар Карл гэж хэн болохыг мэдэх үү?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "now",
+        "call"
+      ],
+      "time": "≈05:12"
+    },
+    {
+      "id": "f-s01e24-h06",
+      "line": "Well, sure, but can you play it on a plane?",
+      "sounds": "Well, sure, bud c'n ya play id'on a plane?",
+      "rule": "can",
+      "tip_mn": "can → сул «кэн», play it on a → «плэйидонэ».",
+      "mn": "Тийм л дээ, гэхдээ онгоцонд тоглож болох уу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "can't",
+        "planet"
+      ],
+      "time": "≈08:27"
+    },
+    {
+      "id": "f-s01e24-h07",
+      "line": "This must have cost him a fortune.",
+      "sounds": "This musta cost'im a fortune.",
+      "rule": "coulda",
+      "tip_mn": "must have → «мастэ», cost him → «костим».",
+      "mn": "Энэ түүнд маш их мөнгө зарцуулуулсан байх.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "coast"
+      ],
+      "time": "≈08:34"
+    },
+    {
+      "id": "f-s01e24-h08",
+      "line": "What makes you think we're gonna break up?",
+      "sounds": "Whad makes ya think we're gonna break up?",
+      "rule": "weak",
+      "tip_mn": "you → «я».",
+      "mn": "Бид салах гэж байна гэж чи юунаас болж бодов?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "thing",
+        "brake"
+      ],
+      "time": "≈19:59"
+    },
+    {
+      "id": "f-s01e24-h09",
+      "line": "OK, I'm gonna go say goodbye to the guys.",
+      "sounds": "OK, I'm gonna go say goodbye da the guys.",
+      "rule": "weak",
+      "tip_mn": "to → «дэ».",
+      "mn": "За, би залуустай баяртай гэж хэлээд ирье.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "going",
+        "guy"
+      ],
+      "time": "≈04:54"
+    },
+    {
+      "id": "f-s01e24-h10",
+      "line": "We want you to be happy.",
+      "sounds": "We wancha da be happy.",
+      "rule": "you",
+      "tip_mn": "want you → «уанчу».",
+      "mn": "Бид чамайг аз жаргалтай байгаасай гэж хүсэж байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "bee"
+      ],
+      "time": "≈05:48"
+    }
   ]
 }

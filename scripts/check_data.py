@@ -101,6 +101,31 @@ def check_friends(path, d, seen):
                     x["time"] = mmss(frac * 2 * EP_MIN)
                 else:
                     x["time"] = mmss(frac * EP_MIN)
+    check_listening(path, d, tn, covers)
+
+
+SOUND_RULES = {"gonna", "you", "flap", "drop", "h", "link", "of", "weak", "can", "coulda"}   # data/sounds.json
+
+
+def check_listening(path, d, tn, covers):
+    """Lv4 listening lines: one short real line from the episode, how it sounds, the sound rule."""
+    for x in d.get("listening", []):
+        for k in ("id", "line", "sounds", "rule", "tip_mn", "mn", "speaker", "gender"):
+            if not x.get(k):
+                problems.append(f"{x.get('id')}: missing {k}")
+        if x.get("rule") not in SOUND_RULES:
+            problems.append(f"{x['id']}: unknown rule {x.get('rule')}")
+        n = len(re.findall(r"[A-Za-z']+", x["line"]))
+        if not 3 <= n <= 12:
+            problems.append(f"{x['id']}: line has {n} words (want 3–12)")
+        if tn:
+            i = find(tn, x["line"])
+            if i < 0:
+                problems.append(f"{x['id']}: line not found in transcript: {x['line'][:70]}")
+            else:
+                frac = i / len(tn)
+                x["time"] = ("E%s %s" % (covers[0][-2:], mmss((frac - 0.5) * 2 * EP_MIN)) if covers and frac >= 0.5
+                             else mmss(frac * (2 if covers else 1) * EP_MIN))
 
 
 def check_gali(path, d, seen, book_n):
@@ -169,7 +194,7 @@ def main():
     for path in files:
         d = json.loads(path.read_text(encoding="utf-8"))
         items = (d.get("items", []) + d.get("terms", []) + d.get("patterns", []) + d.get("layered", [])
-                 + d.get("cards", []) + d.get("myths", []))
+                 + d.get("cards", []) + d.get("myths", []) + d.get("listening", []))
         for x in items:
             if x["id"] in all_ids:
                 problems.append(f"{x['id']}: id also in {all_ids[x['id']]}")

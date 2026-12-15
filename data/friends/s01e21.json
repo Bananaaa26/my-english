@@ -162,5 +162,157 @@
       "gender": "f",
       "time": "≈06:56"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e21-h01",
+      "line": "She buys tickets for plays that I wanna see.",
+      "sounds": "She buys tickets fer plays thad I wanna see.",
+      "rule": "weak",
+      "tip_mn": "for → «фэр», that I → «зэдай».",
+      "mn": "Тэр миний үзмээр байгаа жүжгүүдийн тасалбарыг авдаг.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "four",
+        "play"
+      ],
+      "time": "≈02:05"
+    },
+    {
+      "id": "f-s01e21-h02",
+      "line": "I'm gonna have to give him up.",
+      "sounds": "I'm gonna hafta give'im up.",
+      "rule": "h",
+      "tip_mn": "have to → «хафта», give him up → «гивимап».",
+      "mn": "Би түүнийг өгөхөөс өөр аргагүй.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "half",
+        "them"
+      ],
+      "time": "≈08:32"
+    },
+    {
+      "id": "f-s01e21-h03",
+      "line": "How do you get a monkey into a zoo?",
+      "sounds": "How d'ya gedda monkey into a zoo?",
+      "rule": "flap",
+      "tip_mn": "get a → «гэдэ».",
+      "mn": "Мичийг амьтны хүрээлэнд яаж оруулдаг юм бэ?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "got",
+        "money"
+      ],
+      "time": "≈09:21"
+    },
+    {
+      "id": "f-s01e21-h04",
+      "line": "Well, we're applying to a lot of them.",
+      "sounds": "Well, we're applyin' to a lodda them.",
+      "rule": "of",
+      "tip_mn": "a lot of → «элада».",
+      "mn": "За, бид тэдний олонд нь хүсэлт өгч байгаа.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "lots",
+        "apply"
+      ],
+      "time": "≈09:29"
+    },
+    {
+      "id": "f-s01e21-h05",
+      "line": "I don't get it, I mean, you just got him.",
+      "sounds": "I don' ged it, I mean, ya jus' god'im.",
+      "rule": "h",
+      "tip_mn": "get it → «гэдит», got him → «гадим».",
+      "mn": "Ойлгохгүй нь, чи түүнийг дөнгөж авсан шүү дээ.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "gut",
+        "them"
+      ],
+      "time": "≈08:49"
+    },
+    {
+      "id": "f-s01e21-h06",
+      "line": "I was thrown out of a hotel!",
+      "sounds": "I was thrown outta hotel!",
+      "rule": "of",
+      "tip_mn": "out of a → «аудэ».",
+      "mn": "Намайг зочид буудлаас хөөж гаргасан!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "throw",
+        "hostel"
+      ],
+      "time": "≈11:21"
+    },
+    {
+      "id": "f-s01e21-h07",
+      "line": "I don't know who this is harder on, me or him.",
+      "sounds": "I dunno who this is harder on, me 'r him.",
+      "rule": "drop",
+      "tip_mn": "dunno, or → «эр».",
+      "mn": "Энэ хэнд илүү хэцүү байгааг мэдэхгүй — надад уу, түүнд үү.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "hard",
+        "here"
+      ],
+      "time": "≈13:30"
+    },
+    {
+      "id": "f-s01e21-h08",
+      "line": "I mean, what am I gonna do without you?",
+      "sounds": "I mean, whaddam I gonna do withoucha?",
+      "rule": "you",
+      "tip_mn": "what am I → «уадамай», without you → «уизаучу».",
+      "mn": "Чамгүйгээр би яах юм бэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "want",
+        "with"
+      ],
+      "time": "≈18:23"
+    },
+    {
+      "id": "f-s01e21-h09",
+      "line": "Monica, would you calm down?",
+      "sounds": "Monica, wouldja calm down?",
+      "rule": "you",
+      "tip_mn": "would you → «вүджү».",
+      "mn": "Моника, тайвшир л даа?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "come",
+        "wood"
+      ],
+      "time": "≈00:23"
+    },
+    {
+      "id": "f-s01e21-h10",
+      "line": "Might wanna try Joseph.",
+      "sounds": "Mi' wanna try Joseph.",
+      "rule": "gonna",
+      "tip_mn": "want to → wanna; might-ийн t сул.",
+      "mn": "Жозеф гэж оролдоод үзэж болох юм.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "may",
+        "tray"
+      ],
+      "time": "≈03:44"
+    }
   ]
 }

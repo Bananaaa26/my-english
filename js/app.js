@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.5.0';
+const APP_VERSION = '1.6.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -25,6 +25,7 @@ function route() {
   if (!State.data.profile.name) viewProfile(view, true);       // first open: ask the name
   else if (hash === '#/profile') viewProfile(view, false);
   else if (hash === '#/rules') viewRules(view);
+  else if (hash === '#/sounds') viewSounds(view);
   else if ((m = hash.match(/^#\/rank(\/all)?$/))) viewRank(view, m[1] ? 'all' : 'week');
   else if ((m = hash.match(/^#\/u\/(.+)$/))) viewUnit(view, decodeURIComponent(m[1]));
   else if ((m = hash.match(/^#\/list\/(.+)$/))) viewList(view, decodeURIComponent(m[1]));

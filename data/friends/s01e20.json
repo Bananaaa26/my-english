@@ -162,5 +162,157 @@
       "gender": "f",
       "time": "≈21:17"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e20-h01",
+      "line": "I don't know, you don't wanna mess with corn nuts.",
+      "sounds": "I dunno, ya don' wanna mess with corn nuts.",
+      "rule": "drop",
+      "tip_mn": "dunno; don't want to → «доун уана».",
+      "mn": "Мэдэхгүй, эрдэнэ шишийн самартай тоглох хэрэггүй.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "mass",
+        "nut"
+      ],
+      "time": "≈00:25"
+    },
+    {
+      "id": "f-s01e20-h02",
+      "line": "Don't you have to pee?",
+      "sounds": "Doncha hafta pee?",
+      "rule": "you",
+      "tip_mn": "don't you → «доунча», have to → «хафта».",
+      "mn": "Чи бие засах хэрэггүй юм уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "done",
+        "half"
+      ],
+      "time": "≈13:26"
+    },
+    {
+      "id": "f-s01e20-h03",
+      "line": "Give me a call when you get a chance.",
+      "sounds": "Gimme a call when ya gedda chance.",
+      "rule": "flap",
+      "tip_mn": "give me → gimme, get a → «гэдэ».",
+      "mn": "Боломж гарвал над руу залгаарай.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "gave",
+        "change"
+      ],
+      "time": "≈04:57"
+    },
+    {
+      "id": "f-s01e20-h04",
+      "line": "Why don't you just call her?",
+      "sounds": "Why doncha jus' call'er?",
+      "rule": "h",
+      "tip_mn": "call her → «колэр».",
+      "mn": "Чи яагаад түүн рүү залгачихгүй байгаа юм?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "called",
+        "hurt"
+      ],
+      "time": "≈12:46"
+    },
+    {
+      "id": "f-s01e20-h05",
+      "line": "Yeah, but it was different with him today!",
+      "sounds": "Yeah, bud it was different with'im today!",
+      "rule": "h",
+      "tip_mn": "but it → «бадит», with him → «уизим».",
+      "mn": "Тийм ээ, гэхдээ өнөөдөр түүнтэй өөр байсан!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "them",
+        "difference"
+      ],
+      "time": "≈03:50"
+    },
+    {
+      "id": "f-s01e20-h06",
+      "line": "Man, we gotta do something about that guy.",
+      "sounds": "Man, we gadda do somethin' aboud that guy.",
+      "rule": "flap",
+      "tip_mn": "gotta → «гада», about → t → д.",
+      "mn": "Тэр залуугийн талаар бид нэг юм хийх ёстой.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "got",
+        "guys"
+      ],
+      "time": "≈05:40"
+    },
+    {
+      "id": "f-s01e20-h07",
+      "line": "I can't call her, I left a message!",
+      "sounds": "I can' call'er, I lefta message!",
+      "rule": "can",
+      "tip_mn": "can't → урт «кээн», call her → «колэр», left a → «лэфтэ».",
+      "mn": "Би түүн рүү залгаж чадахгүй, мессеж үлдээчихсэн!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "can",
+        "massage"
+      ],
+      "time": "≈12:48"
+    },
+    {
+      "id": "f-s01e20-h08",
+      "line": "You would've liked it.",
+      "sounds": "Ya woulda liked it.",
+      "rule": "coulda",
+      "tip_mn": "would've → «вүдэ».",
+      "mn": "Чамд таалагдах байсан.",
+      "speaker": "Barry",
+      "gender": "m",
+      "traps": [
+        "would",
+        "like"
+      ],
+      "time": "≈07:06"
+    },
+    {
+      "id": "f-s01e20-h09",
+      "line": "You gotta come see this!",
+      "sounds": "Ya gadda come see this!",
+      "rule": "gonna",
+      "tip_mn": "gotta → «гада».",
+      "mn": "Ирээд үүнийг хараач!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "got",
+        "sea"
+      ],
+      "time": "≈00:34"
+    },
+    {
+      "id": "f-s01e20-h10",
+      "line": "Why don't you just take it with you?",
+      "sounds": "Why doncha jus' take it with ya?",
+      "rule": "you",
+      "tip_mn": "don't you → «доунча».",
+      "mn": "Чи яагаад үүнийг аваад явчихгүй юм?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "tick",
+        "without"
+      ],
+      "time": "≈12:37"
+    }
   ]
 }

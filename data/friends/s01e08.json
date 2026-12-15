@@ -162,5 +162,157 @@
       "gender": "f",
       "time": "≈03:15"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e08-h01",
+      "line": "Did you tell her I wasn't?",
+      "sounds": "Didja tell'er I wasn't?",
+      "rule": "h",
+      "tip_mn": "did you → «дижа», tell her → «тэлэр».",
+      "mn": "Чи түүнд би тийм биш гэж хэлсэн үү?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "told",
+        "hurt"
+      ],
+      "time": "≈02:02"
+    },
+    {
+      "id": "f-s01e08-h02",
+      "line": "Ross is smart and funny, d'you ever think that about him?",
+      "sounds": "Ross is smart'n funny, d'you ever think thad abou'im?",
+      "rule": "h",
+      "tip_mn": "and → «н», about him → «эбаутим».",
+      "mn": "Росс ухаалаг, хөгжилтэй — чи түүний талаар ингэж бодож байсан уу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "thing",
+        "them"
+      ],
+      "time": "≈02:32"
+    },
+    {
+      "id": "f-s01e08-h03",
+      "line": "Well, I think Brian's a little out of your league.",
+      "sounds": "Well, I think Brian's a liddle outta yer league.",
+      "rule": "of",
+      "tip_mn": "little → «лидл», out of → «аудэ», your → «ер».",
+      "mn": "Брайн чамаас арай өндөр түвшний хүн байх.",
+      "speaker": "Shelley",
+      "gender": "f",
+      "traps": [
+        "lit",
+        "you're"
+      ],
+      "time": "≈10:45"
+    },
+    {
+      "id": "f-s01e08-h04",
+      "line": "Do you want a date Saturday?",
+      "sounds": "D'ya wanna date Saturday?",
+      "rule": "you",
+      "tip_mn": "do you want a → «дъя уанэ».",
+      "mn": "Бямба гарагт болзмоор байна уу?",
+      "speaker": "Shelley",
+      "gender": "f",
+      "traps": [
+        "data",
+        "Sunday"
+      ],
+      "time": "≈00:46"
+    },
+    {
+      "id": "f-s01e08-h05",
+      "line": "When my time comes, I wanna be buried at sea.",
+      "sounds": "When my time comes, I wanna be buried'at sea.",
+      "rule": "gonna",
+      "tip_mn": "want to → wanna; buried at → «бэрийдэт».",
+      "mn": "Цаг минь ирэхэд намайг далайд оршуулаасай.",
+      "speaker": "Mr. Geller",
+      "gender": "m",
+      "traps": [
+        "berry",
+        "see"
+      ],
+      "time": "≈08:00"
+    },
+    {
+      "id": "f-s01e08-h06",
+      "line": "I dunno, it's weird.",
+      "sounds": "I dunno, it's weird.",
+      "rule": "drop",
+      "tip_mn": "dunno = don't know.",
+      "mn": "Мэдэхгүй ээ, хачин байна.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "no",
+        "word"
+      ],
+      "time": "≈06:41"
+    },
+    {
+      "id": "f-s01e08-h07",
+      "line": "Did you know my ears are not my best feature?",
+      "sounds": "Didja know my ears are nod my bes' feature?",
+      "rule": "you",
+      "tip_mn": "did you → «дижа». not my → t сул, best-ийн t гээгдэнэ.",
+      "mn": "Миний чих бол хамгийн гоё хэсэг минь биш гэдгийг мэдэх үү?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "years",
+        "future"
+      ],
+      "time": "≈13:06"
+    },
+    {
+      "id": "f-s01e08-h08",
+      "line": "Pheebs, could you maybe hand me a cracker?",
+      "sounds": "Pheebs, couldja maybe han' me a cracker?",
+      "rule": "you",
+      "tip_mn": "could you → «күджү», hand-ийн d гээгдэнэ.",
+      "mn": "Фийбс, надад жигнэмэг өгөөч?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "can",
+        "crack"
+      ],
+      "time": "≈17:47"
+    },
+    {
+      "id": "f-s01e08-h09",
+      "line": "Sweetie, you think you can get in there?",
+      "sounds": "Sweetie, ya think ya c'n ged in there?",
+      "rule": "can",
+      "tip_mn": "can → сул «кэн», get in → «гэдин».",
+      "mn": "Хонгор минь, тийшээ орж чадна гэж бодож байна уу?",
+      "speaker": "Mrs. Geller",
+      "gender": "f",
+      "traps": [
+        "can't",
+        "their"
+      ],
+      "time": "≈08:25"
+    },
+    {
+      "id": "f-s01e08-h10",
+      "line": "Just gotta go to Rome.",
+      "sounds": "Jus' gadda go da Rome.",
+      "rule": "gonna",
+      "tip_mn": "got to → «гада», to → «дэ».",
+      "mn": "Ром руу л явах хэрэгтэй.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "room",
+        "got"
+      ],
+      "time": "≈03:12"
+    }
   ]
 }

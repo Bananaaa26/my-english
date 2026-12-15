@@ -162,5 +162,157 @@
       "gender": "f",
       "time": "≈14:43"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s01e10-h01",
+      "line": "I don't know what I'm gonna do.",
+      "sounds": "I dunno whad I'm gonna do.",
+      "rule": "drop",
+      "tip_mn": "don't know → dunno, what I'm → «уадайм».",
+      "mn": "Би юу хийхээ мэдэхгүй байна.",
+      "speaker": "David",
+      "gender": "m",
+      "traps": [
+        "want",
+        "going"
+      ],
+      "time": "≈13:01"
+    },
+    {
+      "id": "f-s01e10-h02",
+      "line": "Do you always have to bring him here?",
+      "sounds": "D'ya always hafta bring'im here?",
+      "rule": "h",
+      "tip_mn": "have to → «хафта», bring him → «брингим».",
+      "mn": "Чи заавал түүнийг энд авчрах ёстой юм уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "half",
+        "them"
+      ],
+      "time": "≈07:18"
+    },
+    {
+      "id": "f-s01e10-h03",
+      "line": "Why don't you just get a roommate?",
+      "sounds": "Why doncha jus' gedda roommate?",
+      "rule": "you",
+      "tip_mn": "don't you → «доунча», get a → «гэдэ».",
+      "mn": "Чи яагаад өрөөний хамтрагч олчихгүй байгаа юм?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "got",
+        "room"
+      ],
+      "time": "≈00:50"
+    },
+    {
+      "id": "f-s01e10-h04",
+      "line": "How could you not get it?",
+      "sounds": "How couldja nod ged it?",
+      "rule": "flap",
+      "tip_mn": "not get it → «надгэдит».",
+      "mn": "Чи яаж ойлгохгүй байж чадна аа?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "can",
+        "got"
+      ],
+      "time": "≈01:32"
+    },
+    {
+      "id": "f-s01e10-h05",
+      "line": "Where did you get him?",
+      "sounds": "Where'dja ged'im?",
+      "rule": "h",
+      "tip_mn": "where did you → «уэрджа», get him → «гэдим».",
+      "mn": "Чи түүнийг хаанаас авсан бэ?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "were",
+        "them"
+      ],
+      "time": "≈00:26"
+    },
+    {
+      "id": "f-s01e10-h06",
+      "line": "I didn't wanna leave him alone.",
+      "sounds": "I didn' wanna leave'im alone.",
+      "rule": "h",
+      "tip_mn": "leave him → «ливим».",
+      "mn": "Би түүнийг ганцааранг нь орхимооргүй байсан.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "live",
+        "along"
+      ],
+      "time": "≈07:21"
+    },
+    {
+      "id": "f-s01e10-h07",
+      "line": "Could you speak up please?",
+      "sounds": "Couldja speak up please?",
+      "rule": "link",
+      "tip_mn": "speak up → «спийкап».",
+      "mn": "Чанга ярина уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "can",
+        "speech"
+      ],
+      "time": "≈04:17"
+    },
+    {
+      "id": "f-s01e10-h08",
+      "line": "You wanna say hi?",
+      "sounds": "Ya wanna say hi?",
+      "rule": "gonna",
+      "tip_mn": "want to → wanna.",
+      "mn": "Мэнд хэлэх үү?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "high",
+        "won't"
+      ],
+      "time": "≈00:21"
+    },
+    {
+      "id": "f-s01e10-h09",
+      "line": "You're gonna break the pact.",
+      "sounds": "Yer gonna break the pact.",
+      "rule": "weak",
+      "tip_mn": "you're → «ер».",
+      "mn": "Чи гэрээгээ зөрчих гэж байна.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "brake",
+        "packed"
+      ],
+      "time": "≈06:15"
+    },
+    {
+      "id": "f-s01e10-h10",
+      "line": "So what are you gonna be?",
+      "sounds": "So whaddaya gonna be?",
+      "rule": "you",
+      "tip_mn": "what are you → «уадая».",
+      "mn": "Тэгээд чи хэн болж хувцаслах вэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "want",
+        "going"
+      ],
+      "time": "≈01:43"
+    }
   ]
 }
