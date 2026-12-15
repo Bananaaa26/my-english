@@ -657,6 +657,22 @@
       "label": "Ch9.1",
       "title": "Extensions",
       "added": "2026-12-15"
+    },
+    {
+      "key": "lecture/macro2_l01a_1",
+      "type": "lecture",
+      "file": "data/lecture/macro2_l01a_1.json",
+      "label": "L1a · I",
+      "title": "Sticky prices and the flexible-price equilibrium",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "lecture/macro2_l01a_2",
+      "type": "lecture",
+      "file": "data/lecture/macro2_l01a_2.json",
+      "label": "L1a · II",
+      "title": "Staggered pricing, Calvo and the New Keynesian Phillips curve",
+      "added": "2026-12-15"
     }
   ]
 }

@@ -129,29 +129,63 @@ def check_gali(path, d, seen, book_n):
             problems.append(f"{x['id']}: full sentence not found in book: {x['full'][:70]}")
 
 
+def check_lecture(path, d, seen):
+    """Lecture units: own short wording (no long passages from slides or notes)."""
+    for x in d.get("items", []):
+        for k in ("id", "term", "mn", "explain_mn", "example"):
+            if not x.get(k):
+                problems.append(f"{x.get('id', path.name)}: missing {k}")
+        key = norm(x.get("term", ""))
+        if key in seen:
+            problems.append(f"{x['id']}: term '{x['term']}' already in {seen[key]}")
+        seen.setdefault(key, x["id"])
+    for x in d.get("cards", []):
+        for k in ("id", "q", "steps", "key", "key_mn"):
+            if not x.get(k):
+                problems.append(f"{x.get('id', path.name)}: missing {k}")
+        if not 2 <= len(x.get("steps", [])) <= 5:
+            problems.append(f"{x['id']}: {len(x.get('steps', []))} steps (want 2–5)")
+        if len(set(x.get("steps", []))) != len(x.get("steps", [])):
+            problems.append(f"{x['id']}: repeated step")
+        for t in x.get("steps", []):
+            if len(t) > 260:
+                problems.append(f"{x['id']}: step too long ({len(t)} chars)")
+        if re.search(r"\(|\)|\b[XY]\b", x.get("key", "")):
+            problems.append(f"{x['id']}: key has brackets or a lone X/Y (bad for audio)")
+    for x in d.get("myths", []):
+        for k in ("id", "claim", "why"):
+            if not x.get(k):
+                problems.append(f"{x.get('id', path.name)}: missing {k}")
+        if not isinstance(x.get("truth"), bool):
+            problems.append(f"{x['id']}: truth must be true/false")
+
+
 def main():
     only = sys.argv[1] if len(sys.argv) > 1 else ""
     book = SRC / "gali" / "book.txt"
     book_n = norm(book.read_text(encoding="utf-8")) if book.exists() else None
     all_ids, f_seen, g_seen = {}, {}, {}
-    files = sorted((ROOT / "data" / "friends").glob("s*.json")) + sorted((ROOT / "data" / "gali").glob("ch*.json"))
+    files = sorted((ROOT / "data" / "friends").glob("s*.json")) + sorted((ROOT / "data" / "gali").glob("ch*.json")) + sorted((ROOT / "data" / "lecture").glob("*.json"))
     for path in files:
         d = json.loads(path.read_text(encoding="utf-8"))
-        items = d.get("items", []) + d.get("terms", []) + d.get("patterns", []) + d.get("layered", [])
+        items = (d.get("items", []) + d.get("terms", []) + d.get("patterns", []) + d.get("layered", [])
+                 + d.get("cards", []) + d.get("myths", []))
         for x in items:
             if x["id"] in all_ids:
                 problems.append(f"{x['id']}: id also in {all_ids[x['id']]}")
             all_ids[x["id"]] = path.name
         if only and only not in path.name:
             # still register phrases for duplicate checks
-            for x in d.get("items", []):
+            for x in (d.get("items", []) if d["type"] == "friends" else []):
                 f_seen.setdefault(phrase_key(x["phrase"]), x["id"])
-            for x in d.get("terms", []):
+            for x in d.get("terms", []) +(d.get("items", []) if d["type"] == "lecture" else []):
                 g_seen.setdefault(norm(x["term"]), x["id"])
             continue
         if d["type"] == "friends":
             check_friends(path, d, f_seen)
             path.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        elif d["type"] == "lecture":
+            check_lecture(path, d, g_seen)
         else:
             check_gali(path, d, g_seen, book_n)
     print(f"{len(files)} files, {len(all_ids)} items checked")

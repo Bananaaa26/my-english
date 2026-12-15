@@ -38,7 +38,9 @@ Data files under `data/` are network-first, so new content appears without a cac
 | gali_pattern | Galí academic pattern | cloze, meaning, write |
 | layered | Galí layered sentence | layers |
 | w2 | derived: `w2:<id>` of every Friends item and layered sentence | w2 (write English from Mongolian) |
-| lecture | lecture term (stage 3) | meaning, listen, reverse |
+| lecture | lecture term | meaning, listen, reverse |
+| insight | lecture logic card (question → steps → English key sentence) | explain (self-rated), order (tap steps in order) |
+| myth | lecture true/false statement (common mistakes) | truefalse |
 
 ## Data schemas
 **data/index.json** — `{version, units:[{key:"friends/s01e02", type:"friends", file:"data/friends/s01e02.json", label:"S01E02", title, added:"YYYY-MM-DD"}]}`. Order = display order.
@@ -70,7 +72,20 @@ Quotes must not span a page break (check_data looks them up in `sources/gali/boo
 repeat earlier sections (check_data catches duplicate terms; check patterns by hand). Layers: 2–4 steps, first = core (subject+verb+object),
 last `en` = `full` exactly. The app highlights new words automatically; `added` is a short label.
 
-**Lecture** `data/lecture/<name>.json` — `{"id","type":"lecture","title","date","items":[{"id":"l-<name>-01","term","mn","explain_mn","example"}]}` (10–15 terms from the slides).
+**Lecture** `data/lecture/<course>_l<nn><part>.json` (e.g. `macro2_l01a_1.json`), from the user's own lecture notes PDF
+(Notes_*.pdf in the course's Notes folder on the user's Google Drive — ask for the path; keep it out of this public repo). One unit = one part of a lecture (≈ 10–20 notes pages).
+```json
+{"id":"macro2_l01a_1","type":"lecture","course":"Macro II","label":"L1a · I","order":1,"title":"English title",
+ "title_mn":"...","source":"Notes_... · §1–18, слайд 1–29",
+ "items":[{"id":"l-m2l1a1-t01","term":"English term","mn":"...","explain_mn":"...","example":"own English sentence","ref":"§2 · слайд 5"}],
+ "cards":[{"id":"l-m2l1a1-c01","q":"Mongolian question (why/how)","steps":["logic step 1","…","conclusion"],
+   "formula":"optional plain-text formula","key":"one English takeaway sentence","key_mn":"...","ref":"§4 · слайд 9"}],
+ "myths":[{"id":"l-m2l1a1-m01","claim":"Mongolian statement","truth":false,"why":"...","ref":"§37"}]}
+```
+10–12 terms (not already in the bank — check_data flags duplicates with Galí), 12–16 cards (2–5 steps each, causal
+order so the order game works; `key` without brackets or a lone X/Y — it is spoken), 8–10 myths (mostly from the notes'
+"Түгээмэл алдаа", a few true ones). Write everything in your own short words; never paste long passages from the notes or slides.
+Levels: Lv1 terms (meaning) · Lv2 cards (explain) · Lv3 order + true/false. Audio: term, example, key (Ava).
 
 ## Content commands (the user says these in Mongolian)
 The app has pickers for every Friends episode (S1–S10, 236; `FRIENDS_SEASONS` in views.js) and every Galí
@@ -83,7 +98,8 @@ If `sources/friends/sXXeYY.txt` is missing, fetch a public transcript into `sour
   `python scripts/make_audio.py` → commit & push.
 - **"Galí Ch1.2 нэм"** → read that section from `sources/gali/` (book PDF page = book page + 14) →
   10 terms, 5 patterns, 3 layered sentences → JSON → check_data → build_index → make_audio → commit & push.
-- **"Лекц нэм: [файл]"** → read from `sources/lecture/` → JSON → MP3 → index → push.
+- **"Лекц нэм: [файл]"** → read the notes PDF (pypdf → text in the scratchpad) → one JSON per lecture part →
+  check_data → build_index → make_audio → commit & push. Lecture JSON goes to a public repo: summaries only.
 - **"Долоо хоногийн багц"** → the next 5 episodes + the next 2 Galí sections in one go.
 
 Selection rules:
@@ -97,6 +113,10 @@ Selection rules:
 ## Progress state (localStorage "fge_v1")
 `{settings:{theme,newPerDay,sound}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal}}, lessons:{"<unit>:<lv>":{best,done,date}}, fav, layered, couple, listenLevel, writings}`.
 Add new fields with defaults in `defaultState()` — `State.merge` fills them for old saves. Never rename item ids.
+Adding content never deletes progress (it is keyed by item id). Safety: `fge_v1_prev` = copy from the first save of
+each day, used if the main save is unreadable; `navigator.storage.persist()`; Settings → "💾 Нөөц файл хадгалах"
+(share sheet / download, sets `backupAt`) and "📂 Нөөц файлаас сэргээх"; home shows a nudge after 7 days without a backup.
+Progress is per origin: if the GitHub username (URL) changes, the user must save a backup file first and restore it on the new URL.
 
 ## Testing
 `python -m http.server 8765` in this folder, open http://127.0.0.1:8765/. Check: no console errors,
@@ -107,4 +127,5 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] Natural-voice clips (make_audio.py, per-character voices) — pulled forward from stage 2 at the user's request
 - [x] Episode/section pickers; content: Friends S01E01 + all of S05 and S06; Galí all 34 sections (ch1–9)
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
-- [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, lecture section, finalize this file
+- [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
+- [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

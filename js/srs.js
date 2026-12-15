@@ -10,11 +10,15 @@ const MODES = {
   gali_pattern: ['cloze', 'meaning', 'write'],
   layered: ['layers'],
   w2: ['w2'],
-  lecture: ['meaning', 'listen', 'reverse']
+  lecture: ['meaning', 'listen', 'reverse'],
+  insight: ['explain', 'order'],      // lecture logic card: explain it, then put the steps in order
+  myth: ['truefalse']
 };
-const MODE_SKILL = { meaning: 'read', reverse: 'read', cloze: 'read', layers: 'read', listen: 'listen', write: 'write', w2: 'write', speak: 'speak' };
+const MODE_SKILL = { meaning: 'read', reverse: 'read', cloze: 'read', layers: 'read', explain: 'read', order: 'read', truefalse: 'read', listen: 'listen', write: 'write', w2: 'write', speak: 'speak' };
 // kinds that enter the bank automatically as "new" in the daily review
-const AUTO_NEW_KINDS = ['friends', 'gali_term', 'gali_pattern', 'lecture'];
+const AUTO_NEW_KINDS = ['friends', 'gali_term', 'gali_pattern', 'lecture', 'insight', 'myth'];
+// kinds that are asked straight away (no "new" card first: it would give the answer away)
+const NO_INTRO_KINDS = ['insight', 'myth'];
 
 const SRS = {
   rec(id) { return State.data.items[id]; },

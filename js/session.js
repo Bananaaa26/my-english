@@ -33,7 +33,7 @@ const Session = {
       else return this.finish();
     }
     const q = c.queue[c.i], item = Content.get(q.id);
-    Speech.prefetch([cleanSpeak(item.en || ''), item.quote, item.example, item.full]);
+    Speech.prefetch([cleanSpeak(item.en || ''), item.quote, item.example, item.full, item.key]);
     const total = c.opts.type === 'endless' ? null : c.queue.length;
     view.innerHTML = '';
     const top = h('div.s-top',
@@ -138,6 +138,19 @@ function infoBlock(it, big) {
     box.append(h('div.info-en', it.en, speakBtn(it.en)), h('div.info-mn', it.mn), h('div.info-src', it.src));
     return box;
   }
+  if (it.kind === 'insight') {
+    box.append(h('div.info-q', '🧠 ' + it.q));
+    box.append(h('ol.steps-list', it.steps.map(t => h('li', t))));
+    box.append(keyBox(it));
+    if (it.ref) box.append(h('div.info-src', it.ref));
+    return box;
+  }
+  if (it.kind === 'myth') {
+    box.append(h('div.tf-verdict' + (it.truth ? '.yes' : '.no'), it.truth ? '✅ Үнэн' : '❌ Худал'),
+      h('div.info-q', it.claim), h('div.info-simple', it.why));
+    if (it.ref) box.append(h('div.info-src', it.ref));
+    return box;
+  }
   if (it.kind === 'layered') {
     box.append(h('div.info-quote', it.full, speakBtn(it.full)), h('div.info-mn', it.mn), h('div.info-src', 'Galí, p.' + it.page));
     return box;
@@ -153,7 +166,17 @@ function infoBlock(it, big) {
     if (it.speaker) box.append(h('div.info-src', '— ' + it.speaker + (it.time ? ' · ' + it.time : '')));
     else if (it.page) box.append(h('div.info-src', 'Galí, p.' + it.page));
   }
+  if (it.kind === 'lecture' && it.ref) box.append(h('div.info-src', it.ref));
   return box;
+}
+
+// lecture card: the one-line takeaway in English (with sound) + Mongolian + optional formula
+function keyBox(it) {
+  return h('div.key-box',
+    h('div.q-label', '💡 Гол санаа'),
+    it.formula ? h('div.formula', it.formula) : null,
+    h('div.key-en', it.key, speakBtn(it.key)),
+    h('div.info-mn', it.key_mn));
 }
 
 function cleanSpeak(s) {
@@ -319,6 +342,90 @@ const Q = {
   }
 };
 
+/* ---------- lecture question types ---------- */
+Object.assign(Q, {
+  // Think first (optionally write), then open the logic chain step by step, then rate yourself
+  explain(ctx) {
+    const it = ctx.item, { card, foot } = ctx;
+    card.append(label('🧠 Эхлээд өөрөө бодоод үз'), h('div.prompt-mn', it.q));
+    if (it.ref) card.append(h('div.info-src', it.ref));
+    const ta = h('textarea.text-in', { rows: 3, placeholder: 'Өөрийн үгээр товч хариулж үз (заавал биш)…' });
+    card.append(ta);
+    const steps = h('div.layers');
+    card.append(steps);
+    let shown = 0;
+    const N = it.steps.length;
+    const btn = h('button.btn.btn-primary.btn-block', { type: 'button' });
+    const setLabel = () => { btn.textContent = shown === 0 ? 'Логикийг харах ▶' : 'Дараагийн алхам (' + (shown + 1) + '/' + N + ') ▶'; };
+    btn.addEventListener('click', () => {
+      steps.append(h('div.layer.slide-in', h('div.layer-n', 'Алхам ' + (shown + 1) + (shown === N - 1 ? ' · дүгнэлт' : '')), h('div.step-text', it.steps[shown])));
+      shown++;
+      if (shown < N) { setLabel(); btn.scrollIntoView({ behavior: 'smooth', block: 'end' }); return; }
+      btn.remove();
+      ta.disabled = true;
+      const kb = keyBox(it);
+      card.append(kb);
+      foot.append(
+        h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => { foot.innerHTML = ''; ctx.done(true, { noInfo: true }); } }, '👍 Мэдэж байсан / ойлгосон'),
+        h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => { foot.innerHTML = ''; ctx.done(false, { noInfo: true }); } }, '🔁 Сайн мэдээгүй — дахин давтъя'));
+      setTimeout(() => kb.scrollIntoView({ behavior: 'smooth', block: 'center' }), 50);
+    });
+    setLabel();
+    foot.append(btn);
+  },
+
+  // Tap the steps of the logic chain in the right order
+  order(ctx) {
+    const it = ctx.item, { card } = ctx;
+    if (!it.steps || it.steps.length < 3) return Q.explain(ctx);
+    const N = it.steps.length;
+    card.append(label('🧩 Логикийн гинжийг зөв дарааллаар дар'), h('div.prompt-mn', it.q));
+    const picked = h('div.layers');
+    const list = h('div.options');
+    card.append(picked, list);
+    let idx = N > 1 ? shuffle(it.steps.map((_, i) => i)) : [0];
+    if (idx.every((v, i) => v === i)) idx.push(idx.shift());   // never already in order
+    let next = 0, locked = false;
+    idx.forEach(i => {
+      const b = h('button.opt.opt-step', { type: 'button' }, it.steps[i]);
+      b.addEventListener('click', () => {
+        if (locked) return;
+        if (i === next) {
+          b.remove();
+          picked.append(h('div.layer.slide-in', h('div.layer-n', 'Алхам ' + (next + 1)), h('div.step-text', it.steps[i])));
+          next++;
+          if (next === N) { locked = true; card.append(keyBox(it)); ctx.done(true, { noInfo: true }); }
+        } else {
+          locked = true;
+          b.classList.add('bad');
+          list.querySelectorAll('.opt').forEach(x => { x.disabled = true; });
+          ctx.done(false);   // the right order is shown below
+        }
+      });
+      list.append(b);
+    });
+  },
+
+  truefalse(ctx) {
+    const it = ctx.item, { card } = ctx;
+    card.append(label('Үнэн үү, худал уу?'), h('div.prompt-mn', it.claim));
+    const list = h('div.tf-row');
+    let locked = false;
+    [[true, '✅ Үнэн'], [false, '❌ Худал']].forEach(([v, text]) => {
+      const b = h('button.opt', { type: 'button' }, text);
+      b.addEventListener('click', () => {
+        if (locked) return; locked = true;
+        const ok = v === !!it.truth;
+        b.classList.add(ok ? 'ok' : 'bad');
+        list.querySelectorAll('.opt').forEach(x => { x.disabled = true; });
+        ctx.done(ok);
+      });
+      list.append(b);
+    });
+    card.append(list);
+  }
+});
+
 function hint(text, open) {
   const d = h('details.hint', open ? { open: true } : null, h('summary', '🇲🇳 Монгол орчуулга'), h('div', text));
   return d;
@@ -330,8 +437,9 @@ function startReview() {
   const queue = due.map(id => ({ id, mode: SRS.nextMode(id) }));
   const room = Math.min(SESSION_MAX - queue.length, SRS.newLeftToday());
   SRS.newPool().slice(0, Math.max(0, room)).forEach(id => {
-    queue.push({ id, intro: true });
-    queue.push({ id, mode: MODES[Content.get(id).kind][0] });
+    const kind = Content.get(id).kind;
+    if (NO_INTRO_KINDS.indexOf(kind) < 0) queue.push({ id, intro: true });
+    queue.push({ id, mode: MODES[kind][0] });
   });
   if (!queue.length) { toast('Өнөөдрийн давталт дууссан! ∞ горимоор үргэлжлүүлж болно 👏'); return; }
   State.save();

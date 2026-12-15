@@ -2,6 +2,7 @@
 'use strict';
 
 const STORE_KEY = 'fge_v1';
+const PREV_KEY = 'fge_v1_prev';   // yesterday's copy: used if the main save is ever unreadable
 
 function defaultState() {
   return {
@@ -18,7 +19,8 @@ function defaultState() {
     pickSeason: 1, // last season shown in the episode picker
     couple: { me: 0, wife: 0 },   // stage 2 (📺 watch mode)
     listenLevel: 1,               // stage 2
-    writings: []                  // stage 3
+    writings: [],                 // stage 3
+    backupAt: null                // last time a backup file was saved
   };
 }
 
@@ -27,7 +29,13 @@ const State = {
   load() {
     let d = null;
     try { d = JSON.parse(localStorage.getItem(STORE_KEY) || 'null'); } catch (e) { d = null; }
+    if (!d || typeof d !== 'object') {
+      try { d = JSON.parse(localStorage.getItem(PREV_KEY) || 'null'); } catch (e) { d = null; }
+      if (d) setTimeout(() => toast('♻️ Явцыг нөөц хуулбараас сэргээлээ', 4000), 800);
+    }
     this.data = this.merge(d);
+    // ask the browser not to clear this site's storage on its own (Safari/Chrome)
+    try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
   },
   merge(d) {
     const base = defaultState();
@@ -37,8 +45,16 @@ const State = {
     return d;
   },
   save() {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(this.data)); }
-    catch (e) { toast('⚠️ Хадгалж чадсангүй: ' + e.message, 4000); }
+    try {
+      const text = JSON.stringify(this.data);
+      localStorage.setItem(STORE_KEY, text);
+      // once a day keep a second copy (protects against a broken write)
+      const t = today();
+      if (localStorage.getItem(PREV_KEY + '_day') !== t) {
+        localStorage.setItem(PREV_KEY, text);
+        localStorage.setItem(PREV_KEY + '_day', t);
+      }
+    } catch (e) { toast('⚠️ Хадгалж чадсангүй: ' + e.message, 4000); }
   },
   day(key) {
     key = key || today();
@@ -56,12 +72,43 @@ const State = {
     this.data = this.merge(d);
     this.save();
   },
-  reset() { this.data = defaultState(); this.save(); }
+  reset() {
+    this.data = defaultState();
+    try { localStorage.removeItem(PREV_KEY); localStorage.removeItem(PREV_KEY + '_day'); } catch (e) {}
+    this.save();
+  },
+
+  // Save progress as a file (iPhone: share sheet → "Save to Files" / Google Drive; computer: download)
+  async backupFile() {
+    const name = 'english-progress-' + today() + '.json';
+    const text = this.exportText();
+    const mark = () => { this.data.backupAt = today(); this.save(); };
+    try {
+      const file = new File([text], name, { type: 'application/json' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        await navigator.share({ files: [file], title: name });
+        mark(); return true;
+      }
+    } catch (e) {
+      if (e && e.name === 'AbortError') return false;   // user closed the share sheet
+    }
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+    a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    mark(); return true;
+  },
+
+  daysSinceBackup() {
+    if (!this.data.backupAt) return Infinity;
+    return Math.round((new Date(today()) - new Date(this.data.backupAt)) / 864e5);
+  }
 };
 
 /* ---------- content ----------
    Every exercisable thing is an "item" with a kind:
-   friends | gali_term | gali_pattern | layered | w2
+   friends | gali_term | gali_pattern | layered | w2 | lecture (term) | insight (logic card) | myth (true/false)
    w2 items (write English from Mongolian) are derived from Friends quotes and layered sentences. */
 const Content = {
   units: [],        // [{key, type, label, title, data, itemIds}]
@@ -102,6 +149,8 @@ const Content = {
       });
     } else if (u.type === 'lecture') {
       (d.items || []).forEach(x => push(Object.assign({ kind: 'lecture', unit: u.key, en: x.term }, x)));
+      (d.cards || []).forEach(x => push(Object.assign({ kind: 'insight', unit: u.key, en: x.key, mn: x.q }, x)));
+      (d.myths || []).forEach(x => push(Object.assign({ kind: 'myth', unit: u.key, mn: x.claim }, x)));
     }
   },
 

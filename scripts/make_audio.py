@@ -82,6 +82,8 @@ def collect():
             for x in d.get("items", []):
                 add(clean_speak(x["term"]))
                 add(x.get("example"))
+            for x in d.get("cards", []):
+                add(x["key"])
     return texts
 
 

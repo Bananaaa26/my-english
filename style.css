@@ -341,3 +341,20 @@ details.hint summary { cursor: pointer; min-height: 44px; display: flex; align-i
 .sheet-card p { color: var(--muted); font-size: 16px; margin: 0 0 10px; }
 .sheet-emoji { font-size: 40px; }
 .cmd { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 18px; font-weight: 700; background: var(--card2); border-radius: 12px; padding: 12px 14px; margin-bottom: 12px; user-select: all; -webkit-user-select: all; }
+
+/* ---------- lecture cards ---------- */
+.info-q { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+.steps-list { margin: 6px 0 10px; padding-left: 22px; font-size: 16px; line-height: 1.55; }
+.steps-list li { margin: 4px 0; }
+.step-text { font-size: 17px; line-height: 1.55; }
+.key-box { background: var(--card2); border: 2px solid var(--primary); border-radius: 14px; padding: 10px 12px; margin-top: 12px; }
+.key-en { font-size: 18px; font-weight: 700; line-height: 1.45; margin: 2px 0 4px; }
+.formula { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 16px; background: var(--card); border-radius: 8px; padding: 6px 8px; margin: 4px 0 8px; overflow-x: auto; white-space: nowrap; }
+.opt-step { text-align: left; font-size: 16px; line-height: 1.45; }
+.tf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+.tf-row .opt { text-align: center; font-size: 18px; }
+.tf-verdict { font-weight: 800; font-size: 16px; margin-bottom: 4px; }
+.tf-verdict.yes { color: var(--ok); }
+.tf-verdict.no { color: var(--bad); }
+.backup-nudge { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; margin-top: 16px; }
+.page-sub.small { font-size: 13px; }

@@ -64,7 +64,23 @@ function viewHome(view) {
     view.append(h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => go(pickHash) }, pickLabel));
   });
   const lectures = Content.units.filter(u => u.type === 'lecture');
-  if (lectures.length) { view.append(h('h2.sec', '🎓 Лекц')); lectures.forEach(u => view.append(unitCard(u))); }
+  if (lectures.length) {
+    view.append(h('h2.sec', '🎓 Лекц'));
+    let course = null;
+    lectures.forEach(u => {
+      if (u.data.course && u.data.course !== course) { course = u.data.course; view.append(h('div.sec-note', course)); }
+      view.append(unitCard(u));
+    });
+  }
+
+  // remind to save a backup file once a week (progress lives only on this phone)
+  const learnedN = SRS.learned().length, since = State.daysSinceBackup();
+  if (learnedN >= 20 && since >= 7) {
+    view.append(h('button.card.backup-nudge', { type: 'button', onclick: () => go('#/settings') },
+      h('span.tile-ico', '💾'),
+      h('span', h('b', 'Явцаа нөөцлөөрэй'), h('br'),
+        h('span.muted.small', since === Infinity ? 'Нөөц файл хараахан хадгалаагүй байна' : since + ' хоногийн өмнө нөөцөлсөн'))));
+  }
 
   const learned = SRS.learned().length;
   view.append(h('p.foot-note', '🗂 Item сан: ' + learned + ' / ' + Content.order.length + ' сурсан · давтах: ' + SRS.due().length));
@@ -75,7 +91,7 @@ function goalRow(ico, text, done) {
 }
 
 function unitCard(u) {
-  const levels = u.type === 'friends' || u.type === 'gali' ? [1, 2, 3] : [1, 2];
+  const levels = [1, 2, 3];
   const learned = u.itemIds.filter(id => State.data.items[id]).length;
   return h('button.card.unit-card', { type: 'button', onclick: () => go('#/u/' + u.key) },
     h('div.unit-label', u.label),
@@ -191,6 +207,11 @@ const LEVELS = {
     { lv: 2, name: 'Академик загвар', desc: 'Хоосон зайд зөв хэллэгийг сонгох', ico: '🧩' },
     { lv: 3, name: 'Өгүүлбэр задлах', desc: 'Орчуулах → шат шатаар нээх → англиар бичих', ico: '🔍' },
     { lv: 4, name: 'Хураангуй', desc: '3 түлхүүр үгээр 2–3 өгүүлбэр бичих', ico: '📝', locked: 'Үе шат 3' }
+  ],
+  lecture: [
+    { lv: 1, name: 'Нэр томьёо', desc: 'Англи нэр томьёо → монгол утга', ico: '🔤' },
+    { lv: 2, name: 'Логик тайлбар', desc: 'Асуулт → өөрөө бодох → логикийг алхам алхмаар нээх', ico: '🧠' },
+    { lv: 3, name: 'Шалгах', desc: 'Логикийн дараалал + Үнэн/Худал (түгээмэл алдаа)', ico: '🧩' }
   ]
 };
 
@@ -200,10 +221,14 @@ function viewUnit(view, key) {
   const d = u.data;
   State.data.opened[key] = Date.now(); State.save();
   const back = u.type === 'friends' ? '#/pick/friends/' + d.season : u.type === 'gali' ? '#/pick/gali' : '#/';
+  const kicker = u.type === 'friends' ? 'Friends · ' + u.label
+    : u.type === 'gali' ? 'Galí · ' + u.label + ' · p.' + d.pages
+    : '🎓 ' + (d.course ? d.course + ' · ' : '') + u.label;
   view.append(
     h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go(back) }, '‹'),
-      h('div', h('div.page-kicker', u.type === 'friends' ? 'Friends · ' + u.label : 'Galí · ' + u.label + ' · p.' + d.pages),
-        h('h1.page-title', d.title), d.title_mn ? h('div.page-sub', d.title_mn) : null)),
+      h('div', h('div.page-kicker', kicker),
+        h('h1.page-title', d.title), d.title_mn ? h('div.page-sub', d.title_mn) : null,
+        d.source ? h('div.page-sub.small', '📄 ' + d.source) : null)),
     h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => go('#/list/' + key) }, '📖 Жагсаалтыг харах'));
 
   (LEVELS[u.type] || []).forEach(L => {
@@ -259,6 +284,14 @@ function startLesson(key, lv) {
       noRetry = true;
     }
     title = 'Galí ' + u.label + ' Lv' + lv;
+  } else if (u.type === 'lecture') {
+    if (lv === 1) queue = shuffle(ofKind('lecture')).map(id => ({ id, mode: 'meaning' }));
+    if (lv === 2) { queue = ofKind('insight').map(id => ({ id, mode: 'explain' })); noRetry = true; }
+    if (lv === 3) {
+      queue = shuffle(ofKind('insight').filter(id => Content.get(id).steps.length >= 3).map(id => ({ id, mode: 'order' }))
+        .concat(ofKind('myth').map(id => ({ id, mode: 'truefalse' }))));
+    }
+    title = u.label + ' Lv' + lv;
   }
   if (!queue || !queue.length) return toast('Энэ түвшинд контент алга');
   Session.start({ title, type: 'lesson', queue, lessonKey: key + ':' + lv, noRetry, onFinish, back: '#/u/' + key, again: () => startLesson(key, lv) });
@@ -272,7 +305,9 @@ function viewList(view, key) {
     h('div', h('div.page-kicker', '📖 Жагсаалт'), h('h1.page-title', u.data.title))));
   const sections = u.type === 'gali'
     ? [['gali_term', 'Нэр томьёо'], ['gali_pattern', 'Академик загвар'], ['layered', 'Задлах өгүүлбэр']]
-    : [[u.type === 'friends' ? 'friends' : 'lecture', null]];
+    : u.type === 'lecture'
+      ? [['lecture', 'Нэр томьёо'], ['insight', 'Логик тайлбар'], ['myth', 'Үнэн / Худал']]
+      : [['friends', null]];
   sections.forEach(([kind, name]) => {
     if (name) view.append(h('h2.sec', name));
     u.itemIds.filter(id => Content.get(id).kind === kind).forEach(id => {
@@ -293,6 +328,16 @@ function viewSettings(view) {
   const exportTa = h('textarea.text-in.mono', { rows: 4, readonly: true });
   exportTa.value = State.exportText();
   const importTa = h('textarea.text-in.mono', { rows: 4, placeholder: 'Нөгөө төхөөрөмжөөс хуулсан JSON-оо энд буулга…' });
+  const fileIn = h('input', { type: 'file', accept: '.json,application/json', style: 'display:none' });
+  fileIn.addEventListener('change', () => {
+    const f = fileIn.files && fileIn.files[0];
+    if (!f) return;
+    f.text().then(text => {
+      if (!confirm('Энэ төхөөрөмжийн одоогийн явцыг «' + f.name + '» файлаар солих уу?')) return;
+      try { State.importText(text); applyTheme(); toast('✅ Сэргээгдлээ'); go('#/'); }
+      catch (e) { alert('Алдаа: ' + e.message); }
+    });
+  });
 
   view.append(
     h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/') }, '‹'), h('h1.page-title', '⚙️ Тохиргоо')),
@@ -306,7 +351,18 @@ function viewSettings(view) {
       h('div.set-row', h('span', 'Дуу (зөв/буруу)'),
         h('button.toggle' + (s.sound ? '.on' : ''), { type: 'button', 'aria-pressed': String(!!s.sound), onclick: () => { s.sound = !s.sound; State.save(); if (s.sound) Sfx.play('ok'); go('#/settings'); } }, h('span')))),
 
-    h('h2.sec', '🔄 Явц экспорт / импорт'),
+    h('h2.sec', '💾 Явцын нөөц'),
+    h('div.card.set',
+      h('p.muted', 'Шинэ анги, бүлэг, лекц нэмэхэд таны явц устахгүй — хадгалагдсаар байна. Гэхдээ явц зөвхөн энэ утсан дээр хадгалагддаг тул ' +
+        '7 хоногт нэг удаа нөөц файл хадгалаарай (iPhone: «Save to Files» эсвэл Google Drive).'),
+      h('p.small', State.data.backupAt ? '✅ Сүүлийн нөөц: ' + State.data.backupAt : '⚠️ Нөөц файл хараахан хадгалаагүй'),
+      h('button.btn.btn-primary.btn-block', {
+        type: 'button', onclick: () => State.backupFile().then(ok => { if (ok) { toast('💾 Нөөц хадгалагдлаа'); go('#/settings'); } })
+      }, '💾 Нөөц файл хадгалах'),
+      fileIn,
+      h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => fileIn.click() }, '📂 Нөөц файлаас сэргээх')),
+
+    h('h2.sec', '🔄 Явц экспорт / импорт (хуулах)'),
     h('div.card.set',
       h('p.muted', '1) Энэ төхөөрөмж дээр «Хуулах» дар. 2) Нөгөө төхөөрөмж дээр доорх талбарт буулгаад «Импортлох» дар.'),
       exportTa,

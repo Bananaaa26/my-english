@@ -35,7 +35,7 @@ def main():
     for path in sorted((ROOT / "data" / "lecture").glob("*.json")):
         d = json.loads(path.read_text(encoding="utf-8"))
         units.append(({"key": "lecture/" + d["id"], "type": "lecture", "file": "data/lecture/" + path.name,
-                       "label": d.get("label", "Лекц"), "title": d["title"]}, (2, d.get("date", ""), 0)))
+                       "label": d.get("label", "Лекц"), "title": d["title"]}, (2, d.get("order", 0), d["id"])))
     units.sort(key=lambda x: x[1])
     out = []
     for u, _ in units:
