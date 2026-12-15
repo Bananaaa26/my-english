@@ -1,5 +1,5 @@
 /* sw.js — offline cache. Bump CACHE whenever app files change. */
-const CACHE = 'fge-v8';
+const CACHE = 'fge-v9';
 const SHELL = [
   './', 'index.html', 'style.css', 'manifest.json',
   'js/util.js', 'js/store.js', 'js/srs.js', 'js/session.js', 'js/views.js', 'js/rank.js', 'js/app.js',

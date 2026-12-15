@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.3.0';
+const APP_VERSION = '1.3.1';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -24,6 +24,7 @@ function route() {
   let m;
   if (!State.data.profile.name) viewProfile(view, true);       // first open: ask the name
   else if (hash === '#/profile') viewProfile(view, false);
+  else if (hash === '#/rules') viewRules(view);
   else if ((m = hash.match(/^#\/rank(\/all)?$/))) viewRank(view, m[1] ? 'all' : 'week');
   else if ((m = hash.match(/^#\/u\/(.+)$/))) viewUnit(view, decodeURIComponent(m[1]));
   else if ((m = hash.match(/^#\/list\/(.+)$/))) viewList(view, decodeURIComponent(m[1]));
@@ -43,6 +44,7 @@ async function init() {
     (mq.addEventListener ? mq.addEventListener.bind(mq, 'change') : mq.addListener.bind(mq))(applyTheme);
   }
   Speech.init();
+  $('.hdr-xp').addEventListener('click', () => go('#/rules'));   // tap the level bar → rules
   // iOS needs the first sound to start inside a tap
   document.addEventListener('touchend', () => { if (State.data.settings.sound) Sfx.ensure(); }, { once: true, passive: true });
 

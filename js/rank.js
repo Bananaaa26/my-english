@@ -116,7 +116,8 @@ function viewRank(view, mode) {
     h('div.seg.rank-seg',
       h('button' + (mode === 'week' ? '.on' : ''), { type: 'button', onclick: () => go('#/rank') }, 'Энэ 7 хоног'),
       h('button' + (mode === 'all' ? '.on' : ''), { type: 'button', onclick: () => go('#/rank/all') }, 'Нийт XP')),
-    box);
+    box,
+    h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/rules') }, 'ℹ️ Оноо ба ранкийн дүрэм'));
 
   if (!State.data.profile.name) { box.innerHTML = ''; box.append(h('p.muted', 'Эхлээд нэрээ оруулна уу.')); return; }
   if (State.data.settings.rank === false) {

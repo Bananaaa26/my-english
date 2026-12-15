@@ -358,6 +358,42 @@ function viewProfile(view, first) {
   if (first) setTimeout(() => nameIn.focus(), 300);
 }
 
+/* ---------- rules: how XP, levels, goal, streak and the ranking work (#/rules) ---------- */
+function viewRules(view) {
+  const L = Game.levelInfo(State.data.xp);
+  const row = (a, b) => h('tr', h('td', a), h('td', b));
+  const lv = LEVEL_XP.map((x, i) => h('tr' + (L.level === i + 1 ? '.on' : ''),
+    h('td', 'Lv' + (i + 1)), h('td', TITLES[i]), h('td', x.toLocaleString('en-US').replace(/,/g, ' ') + ' XP')));
+  view.append(
+    h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => history.length > 1 ? history.back() : go('#/') }, '‹'),
+      h('h1.page-title', 'ℹ️ Оноо ба ранкийн дүрэм')),
+
+    h('h2.sec', '⭐ XP яаж авах вэ'),
+    h('div.card.rules',
+      h('table', row('Зөв хариулт', '+10 XP'), row('5 удаа дараалан зөв (🔥×2)', 'дараагийн зөв бүр +20 XP'), row('Буруу хариулт', '0 XP')),
+      h('p.muted.small', 'Буруу хариулсан асуулт тухайн давталтын төгсгөлд дахин гарна. Буруу хариулт combo-г 0 болгоно.')),
+
+    h('h2.sec', '🏅 Level (цол)'),
+    h('div.card.rules',
+      h('p', 'Нийт XP өсөхөд цол ахина. Одоо: ', h('b', 'Lv' + L.level + ' · ' + L.title), ' — дараагийн цол хүртэл ', h('b', (L.need - L.cur) + ' XP'), '.'),
+      h('table.lv', h('tr', h('th', 'Level'), h('th', 'Цол'), h('th', 'Нийт XP')), lv),
+      h('p.muted.small', 'Friend-ээс хойш 2 000 XP тутамд Friend ★1, ★2 … болно. Дээд талын «123/150 XP» = одоогийн level дотор цуглуулсан / хэрэгтэй XP.')),
+
+    h('h2.sec', '☕ Өдрийн зорилго ба 🔥 streak'),
+    h('div.card.rules',
+      h('p', 'Өдрийн зорилго = ', h('b', GOAL_XP + ' XP'), ' + ', h('b', '1 бичих дасгал'), '. Хоёулаа биелбэл аяга дүүрнэ.'),
+      h('p', '🔥 Streak = зорилгоо дараалан биелүүлсэн өдрийн тоо. Нэг өдөр алгасвал 0-ээс эхэлнэ.')),
+
+    h('h2.sec', '🏆 Ранк'),
+    h('div.card.rules',
+      h('p', h('b', 'Энэ 7 хоног'), ' — Даваа гаригаас хойш авсан XP. Даваа бүр хүн бүр 0-ээс эхэлнэ, тиймээс шинэ хүн ч тэргүүлж болно.'),
+      h('p', h('b', 'Нийт XP'), ' — анх эхэлснээс хойших бүх XP.'),
+      h('p', 'Оноо тань асуултад хариулах, апп нээх, хаах үед автоматаар илгээгдэнэ.'),
+      h('p.muted.small', '🔒 Ранк руу зөвхөн нэр, дүрс, XP, level, streak очно. Сурсан үг, бичвэр тань зөвхөн утсан дээрээ. ' +
+        'Ранкаас гарах: Тохиргоо → «🏆 Ранкад оролцох»-ыг унтраах.'),
+      h('p.muted.small', '⚠️ Нэг утсан дээр Safari болон нүүр дэлгэцийн апп тусдаа тоологдоно — нэг л газраас ороорой.')));
+}
+
 /* ---------- settings ---------- */
 function viewSettings(view) {
   const s = State.data.settings;

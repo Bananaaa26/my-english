@@ -23,7 +23,8 @@ js/views.js    screens: home, unit, list, settings; startLesson()
 js/rank.js     leaderboard #/rank: Firebase Realtime DB via REST (no SDK), anonymous auth (token in localStorage
                "fge_rank_auth"), sends only name/avatar/xp/weekXp/streak/level; DB rules allow writing /scores/<own uid> only.
                Settings toggle settings.rank (off = own row deleted).
-js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session)
+js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules)
+               #/rules (viewRules in views.js) explains XP/levels/goal/rank; opened by tapping the header level bar.
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
 scripts/make_icons.py, scripts/make_audio.py (edge-tts clips; requirements.txt)
 scripts/check_data.py  validate data vs sources/ (quotes must exist in transcript / book.txt), dup check, fills Friends "time"
