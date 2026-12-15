@@ -278,5 +278,6 @@ function talkPlayer(t) {
 
   Talks.view = { id: t.id, bar, time, playBtn, parts, lines, box, lineNow: null };
   setTimeout(() => Talks.paint(), 0);
-  return h('div', card, showBtn, box);
+  const speakBtn2 = h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/speak/' + encodeURIComponent('t:' + t.id)) }, '🎙️ Энэ яриаг мөр мөрөөр дуудаж давтах');
+  return h('div', card, speakBtn2, showBtn, box);
 }

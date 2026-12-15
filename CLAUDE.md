@@ -32,7 +32,15 @@ js/cloud.js    automatic server backup: whole progress as one JSON string at /ba
 js/talks.js    🎧 "Замын яриа" #/talks, #/talks/<id>: player for the dialogue MP3s (one <audio>, Media Session = earphone /
                lock-screen buttons, auto-next, 0.8×/1×), line highlight from marks, hidden transcript + mn, questions, self-rating.
                A talk opens when its episode was opened or has a learned item. +5 XP once per talk per day when played to the end.
-js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules, #/sounds, #/talks)
+js/speak.js    🎙️ "Дуудлага" #/speak, #/speak/<set key> (v1.8.0, the user asked 2026-12-15 after reading aloud and sounding off).
+               Sets: u:<unit key> (Friends: Lv4 lines + quotes; Galí: layered, pattern examples, term quotes; lecture: card keys,
+               examples; only lines with a clip) and t:<talk id> (lines cut from the talk MP3 by its 'a' marks → WAV blobs).
+               Per line: text with approximate sentence stress (function words grey, main stress orange, ‿ linking; heuristic,
+               stressWords()), ▶ original (0.75×/1×), 🎙️ MediaRecorder (mic freed after each take; mp4 first on Apple),
+               ⇄ original → mine, canvas picture of both (loudness hills + pitch dots in semitones from each speaker's median),
+               tips (speed ratio, extra pauses, flat intonation), optional 🗣 speech recognition (Web Speech API, diff with
+               compareText), self-rating 😀/🙂/😕 → +2 XP once per line per day, sk.speak++. Recordings stay in memory only.
+js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules, #/sounds, #/talks, #/speak)
                #/rules (viewRules in views.js) explains XP/levels/goal/rank; opened by tapping the header level bar.
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
 scripts/make_icons.py, scripts/make_audio.py (edge-tts clips; requirements.txt)
@@ -144,7 +152,7 @@ Selection rules:
 - Validate JSON (`python -m json.tool file`) and check `in_quote`/`blank` occur in their sentence.
 
 ## Progress state (localStorage "fge_v1")
-`{settings:{theme,newPerDay,sound,rank,autoplay}, cloud:{code,at}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal}}, lessons:{"<unit>:<lv>":{best,done,date}}, fav, layered, couple, listenLevel, writings}`.
+`{settings:{theme,newPerDay,sound,rank,autoplay,talkRate,speakRate}, cloud:{code,at}, talks, talkLast, speak:{lineKey:{r,best,n,day}}, speakLast:'<set>|<i>', xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal}}, lessons:{"<unit>:<lv>":{best,done,date}}, fav, layered, couple, listenLevel, writings}`.
 Add new fields with defaults in `defaultState()` — `State.merge` fills them for old saves. Never rename item ids.
 Adding content never deletes progress (it is keyed by item id). Safety: `fge_v1_prev` = copy from the first save of
 each day, used if the main save is unreadable; `navigator.storage.persist()`; Settings → "💾 Нөөц файл хадгалах"
@@ -162,6 +170,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] Episode/section pickers; content: Friends S01E01 + all of S05 and S06; Galí all 34 sections (ch1–9)
 - [x] Friends Lv4 listening (connected speech, 10 sound rules) for Season 1 — the user asked for Friends only, S1 first
 - [x] 🎧 Замын яриа (v1.7.0): 24 dialogue MP3s for Season 1, player with lock-screen controls — trial, the user may ask for changes
+- [x] 🎙️ Дуудлага (v1.8.0): record & compare with the original, rhythm/intonation picture, optional speech recognition — line keys = item id or `<talk id>#<i>`
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

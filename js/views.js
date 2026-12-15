@@ -62,6 +62,10 @@ function viewHome(view) {
     h('button.card.talk-home', { type: 'button', onclick: () => go('#/talks') },
       h('span.tile-ico', '🎧'),
       h('span', h('b', 'Замын яриа'), h('br'), h('span.muted.small', 'Үзсэн ангиудын хэллэгээр зохиосон яриа — замдаа сонс')),
+      h('span.chev', '›')),
+    h('button.card.talk-home', { type: 'button', onclick: () => go('#/speak') },
+      h('span.tile-ico', '🎙️'),
+      h('span', h('b', 'Дуудлага'), h('br'), h('span.muted.small', 'Эх дууг сонсоод өөрийгөө бичиж ав — хэмнэл, аялгаа харьцуул')),
       h('span.chev', '›')));
 
   // Friends & Galí: the last opened units + a picker for any episode / section
@@ -256,6 +260,10 @@ function viewUnit(view, key) {
       h('div.level-state', locked ? '🔒' : rec && rec.done ? rec.best + '%' : '▶')));
   });
   if (hasHear(u)) view.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/sounds') }, '👂 Ярианы 10 дууны дүрэм'));
+  view.append(h('button.card.level-card.level-new', { type: 'button', onclick: () => go('#/speak/' + encodeURIComponent('u:' + key)) },
+    h('div.level-ico', '🎙️'),
+    h('div.level-body', h('div.level-name', 'Дуудлага'), h('div.level-desc', 'Энэ хэсгийн өгүүлбэрүүдийг эх дуутай харьцуулж уншаад бичиж ав')),
+    h('div.level-state', '▶')));
   if (u.type === 'friends') {
     // 🎧 the on-the-go dialogue written from this episode's phrases (if there is one)
     const slot = h('div');
@@ -423,7 +431,7 @@ function viewRules(view) {
 
     h('h2.sec', '⭐ XP яаж авах вэ'),
     h('div.card.rules',
-      h('table', row('Зөв хариулт', '+10 XP'), row('5 удаа дараалан зөв (🔥×2)', 'дараагийн зөв бүр +20 XP'), row('Буруу хариулт', '0 XP')),
+      h('table', row('Зөв хариулт', '+10 XP'), row('5 удаа дараалан зөв (🔥×2)', 'дараагийн зөв бүр +20 XP'), row('Буруу хариулт', '0 XP'), row('🎧 Замын яриаг дуустал сонсох', '+5 XP (яриа бүрт өдөрт 1 удаа)'), row('🎙️ Дуудлагын мөр үнэлэх', '+2 XP (мөр бүрт өдөрт 1 удаа)')),
       h('p.muted.small', 'Буруу хариулсан асуулт тухайн давталтын төгсгөлд дахин гарна. Буруу хариулт combo-г 0 болгоно.')),
 
     h('h2.sec', '🏅 Level (цол)'),
