@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.2.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -22,7 +22,9 @@ function route() {
   view.className = 'view fade-in';
   void view.offsetWidth;
   let m;
-  if ((m = hash.match(/^#\/u\/(.+)$/))) viewUnit(view, decodeURIComponent(m[1]));
+  if (!State.data.profile.name) viewProfile(view, true);       // first open: ask the name
+  else if (hash === '#/profile') viewProfile(view, false);
+  else if ((m = hash.match(/^#\/u\/(.+)$/))) viewUnit(view, decodeURIComponent(m[1]));
   else if ((m = hash.match(/^#\/list\/(.+)$/))) viewList(view, decodeURIComponent(m[1]));
   else if ((m = hash.match(/^#\/pick\/friends(?:\/(\d+))?$/))) viewPickFriends(view, m[1] ? +m[1] : 0);
   else if (hash === '#/pick/gali') viewPickGali(view);

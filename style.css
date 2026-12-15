@@ -358,3 +358,16 @@ details.hint summary { cursor: pointer; min-height: 44px; display: flex; align-i
 .tf-verdict.no { color: var(--bad); }
 .backup-nudge { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; margin-top: 16px; }
 .page-sub.small { font-size: 13px; }
+
+/* ---------- profile ---------- */
+.hello { width: 100%; display: flex; align-items: center; gap: 10px; min-height: 56px; margin-bottom: 12px; padding: 6px 12px;
+  border: 0; background: transparent; color: var(--text); font: inherit; font-size: 18px; text-align: left; cursor: pointer; }
+.hello-ava { font-size: 32px; width: 48px; height: 48px; flex: none; display: flex; align-items: center; justify-content: center;
+  border-radius: 50%; background: var(--card2); }
+.hello-text { flex: 1; }
+.hello-edit { opacity: .5; font-size: 15px; }
+.welcome { text-align: center; padding: 12px 8px 4px; }
+.welcome-emoji { font-size: 56px; }
+.ava-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 8px 0 16px; }
+.ava { min-height: 60px; font-size: 30px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); cursor: pointer; touch-action: manipulation; }
+.ava.on { border-color: var(--primary); background: var(--added); }

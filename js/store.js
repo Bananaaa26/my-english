@@ -8,6 +8,7 @@ function defaultState() {
   return {
     v: 1,
     created: today(),
+    profile: { name: '', avatar: '' },   // shown on home; progress stays on this phone
     settings: { theme: 'auto', newPerDay: 15, sound: true },
     xp: 0,
     items: {},     // id -> {s, due, n, ok, bad, m, added, last}
@@ -42,6 +43,7 @@ const State = {
     if (!d || typeof d !== 'object') return base;
     for (const k in base) if (d[k] === undefined) d[k] = base[k];
     d.settings = Object.assign(base.settings, d.settings || {});
+    d.profile = Object.assign(base.profile, d.profile || {});
     return d;
   },
   save() {
@@ -80,7 +82,8 @@ const State = {
 
   // Save progress as a file (iPhone: share sheet → "Save to Files" / Google Drive; computer: download)
   async backupFile() {
-    const name = 'english-progress-' + today() + '.json';
+    const who = (this.data.profile.name || '').replace(/[\\/:*?"<>|\s]+/g, '_');
+    const name = 'english-progress-' + (who ? who + '-' : '') + today() + '.json';
     const text = this.exportText();
     const mark = () => { this.data.backupAt = today(); this.save(); };
     try {

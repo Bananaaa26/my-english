@@ -18,6 +18,8 @@ js/store.js    State (localStorage key "fge_v1", export/import) + Content (loads
 js/srs.js      SRS (intervals 1→3→7→14→30→60 days, wrong → 1 day), MODES per kind, Game (XP, levels, streak, goal)
 js/session.js  Session engine + question types Q.meaning/reverse/listen/cloze/write/w2/layers, startReview/Endless/Writing
 js/views.js    screens: home, unit, list, settings; startLesson()
+               + viewProfile (#/profile; shown first while State.data.profile.name is empty).
+               Profile = name + emoji avatar only; each person uses the app on their OWN phone, progress stays local (no server).
 js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session)
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
 scripts/make_icons.py, scripts/make_audio.py (edge-tts clips; requirements.txt)

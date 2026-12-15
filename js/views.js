@@ -36,7 +36,13 @@ function viewHome(view) {
   const xpP = Math.min(d.xp, GOAL_XP) / GOAL_XP, wP = Math.min(d.writeN, 1);
   const p = (xpP + wP) / 2;
 
+  const pf = State.data.profile;
   view.append(
+    h('button.hello', { type: 'button', onclick: () => go('#/profile'), 'aria-label': 'Профайл засах' },
+      h('span.hello-ava', pf.avatar || '🙂'),
+      h('span.hello-text', 'Сайн уу, ', h('b', pf.name), '!'),
+      h('span.hello-edit', '✏️')),
+
     h('button.btn-hero', { type: 'button', onclick: startReview },
       h('span.hero-main', '▶ Өнөөдрийн давталт'),
       h('span.hero-count', String(n)),
@@ -319,6 +325,39 @@ function viewList(view, key) {
   });
 }
 
+/* ---------- profile (name + picture; progress itself always stays on this phone) ---------- */
+const AVATARS = ['☕', '🦖', '🦆', '🐣', '🦞', '🍕', '🎸', '🛋️', '🐱', '🦉', '🌸', '🐻', '🚀', '📘', '🎓', '⭐'];
+
+function viewProfile(view, first) {
+  const pf = State.data.profile;
+  let ava = pf.avatar || AVATARS[0];
+  const nameIn = h('input.text-in', { type: 'text', maxlength: 20, placeholder: 'Таны нэр', autocomplete: 'given-name', value: pf.name || '' });
+  const grid = h('div.ava-grid', AVATARS.map(a => h('button.ava' + (a === ava ? '.on' : ''), {
+    type: 'button', 'aria-label': a, onclick: (e) => {
+      ava = a;
+      grid.querySelectorAll('.ava').forEach(b => b.classList.toggle('on', b === e.currentTarget));
+    }
+  }, a)));
+  function save() {
+    const name = nameIn.value.trim().replace(/\s+/g, ' ');
+    if (!name) { nameIn.focus(); toast('Нэрээ бичнэ үү'); return; }
+    pf.name = name; pf.avatar = ava; State.save();
+    if (first) toast('👋 Тавтай морил, ' + name + '!', 2600);
+    go(first ? '#/' : '#/settings');
+  }
+  nameIn.addEventListener('keydown', e => { if (e.key === 'Enter') save(); });
+
+  view.append(
+    first ? h('div.welcome', h('div.welcome-emoji', '☕'), h('h1.page-title', 'Тавтай морил!'),
+      h('p.muted', 'Нэрээ бичээд, өөрийн дүрсийг сонгоорой. Таны явц зөвхөн энэ утсан дээр, зөвхөн танд хадгалагдана.'))
+      : h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/settings') }, '‹'), h('h1.page-title', '🙂 Профайл')),
+    h('div.card',
+      h('label.small.muted', 'Нэр'), nameIn,
+      h('div.small.muted', 'Дүрс'), grid,
+      h('button.btn.btn-primary.btn-block', { type: 'button', onclick: save }, first ? 'Эхлэх ▶' : '✅ Хадгалах')));
+  if (first) setTimeout(() => nameIn.focus(), 300);
+}
+
 /* ---------- settings ---------- */
 function viewSettings(view) {
   const s = State.data.settings;
@@ -342,6 +381,9 @@ function viewSettings(view) {
   view.append(
     h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/') }, '‹'), h('h1.page-title', '⚙️ Тохиргоо')),
     h('div.card.set',
+      h('div.set-row', h('span', 'Профайл'),
+        h('button.btn.btn-secondary', { type: 'button', onclick: () => go('#/profile') },
+          (State.data.profile.avatar || '🙂') + ' ' + State.data.profile.name + ' ✏️')),
       h('div.set-row', h('span', 'Өнгө'), seg('theme', s.theme, [['auto', 'Авто'], ['light', '☀️'], ['dark', '🌙']])),
       h('div.set-row', h('span', 'Шинэ item / өдөр'),
         h('div.stepper',
