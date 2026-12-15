@@ -10,6 +10,190 @@
       "added": "2026-12-15"
     },
     {
+      "key": "friends/s01e02",
+      "type": "friends",
+      "file": "data/friends/s01e02.json",
+      "label": "S01E02",
+      "title": "The One with the Sonogram at the End",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e03",
+      "type": "friends",
+      "file": "data/friends/s01e03.json",
+      "label": "S01E03",
+      "title": "The One with the Thumb",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e04",
+      "type": "friends",
+      "file": "data/friends/s01e04.json",
+      "label": "S01E04",
+      "title": "The One with George Stephanopoulos",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e05",
+      "type": "friends",
+      "file": "data/friends/s01e05.json",
+      "label": "S01E05",
+      "title": "The One with the East German Laundry Detergent",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e06",
+      "type": "friends",
+      "file": "data/friends/s01e06.json",
+      "label": "S01E06",
+      "title": "The One with the Butt",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e07",
+      "type": "friends",
+      "file": "data/friends/s01e07.json",
+      "label": "S01E07",
+      "title": "The One with the Blackout",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e08",
+      "type": "friends",
+      "file": "data/friends/s01e08.json",
+      "label": "S01E08",
+      "title": "The One Where Nana Dies Twice",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e09",
+      "type": "friends",
+      "file": "data/friends/s01e09.json",
+      "label": "S01E09",
+      "title": "The One Where Underdog Gets Away",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e10",
+      "type": "friends",
+      "file": "data/friends/s01e10.json",
+      "label": "S01E10",
+      "title": "The One with the Monkey",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e11",
+      "type": "friends",
+      "file": "data/friends/s01e11.json",
+      "label": "S01E11",
+      "title": "The One with Mrs. Bing",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e12",
+      "type": "friends",
+      "file": "data/friends/s01e12.json",
+      "label": "S01E12",
+      "title": "The One with the Dozen Lasagnas",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e13",
+      "type": "friends",
+      "file": "data/friends/s01e13.json",
+      "label": "S01E13",
+      "title": "The One with the Boobies",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e14",
+      "type": "friends",
+      "file": "data/friends/s01e14.json",
+      "label": "S01E14",
+      "title": "The One with the Candy Hearts",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e15",
+      "type": "friends",
+      "file": "data/friends/s01e15.json",
+      "label": "S01E15",
+      "title": "The One with the Stoned Guy",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e16",
+      "type": "friends",
+      "file": "data/friends/s01e16.json",
+      "label": "S01E16",
+      "title": "The One with Two Parts (Part 1)",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e17",
+      "type": "friends",
+      "file": "data/friends/s01e17.json",
+      "label": "S01E17",
+      "title": "The One with Two Parts (Part 2)",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e18",
+      "type": "friends",
+      "file": "data/friends/s01e18.json",
+      "label": "S01E18",
+      "title": "The One with All the Poker",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e19",
+      "type": "friends",
+      "file": "data/friends/s01e19.json",
+      "label": "S01E19",
+      "title": "The One Where the Monkey Gets Away",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e20",
+      "type": "friends",
+      "file": "data/friends/s01e20.json",
+      "label": "S01E20",
+      "title": "The One with the Evil Orthodontist",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e21",
+      "type": "friends",
+      "file": "data/friends/s01e21.json",
+      "label": "S01E21",
+      "title": "The One with the Fake Monica",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e22",
+      "type": "friends",
+      "file": "data/friends/s01e22.json",
+      "label": "S01E22",
+      "title": "The One with the Ick Factor",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e23",
+      "type": "friends",
+      "file": "data/friends/s01e23.json",
+      "label": "S01E23",
+      "title": "The One with the Birth",
+      "added": "2026-12-15"
+    },
+    {
+      "key": "friends/s01e24",
+      "type": "friends",
+      "file": "data/friends/s01e24.json",
+      "label": "S01E24",
+      "title": "The One Where Rachel Finds Out",
+      "added": "2026-12-15"
+    },
+    {
       "key": "friends/s05e01",
       "type": "friends",
       "file": "data/friends/s05e01.json",
