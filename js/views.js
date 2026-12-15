@@ -341,7 +341,7 @@ function viewProfile(view, first) {
   function save() {
     const name = nameIn.value.trim().replace(/\s+/g, ' ');
     if (!name) { nameIn.focus(); toast('Нэрээ бичнэ үү'); return; }
-    pf.name = name; pf.avatar = ava; State.save();
+    pf.name = name; pf.avatar = ava; State.save(); Rank.schedule(0);
     if (first) toast('👋 Тавтай морил, ' + name + '!', 2600);
     go(first ? '#/' : '#/settings');
   }
@@ -384,6 +384,14 @@ function viewSettings(view) {
       h('div.set-row', h('span', 'Профайл'),
         h('button.btn.btn-secondary', { type: 'button', onclick: () => go('#/profile') },
           (State.data.profile.avatar || '🙂') + ' ' + State.data.profile.name + ' ✏️')),
+      h('div.set-row', h('span', '🏆 Ранкад оролцох'),
+        h('button.toggle' + (s.rank !== false ? '.on' : ''), { type: 'button', 'aria-pressed': String(s.rank !== false), onclick: () => {
+          if (s.rank !== false) {
+            if (!confirm('Ранкаас гарах уу? Таны нэр, оноо жагсаалтаас устна (явц тань энэ утсанд хэвээр үлдэнэ).')) return;
+            s.rank = false; State.save(); Rank.leave().catch(() => {}); toast('Ранкаас гарлаа');
+          } else { s.rank = true; State.save(); Rank.schedule(0); toast('🏆 Ранкад нэгдлээ'); }
+          go('#/settings');
+        } }, h('span'))),
       h('div.set-row', h('span', 'Өнгө'), seg('theme', s.theme, [['auto', 'Авто'], ['light', '☀️'], ['dark', '🌙']])),
       h('div.set-row', h('span', 'Шинэ item / өдөр'),
         h('div.stepper',

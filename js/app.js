@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.2.0';
+const APP_VERSION = '1.3.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -24,6 +24,7 @@ function route() {
   let m;
   if (!State.data.profile.name) viewProfile(view, true);       // first open: ask the name
   else if (hash === '#/profile') viewProfile(view, false);
+  else if ((m = hash.match(/^#\/rank(\/all)?$/))) viewRank(view, m[1] ? 'all' : 'week');
   else if ((m = hash.match(/^#\/u\/(.+)$/))) viewUnit(view, decodeURIComponent(m[1]));
   else if ((m = hash.match(/^#\/list\/(.+)$/))) viewList(view, decodeURIComponent(m[1]));
   else if ((m = hash.match(/^#\/pick\/friends(?:\/(\d+))?$/))) viewPickFriends(view, m[1] ? +m[1] : 0);
@@ -59,7 +60,11 @@ async function init() {
   window.addEventListener('hashchange', route);
   route();
   // a new day may start while the app stays open
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && !Session.cur) route(); });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) Rank.push().catch(() => {});   // send the latest score when the app is closed
+    else if (!Session.cur) route();
+  });
+  Rank.schedule(1500);
 }
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {

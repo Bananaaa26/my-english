@@ -112,6 +112,7 @@ const Game = {
       setTimeout(() => { Sfx.play('done'); celebrate('Шинэ цол: ' + after.title + '!', 'Level ' + after.level, '🏅'); }, 300);
     }
     this.checkGoal();
+    if (window.Rank) Rank.schedule();
   },
 
   addWrite() { State.day().writeN++; this.checkGoal(); },

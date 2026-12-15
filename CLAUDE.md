@@ -20,6 +20,9 @@ js/session.js  Session engine + question types Q.meaning/reverse/listen/cloze/wr
 js/views.js    screens: home, unit, list, settings; startLesson()
                + viewProfile (#/profile; shown first while State.data.profile.name is empty).
                Profile = name + emoji avatar only; each person uses the app on their OWN phone, progress stays local (no server).
+js/rank.js     leaderboard #/rank: Firebase Realtime DB via REST (no SDK), anonymous auth (token in localStorage
+               "fge_rank_auth"), sends only name/avatar/xp/weekXp/streak/level; DB rules allow writing /scores/<own uid> only.
+               Settings toggle settings.rank (off = own row deleted).
 js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session)
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
 scripts/make_icons.py, scripts/make_audio.py (edge-tts clips; requirements.txt)

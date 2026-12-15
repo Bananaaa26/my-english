@@ -9,7 +9,7 @@ function defaultState() {
     v: 1,
     created: today(),
     profile: { name: '', avatar: '' },   // shown on home; progress stays on this phone
-    settings: { theme: 'auto', newPerDay: 15, sound: true },
+    settings: { theme: 'auto', newPerDay: 15, sound: true, rank: true },
     xp: 0,
     items: {},     // id -> {s, due, n, ok, bad, m, added, last}
     days: {},      // 'YYYY-MM-DD' -> {xp, newN, writeN, sk:{listen,speak,read,write}, goal}
