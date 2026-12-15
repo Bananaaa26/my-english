@@ -440,3 +440,50 @@ details.hint summary { cursor: pointer; min-height: 44px; display: flex; align-i
   display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 18px; }
 .rule-name { font-weight: 900; font-size: 18px; }
 .ask-card { max-height: 88vh; overflow-y: auto; }
+
+/* ---------- 🎧 Замын яриа (talks) ---------- */
+.talk-home { width: 100%; display: flex; align-items: center; gap: 14px; text-align: left; cursor: pointer; min-height: 72px; margin-top: 6px; }
+.talk-home > span:nth-child(2) { flex: 1; }
+.tp { text-align: center; }
+.tp-kicker { color: var(--accent); font-weight: 700; font-size: 14px; }
+.tp-title { font-size: 22px; font-weight: 800; margin: 4px 0 2px; }
+.tp-ctrl { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 14px 0 10px; }
+.tp-play { width: 76px; height: 76px; border-radius: 50%; border: 0; background: var(--primary); color: var(--primary-ink);
+  font-size: 32px; cursor: pointer; box-shadow: 0 6px 18px rgba(107, 63, 160, .35); touch-action: manipulation; }
+.tp-play:active { transform: scale(.95); }
+.tp-bar { height: 28px; display: flex; align-items: center; cursor: pointer; position: relative; }
+.tp-bar::before { content: ''; position: absolute; left: 0; right: 0; height: 8px; border-radius: 8px; background: var(--card2); }
+.tp-bar-fill { position: relative; height: 8px; border-radius: 8px; background: var(--accent); width: 0; }
+.tp-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 2px 0 10px; }
+.tp-time { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 14px; }
+.tp-parts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.tp-part { min-height: 48px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); font-weight: 700; font-size: 14px; cursor: pointer; padding: 4px; }
+.tp-part.on { border-color: var(--primary); background: var(--added); color: var(--primary); }
+.tp-help { margin: 10px 0 4px; text-align: left; }
+.tp .set-row { text-align: left; margin-bottom: 8px; }
+.talk-rate { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.talk-rate button { min-height: 48px; border-radius: 12px; border: 2px solid var(--line); background: var(--card); font-weight: 700; font-size: 14px; white-space: nowrap; padding: 4px 2px; cursor: pointer; color: var(--text); }
+.talk-rate button.on { border-color: var(--ok); background: var(--ok-bg); color: var(--ok); }
+.talk-text { display: none; margin-top: 12px; }
+.talk-text.show { display: block; }
+.talk-line, .talk-q { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; width: 100%; text-align: left; cursor: pointer;
+  background: var(--card); border: 2px solid transparent; border-radius: 14px; padding: 10px 12px; margin-bottom: 6px; color: var(--text); }
+.talk-line.now { border-color: var(--accent); background: var(--card2); }
+.talk-who { grid-row: span 2; font-weight: 800; color: var(--primary); min-width: 46px; font-size: 14px; padding-top: 2px; }
+.talk-en { font-size: 18px; line-height: 1.4; }
+.talk-mn { font-size: 14px; color: var(--muted); line-height: 1.35; }
+.talk-hl { color: var(--accent); }
+.talk-qh { margin-top: 14px; }
+.talk-q { grid-template-columns: 1fr; }
+.talk-q .talk-ans, .talk-q .talk-mn { display: none; }
+.talk-q.open .talk-ans { display: block; font-weight: 700; color: var(--ok); font-size: 17px; }
+.talk-q.open .talk-mn { display: block; }
+.talk-q.open .talk-tap { display: none; }
+.talk-tap { font-size: 13px; color: var(--primary); font-weight: 700; }
+.talk-row { width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; min-height: 64px; padding: 10px 14px; margin-bottom: 8px; }
+.talk-row.cur { border: 2px solid var(--primary); }
+.talk-row.locked { opacity: .55; }
+.talk-n { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--added); color: var(--primary); font-weight: 900; display: flex; align-items: center; justify-content: center; }
+.talk-t { flex: 1; display: flex; flex-direction: column; font-weight: 700; line-height: 1.3; }
+.talk-s { font-size: 20px; }
+.talk-cast div { padding: 4px 0; }

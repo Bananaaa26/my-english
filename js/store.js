@@ -9,7 +9,7 @@ function defaultState() {
     v: 1,
     created: today(),
     profile: { name: '', avatar: '' },   // shown on home; progress stays on this phone
-    settings: { theme: 'auto', newPerDay: 15, sound: true, rank: true, autoplay: true, dictType: 'tiles' },
+    settings: { theme: 'auto', newPerDay: 15, sound: true, rank: true, autoplay: true, dictType: 'tiles', talkRate: 1 },
     xp: 0,
     items: {},     // id -> {s, due, n, ok, bad, m, added, last}
     days: {},      // 'YYYY-MM-DD' -> {xp, newN, writeN, sk:{listen,speak,read,write}, goal}
@@ -22,6 +22,8 @@ function defaultState() {
     listenLevel: 1,               // stage 2
     writings: [],                 // stage 3
     backupAt: null,               // last time a backup file was saved
+    talks: {},                    // 🎧 talk id -> {n: times listened to the end, r: ok|half|no, last, xpDay}
+    talkLast: null,               // last talk played
     cloud: { code: '', at: 0 }    // server backup: secret recovery code + last upload (ms), see cloud.js
   };
 }

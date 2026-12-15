@@ -58,7 +58,11 @@ function viewHome(view) {
 
     h('div.grid2',
       h('button.tile', { type: 'button', onclick: startEndless }, h('span.tile-ico', '∞'), h('span', 'Төгсгөлгүй горим')),
-      h('button.tile', { type: 'button', onclick: startWriting }, h('span.tile-ico', '✍️'), h('span', 'Өнөөдрийн бичих'))));
+      h('button.tile', { type: 'button', onclick: startWriting }, h('span.tile-ico', '✍️'), h('span', 'Өнөөдрийн бичих'))),
+    h('button.card.talk-home', { type: 'button', onclick: () => go('#/talks') },
+      h('span.tile-ico', '🎧'),
+      h('span', h('b', 'Замын яриа'), h('br'), h('span.muted.small', 'Үзсэн ангиудын хэллэгээр зохиосон яриа — замдаа сонс')),
+      h('span.chev', '›')));
 
   // Friends & Galí: the last opened units + a picker for any episode / section
   [['friends', '📺 Friends', '🎬 Анги сонгох (1–10-р улирал)', '#/pick/friends'],
@@ -252,6 +256,19 @@ function viewUnit(view, key) {
       h('div.level-state', locked ? '🔒' : rec && rec.done ? rec.best + '%' : '▶')));
   });
   if (hasHear(u)) view.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/sounds') }, '👂 Ярианы 10 дууны дүрэм'));
+  if (u.type === 'friends') {
+    // 🎧 the on-the-go dialogue written from this episode's phrases (if there is one)
+    const slot = h('div');
+    view.append(slot);
+    Talks.load().then(() => {
+      const t = Talks.list.find(x => x.unit === key);
+      if (!t || !Talks.audioIdx[t.id]) return;
+      slot.append(h('button.card.level-card.level-new', { type: 'button', onclick: () => go('#/talks/' + t.id) },
+        h('div.level-ico', '🚶'),
+        h('div.level-body', h('div.level-name', 'Замын яриа'), h('div.level-desc', 'Энэ ангийн хэллэгээр зохиосон яриа: сонсох → асуулт → давтах')),
+        h('div.level-state', '▶')));
+    }, () => {});
+  }
 
   if (u.type === 'friends') {
     const favId = State.data.fav[key], fav = favId && Content.get(favId);

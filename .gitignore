@@ -12,3 +12,6 @@ Thumbs.db
 desktop.ini
 .vscode/
 .env
+
+# per-sentence TTS cache of make_talks.py
+audio/talks/cache/

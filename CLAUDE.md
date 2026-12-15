@@ -29,12 +29,17 @@ js/cloud.js    automatic server backup: whole progress as one JSON string at /ba
                same Firebase DB; secret 12-char recovery code in State.data.cloud.code (Settings shows it; welcome screen and
                Settings can restore from a code). State.save() → Cloud.schedule() (15 s debounce), flush on app hide.
                DB rules: firebase-rules.json (paste into Firebase console → Realtime Database → Rules).
-js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules, #/sounds)
+js/talks.js    🎧 "Замын яриа" #/talks, #/talks/<id>: player for the dialogue MP3s (one <audio>, Media Session = earphone /
+               lock-screen buttons, auto-next, 0.8×/1×), line highlight from marks, hidden transcript + mn, questions, self-rating.
+               A talk opens when its episode was opened or has a learned item. +5 XP once per talk per day when played to the end.
+js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules, #/sounds, #/talks)
                #/rules (viewRules in views.js) explains XP/levels/goal/rank; opened by tapping the header level bar.
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
 scripts/make_icons.py, scripts/make_audio.py (edge-tts clips; requirements.txt)
 scripts/check_data.py  validate data vs sources/ (quotes must exist in transcript / book.txt), dup check, fills Friends "time"
 scripts/build_index.py rebuild data/index.json from data/ folders (keeps "added" dates)
+scripts/make_talks.py  data/talks/s*.json → audio/talks/<id>.mp3 + data/talks/index.json (files, durations, marks).
+               Joins edge-tts MP3 frames directly (no ffmpeg); per-sentence cache audio/talks/cache/ is gitignored.
 audio/clips/*.mp3 + audio/clips.json  natural-voice clip per English text (text -> file); Speech.say() plays
                the clip, built-in TTS only as fallback. Keys = exact text passed to Speech.say() (cleanSpeak for phrases).
 sources/       full transcripts / book text — in .gitignore, NEVER commit
@@ -56,6 +61,15 @@ Data files under `data/` are network-first, so new content appears without a cac
 | hear | Friends Lv4 listening line (`listening` in the episode file; only Season 1 so far) | dictate (hear → rebuild with word tiles or typing → "sounds like" + sound rule) |
 
 ## Data schemas
+**Talks (🎧 Замын яриа)** `data/talks/s01.json` — the user asked (2026-12-15) for meaningful dialogues to listen to on the go,
+made from what they studied. One talk per Friends episode, written by Claude (own story, own characters Tom/Sara/Mia/Ben — never
+the Friends characters or plots), 12 lines, uses most of the episode's 12 phrases marked `*like this*` (shown highlighted, not spoken)
+plus a few connected-speech lines of its Lv4 listening. `{season, about_mn, cast:{Name:{voice, mn}}, narrator,
+talks:[{id:"t-s01e01", unit:"friends/s01e01", title, title_mn, lines:[[who, en, mn]], questions:[[q, short answer, mn]]}]}`.
+MP3 = intro → whole talk → "Did you understand?" 2 questions (4 s to answer) → line by line with a pause to repeat → whole talk
+again (≈ 3–4 min). Add a season: write `data/talks/s05.json`, run `python scripts/make_talks.py`, commit the MP3s + index.
+
+
 **data/index.json** — `{version, units:[{key:"friends/s01e02", type:"friends", file:"data/friends/s01e02.json", label:"S01E02", title, added:"YYYY-MM-DD"}]}`. Order = display order.
 
 **Friends** `data/friends/sXXeYY.json`
@@ -147,6 +161,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] Natural-voice clips (make_audio.py, per-character voices) — pulled forward from stage 2 at the user's request
 - [x] Episode/section pickers; content: Friends S01E01 + all of S05 and S06; Galí all 34 sections (ch1–9)
 - [x] Friends Lv4 listening (connected speech, 10 sound rules) for Season 1 — the user asked for Friends only, S1 first
+- [x] 🎧 Замын яриа (v1.7.0): 24 dialogue MP3s for Season 1, player with lock-screen controls — trial, the user may ask for changes
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file
