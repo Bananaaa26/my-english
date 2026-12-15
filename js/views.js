@@ -89,6 +89,7 @@ function viewHome(view) {
   }
 
   const learned = SRS.learned().length;
+  view.append(h('button.btn.btn-ghost.btn-block.rules-link', { type: 'button', onclick: () => go('#/rules') }, 'ℹ️ Оноо, level, ранкийн дүрэм'));
   view.append(h('p.foot-note', '🗂 Item сан: ' + learned + ' / ' + Content.order.length + ' сурсан · давтах: ' + SRS.due().length));
 }
 

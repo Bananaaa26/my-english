@@ -387,6 +387,7 @@ details.hint summary { cursor: pointer; min-height: 44px; display: flex; align-i
 
 /* ---------- rules ---------- */
 .hdr-xp { cursor: pointer; }
+.rules-link { margin-top: 24px; }
 .rules p { margin: 6px 0; }
 .rules table { width: 100%; border-collapse: collapse; font-size: 16px; }
 .rules td, .rules th { padding: 8px 6px; border-bottom: 1px solid var(--line); text-align: left; }

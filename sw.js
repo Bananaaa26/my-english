@@ -1,13 +1,14 @@
 /* sw.js — offline cache. Bump CACHE whenever app files change. */
-const CACHE = 'fge-v9';
+const CACHE = 'fge-v10';
 const SHELL = [
   './', 'index.html', 'style.css', 'manifest.json',
   'js/util.js', 'js/store.js', 'js/srs.js', 'js/session.js', 'js/views.js', 'js/rank.js', 'js/app.js',
   'icons/icon-192.png', 'icons/apple-touch-icon.png', 'data/index.json'
 ];
 
+// install: cache: 'reload' skips the browser's HTTP cache (GitHub Pages keeps files 10 min)
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
