@@ -409,3 +409,8 @@ details.hint summary { cursor: pointer; min-height: 44px; display: flex; align-i
 /* profile name: English letters only */
 .name-err { color: var(--bad); font-size: 14px; font-weight: 700; min-height: 20px; margin: 4px 0 6px; }
 .text-in.is-bad { border-color: var(--bad); }
+
+/* ---------- server backup ---------- */
+.code-box { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 26px; font-weight: 800; letter-spacing: 2px; text-align: center;
+  padding: 14px 8px; margin: 6px 0 8px; border-radius: 14px; background: var(--added); color: var(--primary); user-select: all; -webkit-user-select: all; }
+.code-in { font-size: 22px; text-align: center; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 14px; }

@@ -21,7 +21,8 @@ function defaultState() {
     couple: { me: 0, wife: 0 },   // stage 2 (📺 watch mode)
     listenLevel: 1,               // stage 2
     writings: [],                 // stage 3
-    backupAt: null                // last time a backup file was saved
+    backupAt: null,               // last time a backup file was saved
+    cloud: { code: '', at: 0 }    // server backup: secret recovery code + last upload (ms), see cloud.js
   };
 }
 
@@ -44,9 +45,12 @@ const State = {
     for (const k in base) if (d[k] === undefined) d[k] = base[k];
     d.settings = Object.assign(base.settings, d.settings || {});
     d.profile = Object.assign(base.profile, d.profile || {});
+    d.cloud = Object.assign(base.cloud, d.cloud || {});
     return d;
   },
-  save() {
+  // quiet = do not schedule a server backup (used by cloud.js itself)
+  save(quiet) {
+    if (!quiet && window.Cloud && this.data.profile.name) Cloud.schedule();
     try {
       const text = JSON.stringify(this.data);
       localStorage.setItem(STORE_KEY, text);
@@ -67,17 +71,12 @@ const State = {
   exportText() {
     return JSON.stringify({ app: 'friends-gali-english', exported: new Date().toISOString(), data: this.data });
   },
-  importText(text) {
+  importText(text, quiet) {
     const obj = JSON.parse(text);
     const d = obj && obj.data ? obj.data : obj;
     if (!d || typeof d !== 'object' || !d.items || !d.settings) throw new Error('Энэ апп-ын экспорт биш байна');
     this.data = this.merge(d);
-    this.save();
-  },
-  reset() {
-    this.data = defaultState();
-    try { localStorage.removeItem(PREV_KEY); localStorage.removeItem(PREV_KEY + '_day'); } catch (e) {}
-    this.save();
+    this.save(quiet);
   },
 
   // Save progress as a file (iPhone: share sheet → "Save to Files" / Google Drive; computer: download)
@@ -103,9 +102,12 @@ const State = {
     mark(); return true;
   },
 
+  // days since the last backup of any kind (file or server)
   daysSinceBackup() {
-    if (!this.data.backupAt) return Infinity;
-    return Math.round((new Date(today()) - new Date(this.data.backupAt)) / 864e5);
+    const days = [];
+    if (this.data.backupAt) days.push(Math.round((new Date(today()) - new Date(this.data.backupAt)) / 864e5));
+    if (this.data.cloud && this.data.cloud.at) days.push(Math.floor((Date.now() - this.data.cloud.at) / 864e5));
+    return days.length ? Math.min.apply(null, days) : Infinity;
   }
 };
 

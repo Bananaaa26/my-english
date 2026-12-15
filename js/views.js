@@ -332,7 +332,7 @@ const AVATARS = ['☕', '🦖', '🦆', '🐣', '🦞', '🍕', '🎸', '🛋️
 function viewProfile(view, first) {
   const pf = State.data.profile;
   let ava = pf.avatar || AVATARS[0];
-  const nameIn = h('input.text-in', { type: 'text', maxlength: 20, placeholder: 'e.g. Bayaraa', autocomplete: 'given-name',
+  const nameIn = h('input.text-in', { type: 'text', maxlength: 20, placeholder: 'e.g. Sarah', autocomplete: 'given-name',
     autocapitalize: 'words', autocorrect: 'off', spellcheck: 'false', lang: 'en', value: pf.name || '' });
   const nameErr = h('div.name-err', { 'aria-live': 'polite' });
   // the name is English letters only (it is shown on the shared leaderboard)
@@ -368,7 +368,10 @@ function viewProfile(view, first) {
     h('div.card',
       h('label.small.muted', 'Your name (English letters)'), nameIn, nameErr,
       h('div.small.muted', 'Avatar'), grid,
-      h('button.btn.btn-primary.btn-block', { type: 'button', onclick: save }, first ? "Let's go ▶" : '✅ Save')));
+      h('button.btn.btn-primary.btn-block', { type: 'button', onclick: save }, first ? "Let's go ▶" : '✅ Save')),
+    first ? h('button.btn.btn-ghost.btn-block', {
+      type: 'button', onclick: () => restoreFromCode(true).then(ok => { if (ok) go('#/'); })
+    }, '🔑 I already have a recovery code') : null);
   checkName();
   if (first) setTimeout(() => nameIn.focus(), 300);
 }
@@ -404,9 +407,41 @@ function viewRules(view) {
       h('p', h('b', 'Энэ 7 хоног'), ' — Даваа гаригаас хойш авсан XP. Даваа бүр хүн бүр 0-ээс эхэлнэ, тиймээс шинэ хүн ч тэргүүлж болно.'),
       h('p', h('b', 'Нийт XP'), ' — анх эхэлснээс хойших бүх XP.'),
       h('p', 'Оноо тань асуултад хариулах, апп нээх, хаах үед автоматаар илгээгдэнэ.'),
-      h('p.muted.small', '🔒 Ранк руу зөвхөн нэр, дүрс, XP, level, streak очно. Сурсан үг, бичвэр тань зөвхөн утсан дээрээ. ' +
+      h('p.muted.small', '🔒 Ранк руу зөвхөн нэр, дүрс, XP, level, streak очно. Бусад явц тань нууц кодтой нөөц болж хадгалагдах бөгөөд кодгүй хүн харж чадахгүй. ' +
         'Ранкаас гарах: Тохиргоо → «🏆 Ранкад оролцох»-ыг унтраах.'),
       h('p.muted.small', '⚠️ Нэг утсан дээр Safari болон нүүр дэлгэцийн апп тусдаа тоологдоно — нэг л газраас ороорой.')));
+}
+
+/* ---------- server backup card (Settings) ---------- */
+function cloudCard() {
+  const c = State.data.cloud;
+  const card = h('div.card.set.cloud-card');
+  const when = c.at ? new Date(c.at) : null;
+  const pad = n => (n < 10 ? '0' : '') + n;
+  const whenText = when ? dateKey(when) + ' ' + pad(when.getHours()) + ':' + pad(when.getMinutes()) : '';
+  const st = Cloud.status === 'denied' ? '⚠️ Сервер бэлэн биш байна (Firebase дүрэм нэмэгдээгүй)'
+    : Cloud.status === 'offline' ? '📡 Интернэтгүй — холбогдохоор автоматаар хадгална'
+    : c.at ? '✅ Сүүлд хадгалсан: ' + whenText : '⏳ Удахгүй анх удаа хадгална';
+  card.append(
+    h('p.muted', 'Таны явц хариулт бүрийн дараа серверт автоматаар хадгалагдана. Утсаа солих эсвэл апп устах үед доорх кодоор бүгдийг буцааж авна.'),
+    h('p.small', st));
+  if (Cloud.valid(c.code)) {
+    card.append(
+      h('div.q-label', '🔑 Таны сэргээх код'),
+      h('div.code-box', c.code),
+      h('p.small.muted', 'Кодоо screenshot хийх эсвэл тэмдэглэж аваарай. Кодгүй хүн таны явцыг харж чадахгүй. Кодоо бусдад бүү өгөөрэй.'),
+      h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => copyText(c.code).then(ok => toast(ok ? '📋 Код хуулагдлаа' : c.code)) }, '📋 Кодыг хуулах'));
+  }
+  card.append(
+    h('button.btn.btn-primary.btn-block', {
+      type: 'button', onclick: (e) => {
+        e.currentTarget.disabled = true;
+        Cloud.push().then(ok => { toast(ok ? '☁️ Хадгалагдлаа' : Cloud.status === 'denied' ? '⚠️ Сервер бэлэн биш' : '📡 Хадгалж чадсангүй'); go('#/settings'); },
+          () => { toast('📡 Хадгалж чадсангүй — интернэтээ шалгана уу'); go('#/settings'); });
+      }
+    }, '☁️ Одоо хадгалах'),
+    h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => restoreFromCode(false).then(ok => { if (ok) go('#/'); }) }, '🔑 Өөр утасны кодоор сэргээх'));
+  return card;
 }
 
 /* ---------- settings ---------- */
@@ -454,11 +489,13 @@ function viewSettings(view) {
       h('div.set-row', h('span', 'Дуу (зөв/буруу)'),
         h('button.toggle' + (s.sound ? '.on' : ''), { type: 'button', 'aria-pressed': String(!!s.sound), onclick: () => { s.sound = !s.sound; State.save(); if (s.sound) Sfx.play('ok'); go('#/settings'); } }, h('span')))),
 
-    h('h2.sec', '💾 Явцын нөөц'),
+    h('h2.sec', '☁️ Автомат нөөц (сервер)'),
+    cloudCard(),
+
+    h('h2.sec', '💾 Нөөц файл (нэмэлт)'),
     h('div.card.set',
-      h('p.muted', 'Шинэ анги, бүлэг, лекц нэмэхэд таны явц устахгүй — хадгалагдсаар байна. Гэхдээ явц зөвхөн энэ утсан дээр хадгалагддаг тул ' +
-        '7 хоногт нэг удаа нөөц файл хадгалаарай (iPhone: «Save to Files» эсвэл Google Drive).'),
-      h('p.small', State.data.backupAt ? '✅ Сүүлийн нөөц: ' + State.data.backupAt : '⚠️ Нөөц файл хараахан хадгалаагүй'),
+      h('p.muted', 'Серверийн нөөцөөс гадна явцаа файл болгож хадгалж болно (iPhone: «Save to Files» эсвэл Google Drive).'),
+      h('p.small', State.data.backupAt ? '✅ Сүүлийн нөөц файл: ' + State.data.backupAt : 'Нөөц файл хадгалаагүй'),
       h('button.btn.btn-primary.btn-block', {
         type: 'button', onclick: () => State.backupFile().then(ok => { if (ok) { toast('💾 Нөөц хадгалагдлаа'); go('#/settings'); } })
       }, '💾 Нөөц файл хадгалах'),
@@ -487,10 +524,5 @@ function viewSettings(view) {
     h('h2.sec', 'Бусад'),
     h('div.card.set',
       h('p.muted', 'Item сан: ' + SRS.learned().length + ' сурсан · нийт контент ' + Content.order.length + ' · XP ' + State.data.xp),
-      h('button.btn.btn-danger.btn-block', {
-        type: 'button', onclick: () => {
-          if (confirm('Бүх явцыг устгах уу? (Буцаах боломжгүй)') && confirm('Үнэхээр итгэлтэй байна уу?')) { State.reset(); applyTheme(); go('#/'); }
-        }
-      }, '🗑 Бүх явцыг устгах'),
       h('p.muted.small', 'Friends & Fun · v' + APP_VERSION)));
 }

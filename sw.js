@@ -1,8 +1,8 @@
 /* sw.js — offline cache. Bump CACHE whenever app files change. */
-const CACHE = 'fge-v11';
+const CACHE = 'fge-v12';
 const SHELL = [
   './', 'index.html', 'style.css', 'manifest.json',
-  'js/util.js', 'js/store.js', 'js/srs.js', 'js/session.js', 'js/views.js', 'js/rank.js', 'js/app.js',
+  'js/util.js', 'js/store.js', 'js/srs.js', 'js/session.js', 'js/views.js', 'js/rank.js', 'js/cloud.js', 'js/app.js',
   'icons/icon-192.png', 'icons/apple-touch-icon.png', 'data/index.json'
 ];
 

@@ -1,0 +1,18 @@
+{
+  "rules": {
+    "scores": {
+      ".read": true,
+      "$uid": {
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "!newData.exists() || (newData.child('name').isString() && newData.child('name').val().length <= 20 && newData.child('xp').isNumber())"
+      }
+    },
+    "backups": {
+      "$id": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        ".validate": "$id.length === 64 && newData.child('d').isString() && newData.child('d').val().length < 5000000 && newData.child('t').isNumber()"
+      }
+    }
+  }
+}

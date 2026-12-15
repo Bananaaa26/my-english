@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.4.0';
+const APP_VERSION = '1.5.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -63,10 +63,14 @@ async function init() {
   route();
   // a new day may start while the app stays open
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) Rank.push().catch(() => {});   // send the latest score when the app is closed
+    if (document.hidden) {                                // the app is being closed: send score + backup now
+      Rank.push().catch(() => {});
+      if (Cloud.dirty) Cloud.push().catch(() => {});
+    }
     else if (!Session.cur) route();
   });
   Rank.schedule(1500);
+  if (State.data.profile.name) Cloud.schedule(6000);    // one fresh server copy per app open
 }
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {

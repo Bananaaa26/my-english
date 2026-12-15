@@ -21,10 +21,14 @@ js/srs.js      SRS (intervals 1→3→7→14→30→60 days, wrong → 1 day), M
 js/session.js  Session engine + question types Q.meaning/reverse/listen/cloze/write/w2/layers, startReview/Endless/Writing
 js/views.js    screens: home, unit, list, settings; startLesson()
                + viewProfile (#/profile; shown first while State.data.profile.name is empty).
-               Profile = name + emoji avatar only; each person uses the app on their OWN phone, progress stays local (no server).
+               Profile = name + emoji avatar only; each person uses the app on their OWN phone (progress local + server backup, see cloud.js).
 js/rank.js     leaderboard #/rank: Firebase Realtime DB via REST (no SDK), anonymous auth (token in localStorage
                "fge_rank_auth"), sends only name/avatar/xp/weekXp/streak/level; DB rules allow writing /scores/<own uid> only.
                Settings toggle settings.rank (off = own row deleted).
+js/cloud.js    automatic server backup: whole progress as one JSON string at /backups/<sha256("fge-backup:"+code)> in the
+               same Firebase DB; secret 12-char recovery code in State.data.cloud.code (Settings shows it; welcome screen and
+               Settings can restore from a code). State.save() → Cloud.schedule() (15 s debounce), flush on app hide.
+               DB rules: firebase-rules.json (paste into Firebase console → Realtime Database → Rules).
 js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules)
                #/rules (viewRules in views.js) explains XP/levels/goal/rank; opened by tapping the header level bar.
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
@@ -119,11 +123,12 @@ Selection rules:
 - Validate JSON (`python -m json.tool file`) and check `in_quote`/`blank` occur in their sentence.
 
 ## Progress state (localStorage "fge_v1")
-`{settings:{theme,newPerDay,sound,rank,autoplay}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal}}, lessons:{"<unit>:<lv>":{best,done,date}}, fav, layered, couple, listenLevel, writings}`.
+`{settings:{theme,newPerDay,sound,rank,autoplay}, cloud:{code,at}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal}}, lessons:{"<unit>:<lv>":{best,done,date}}, fav, layered, couple, listenLevel, writings}`.
 Add new fields with defaults in `defaultState()` — `State.merge` fills them for old saves. Never rename item ids.
 Adding content never deletes progress (it is keyed by item id). Safety: `fge_v1_prev` = copy from the first save of
 each day, used if the main save is unreadable; `navigator.storage.persist()`; Settings → "💾 Нөөц файл хадгалах"
-(share sheet / download, sets `backupAt`) and "📂 Нөөц файлаас сэргээх"; home shows a nudge after 7 days without a backup.
+(share sheet / download, sets `backupAt`) and "📂 Нөөц файлаас сэргээх"; automatic server backup with a recovery code (cloud.js);
+home shows a nudge after 7 days without any backup. There is no "delete all progress" button (removed on the user's request).
 Progress is per origin: if the GitHub username (URL) changes, the user must save a backup file first and restore it on the new URL.
 
 ## Testing
