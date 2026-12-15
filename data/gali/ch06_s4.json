@@ -4,7 +4,7 @@
  "chapter": 6,
  "section": "6.4",
  "title": "6.4 Optimal Monetary Policy",
- "title_mn": "6.4 Оновчтой мөнгөний бодлого (хатуу цалин ба үнэ)",
+ "title_mn": "6.4 Оновчтой мөнгөний бодлого (хөшүүн цалин ба үнэ)",
  "pages": "181–185",
  "terms": [
   {
@@ -74,7 +74,7 @@
    "id": "g-ch06s4-t08",
    "term": "composite inflation",
    "mn": "нийлмэл инфляци",
-   "explain_mn": "Үнэ ба цалингийн инфляцийн жигнэсэн дундаж; хатуу байдал ихтэйд нь их жин өгнө.",
+   "explain_mn": "Үнэ ба цалингийн инфляцийн жигнэсэн дундаж; хөшүүн байдал ихтэйд нь их жин өгнө.",
    "quote": "is a weighted average of price and wage inflation, henceforth referred to as composite inflation, in which the relative weight associated with wage (price) inflation is increasing in the degree of wage (price) rigidities.",
    "in_quote": "composite inflation",
    "page": 184
@@ -140,7 +140,7 @@
     },
     {
      "en": "When both prices and wages are sticky the natural allocation can no longer be attained.",
-     "mn": "Үнэ, цалин хоёулаа хатуу үед байгалийн хуваарилалтад хүрэх боломжгүй болно.",
+     "mn": "Үнэ, цалин хоёулаа хөшүүн үед байгалийн хуваарилалтад хүрэх боломжгүй болно.",
      "added": "When both prices and wages are sticky"
     }
    ]

@@ -179,6 +179,8 @@ function clozeNode(sentence, part, fill) {
 /* ---------- speech ----------
    Natural neural-voice MP3 clips (audio/clips.json, made by scripts/make_audio.py);
    the browser's built-in voice is only a fallback for texts without a clip. */
+const SILENT_WAV = 'data:audio/wav;base64,UklGRnQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YVAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
+
 const Speech = {
   voice: null,
   clips: {},      // text -> mp3 path
@@ -206,6 +208,20 @@ const Speech = {
         .then(b => { if (b) this.blobs[f] = URL.createObjectURL(b); else delete this.blobs[f]; })
         .catch(() => { delete this.blobs[f]; });
     });
+  },
+  // iOS lets an <audio> element play later (outside a tap) only if it first played inside a tap.
+  // Call this from the tap that starts a session, so the first question can speak by itself.
+  unlock() {
+    if (!this.audio) this.audio = new Audio();
+    const a = this.audio;
+    if (a.src && !a.paused) return;
+    a.src = SILENT_WAV;
+    a.play().catch(() => {});
+  },
+  // speak by itself when a question opens (Settings → "Read English aloud")
+  auto(text) {
+    if (State.data.settings.autoplay === false || !text) return;
+    this.say(text, 1);
   },
   say(text, rate) {
     rate = rate || 1;
@@ -279,6 +295,25 @@ function toast(msg, ms) {
   document.body.appendChild(t);
   requestAnimationFrame(() => t.classList.add('show'));
   setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 400); }, ms || 2200);
+}
+
+// Bottom sheet with a question and buttons. buttons: [{label, cls:'primary'|'secondary'|'ghost'|'danger', value}]
+// Resolves with the tapped button's value (null when closed by tapping outside).
+function askSheet(o) {
+  return new Promise(resolve => {
+    const sheet = h('div.sheet', { onclick: e => { if (e.target === sheet) close(null); } },
+      h('div.sheet-card.ask-card', { role: 'dialog', 'aria-modal': 'true' },
+        o.emoji ? h('div.ask-emoji', o.emoji) : null,
+        h('h2', o.title),
+        o.text ? h('p', o.text) : null,
+        o.extra || null,
+        h('div.stack', o.buttons.map(b => h('button.btn.btn-block.btn-' + (b.cls || 'secondary'), {
+          type: 'button', onclick: () => close(b.value)
+        }, b.label)))));
+    function close(v) { sheet.classList.remove('show'); setTimeout(() => sheet.remove(), 250); resolve(v); }
+    document.body.appendChild(sheet);
+    requestAnimationFrame(() => sheet.classList.add('show'));
+  });
 }
 
 function celebrate(title, sub, emoji) {

@@ -19,7 +19,7 @@
   {
    "id": "g-ch01s2-t02",
    "term": "nominal rigidities",
-   "mn": "нэрлэсэн хатуу байдал (үнэ, цалин удаан өөрчлөгдөх)",
+   "mn": "нэрлэсэн хөшүүн байдал (үнэ, цалин удаан өөрчлөгдөх)",
    "explain_mn": "Үнэ, цалин цочролд шууд дасан зохицож чадахгүй байх; мөнгөний бодлого бодит нөлөөтэй байх гол шалтгаан.",
    "quote": "The presence of nominal rigidities and the implied real effects of monetary policy are two distinctive ingredients of New Keynesian models.",
    "in_quote": "nominal rigidities",
@@ -28,8 +28,8 @@
   {
    "id": "g-ch01s2-t03",
    "term": "sticky wages",
-   "mn": "хатуу (удаан өөрчлөгддөг) цалин",
-   "explain_mn": "Нэрлэсэн цалин гэрээ, хэлэлцээрийн улмаас удаан шинэчлэгддэг байх; хөдөлмөрийн зах зээл дээрх нэрлэсэн хатуу байдал.",
+   "mn": "хөшүүн (удаан өөрчлөгддөг) цалин",
+   "explain_mn": "Нэрлэсэн цалин гэрээ, хэлэлцээрийн улмаас удаан шинэчлэгддэг байх; хөдөлмөрийн зах зээл дээрх нэрлэсэн хөшүүн байдал.",
    "quote": "The same kind of friction applies to workers—or the unions that represent them—in the presence of sticky wages.",
    "in_quote": "sticky wages",
    "page": 5
@@ -38,7 +38,7 @@
    "id": "g-ch01s2-t04",
    "term": "natural equilibrium",
    "mn": "байгалийн тэнцвэр",
-   "explain_mn": "Нэрлэсэн хатуу байдал байхгүй (үнэ бүрэн уян) үед бий болох тэнцвэр; урт хугацаанд эдийн засаг үүн рүү буцна.",
+   "explain_mn": "Нэрлэсэн хөшүүн байдал байхгүй (үнэ бүрэн уян) үед бий болох тэнцвэр; урт хугацаанд эдийн засаг үүн рүү буцна.",
    "quote": "In the long run, however, all prices and wages adjust, and the economy reverts back to its natural equilibrium, that is, the equilibrium that would prevail in the absence of nominal rigidities.",
    "in_quote": "natural equilibrium",
    "page": 6
@@ -47,7 +47,7 @@
    "id": "g-ch01s2-t05",
    "term": "menu costs",
    "mn": "цэсийн зардал (үнэ өөрчлөх зардал)",
-   "explain_mn": "Үнэ өөрчлөхөд гардаг жижиг зардал (шинэ үнийн хуудас хэвлэх г.м.); бага ч гэсэн үнийг хатуу болгож чадна.",
+   "explain_mn": "Үнэ өөрчлөхөд гардаг жижиг зардал (шинэ үнийн хуудас хэвлэх г.м.); бага ч гэсэн үнийг хөшүүн болгож чадна.",
    "quote": "The emphasis of much of that work was instead on providing microfoundations, based on the presence of small menu costs, for the stickiness of prices and the resulting monetary non-neutralities.",
    "in_quote": "menu costs",
    "page": 6
@@ -73,8 +73,8 @@
   {
    "id": "g-ch01s2-t08",
    "term": "downward nominal wage rigidity",
-   "mn": "нэрлэсэн цалингийн доош хатуу байдал",
-   "explain_mn": "Пүүсүүд нэрлэсэн цалинг бууруулахаас зайлсхийдэг тул цалин өсөхөөсөө илүү буурахдаа хатуу байх үзэгдэл.",
+   "mn": "нэрлэсэн цалингийн доош хөшүүн байдал",
+   "explain_mn": "Пүүсүүд нэрлэсэн цалинг бууруулахаас зайлсхийдэг тул цалин өсөхөөсөө илүү буурахдаа хөшүүн байх үзэгдэл.",
    "quote": "The multicountry study of Dickens et al. (2007) uncovers evidence of significant downward nominal and real wage rigidities in most of the countries in their sample.",
    "in_quote": "downward nominal",
    "page": 8
@@ -122,7 +122,7 @@
    "pattern": "X makes room for Y",
    "mn": "X нь Y-д боломж (орон зай) нээдэг",
    "example": "Price stickiness makes room for an active role of monetary policy.",
-   "example_mn": "Үнийн хатуу байдал мөнгөний бодлогын идэвхтэй үүрэгт орон зай нээдэг.",
+   "example_mn": "Үнийн хөшүүн байдал мөнгөний бодлогын идэвхтэй үүрэгт орон зай нээдэг.",
    "blank": "makes room for",
    "page": 6
   },
@@ -140,7 +140,7 @@
    "pattern": "It is worth mentioning that ...",
    "mn": "...-ыг дурдах нь зүйтэй",
    "example": "It is worth mentioning that services show the largest degree of price rigidity.",
-   "example_mn": "Үйлчилгээний үнэ хамгийн их хатуу байдгийг дурдах нь зүйтэй.",
+   "example_mn": "Үйлчилгээний үнэ хамгийн их хөшүүн байдгийг дурдах нь зүйтэй.",
    "blank": "It is worth mentioning that",
    "page": 7
   }
@@ -212,7 +212,7 @@
     },
     {
      "en": "That estimated sluggish response of prices to the policy tightening is generally interpreted as evidence of substantial price rigidities.",
-     "mn": "Бодлогын чангаралтад үнийн үзүүлсэн тооцоолсон удаан хариу үйлдлийг ерөнхийдөө үнийн ихээхэн хатуу байдлын нотолгоо гэж тайлбарладаг.",
+     "mn": "Бодлогын чангаралтад үнийн үзүүлсэн тооцоолсон удаан хариу үйлдлийг ерөнхийдөө үнийн ихээхэн хөшүүн байдлын нотолгоо гэж тайлбарладаг.",
      "added": "generally · of substantial price rigidities"
     }
    ]

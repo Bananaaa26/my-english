@@ -1,7 +1,8 @@
-# Friends & Galí English — notes for Claude
+# Friends & Fun (formerly “Friends & Galí English”) — notes for Claude
 
 Personal English-learning PWA for one user (Mongolian speaker, economist, weak listening/speaking).
-UI language: **Mongolian**. Hosted on GitHub Pages. Pure HTML/CSS/JS — **no libraries, no CDN, no build step**.
+UI language: **Mongolian**, except the welcome/profile screen and the leave-session sheet (English, on the user's request;
+the profile name must be English letters A–Z). Hosted on GitHub Pages. Pure HTML/CSS/JS — **no libraries, no CDN, no build step**.
 
 ## Principles (follow in every decision)
 1. Only 3 sources: **Friends**, **Galí (2015)**, **lectures**. Never add outside material.
@@ -13,7 +14,8 @@ UI language: **Mongolian**. Hosted on GitHub Pages. Pure HTML/CSS/JS — **no li
 ## Files
 ```
 index.html, style.css, manifest.json, sw.js, icons/
-js/util.js     DOM helper h(), dates, compareText() word diff, Speech (browser TTS), Sfx, confetti, clipboard
+js/util.js     DOM helper h(), dates, compareText() word diff, Speech (clips/TTS; unlock() in the start tap for iOS,
+               auto() = speak on question open unless settings.autoplay is false), Sfx, askSheet() dialog, confetti, clipboard
 js/store.js    State (localStorage key "fge_v1", export/import) + Content (loads data/, builds item registry)
 js/srs.js      SRS (intervals 1→3→7→14→30→60 days, wrong → 1 day), MODES per kind, Game (XP, levels, streak, goal)
 js/session.js  Session engine + question types Q.meaning/reverse/listen/cloze/write/w2/layers, startReview/Endless/Writing
@@ -117,7 +119,7 @@ Selection rules:
 - Validate JSON (`python -m json.tool file`) and check `in_quote`/`blank` occur in their sentence.
 
 ## Progress state (localStorage "fge_v1")
-`{settings:{theme,newPerDay,sound}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal}}, lessons:{"<unit>:<lv>":{best,done,date}}, fav, layered, couple, listenLevel, writings}`.
+`{settings:{theme,newPerDay,sound,rank,autoplay}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal}}, lessons:{"<unit>:<lv>":{best,done,date}}, fav, layered, couple, listenLevel, writings}`.
 Add new fields with defaults in `defaultState()` — `State.merge` fills them for old saves. Never rename item ids.
 Adding content never deletes progress (it is keyed by item id). Safety: `fge_v1_prev` = copy from the first save of
 each day, used if the main save is unreadable; `navigator.storage.persist()`; Settings → "💾 Нөөц файл хадгалах"

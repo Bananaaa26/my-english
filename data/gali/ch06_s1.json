@@ -29,7 +29,7 @@
    "id": "g-ch06s1-t03",
    "term": "average wage markup",
    "mn": "цалингийн дундаж нэмэгдэл",
-   "explain_mn": "Бодит цалин ба орлуулалтын ахиу нормын (MRS) хоорондох зөрүү; цалин хатуу үед хэлбэлзэнэ.",
+   "explain_mn": "Бодит цалин ба орлуулалтын ахиу нормын (MRS) хоорондох зөрүү; цалин хөшүүн үед хэлбэлзэнэ.",
    "quote": "As a result, the aggregate nominal wage responds sluggishly to shocks, generating inefficient variations in the average wage markup.",
    "in_quote": "average wage markup",
    "page": 164
@@ -113,7 +113,7 @@
    "pattern": "This section lays out X",
    "mn": "Энэ хэсэгт X-ийг дэлгэрүүлэн тайлбарлана",
    "example": "This section lays out a model with sticky wages.",
-   "example_mn": "Энэ хэсэгт хатуу цалинтай загварыг дэлгэрүүлэн тайлбарлана.",
+   "example_mn": "Энэ хэсэгт хөшүүн цалинтай загварыг дэлгэрүүлэн тайлбарлана.",
    "blank": "lays out",
    "page": 163
   },
@@ -122,7 +122,7 @@
    "pattern": "X is introduced in a way analogous to Y",
    "mn": "X-ийг Y-тэй төстэй байдлаар оруулна",
    "example": "Wage rigidity is introduced in a way analogous to price rigidity.",
-   "example_mn": "Цалингийн хатуу байдлыг үнийн хатуу байдалтай төстэйгээр оруулна.",
+   "example_mn": "Цалингийн хөшүүн байдлыг үнийн хөшүүн байдалтай төстэйгээр оруулна.",
    "blank": "in a way analogous to",
    "page": 163
   },

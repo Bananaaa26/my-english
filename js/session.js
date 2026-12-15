@@ -12,6 +12,7 @@ const Session = {
       first: {}, retried: {}, combo: 0, maxCombo: 0, xp: 0, asked: 0, okFirst: 0
     };
     if (opts.type === 'endless' && !this.cur.queue.length) this.cur.queue.push(opts.gen());
+    Speech.unlock();   // we are inside the tap that started the session (iOS)
     if (location.hash !== '#/session') location.hash = '#/session';
     else this.render();
   },
@@ -20,9 +21,24 @@ const Session = {
     if (!this.cur) return go('#/');
     const c = this.cur;
     if (c.opts.type === 'endless' && c.asked > 0) return this.finish();
-    if (c.asked === 0 || confirm('Сешнийг дуусгах уу? Хариулсан бүх зүйл хадгалагдсан.')) {
-      this.cur = null; go('#/');
-    }
+    if (c.asked === 0) { this.cur = null; return go(c.opts.back || '#/'); }
+    const total = c.queue.length, left = Math.max(0, total - c.i);
+    const pct = Math.round(c.i / total * 100);
+    askSheet({
+      emoji: left <= 3 ? '🏁' : '🥺',
+      title: left <= 3 ? 'So close! Just ' + left + ' to go' : 'Leaving already?',
+      text: 'You\'ve answered ' + c.i + ' of ' + total + '. Everything you answered is saved.',
+      extra: h('div.ask-progress',
+        h('div.progress', h('div.progress-bar', { style: 'width:' + pct + '%' })),
+        h('div.ask-stats', h('span', '⭐ +' + c.xp + ' XP'), h('span', '🔥 combo ' + c.combo))),
+      buttons: [
+        { label: '💪 Keep going', cls: 'primary', value: 'stay' },
+        { label: 'End session', cls: 'ghost', value: 'quit' }
+      ]
+    }).then(v => {
+      if (v !== 'quit' || this.cur !== c) return;
+      this.cur = null; go(c.opts.back || '#/');
+    });
   },
 
   render() {
@@ -52,6 +68,7 @@ const Session = {
   renderIntro(ctx) {
     const { item, card, foot } = ctx;
     card.append(h('div.badge.badge-new', 'ШИНЭ'), infoBlock(item, true));
+    if (['friends', 'gali_term', 'gali_pattern', 'lecture'].indexOf(item.kind) >= 0) Speech.auto(cleanSpeak(item.en || ''));
     foot.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => { this.cur.i++; this.render(); } }, 'Ойлголоо ▶'));
   },
 
@@ -86,12 +103,15 @@ const Session = {
     const banner = h('div.fb-banner' + (ok ? '.ok' : '.bad'),
       ok ? ('Зөв! +' + gain + ' XP' + (gain > 10 ? ' 🔥' : '')) : 'Буруу — дараа дахин асууна');
     card.insertBefore(banner, card.firstChild);
-    if (!(extra && extra.noInfo)) card.append(h('div.fb-info', infoBlock(item, false)));
+    let info = null;
+    if (!(extra && extra.noInfo)) card.append(info = h('div.fb-info', infoBlock(item, false)));
     foot.innerHTML = '';
     const next = h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => { c.i++; this.render(); } }, 'Цааш ▶');
     foot.append(next);
     if (c.opts.type === 'endless') foot.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => this.finish() }, 'Дуусгах'));
     setTimeout(() => next.focus({ preventScroll: true }), 50);
+    // bring the explanation into view at once (no manual scrolling); scroll-margin keeps it above the sticky button
+    if (info) setTimeout(() => info.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 120);
     updateHeaderStats();
   },
 
@@ -228,6 +248,7 @@ const Q = {
     const it = ctx.item;
     mc(ctx, h('div', label('Утга нь аль вэ?'), h('div.prompt-en', it.en, speakBtn(cleanSpeak(it.en)))),
       options(it, 'mn'), it.mn, 'mn');
+    if (it.kind !== 'insight' && it.kind !== 'myth') Speech.auto(cleanSpeak(it.en || ''));   // hear the English first
   },
 
   reverse(ctx) {
@@ -434,13 +455,15 @@ function hint(text, open) {
 /* ---------- session starters ---------- */
 function startReview() {
   const due = SRS.due().slice(0, SESSION_MAX);
-  const queue = due.map(id => ({ id, mode: SRS.nextMode(id) }));
-  const room = Math.min(SESSION_MAX - queue.length, SRS.newLeftToday());
+  const blocks = due.map(id => [{ id, mode: SRS.nextMode(id) }]);
+  const room = Math.min(SESSION_MAX - blocks.length, SRS.newLeftToday());
   SRS.newPool().slice(0, Math.max(0, room)).forEach(id => {
-    const kind = Content.get(id).kind;
-    if (NO_INTRO_KINDS.indexOf(kind) < 0) queue.push({ id, intro: true });
-    queue.push({ id, mode: MODES[kind][0] });
+    const kind = Content.get(id).kind, b = [];
+    if (NO_INTRO_KINDS.indexOf(kind) < 0) b.push({ id, intro: true });
+    b.push({ id, mode: MODES[kind][0] });
+    blocks.push(b);
   });
+  const queue = [].concat.apply([], shuffle(blocks));   // a different order every time
   if (!queue.length) { toast('Өнөөдрийн давталт дууссан! ∞ горимоор үргэлжлүүлж болно 👏'); return; }
   State.save();
   Session.start({ title: 'Өнөөдрийн давталт', type: 'review', queue });

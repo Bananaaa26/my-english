@@ -28,8 +28,8 @@
   {
    "id": "g-ch03s2-t03",
    "term": "index of price stickiness (θ)",
-   "mn": "үнийн хатуу байдлын индекс (θ)",
-   "explain_mn": "Үе бүрт үнээ өөрчилж чадахгүй пүүсийн хувь; θ их байх тусам үнэ илүү хатуу.",
+   "mn": "үнийн хөшүүн байдлын индекс (θ)",
+   "explain_mn": "Үе бүрт үнээ өөрчилж чадахгүй пүүсийн хувь; θ их байх тусам үнэ илүү хөшүүн.",
    "quote": "In this context, θ becomes a natural index of price stickiness.",
    "in_quote": "index of price stickiness",
    "page": 55
@@ -92,7 +92,7 @@
    "id": "g-ch03s2-t10",
    "term": "forward-looking price setting",
    "mn": "ирээдүй рүү харсан үнэ тогтоолт",
-   "explain_mn": "Үнэ хатуу үед пүүс зөвхөн өнөөдрийн биш ирээдүйн хүлээгдэж буй ахиу зардлыг харгалзан үнээ тогтоодог.",
+   "explain_mn": "Үнэ хөшүүн үед пүүс зөвхөн өнөөдрийн биш ирээдүйн хүлээгдэж буй ахиу зардлыг харгалзан үнээ тогтоодог.",
    "quote": "Hence, and to the extent that prices are sticky (θ > 0), firms set prices in a forward-looking way.",
    "in_quote": "forward-looking",
    "page": 57

@@ -65,7 +65,7 @@
    "id": "g-ch07s1-t07",
    "term": "natural rate of unemployment",
    "mn": "ажилгүйдлийн байгалийн түвшин",
-   "explain_mn": "Нэрлэсэн цалингийн хатуу байдал байхгүй үеийн ажилгүйдэл; хүссэн цалингийн нэмэгдлээр тодорхойлогдоно.",
+   "explain_mn": "Нэрлэсэн цалингийн хөшүүн байдал байхгүй үеийн ажилгүйдэл; хүссэн цалингийн нэмэгдлээр тодорхойлогдоно.",
    "quote": "In that case the natural rate of unemployment will fluctuate in response to variations in the desired markup",
    "in_quote": "natural rate of unemployment",
    "page": 206
@@ -207,7 +207,7 @@
     },
     {
      "en": "In particular, (10) shows that the presence of market power in the labor market, reflected in the wage markup µw > 0, accounts for the existence of positive unemployment, even in the absence of wage rigidities.",
-     "mn": "Тодруулбал, (10) нь цалингийн хатуу байдал байхгүй үед ч хөдөлмөрийн зах зээл дэх зах зээлийн эрх мэдэл (µw > 0) эерэг ажилгүйдлийг тайлбарладгийг харуулна.",
+     "mn": "Тодруулбал, (10) нь цалингийн хөшүүн байдал байхгүй үед ч хөдөлмөрийн зах зээл дэх зах зээлийн эрх мэдэл (µw > 0) эерэг ажилгүйдлийг тайлбарладгийг харуулна.",
      "added": "In particular, (10) shows that · even in the absence of wage rigidities"
     }
    ]

@@ -19,8 +19,8 @@
   {
    "id": "g-ch06s3-t02",
    "term": "wage stickiness",
-   "mn": "цалингийн хатуу байдал",
-   "explain_mn": "Нэрлэсэн цалин ховор шинэчлэгдэх шинж; θw их байх тусам хатуу.",
+   "mn": "цалингийн хөшүүн байдал",
+   "explain_mn": "Нэрлэсэн цалин ховор шинэчлэгдэх шинж; θw их байх тусам хөшүүн.",
    "quote": "The contribution of wage inflation volatility to the welfare losses is increasing in (i) the elasticity of substitution among labor types (ϵw), (ii) the elasticity of output with respect to labor input 1−α, and (iii) the degree of wage stickiness θw (which is inversely related to λw).",
    "in_quote": "wage stickiness",
    "page": 179
@@ -86,7 +86,7 @@
    "pattern": "X is inversely related to Y",
    "mn": "X нь Y-тэй урвуу хамааралтай",
    "example": "The slope of the Phillips curve is inversely related to price stickiness.",
-   "example_mn": "Филлипсийн муруйн налуу үнийн хатуу байдалтай урвуу хамааралтай.",
+   "example_mn": "Филлипсийн муруйн налуу үнийн хөшүүн байдалтай урвуу хамааралтай.",
    "blank": "inversely related to",
    "page": 179
   },

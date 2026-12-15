@@ -20,7 +20,7 @@
    "id": "g-ch03s3-t02",
    "term": "price dispersion",
    "mn": "үнийн тархалт",
-   "explain_mn": "Пүүсүүдийн үнийн хоорондын ялгаа; үнэ хатуу үед инфляци үүнийг нэмэгдүүлж нөөцийн буруу хуваарилалт үүсгэнэ.",
+   "explain_mn": "Пүүсүүдийн үнийн хоорондын ялгаа; үнэ хөшүүн үед инфляци үүнийг нэмэгдүүлж нөөцийн буруу хуваарилалт үүсгэнэ.",
    "quote": "where dt ≡ … is a measure of price (and, hence, output) dispersion across firms.",
    "in_quote": "dispersion across firms",
    "page": 59
@@ -207,7 +207,7 @@
     },
     {
      "en": "Thus, and in contrast with the baseline classical model analyzed in chapter 2, the presence of sticky prices implies that the equilibrium path of real variables cannot be determined independently of monetary policy.",
-     "mn": "Тиймээс 2-р бүлэгт шинжилсэн сонгодог загвараас ялгаатай нь хатуу үнэ байгаа нь бодит хувьсагчдын тэнцвэрийн замыг мөнгөний бодлогоос хамааралгүйгээр тодорхойлох боломжгүй гэсэн үг.",
+     "mn": "Тиймээс 2-р бүлэгт шинжилсэн сонгодог загвараас ялгаатай нь хөшүүн үнэ байгаа нь бодит хувьсагчдын тэнцвэрийн замыг мөнгөний бодлогоос хамааралгүйгээр тодорхойлох боломжгүй гэсэн үг.",
      "added": "Thus, and in contrast with the baseline classical model analyzed in chapter 2"
     }
    ]

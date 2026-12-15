@@ -287,13 +287,13 @@ function startLesson(key, lv) {
     if (lv === 2) queue = shuffle(ofKind('gali_pattern')).map(id => ({ id, mode: 'cloze' }));
     if (lv === 3) {
       queue = [];
-      ofKind('layered').forEach(id => { queue.push({ id, mode: 'layers' }); queue.push({ id: 'w2:' + id, mode: 'w2' }); });
+      shuffle(ofKind('layered')).forEach(id => { queue.push({ id, mode: 'layers' }); queue.push({ id: 'w2:' + id, mode: 'w2' }); });
       noRetry = true;
     }
     title = 'Galí ' + u.label + ' Lv' + lv;
   } else if (u.type === 'lecture') {
     if (lv === 1) queue = shuffle(ofKind('lecture')).map(id => ({ id, mode: 'meaning' }));
-    if (lv === 2) { queue = ofKind('insight').map(id => ({ id, mode: 'explain' })); noRetry = true; }
+    if (lv === 2) { queue = shuffle(ofKind('insight')).map(id => ({ id, mode: 'explain' })); noRetry = true; }
     if (lv === 3) {
       queue = shuffle(ofKind('insight').filter(id => Content.get(id).steps.length >= 3).map(id => ({ id, mode: 'order' }))
         .concat(ofKind('myth').map(id => ({ id, mode: 'truefalse' }))));
@@ -332,7 +332,19 @@ const AVATARS = ['☕', '🦖', '🦆', '🐣', '🦞', '🍕', '🎸', '🛋️
 function viewProfile(view, first) {
   const pf = State.data.profile;
   let ava = pf.avatar || AVATARS[0];
-  const nameIn = h('input.text-in', { type: 'text', maxlength: 20, placeholder: 'Таны нэр', autocomplete: 'given-name', value: pf.name || '' });
+  const nameIn = h('input.text-in', { type: 'text', maxlength: 20, placeholder: 'e.g. Bayaraa', autocomplete: 'given-name',
+    autocapitalize: 'words', autocorrect: 'off', spellcheck: 'false', lang: 'en', value: pf.name || '' });
+  const nameErr = h('div.name-err', { 'aria-live': 'polite' });
+  // the name is English letters only (it is shown on the shared leaderboard)
+  const LATIN = /^[A-Za-z][A-Za-z .'-]*$/;
+  const checkName = () => {
+    const v = nameIn.value.trim();
+    const bad = v && !LATIN.test(v);
+    nameErr.textContent = bad ? 'Please use English letters only (A–Z)' : '';
+    nameIn.classList.toggle('is-bad', !!bad);
+    return !bad;
+  };
+  nameIn.addEventListener('input', checkName);
   const grid = h('div.ava-grid', AVATARS.map(a => h('button.ava' + (a === ava ? '.on' : ''), {
     type: 'button', 'aria-label': a, onclick: (e) => {
       ava = a;
@@ -341,21 +353,23 @@ function viewProfile(view, first) {
   }, a)));
   function save() {
     const name = nameIn.value.trim().replace(/\s+/g, ' ');
-    if (!name) { nameIn.focus(); toast('Нэрээ бичнэ үү'); return; }
+    if (!name) { nameIn.focus(); toast('Please type your name'); return; }
+    if (!checkName()) { nameIn.focus(); return; }
     pf.name = name; pf.avatar = ava; State.save(); Rank.schedule(0);
-    if (first) toast('👋 Тавтай морил, ' + name + '!', 2600);
+    if (first) toast('👋 Welcome, ' + name + '!', 2600);
     go(first ? '#/' : '#/settings');
   }
   nameIn.addEventListener('keydown', e => { if (e.key === 'Enter') save(); });
 
   view.append(
-    first ? h('div.welcome', h('div.welcome-emoji', '☕'), h('h1.page-title', 'Тавтай морил!'),
-      h('p.muted', 'Нэрээ бичээд, өөрийн дүрсийг сонгоорой. Таны явц зөвхөн энэ утсан дээр, зөвхөн танд хадгалагдана.'))
-      : h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/settings') }, '‹'), h('h1.page-title', '🙂 Профайл')),
+    first ? h('div.welcome', h('div.welcome-emoji', '☕'), h('h1.page-title', 'Welcome to Friends & Fun!'),
+      h('p.muted', 'Type your name in English and pick an avatar.'))
+      : h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Back', onclick: () => go('#/settings') }, '‹'), h('h1.page-title', '🙂 Profile')),
     h('div.card',
-      h('label.small.muted', 'Нэр'), nameIn,
-      h('div.small.muted', 'Дүрс'), grid,
-      h('button.btn.btn-primary.btn-block', { type: 'button', onclick: save }, first ? 'Эхлэх ▶' : '✅ Хадгалах')));
+      h('label.small.muted', 'Your name (English letters)'), nameIn, nameErr,
+      h('div.small.muted', 'Avatar'), grid,
+      h('button.btn.btn-primary.btn-block', { type: 'button', onclick: save }, first ? "Let's go ▶" : '✅ Save')));
+  checkName();
   if (first) setTimeout(() => nameIn.focus(), 300);
 }
 
@@ -435,6 +449,8 @@ function viewSettings(view) {
           h('button.btn-icon', { type: 'button', onclick: () => { s.newPerDay = Math.max(0, s.newPerDay - 5); State.save(); go('#/settings'); } }, '−'),
           h('b', String(s.newPerDay)),
           h('button.btn-icon', { type: 'button', onclick: () => { s.newPerDay = Math.min(50, s.newPerDay + 5); State.save(); go('#/settings'); } }, '+'))),
+      h('div.set-row', h('span', '🔊 Англиар автоматаар уншуулах'),
+        h('button.toggle' + (s.autoplay !== false ? '.on' : ''), { type: 'button', 'aria-pressed': String(s.autoplay !== false), onclick: () => { s.autoplay = s.autoplay === false; State.save(); go('#/settings'); } }, h('span'))),
       h('div.set-row', h('span', 'Дуу (зөв/буруу)'),
         h('button.toggle' + (s.sound ? '.on' : ''), { type: 'button', 'aria-pressed': String(!!s.sound), onclick: () => { s.sound = !s.sound; State.save(); if (s.sound) Sfx.play('ok'); go('#/settings'); } }, h('span')))),
 
@@ -476,5 +492,5 @@ function viewSettings(view) {
           if (confirm('Бүх явцыг устгах уу? (Буцаах боломжгүй)') && confirm('Үнэхээр итгэлтэй байна уу?')) { State.reset(); applyTheme(); go('#/'); }
         }
       }, '🗑 Бүх явцыг устгах'),
-      h('p.muted.small', 'Friends & Galí English · v' + APP_VERSION)));
+      h('p.muted.small', 'Friends & Fun · v' + APP_VERSION)));
 }

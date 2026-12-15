@@ -11,7 +11,7 @@
    "id": "g-ch04s2-t01",
    "term": "distortion",
    "mn": "гажуудал",
-   "explain_mn": "Тэнцвэрийг үр ашигтай хуваарилалтаас хазайлгадаг хүчин зүйл (монополь эрх мэдэл, хатуу үнэ, татвар г.м.).",
+   "explain_mn": "Тэнцвэрийг үр ашигтай хуваарилалтаас хазайлгадаг хүчин зүйл (монополь эрх мэдэл, хөшүүн үнэ, татвар г.м.).",
    "quote": "The basic New Keynesian model developed in chapter 3 is characterized by two distortions, whose implications are worth considering separately.",
    "in_quote": "distortions",
    "page": 100
@@ -65,7 +65,7 @@
    "id": "g-ch04s2-t07",
    "term": "average markup",
    "mn": "дундаж нэмэгдэл",
-   "explain_mn": "Эдийн засгийн бүх пүүсийн нэмэгдлийн дундаж; үнэ хатуу үед цочролоор хэлбэлзэж саадгүй нэмэгдлээс хазайна.",
+   "explain_mn": "Эдийн засгийн бүх пүүсийн нэмэгдлийн дундаж; үнэ хөшүүн үед цочролоор хэлбэлзэж саадгүй нэмэгдлээс хазайна.",
    "quote": "First, the fact that firms do not adjust their prices continuously implies that the economy's average markup will vary over time in response to shocks, and will generally differ from the constant frictionless markup M.",
    "in_quote": "average markup",
    "page": 101

@@ -1,4 +1,4 @@
-# Friends & Galí English
+# Friends & Fun
 
 Friends цуврал, Galí (2015) ном, эдийн засгийн лекцээр англи хэл сурах хувийн апп (PWA).
 Цэвэр HTML/CSS/JavaScript — гадны сан, build алхам байхгүй.

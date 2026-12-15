@@ -4,7 +4,7 @@
  "chapter": 6,
  "section": "6.2",
  "title": "6.2 Equilibrium",
- "title_mn": "6.2 Тэнцвэр (хатуу цалин ба үнэтэй загвар)",
+ "title_mn": "6.2 Тэнцвэр (хөшүүн цалин ба үнэтэй загвар)",
  "pages": "170–177",
  "terms": [
   {
@@ -29,7 +29,7 @@
    "id": "g-ch06s2-t03",
    "term": "natural real wage",
    "mn": "байгалийн бодит цалин",
-   "explain_mn": "Нэрлэсэн хатуу байдал байхгүй үед тогтох бодит цалин; технологийн цочролоор өөрчлөгдөнө.",
+   "explain_mn": "Нэрлэсэн хөшүүн байдал байхгүй үед тогтох бодит цалин; технологийн цочролоор өөрчлөгдөнө.",
    "quote": "is the natural real wage, that is, the real wage that would prevail in the absence of nominal rigidities",
    "in_quote": "natural real wage",
    "page": 171
@@ -122,7 +122,7 @@
    "pattern": "Not surprisingly, ...",
    "mn": "Гайхах зүйлгүй, ...",
    "example": "Not surprisingly, wage rigidity changes the response of real wages.",
-   "example_mn": "Гайхах зүйлгүй, цалингийн хатуу байдал бодит цалингийн хариу урвалыг өөрчилдөг.",
+   "example_mn": "Гайхах зүйлгүй, цалингийн хөшүүн байдал бодит цалингийн хариу урвалыг өөрчилдөг.",
    "blank": "Not surprisingly",
    "page": 175
   },
@@ -163,7 +163,7 @@
     },
     {
      "en": "An implication of that result is that the allocation associated with the equilibrium with flexible prices and wages cannot be attained in the presence of nominal rigidities in both goods and labor markets.",
-     "mn": "Тэр үр дүнгийн нэг үр дагавар нь бараа ба хөдөлмөрийн аль алинд нь нэрлэсэн хатуу байдал байвал уян үнэ, цалинтай тэнцвэрийн хуваарилалтад хүрэх боломжгүй гэдэг.",
+     "mn": "Тэр үр дүнгийн нэг үр дагавар нь бараа ба хөдөлмөрийн аль алинд нь нэрлэсэн хөшүүн байдал байвал уян үнэ, цалинтай тэнцвэрийн хуваарилалтад хүрэх боломжгүй гэдэг.",
      "added": "in the presence of nominal rigidities in both goods and labor markets"
     }
    ]
