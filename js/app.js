@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.8.0';
+const APP_VERSION = '1.9.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;

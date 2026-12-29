@@ -535,3 +535,5 @@ details.hint summary { cursor: pointer; min-height: 44px; display: flex; align-i
 .sp-nav .btn { flex: 1; }
 .sp-nav .btn[disabled] { opacity: .4; }
 @media (prefers-reduced-motion: reduce) { .sp-rec.rec { animation: none; outline: 4px solid var(--bad); outline-offset: 3px; } }
+.part-head { display: flex; align-items: baseline; gap: 8px; margin: 18px 4px 8px; }
+.part-head span { color: var(--muted); font-size: .9rem; }

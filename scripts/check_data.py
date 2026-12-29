@@ -77,8 +77,9 @@ def check_friends(path, d, seen):
     if not tn:
         problems.append(f"{path.name}: no transcript in sources/friends/")
     covers = d.get("covers") or []
-    if len(d["items"]) != 12:
-        problems.append(f"{path.name}: {len(d['items'])} items (want 12)")
+    n = len(d["items"])                             # 12 = basic set, 25–30 = extended set (see CLAUDE.md)
+    if n != 12 and not 25 <= n <= 30:
+        problems.append(f"{path.name}: {n} items (want 12 or 25–30)")
     for x in d["items"]:
         for k in ("id", "phrase", "mn", "en_simple", "quote", "quote_mn", "in_quote", "speaker", "gender"):
             if not x.get(k):
@@ -186,6 +187,7 @@ def check_lecture(path, d, seen):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")        # Windows consoles default to cp1252
     only = sys.argv[1] if len(sys.argv) > 1 else ""
     book = SRC / "gali" / "book.txt"
     book_n = norm(book.read_text(encoding="utf-8")) if book.exists() else None

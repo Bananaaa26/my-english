@@ -93,7 +93,13 @@ Optional `"listening":[{"id":"f-s01e02-h01","line":"real short line (3–12 word
 (wanna/gonna, did you → didja, t → d, dropped h, linking …). `rule` = one id of `data/sounds.json` (10 sound rules, page #/sounds:
 gonna, you, flap, drop, h, link, of, weak, can, coulda). check_data verifies each line is in the transcript and fills `time`;
 make_audio voices it. Traps that occur in the line are useless — leave them out.
-12 items per episode. `in_quote` must occur in `quote` (case-insensitive). `covers` (optional) = later episode codes
+12 items per episode, or an extended set of 25–30 (check_data accepts both). On 2026-12-29 the user said 12 is not enough to follow
+an episode, so S05E19–S06E24 have 27: items 01–12 are the original phrases, 13–27 are words that help to follow the plot (useful
+single words are welcome, not only idioms). Use 27 for new episodes too. Append new items at the end, never reorder: the app
+(`unitParts` in views.js) splits a set of more than 15 into parts, part 1 = first 12, part 2 = the rest, so a lesson stays 5–10 min.
+Lesson keys: `<unit>:<lv>` for part 1 (same as before, so old progress counts) and `<unit>:<lv>:p2` for part 2; an episode
+is "done" when all its parts are done.
+`in_quote` must occur in `quote` (case-insensitive). `covers` (optional) = later episode codes
 that this file also covers (two-part episodes, e.g. s06e15 covers s06e16); the picker opens this unit for them.
 `time` is an approximate "≈mm:ss" written by check_data.py from the quote's position (transcripts have no timestamps).
 Voices (make_audio.py `CHARACTER`): Ross Guy, Joey Andrew, Chandler Brian, Monica Jenny, Rachel Aria, Phoebe Emma;
@@ -134,7 +140,7 @@ section (`data/gali/toc.json`). Tapping a unit that has no data shows the exact 
 "Friends S05E10 нэм" or "Galí Ch2.2 нэм". Unit keys: `friends/s05e10`, `gali/ch02_s2` (file `data/gali/ch02_s2.json`).
 If `sources/friends/sXXeYY.txt` is missing, fetch a public transcript into `sources/friends/` (gitignored) yourself.
 
-- **"Friends S01E02 нэм"** → read `sources/friends/s01e02.txt` (or `.srt` for timestamps) → choose 12 phrases →
+- **"Friends S01E02 нэм"** → read `sources/friends/s01e02.txt` (or `.srt` for timestamps) → choose 27 items (12 key phrases first, then 15 words that help to follow the episode) →
   write `data/friends/s01e02.json` → `python scripts/check_data.py s01e02` → `python scripts/build_index.py` →
   `python scripts/make_audio.py` → commit & push.
 - **"Galí Ch1.2 нэм"** → read that section from `sources/gali/` (book PDF page = book page + 14) →
@@ -171,6 +177,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] Friends Lv4 listening (connected speech, 10 sound rules) for Season 1 — the user asked for Friends only, S1 first
 - [x] 🎧 Замын яриа (v1.7.0): 24 dialogue MP3s for Season 1, player with lock-screen controls — trial, the user may ask for changes
 - [x] 🎙️ Дуудлага (v1.8.0): record & compare with the original, rhythm/intonation picture, optional speech recognition — line keys = item id or `<talk id>#<i>`
+- [x] Extended vocabulary (v1.9.0): 27 items per episode for S05E19–S06E24 + two-part lessons; S01 and S05E01–E18 still have 12
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file
