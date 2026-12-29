@@ -70,7 +70,7 @@ const Session = {
     const q = c.queue[c.i], item = Content.get(q.id);
     Speech.prefetch([cleanSpeak(item.en || ''), item.quote, item.example, item.full, item.key]);
     const card = h('div.card.q-card.slide-in');
-    const foot = h('div.s-foot');
+    const foot = h('div.s-foot' + (c.opts.type === 'endless' ? '.two' : ''));   // two buttons after an answer: keep their room free
     const page = c.pages[c.i] = { card, foot, done: false };
     view.append(top, card, foot);
     const ctx = { q, item, card, foot, page, done: (ok, extra) => this.answer(q, item, ok, ctx, extra) };
@@ -136,17 +136,24 @@ const Session = {
     card.classList.add('answered', ok ? 'is-ok' : 'is-bad');
     const banner = h('div.fb-banner' + (ok ? '.ok' : '.bad'),
       ok ? ('Зөв! +' + gain + ' XP' + (gain > 10 ? ' 🔥' : '')) : 'Буруу — дараа дахин асууна');
-    // the explanation goes to the top of the card; in choice questions it takes the place of the prompt,
-    // so the answer buttons stay where they are
-    const info = extra && extra.noInfo ? null : h('div.fb-info', infoBlock(item, false));
-    if (info && ctx.body) ctx.body.replaceChildren(banner, info);
-    else card.prepend(banner, info || '');
+    // the explanation goes to the top of the card. In choice questions it fills the area above the word,
+    // so the word and the answer buttons stay exactly where they are
+    const info = extra && extra.noInfo ? null : h('div.fb-info', infoBlock(item, false, ctx.skip));
+    if (info && ctx.above) {
+      const a = ctx.above, was = ctx.main.offsetHeight, room = parseFloat(getComputedStyle(a).minHeight) || 0;
+      a.replaceChildren(banner, info); a.scrollTop = 0;
+      if (ctx.onAnswer) ctx.onAnswer();
+      // a filled-in sentence may need one more line: take it from the room above, not from the answers
+      a.style.minHeight = Math.max(80, room - (ctx.main.offsetHeight - was)) + 'px';   // (0 when removed)
+      const more = () => a.classList.toggle('more', a.scrollHeight - a.scrollTop - a.clientHeight > 4);   // fades out while there is more to scroll
+      a.addEventListener('scroll', more, { passive: true }); more();
+    } else card.prepend(banner, info || '');
     foot.innerHTML = '';
     const next = h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => { c.i++; this.render(); } }, 'Цааш ▶');
     foot.append(next);
     if (c.opts.type === 'endless') foot.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => this.finish() }, 'Дуусгах'));
     setTimeout(() => next.focus({ preventScroll: true }), 50);
-    setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 60);   // the explanation is at the top
+    if (!ctx.above) setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 60);   // the explanation is at the top
     // Lv1: after choosing the meaning, hear the word inside its sentence
     const ex = item.quote || item.example;
     if (q.mode === 'meaning' && ex) setTimeout(() => { if (this.cur === c && c.pages[c.i] === ctx.page) Speech.auto(ex); }, 450);
@@ -179,8 +186,9 @@ const Session = {
         stat('+' + c.xp, 'XP'),
         stat(c.maxCombo, 'хамгийн урт combo')));
     view.append(card);
-    if (o.onFinish) o.onFinish(view, c);
     const btns = h('div.stack');
+    const nx = o.next && o.next();
+    if (nx) btns.append(nextLevelButton(o.unit, nx, card));
     if (o.type === 'review') {
       const left = SRS.todayCount();
       if (left > 0) btns.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: startReview }, '▶ Дахиад (' + left + ' үлдсэн)'));
@@ -192,8 +200,30 @@ const Session = {
   }
 };
 
+/* "▶ Lv3 · …" after a finished level. A level not done yet opens by itself after a few seconds, unless the user
+   has already gone somewhere else; `anchor` = an element of the page the button belongs to. */
+const NEXT_WAIT = 4;   // seconds: long enough to see the score
+function nextLevelButton(u, L, anchor) {
+  const text = '▶ Lv' + L.no + ' · ' + L.ico + ' ' + L.name;
+  const btn = h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => openLevel(u, L) }, text);
+  if (levelRec(u, L.lv).done) return btn;
+  let left = NEXT_WAIT;
+  const stay = h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => stop() }, 'Энд үлдэх');
+  const stop = () => { clearInterval(timer); btn.textContent = text; stay.remove(); };
+  const paint = () => { btn.textContent = text + ' (' + left + ')'; };
+  const timer = setInterval(() => {
+    if (!anchor.isConnected) return clearInterval(timer);
+    if (--left > 0) return paint();
+    clearInterval(timer); openLevel(u, L);
+  }, 1000);
+  paint();
+  return h('div.stack', btn, stay);
+}
+
 /* ---------- info shown in intro cards & after answers ---------- */
-function infoBlock(it, big) {
+// skip: {word, quote} = leave out what already stands above the answers
+function infoBlock(it, big, skip) {
+  skip = skip || {};
   const box = h('div.info' + (big ? '.big' : ''));
   if (it.kind === 'w2') {
     box.append(h('div.info-en', it.en, speakBtn(it.en)), h('div.info-mn', it.mn), h('div.info-src', it.src));
@@ -224,14 +254,14 @@ function infoBlock(it, big) {
     return box;
   }
   const quote = it.quote || it.example;
-  box.append(h('div.info-en', quote ? h('span.word-tap', { onclick: () => Speech.say(quote, 1) }, it.en) : it.en, speakBtn(cleanSpeak(it.en))),
-    h('div.info-mn', it.mn));
+  if (!skip.word) box.append(h('div.info-en', quote ? h('span.word-tap', { onclick: () => Speech.say(quote, 1) }, it.en) : it.en, speakBtn(cleanSpeak(it.en))));
+  box.append(h('div.info-mn', it.mn));
   if (it.en_simple) box.append(h('div.info-simple', '= ' + it.en_simple));
   if (it.explain_mn) box.append(h('div.info-simple', it.explain_mn));
   if (it.tip_mn && big) box.append(h('div.info-tip', '💡 ' + it.tip_mn));
   if (quote) {
-    box.append(h('div.info-quote', '“' + quote + '”', speakBtn(quote)));
-    if (it.quote_mn || it.example_mn) box.append(h('div.info-quote-mn', it.quote_mn || it.example_mn));
+    if (!skip.quote) box.append(h('div.info-quote', '“' + quote + '”', speakBtn(quote)));
+    if (it.quote_mn || it.example_mn) box.append(h('div.info-quote-mn', it.quote_mn || it.example_mn, skip.quote ? speakBtn(quote) : null));
     if (it.speaker) box.append(h('div.info-src', '— ' + it.speaker + (it.time ? ' · ' + it.time : '')));
     else if (it.page) box.append(h('div.info-src', 'Galí, p.' + it.page));
   }
@@ -269,10 +299,12 @@ function clozeParts(it) {
   return { sentence: it.quote, part: it.in_quote, mn: it.quote_mn || null, field: 'in_quote' };
 }
 
-/* ---------- multiple choice ---------- */
-function mc(ctx, prompt, opts, answer, cls) {
+/* ---------- multiple choice ----------
+   main = the word or sentence asked about: right above the answers, and it never moves.
+   above = everything that belongs to it (question, example, translation); after the answer the explanation is there. */
+function mc(ctx, above, main, opts, answer, cls) {
   const { card } = ctx;
-  card.append(ctx.body = h('div.q-body', prompt));   // prompt in the middle, answers at the bottom (thumb reach)
+  card.append(ctx.above = h('div.q-above', above), ctx.main = h('div.q-main', main));
   const list = h('div.options');
   let locked = false;
   opts.forEach(text => {
@@ -289,48 +321,55 @@ function mc(ctx, prompt, opts, answer, cls) {
   card.append(list);
 }
 
+// a sentence with the studied phrase highlighted
+function markPart(sentence, part) {
+  const i = part ? sentence.toLowerCase().indexOf(part.toLowerCase()) : -1;
+  if (i < 0) return h('span', sentence);
+  return h('span', sentence.slice(0, i), h('b.talk-hl', sentence.slice(i, i + part.length)), sentence.slice(i + part.length));
+}
+
 function label(text) { return h('div.q-label', text); }
 
 /* ---------- question types ---------- */
 const Q = {
   meaning(ctx) {
     const it = ctx.item;
-    // tap the word → its English sentence appears below and is read aloud
-    const ex = it.quote || it.example, exBox = h('div.word-ex');
-    const word = ex ? h('span.word-tap', {
-      role: 'button', onclick: () => { exBox.textContent = '“' + ex + '”'; Speech.say(ex, 1); }
-    }, it.en) : it.en;
-    mc(ctx, h('div', label('Утга нь аль вэ?'), h('div.prompt-en', word, speakBtn(cleanSpeak(it.en))),
-      ex ? exBox : null, ex ? h('div.word-hint', '👆 Үгийг дарвал өгүүлбэрээр нь уншина') : null),
+    // its English sentence stands above the word; tapping the word or the sentence reads the sentence aloud
+    const ex = it.quote || it.example, say = { role: 'button', onclick: () => Speech.say(ex, 1) };
+    ctx.skip = { word: true };
+    mc(ctx, [label('Утга нь аль вэ?'), ex ? h('div.word-ex', say, '“', markPart(ex, it.in_quote), '”') : null],
+      h('div.prompt-en', ex ? h('span.word-tap', say, it.en) : it.en, speakBtn(cleanSpeak(it.en))),
       options(it, 'mn'), it.mn, 'mn');
     if (it.kind !== 'insight' && it.kind !== 'myth') Speech.auto(cleanSpeak(it.en || ''));   // hear the English first
   },
 
   reverse(ctx) {
     const it = ctx.item;
-    mc(ctx, h('div', label('Англиар аль нь вэ?'), h('div.prompt-mn', it.mn)), options(it, 'en'), it.en);
+    mc(ctx, label('Англиар аль нь вэ?'), h('div.prompt-mn', it.mn), options(it, 'en'), it.en);
   },
 
   listen(ctx) {
     const it = ctx.item, text = cleanSpeak(it.en);
     let rate = 1;
     const play = (r) => { rate = r || rate; Speech.say(text, rate); };
-    const prompt = h('div.listen-box', label('Сонсоод аль нь болохыг сонго'),
+    const prompt = h('div.listen-box',
       h('button.play-big', { type: 'button', 'aria-label': 'Тоглуулах', onclick: () => play() }, '🔊'),
       h('div.speed',
         h('button.chip', { type: 'button', onclick: () => play(0.7) }, '🐢 0.7x'),
         h('button.chip', { type: 'button', onclick: () => play(1) }, '1.0x')));
-    mc(ctx, prompt, options(it, 'en'), it.en);
+    ctx.onAnswer = () => ctx.main.remove();   // the explanation has its own sound buttons
+    mc(ctx, label('Сонсоод аль нь болохыг сонго'), prompt, options(it, 'en'), it.en);
     play(1);   // inside the tap that opened the question, so iOS allows sound
   },
 
   cloze(ctx) {
     const it = ctx.item, c = clozeParts(it);
     if (!c.sentence || !c.part) return Q.meaning(ctx);
-    const prompt = h('div', label('Хоосон зайг нөх'), h('div.prompt-quote', clozeNode(c.sentence, c.part)));
-    if (c.mn) prompt.append(h('div.prompt-tr', c.mn));   // Lv3: the translation is always visible
-    else if (it.page) prompt.append(h('div.info-src', 'Galí, p.' + it.page));
-    mc(ctx, prompt, options(it, c.field), c.part);
+    const box = h('div.prompt-quote', clozeNode(c.sentence, c.part));
+    ctx.skip = { quote: true };               // the sentence itself stays: only its blank is filled in
+    ctx.onAnswer = () => box.replaceChildren(markPart(c.sentence, c.part));
+    mc(ctx, [label('Хоосон зайг нөх'),        // the translation is always visible, above the sentence
+      c.mn ? h('div.prompt-tr', c.mn) : it.page ? h('div.info-src', 'Galí, p.' + it.page) : null], box, options(it, c.field), c.part);
   },
 
   write(ctx) {
@@ -503,7 +542,7 @@ Object.assign(Q, {
   }
 });
 
-/* ---------- Friends Lv4: listen to a real line and rebuild it ---------- */
+/* ---------- Friends listening level: listen to a real line and rebuild it ---------- */
 // word tiles: no punctuation; lower case except I/I'm…, names used to address someone ("Ross,") and words inside the line
 function lineTiles(line) {
   return line.replace(/[—–]/g, ' ').split(/\s+/).filter(Boolean).map((w, i, all) => {

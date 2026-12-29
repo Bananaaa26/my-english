@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.10.0';
+const APP_VERSION = '1.11.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -24,6 +24,7 @@ function route() {
   document.body.classList.toggle('in-session', inSession);
   if (inSession) { if (Session.cur) return Session.render(); return go('#/'); }
   if (Session.cur) Session.cur = null;            // left a session with the back button
+  Talks.only = hash.indexOf('#/talk/') === 0;
   Talks.view = null;                              // the player redraws itself on #/talks
   Speak.leave();                                  // stop recording / playback of 🎙️
   view.innerHTML = '';
@@ -34,6 +35,7 @@ function route() {
   else if (hash === '#/profile') viewProfile(view, false);
   else if (hash === '#/rules') viewRules(view);
   else if (hash === '#/sounds') viewSounds(view);
+  else if ((m = hash.match(/^#\/talk\/(.+)$/))) viewTalks(view, decodeURIComponent(m[1]));   // one talk = a level of its episode
   else if ((m = hash.match(/^#\/talks(?:\/(.+))?$/))) viewTalks(view, m[1] ? decodeURIComponent(m[1]) : null);
   else if ((m = hash.match(/^#\/speak(?:\/(.+))?$/))) viewSpeak(view, m[1] ? decodeURIComponent(m[1]) : null);
   else if ((m = hash.match(/^#\/rank(\/all)?$/))) viewRank(view, m[1] ? 'all' : 'week');
@@ -76,7 +78,7 @@ async function init() {
     if (Session.cur) {
       if (!(dir > 0 ? Session.back() : Session.forward()) && dir > 0) toast('Энэ бол эхний асуулт');
     } else if (location.hash.indexOf('#/speak/') === 0 && Speak.view) Speak.goLine(Speak.i - dir);
-    else if (location.hash.indexOf('#/talks/') === 0 && dir > 0) go(Talks.back);
+    else if (/^#\/talks?\//.test(location.hash) && dir > 0) go(Talks.backTo(Talks.view && Talks.view.id));
   });
   route();
   // a new day may start while the app stays open

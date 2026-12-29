@@ -12,7 +12,8 @@ const Talks = {
   loading: null,
   audio: null,
   cur: null,          // talk id in the player
-  back: '#/',         // where ‹ leads: the episode page when the talk was opened as its Lv5
+  only: false,        // the open page is #/talk/<id> = a level of its episode: only this talk, nothing about the others
+  single: false,      // the talk playing was started there: no next talk after it, the next level opens instead
   auto: true,         // play the next talk when one ends
   view: null,         // DOM refs of the player while #/talks is open
 
@@ -39,6 +40,9 @@ const Talks = {
     if (!u || !this.audioIdx[t.id]) return false;
     return !!State.data.opened[t.unit] || u.itemIds.some(id => State.data.items[id]);
   },
+  onPage() { return /^#\/talks?(\/|$)/.test(location.hash); },
+  // where ‹ leads
+  backTo(id) { const t = this.only && this.get(id); return t ? '#/u/' + t.unit : '#/'; },
   playable() { return this.list.filter(t => this.open(t)); },
 
   ensureAudio() {
@@ -67,6 +71,7 @@ const Talks = {
   play(id, at) {
     const t = this.get(id), A = this.audioIdx[id];
     if (!t || !A) return;
+    if (this.onPage()) this.single = this.only;
     const a = this.ensureAudio();
     if (Speech.audio) Speech.audio.pause();
     if ('speechSynthesis' in window) speechSynthesis.cancel();
@@ -93,11 +98,12 @@ const Talks = {
   toggle() {
     const a = this.ensureAudio();
     if (!this.cur) return;
+    if (this.onPage()) this.single = this.only;
     if (a.paused) { a.playbackRate = State.data.settings.talkRate || 1; a.play().catch(() => {}); } else a.pause();
   },
   // next / previous talk among the open ones
   step(dir) {
-    const L = this.playable(), i = L.findIndex(t => t.id === this.cur);
+    const L = this.single ? [] : this.playable(), i = L.findIndex(t => t.id === this.cur);
     const t = L[i + dir];
     if (t) this.play(t.id, 0); else if (dir < 0 && this.audio) this.audio.currentTime = 0;
   },
@@ -113,6 +119,12 @@ const Talks = {
     }
     r.last = d;
     State.save();
+    if (this.single) {
+      this.paint(); this.setState('none');
+      // the talk page of the episode is still open → on to the next level
+      if (this.only && this.view && this.view.id === id) this.view.done();
+      return;
+    }
     const L = this.playable(), i = L.findIndex(t => t.id === id);
     if (this.auto && L[i + 1]) this.play(L[i + 1].id, 0);
     else { this.paint(); this.setState('none'); }
@@ -161,24 +173,30 @@ function talkText(s) {
 
 /* ---------- #/talks and #/talks/<id> ---------- */
 function viewTalks(view, id) {
-  view.append(h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go(Talks.back) }, '‹'),
+  view.append(h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go(Talks.backTo(id)) }, '‹'),
     h('div', h('div.page-kicker', '🎧 Сонсгол'), h('h1.page-title', 'Замын яриа'))));
   const wait = h('div.loading', h('div.spinner'), 'Ачаалж байна…');
   view.append(wait);
   Talks.load().then(() => {
     wait.remove();
-    if (location.hash.indexOf('#/talks') !== 0) return;
+    if (!Talks.onPage()) return;
     talksBody(view, id);
   }, () => { wait.textContent = '⚠️ Яриануудыг ачаалж чадсангүй. Интернэтээ шалгана уу.'; });
 }
 
 function talksBody(view, id) {
+  Talks.view = null;
+  if (Talks.only) {                                 // opened from the episode: this talk and its own people, no list
+    const one = Talks.get(id);
+    if (!one || !Talks.audioIdx[id]) return go('#/');
+    view.append(talkPlayer(one), castCard('👥 Энэ ярианд', one.book.cast, one.lines.map(l => l[0])));
+    return;
+  }
   const open = Talks.playable();
   const t = Talks.get(id) || Talks.get(Talks.cur) || Talks.get(State.data.talkLast) || open[0];
-  Talks.view = null;
   if (!open.length) {
     view.append(h('div.card', h('p', 'Үзсэн ангийн хэллэгүүдээр зохиосон богино ярианууд энд гарна.'),
-      h('p.muted', 'Эхлээд Friends 1-р улирлын нэг ангийг нээгээд Lv1-ээ хийгээрэй. Тэгэхэд тэр ангийн яриа нээгдэнэ.'),
+      h('p.muted', 'Эхлээд Friends 1-р улирлын нэг ангийг нээгээд Lv1-ийг нь хийгээрэй. Тэгэхэд тэр ангийн яриа нээгдэнэ.'),
       h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => go('#/pick/friends/1') }, '🎬 1-р улирал')));
   }
   if (t && Talks.open(t)) view.append(talkPlayer(t));
@@ -200,11 +218,13 @@ function talksBody(view, id) {
         h('span.talk-s', badge)));
     });
   });
-  const cast = Talks.books[0] && Talks.books[0].cast;
-  if (cast) {
-    view.append(h('h2.sec', '👥 Дүрүүд'),
-      h('div.card.talk-cast', Object.keys(cast).filter(k => k !== 'Man' && k !== 'Woman').map(k => h('div', h('b', k), ' — ', cast[k].mn))));
-  }
+  if (Talks.books[0]) view.append(castCard('👥 Дүрүүд', Talks.books[0].cast));
+}
+
+// who is who; names = only these people
+function castCard(title, cast, names) {
+  const ks = Object.keys(cast || {}).filter(k => k !== 'Man' && k !== 'Woman' && (!names || names.indexOf(k) >= 0));
+  return ks.length ? h('div', h('h2.sec', title), h('div.card.talk-cast', ks.map(k => h('div', h('b', k), ' — ', cast[k].mn)))) : '';
 }
 
 function talkPlayer(t) {
@@ -266,19 +286,27 @@ function talkPlayer(t) {
     h('div.tp-kicker', 'Яриа ' + t.n + ' · ' + unitLabel(t.unit)),
     h('div.tp-title', t.title), h('div.page-sub', t.title_mn),
     h('div.tp-ctrl',
-      h('button.btn-icon', { type: 'button', 'aria-label': 'Өмнөх', onclick: () => isCurNow() ? Talks.step(-1) : null }, '⏮'),
+      Talks.only ? null : h('button.btn-icon', { type: 'button', 'aria-label': 'Өмнөх', onclick: () => isCurNow() ? Talks.step(-1) : null }, '⏮'),
       h('button.btn-icon', { type: 'button', 'aria-label': '10 секунд буцах', onclick: () => { if (isCurNow()) a.currentTime = Math.max(0, a.currentTime - 10); } }, '↺'),
       playBtn,
       h('button.btn-icon', { type: 'button', 'aria-label': '10 секунд урагш', onclick: () => { if (isCurNow()) a.currentTime += 10; } }, '↻'),
-      h('button.btn-icon', { type: 'button', 'aria-label': 'Дараагийн', onclick: () => isCurNow() ? Talks.step(1) : Talks.play(t.id, 0) }, '⏭')),
+      Talks.only ? null : h('button.btn-icon', { type: 'button', 'aria-label': 'Дараагийн', onclick: () => isCurNow() ? Talks.step(1) : Talks.play(t.id, 0) }, '⏭')),
     track, h('div.tp-row', time, speed),
     h('div.tp-parts', parts),
     h('p.small.muted.tp-help', '1 бүтэн яриа → 2 асуулт (хариулах завсартай) → 3 мөр бүрийн дараа өөрөө давтах → 4 дахин бүтэн. Дэлгэц түгжээтэй байсан ч тоглоно.'),
-    h('div.set-row', h('span', '⏭ Дараагийн яриаг автоматаар'), autoBtn),
+    Talks.only ? null : h('div.set-row', h('span', '⏭ Дараагийн яриаг автоматаар'), autoBtn),
     h('div.q-label', 'Хэр ойлгосон бэ?'), rateRow);
 
-  Talks.view = { id: t.id, bar, time, playBtn, parts, lines, box, lineNow: null };
+  // as a level of the episode: once heard to the end, the next level opens (or its button stands here)
+  const nextBox = h('div.talk-next'), u = Content.unit(t.unit);
+  const showNext = () => { const nx = Talks.only && nextLevel(u, 5); if (nx) nextBox.replaceChildren(nextLevelButton(u, nx, nextBox)); };
+  if (Talks.only && r && r.n) {
+    const nx = nextLevel(u, 5);
+    if (nx) nextBox.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => openLevel(u, nx) }, '▶ Lv' + nx.no + ' · ' + nx.ico + ' ' + nx.name));
+  }
+
+  Talks.view = { id: t.id, bar, time, playBtn, parts, lines, box, lineNow: null, done: showNext };
   setTimeout(() => Talks.paint(), 0);
-  const speakBtn2 = h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { Speak.back = '#/talks/' + t.id; go('#/speak/' + encodeURIComponent('t:' + t.id)); } }, '🎙️ Энэ яриаг мөр мөрөөр дуудаж давтах');
-  return h('div', card, speakBtn2, showBtn, box);
+  const speakBtn2 = h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { Speak.back = location.hash; go('#/speak/' + encodeURIComponent('t:' + t.id)); } }, '🎙️ Энэ яриаг мөр мөрөөр дуудаж давтах');
+  return h('div', card, nextBox, speakBtn2, showBtn, box);
 }

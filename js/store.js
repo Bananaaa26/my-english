@@ -126,7 +126,7 @@ const HIDDEN_TYPES = ['gali', 'lecture'];
 const Content = {
   units: [],        // [{key, type, label, title, data, itemIds}]
   galiToc: null,    // data/gali/toc.json: every chapter & section (for the picker)
-  sounds: null,     // data/sounds.json: the 10 sound rules of spoken English (Friends Lv4)
+  sounds: null,     // data/sounds.json: the 10 sound rules of spoken English (Friends listening level)
   items: {},        // id -> item
   order: [],        // ids in content order
 
@@ -155,7 +155,7 @@ const Content = {
         push(Object.assign({ kind: 'friends', unit: u.key, en: x.phrase }, x));
         this.add({ id: 'w2:' + x.id, kind: 'w2', unit: u.key, base: x.id, en: x.quote, mn: x.quote_mn, src: 'Friends · ' + x.speaker });
       });
-      // Lv4 listening: real short lines of the episode (hear → rebuild → see how it really sounds)
+      // listening level: real short lines of the episode (hear → rebuild → see how it really sounds)
       (d.listening || []).forEach(x => push(Object.assign({ kind: 'hear', unit: u.key, en: x.line }, x)));
     } else if (u.type === 'gali') {
       (d.terms || []).forEach(x => push(Object.assign({ kind: 'gali_term', unit: u.key, en: x.term }, x)));

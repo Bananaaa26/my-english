@@ -13,7 +13,7 @@ const MODES = {
   lecture: ['meaning', 'listen', 'reverse'],
   insight: ['explain', 'order'],      // lecture logic card: explain it, then put the steps in order
   myth: ['truefalse'],
-  hear: ['dictate']                   // Friends Lv4 listening line: hear it, rebuild it
+  hear: ['dictate']                   // Friends listening line: hear it, rebuild it
 };
 const MODE_SKILL = { meaning: 'read', reverse: 'read', cloze: 'read', layers: 'read', explain: 'read', order: 'read', truefalse: 'read', listen: 'listen', dictate: 'listen', write: 'write', w2: 'write', speak: 'speak' };
 // kinds that enter the bank automatically as "new" in the daily review

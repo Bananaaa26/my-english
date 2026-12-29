@@ -1,7 +1,8 @@
-/* speak.js — 🎙️ "Дуудлага" (Friends Lv6 «Хэлэх»): hear a line, say it after the speaker, and if you like record it and
-   listen to yourself. The original and your own recording each have their own button; nothing plays by itself.
-   (The first version also drew a rhythm/intonation picture, coloured the stressed words and played both in a row;
-   the user found that confusing and asked to remove it, 2026-12-29.)
+/* speak.js — 🎙️ "Дуудлага" (the last level of a Friends episode, «Хэлэх»): hear a line, say it after the speaker, and if you
+   like record it and listen to yourself. The original and your own recording each have their own button; nothing plays by itself.
+   The words are coloured by stress, with a legend for this very line (sayHow), and a picture shows the loudness hills (rhythm)
+   and pitch dots (intonation) of both. The colours and the picture were removed in v1.10.0 because nothing explained them,
+   and came back with explanations in v1.11.0 on the user's request; the "original → mine" autoplay stays out.
    Lines come from what the user already studied (no new material):
      u:<unit key>  Friends episode (Lv4 lines + quotes) · Galí section (sentences) · lecture (key sentences)
      t:<talk id>   🎧 Замын яриа dialogue (lines cut out of the talk MP3 by its marks)
@@ -10,6 +11,64 @@
 'use strict';
 
 const SPEAK_XP = 2;   // per line rated, once per line per day
+
+/* ---------- sentence stress (approximate, from word class) ----------
+   Content words (nouns, verbs, adjectives, adverbs, negatives, wh-words) are stressed;
+   function words are weak and short. The last stressed word of a clause carries the main stress. */
+const WEAK_WORDS = new Set(('a an the and but or nor if as than that to of in on at for from with by into onto about ' +
+  'is am are was were be been being do does did have has had will would shall should can could may might must ' +
+  'i me my you your he him his she her it its we us our they them their ' +
+  "i'm you're he's she's it's we're they're i've you've we've they've i'll you'll he'll she'll it'll we'll they'll " +
+  "i'd you'd he'd she'd we'd they'd that's there's there let's " +
+  'gonna wanna gotta lemme gimme ya just so some').split(/\s+/));
+// these are strong again at the end of a clause ("Yes, I am." "Do you?")
+const AUX_WORDS = new Set('is am are was were be been do does did have has had will would shall should can could may might must'.split(' '));
+const H_WEAK = new Set(['he', 'him', 'his', 'her', 'have', 'has', 'had']);
+
+function stressWords(text) {
+  const words = String(text).replace(/\*/g, '').split(/\s+/).filter(Boolean);
+  const info = words.map(w => {
+    const core = w.toLowerCase().replace(/[‘’ʼ`]/g, "'").replace(/^[^a-z0-9']+|[^a-z0-9']+$/g, '').replace(/^'+|'+$/g, '');
+    const end = /[.!?…]["”’)]*$/.test(w) ? 2 : /[,;:—–"”)]$/.test(w) ? 1 : 0;   // 2 = sentence end, 1 = pause
+    let weak = WEAK_WORDS.has(core) && !/n't$/.test(core);
+    if (weak && end && AUX_WORDS.has(core)) weak = false;
+    return { w, core, end, weak: weak || !core };
+  });
+  let last = -1;
+  info.forEach((x, i) => {
+    if (!x.weak && /[a-z]/.test(x.core) && !/^[(\[]/.test(x.w)) last = i;
+    if ((x.end === 2 || i === info.length - 1) && last >= 0) { info[last].nuc = true; last = -1; }
+  });
+  info.forEach((x, i) => {
+    const nx = info[i + 1];
+    if (!nx || x.end || !x.core) return;
+    const vowel = /^[aeiou]/.test(nx.core) && !/^(one|once|use|used|uses|using|usual|unit|univers|union|unique|euro)/.test(nx.core);
+    const silentH = /^(hour|honest|honor|honour)/.test(nx.core);
+    const hDrop = H_WEAK.has(nx.core) && /[bcdfgklmnprstvxz]$/.test(x.core);   // tell him → «тэлим»
+    x.link = vowel || silentH || hDrop;
+  });
+  return info;
+}
+
+function stressNodes(text) {
+  return stressWords(text).map(x => [
+    h('span' + (x.weak ? '.sw-weak' : '.sw-strong') + (x.nuc ? '.sw-nuc' : ''), x.w),
+    x.link ? h('span.sw-link', '‿') : ' '
+  ]);
+}
+
+// how to say this line: what each colour means, with the words of the line itself
+function sayHow(text) {
+  const W = stressWords(text), clean = w => w.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g, '');
+  const list = f => W.filter(f).map(x => clean(x.w)).filter((w, i, a) => w && a.indexOf(w) === i).join(', ');
+  const links = W.map((x, i) => x.link ? clean(x.w) + '‿' + clean(W[i + 1].w) : null).filter(Boolean).join(', ');
+  const row = (mark, how, words) => words ? h('div.say-row', h('span.say-mark', mark), h('span', how, ': ', h('b', words))) : null;
+  return h('div.say-how', h('div.q-label', '🗣 Ингэж хэлнэ'),
+    row(h('span.sw-nuc.sw-strong', 'Улбар шар'), 'хамгийн хүчтэй, дуугаа өргөж хэл', list(x => x.nuc)),
+    row(h('span.sw-strong', 'Тод'), 'хүчтэй, уртавтар', list(x => !x.weak && !x.nuc)),
+    row(h('span.sw-weak', 'Саарал'), 'сул, богино, хурдан', list(x => x.weak)),
+    row(h('span.sw-link', '‿'), 'завсаргүй холбож', links));
+}
 
 /* ---------- audio helpers ---------- */
 function decodeAudio(ctx, ab) {
@@ -50,6 +109,136 @@ function cutSound(snd, t0, t1) {
   return { sr: snd.sr, data: d.slice(Math.max(0, s * win - pad), Math.min(d.length, (e + 1) * win + pad)) };
 }
 
+/* Loudness (10 ms frames) and pitch (autocorrelation, 70–400 Hz) of a sound.
+   → {dur, env, max, st (semitones from the speaker's own median; NaN = no voice), range, gaps} */
+function analyzeSound(snd) {
+  const k = Math.max(1, Math.round(snd.sr / 12000)), sr = snd.sr / k;
+  const n = Math.floor(snd.data.length / k), x = new Float32Array(n);
+  for (let i = 0; i < n; i++) { let s = 0; for (let j = 0; j < k; j++) s += snd.data[i * k + j]; x[i] = s / k; }
+  const hop = Math.round(sr * 0.01), W = Math.round(sr * 0.03);
+  const minLag = Math.floor(sr / 400), maxLag = Math.ceil(sr / 70);
+  const F = Math.max(1, Math.floor((n - W - maxLag) / hop));
+  const env = new Float32Array(F), f0 = new Float32Array(F);
+  let max = 0;
+  for (let f = 0; f < F; f++) {
+    let s = 0; const o = f * hop;
+    for (let i = o; i < o + W; i++) s += x[i] * x[i];
+    env[f] = Math.sqrt(s / W); if (env[f] > max) max = env[f];
+  }
+  if (!max) return null;
+  // trim silence at both ends
+  let a = 0, b = F - 1;
+  while (a < F && env[a] < max * 0.06) a++;
+  while (b > a && env[b] < max * 0.06) b--;
+  const nsdf = new Float32Array(maxLag + 1);
+  for (let f = a; f <= b; f++) {
+    if (env[f] < max * 0.12) continue;
+    const o = f * hop;
+    let e0 = 0; for (let i = o; i < o + W; i++) e0 += x[i] * x[i];
+    let best = 0;
+    for (let lag = minLag; lag <= maxLag; lag++) {
+      let r = 0, e1 = 0;
+      for (let i = o; i < o + W; i++) { const y = x[i + lag]; r += x[i] * y; e1 += y * y; }
+      nsdf[lag] = 2 * r / (e0 + e1 || 1);
+      if (nsdf[lag] > best) best = nsdf[lag];
+    }
+    if (best < 0.6) continue;
+    // first peak close to the best one (avoids octave errors)
+    for (let lag = minLag + 1; lag < maxLag; lag++) {
+      if (nsdf[lag] >= best * 0.9 && nsdf[lag] >= nsdf[lag - 1] && nsdf[lag] >= nsdf[lag + 1]) { f0[f] = sr / lag; break; }
+    }
+  }
+  // smooth: median of 5, drop voiced runs shorter than 40 ms
+  const sm = new Float32Array(F);
+  for (let f = a; f <= b; f++) {
+    if (!f0[f]) continue;
+    const w = [];
+    for (let j = f - 2; j <= f + 2; j++) if (j >= 0 && j < F && f0[j]) w.push(f0[j]);
+    w.sort((p, q) => p - q); sm[f] = w[w.length >> 1];
+  }
+  for (let f = a; f <= b;) {
+    if (!sm[f]) { f++; continue; }
+    let g = f; while (g <= b && sm[g]) g++;
+    if (g - f < 4) for (let j = f; j < g; j++) sm[j] = 0;
+    f = g;
+  }
+  let voiced = []; for (let f = a; f <= b; f++) if (sm[f]) voiced.push(sm[f]);
+  voiced.sort((p, q) => p - q);
+  const med0 = voiced.length ? voiced[voiced.length >> 1] : 0;
+  if (med0) {
+    voiced = [];
+    for (let f = a; f <= b; f++) {
+      if (!sm[f]) continue;
+      if (sm[f] > med0 * 1.75) sm[f] /= 2; else if (sm[f] < med0 * 0.57) sm[f] *= 2;
+      voiced.push(sm[f]);
+    }
+    voiced.sort((p, q) => p - q);
+  }
+  const med = voiced.length ? voiced[voiced.length >> 1] : 0;
+  const L = b - a + 1, envT = new Float32Array(L), st = new Float32Array(L), sts = [];
+  for (let f = a; f <= b; f++) {
+    envT[f - a] = env[f] / max;
+    st[f - a] = sm[f] && med ? 12 * Math.log2(sm[f] / med) : NaN;
+    if (!isNaN(st[f - a])) sts.push(st[f - a]);
+  }
+  sts.sort((p, q) => p - q);
+  const range = sts.length > 10 ? sts[Math.floor(sts.length * 0.9)] - sts[Math.floor(sts.length * 0.1)] : 0;
+  // pauses inside the speech: ≥ 250 ms quiet
+  let gaps = 0, run = 0;
+  for (let i = 0; i < L; i++) { if (envT[i] < 0.05) run++; else { if (run >= 25) gaps++; run = 0; } }
+  return { dur: L * 0.01, env: envT, st, range, gaps, voiced: voiced.length };
+}
+
+function drawCompare(canvas, A, B) {
+  const dpr = window.devicePixelRatio || 1, W = canvas.clientWidth || 320, rowH = 74, gap = 10, H = rowH * 2 + gap;
+  canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); canvas.style.height = H + 'px';
+  const c = canvas.getContext('2d');
+  c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
+  const css = getComputedStyle(document.documentElement), v = k => css.getPropertyValue(k).trim();
+  const cols = [v('--primary'), v('--accent')], bg = v('--card2'), muted = v('--muted');
+  const dur = Math.max(A ? A.dur : 0, B ? B.dur : 0) || 1;
+  [[A, 'Эх'], [B, 'Таных']].forEach(([X, name], r) => {
+    const y0 = r * (rowH + gap);
+    c.fillStyle = bg; c.beginPath();
+    if (c.roundRect) c.roundRect(0, y0, W, rowH, 10); else c.rect(0, y0, W, rowH);
+    c.fill();
+    c.font = '700 12px -apple-system, Segoe UI, Roboto, sans-serif';
+    c.fillStyle = muted;
+    c.fillText(name + (X ? ' · ' + X.dur.toFixed(1) + ' с' : ''), 8, y0 + 15);
+    if (!X) { c.fillText(r ? '🎙️ бичлэг хийгээрэй' : 'ачаалж байна…', 8, y0 + rowH / 2 + 8); return; }
+    const sx = (W - 8) / dur, base = y0 + rowH - 4;
+    // loudness hills
+    c.beginPath(); c.moveTo(4, base);
+    for (let i = 0; i < X.env.length; i++) c.lineTo(4 + i * 0.01 * sx, base - Math.sqrt(X.env[i]) * (rowH - 22));
+    c.lineTo(4 + X.env.length * 0.01 * sx, base); c.closePath();
+    c.globalAlpha = 0.3; c.fillStyle = cols[r]; c.fill(); c.globalAlpha = 1;
+    // pitch dots (±9 semitones around the speaker's middle)
+    c.fillStyle = cols[r];
+    const mid = y0 + rowH / 2 + 6, half = (rowH - 24) / 2;
+    for (let i = 0; i < X.st.length; i++) {
+      if (isNaN(X.st[i])) continue;
+      const y = mid - Math.max(-1, Math.min(1, X.st[i] / 9)) * half;
+      c.beginPath(); c.arc(4 + i * 0.01 * sx, y, 2, 0, 6.3); c.fill();
+    }
+  });
+}
+
+// short tips from the two pictures
+function compareTips(A, B) {
+  if (B.dur < 0.3) return ['🤫 Таны дуу бараг сонсогдсонгүй. Утсандаа ойртоод дахин бичээрэй.'];
+  const tips = [];
+  const r = B.dur / A.dur;
+  if (r > 1.3) tips.push('🐢 Таных эх дуунаас ' + r.toFixed(1) + ' дахин удаан. Саарал (сул) үгсийг богино, хурдан хэлээрэй.');
+  else if (r < 0.8) tips.push('⚡ Таных арай хурдан (' + r.toFixed(1) + '×). Тод үгсээ хүчтэй, урт хэлээрэй.');
+  else tips.push('👍 Хурд ойролцоо (' + r.toFixed(1) + '×).');
+  if (B.gaps > A.gaps + 1) tips.push('✂️ Та дундуур нь ' + B.gaps + ' удаа зогссон (эх нь ' + A.gaps + '). ‿ тэмдэгтэй газруудыг холбож, нэг амьсгаагаар хэлээрэй.');
+  if (A.range > 3 && B.voiced > 20) {
+    if (B.range < A.range * 0.6) tips.push('📉 Аялга хэт тэгш (таных ' + Math.round(B.range) + ', эх нь ' + Math.round(A.range) + ' хагас ая). Улбар шар үгэн дээр дуугаа өргөөрэй.');
+    else tips.push('🎵 Аялгын өргөн ойролцоо (' + Math.round(B.range) + ' / ' + Math.round(A.range) + ' хагас ая). Цэгүүдийн хэлбэр (дээш/доош) адил эсэхийг хараарай.');
+  }
+  return tips;
+}
+
 /* ---------- sets and lines ---------- */
 const isApple = /iP(hone|ad|od)/.test(navigator.userAgent) ||
   (/Safari/.test(navigator.userAgent) && !/Chrome|Chromium|Android|Edg/.test(navigator.userAgent));
@@ -57,7 +246,7 @@ const isApple = /iP(hone|ad|od)/.test(navigator.userAgent) ||
 function speakUnitLines(u) {
   const d = u.data, L = [];
   if (u.type === 'friends') {
-    (d.listening || []).forEach(x => L.push({ key: x.id, en: x.line, mn: x.mn, who: x.speaker, src: 'Lv4 мөр', sounds: x.sounds, tip: x.tip_mn, clip: x.line }));
+    (d.listening || []).forEach(x => L.push({ key: x.id, en: x.line, mn: x.mn, who: x.speaker, src: 'Сонсголын мөр', sounds: x.sounds, tip: x.tip_mn, clip: x.line }));
     (d.items || []).forEach(x => L.push({ key: x.id, en: x.quote, mn: x.quote_mn, who: x.speaker, src: 'Ишлэл · ' + x.phrase, clip: x.quote }));
   } else if (u.type === 'gali') {
     (d.layered || []).forEach(x => L.push({ key: x.id, en: x.full, mn: x.layers[x.layers.length - 1].mn, src: 'Galí · p.' + x.page, clip: x.full }));
@@ -105,9 +294,9 @@ const Speak = {
   set: null, i: 0,
   audio: null, dctx: null,
   back: '#/speak', // where ‹ leads: the episode page when opened as its Lv6
-  orig: {},        // line key -> Promise<{url, dur}>
+  orig: {},        // line key -> Promise<{url, dur, an}>
   talks: {},       // talk id -> Promise (decodes the whole talk once and cuts every line)
-  mine: {},        // line key -> {url}
+  mine: {},        // line key -> {url, an}
   heard: {},       // line key -> {text, res}
   rec: null,       // {mr, stream, timer, tick, line, cancel}
   sr: null,        // speech recognition while listening
@@ -157,13 +346,17 @@ const Speak = {
     v.btnMine.classList.toggle('on', which === 'mine');
   },
 
-  // the original sound of a line: {url, dur in seconds}
+  // the original sound of a line: {url, dur in seconds, an: analyzeSound()}
   origFor(line) {
     if (this.orig[line.key]) return this.orig[line.key];
     if (line.talk) { this.loadTalk(line.talk); return this.orig[line.key] || Promise.reject(new Error('talk')); }
     const f = Speech.clips[line.clip.trim()];
     const p = this.orig[line.key] = fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.arrayBuffer(); })
-      .then(ab => ({ url: URL.createObjectURL(new Blob([ab], { type: 'audio/mpeg' })), dur: ab.byteLength / 6000 }));   // clips are 48 kbit/s
+      .then(ab => {
+        const o = { url: URL.createObjectURL(new Blob([ab], { type: 'audio/mpeg' })), dur: ab.byteLength / 6000, an: null };   // clips are 48 kbit/s
+        const ctx = this.decoder();
+        return ctx ? decodeAudio(ctx, ab).then(b => { o.an = analyzeSound(toMono(b)); return o; }, () => o) : o;
+      });
     p.catch(() => { delete this.orig[line.key]; });
     return p;
   },
@@ -175,7 +368,7 @@ const Speak = {
     lines.forEach(l => {
       const p = this.orig[l.key] = whole.then(snd => {
         const piece = cutSound(snd, l.seg[0], l.seg[1]);
-        return { url: URL.createObjectURL(wavBlob(piece)), dur: piece.data.length / piece.sr };
+        return { url: URL.createObjectURL(wavBlob(piece)), dur: piece.data.length / piece.sr, an: analyzeSound(piece) };
       });
       p.catch(() => { delete this.orig[l.key]; });
     });
@@ -187,7 +380,7 @@ const Speak = {
     if (this.rec) return;
     const f = !line.talk && Speech.clips[line.clip.trim()];
     const o = this.orig[line.key];
-    if (f && !o) { this.play(f, rate, 'orig'); this.origFor(line).catch(() => {}); return; }
+    if (f && !o) { this.play(f, rate, 'orig'); this.origFor(line).then(() => this.paintPics(line)).catch(() => {}); return; }
     this.origFor(line).then(x => this.play(x.url, rate, 'orig'), () => toast('📡 Эх дууг ачаалж чадсангүй — интернэтээ шалгана уу'));
   },
   playMine(line) {
@@ -248,8 +441,12 @@ const Speak = {
   gotRec(line, blob) {
     const old = this.mine[line.key];
     if (old) URL.revokeObjectURL(old.url);
-    this.mine[line.key] = { url: URL.createObjectURL(blob) };
+    const m = this.mine[line.key] = { url: URL.createObjectURL(blob), an: null, busy: true };
     if (this.view && this.view.line === line) this.paintLine();
+    const ctx = this.decoder();
+    (ctx ? blob.arrayBuffer().then(ab => decodeAudio(ctx, ab)) : Promise.reject(new Error('no decoder')))
+      .then(b => { m.an = analyzeSound(toMono(b)); }, () => { m.fail = true; })
+      .then(() => { m.busy = false; this.paintPics(line); });
     const r = this.lineRec(line, true);
     r.n = (r.n || 0) + 1; State.save();
   },
@@ -354,10 +551,11 @@ const Speak = {
     });
     const kids = [];
     kids.push(h('div.sp-kicker', h('span', line.src + (line.who ? ' · ' + line.who : '')), h('span', (this.i + 1) + ' / ' + s.lines.length)));
-    kids.push(h('div.sp-text', { lang: 'en' }, line.en));
+    kids.push(h('div.sp-text', { lang: 'en' }, stressNodes(line.en)));
     if (line.sounds) kids.push(h('div.sounds-like.small', '👂 Ингэж сонсогдоно: ' + line.sounds));
     if (line.tip) kids.push(h('div.sp-tip', line.tip));
     if (line.mn) kids.push(h('div.sp-mn', line.mn));
+    kids.push(sayHow(line.en));
 
     const rate = State.data.settings.speakRate || 1;
     v.btnOrig = h('button.sp-btn', { type: 'button', onclick: () => this.playOrig(line, State.data.settings.speakRate || 1) }, '▶ Эх дуу');
@@ -372,6 +570,13 @@ const Speak = {
     v.btnMine = h('button.sp-btn', { type: 'button', onclick: () => this.playMine(line) }, '▶ Өөрийнхөө бичлэгийг сонсох');
     v.btnMine.disabled = !this.mine[line.key];
     kids.push(h('div.sp-row', v.btnOrig, speed), v.btnRec, h('div.sp-row', v.btnMine));
+
+    // the picture of both sounds
+    v.canvas = h('canvas.sp-canvas', { role: 'img', 'aria-label': 'Эх дуу болон таны бичлэгийн хэмнэл, аялгын зураг' });
+    v.tips = h('div.sp-tips');
+    kids.push(h('div.sp-pic', h('div.q-label', '📈 Дууны зураг'), v.canvas,
+      h('div.sp-legend', h('span', '⛰ Толгод = дууны хүч: өндөр газар нь өргөлттэй үг'), h('span', '•• Цэг = аялга: дээшилбэл дуу өргөгдөж, доошилбол буурна')),
+      v.tips));
 
     // speech recognition
     v.heardBox = h('div.sp-heard');
@@ -399,7 +604,27 @@ const Speak = {
 
     v.card.replaceChildren(...kids);
     this.paintRec();
-    this.origFor(line).catch(() => {});   // get the sound ready
+    this.paintPics(line);
+    this.origFor(line).then(() => this.paintPics(line)).catch(() => {
+      if (this.view && this.view.line === line) v.tips.replaceChildren(h('div', '📡 Эх дууг ачаалж чадсангүй — интернэтээ шалгана уу.'));
+    });
+  },
+  paintPics(line) {
+    const v = this.view;
+    if (!v || v.line !== line) return;
+    const m = this.mine[line.key];
+    const draw = (A) => {
+      if (!this.view || this.view.line !== line) return;
+      drawCompare(v.canvas, A, m && m.an);
+      const tips = [];
+      if (m && m.busy) tips.push('⏳ Таны бичлэгийг шинжилж байна…');
+      else if (m && m.fail) tips.push('🙈 Энэ утсан дээр бичлэгийн зургийг гаргаж чадсангүй. Хоёр бичлэгээ ээлжлэн сонсоод чихээрээ харьцуулаарай.');
+      else if (m && m.an && A) tips.push(...compareTips(A, m.an));
+      else if (!m) tips.push('Дээд зураг = эх дуу. 🎙️ Бичиж авбал доор нь таны зураг гарна: толгод, цэгийн хэлбэр нь төстэй байвал сайн.');
+      v.tips.replaceChildren(...tips.map(t => h('div', t)));
+    };
+    const o = this.orig[line.key];
+    if (o) o.then(x => draw(x.an), () => draw(null)); else draw(null);
   }
 };
 
@@ -413,9 +638,11 @@ function viewSpeak(view, key) {
     h('div.q-label', 'Яаж хийх вэ'),
     h('ol',
       h('li', '▶ Эх дууг сонс (удаанаар бол 🐢 0.75×).'),
-      h('li', 'Дагаад чангаар хэл. Хэдэн ч удаа давтаж болно.'),
-      h('li', 'Хүсвэл 🎙️ бичиж аваад өөрийгөө сонс.'),
-      h('li', 'Өөрийгөө үнэлээд дараагийн мөр рүү.'))));
+      h('li', 'Өнгийг нь дагаж чангаар хэл: ', h('span.sw-nuc.sw-strong', 'улбар шар'), ' = хамгийн хүчтэй, ', h('span.sw-strong', 'тод'), ' = хүчтэй, урт, ',
+        h('span.sw-weak', 'саарал'), ' = сул, богино, ', h('span.sw-link', '‿'), ' = холбож.'),
+      h('li', 'Хүсвэл 🎙️ бичиж аваад өөрийгөө сонсож, дууны зургаа эхтэй нь харьцуул.'),
+      h('li', 'Өөрийгөө үнэлээд дараагийн мөр рүү.')),
+    h('p.small.muted', 'ℹ️ Өнгийг үгийн төрлөөр нь ойролцоогоор тавьсан. Эргэлзвэл эх дуундаа итгээрэй.')));
 
   const last = (State.data.speakLast || '').split('|')[0];
   const wait = h('div.loading', h('div.spinner'), 'Ачаалж байна…');
@@ -475,10 +702,13 @@ function viewSpeakSet(view, key) {
     const chips = s.lines.map((l, i) => h('button.chip.sp-chip', { type: 'button', onclick: () => Speak.goLine(i) }, String(i + 1)));
     const card = h('div.card.sp-card');
     view.append(h('div.chips.sp-chips', chips), card,
-      h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go(s.back) }, s.back.indexOf('#/talks') === 0 ? '🎧 Яриаг сонсох' : '📺 Хэсэг рүү буцах'));
+      h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go(Speak.back.indexOf('#/talk') === 0 ? Speak.back : s.back) }, s.back.indexOf('#/talks') === 0 ? '🎧 Яриаг сонсох' : '📺 Хэсэг рүү буцах'));
     Speak.view = { card, chips, line: null };
     if (s.lines[0].talk) Speak.loadTalk(s.lines[0].talk).catch(() => {});
     Speak.paintLine();
+    // redraw the picture when the phone turns
+    const re = () => { if (Speak.view && Speak.view.line) Speak.paintPics(Speak.view.line); else window.removeEventListener('resize', re); };
+    window.addEventListener('resize', re);
     const on = chips[start]; if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest', inline: 'center' });
   }, () => { wait.textContent = '⚠️ Ачаалж чадсангүй. Интернэтээ шалгана уу.'; });
 }

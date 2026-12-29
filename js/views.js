@@ -59,7 +59,7 @@ function viewHome(view) {
       h('span.tile-ico', '∞'),
       h('span', h('b', 'Төгсгөлгүй горим'), h('br'), h('span.muted.small', 'Сурсан бүхнээ хүссэн хэрээрээ давт')),
       h('span.chev', '›')),
-    h('button.card.talk-home', { type: 'button', onclick: () => { Talks.back = '#/'; go('#/talks'); } },
+    h('button.card.talk-home', { type: 'button', onclick: () => go('#/talks') },
       h('span.tile-ico', '🎧'),
       h('span', h('b', 'Замын яриа'), h('br'), h('span.muted.small', 'Үзсэн ангиудын хэллэгээр зохиосон яриа — замдаа сонс')),
       h('span.chev', '›')),
@@ -106,15 +106,15 @@ function goalRow(ico, text, done) {
 }
 
 function unitCard(u) {
-  const levels = u.type === 'friends' ? [1, 3].concat(hasHear(u) ? 4 : [], talkOf(u) ? 5 : []) : [1, 2, 3];
+  const levels = unitLevels(u).filter(L => !L.locked && L.needs !== 'speak');
   const learned = u.itemIds.filter(id => State.data.items[id]).length;
   return h('button.card.unit-card', { type: 'button', onclick: () => go('#/u/' + u.key) },
     h('div.unit-label', u.label),
     h('div.unit-body',
       h('div.unit-title', u.title),
-      h('div.unit-meta', levels.map(lv => {
-        const L = levelRec(u, lv);
-        return h('span.lv-dot' + (L.done ? '.done' : ''), 'Lv' + lv + (L.done ? ' ' + (lv === 5 ? '✓' : L.best + '%') : ''));
+      h('div.unit-meta', levels.map(x => {
+        const L = levelRec(u, x.lv);
+        return h('span.lv-dot' + (L.done ? '.done' : ''), 'Lv' + x.no + (L.done ? ' ' + (x.needs === 'talk' ? '✓' : L.best + '%') : ''));
       }), h('span.unit-count', learned + '/' + u.itemIds.length))),
     h('div.chev', '›'));
 }
@@ -129,10 +129,35 @@ function recentUnits(type, n) {
     .slice(0, n).map(x => x.u);
 }
 
-// the 🎧 dialogue written from this episode's phrases (Friends Lv5), if there is one
+// the 🎧 dialogue written from this episode's phrases (level key 5), if there is one
 function talkOf(u) { const t = Talks.list.find(x => x.unit === u.key); return t && Talks.audioIdx[t.id] ? t : null; }
 
 function friendsIds(u) { return u.itemIds.filter(id => Content.get(id).kind === 'friends'); }
+
+/* The levels an episode really has, numbered 1, 2, 3 … without gaps (`no` = the number on the screen; `lv` = the fixed key
+   progress is saved under, never renumber it). Listening exists only in Season 1, the talk only where one was written. */
+function unitLevels(u) {
+  return (LEVELS[u.type] || [])
+    .filter(L => L.needs === 'hear' ? hasHear(u) : L.needs === 'talk' ? !!talkOf(u) : true)
+    .map((L, i) => Object.assign({}, L, { no: i + 1 }));
+}
+function levelNo(u, lv) { const L = unitLevels(u).find(x => x.lv === lv); return L ? L.no : lv; }
+
+// what opens by itself after a level: Lv1 and Lv2 (in any order) → Lv3 → Lv4 → …
+function nextLevel(u, lv) {
+  if (!u || u.type !== 'friends') return null;
+  const L = unitLevels(u), i = L.findIndex(x => x.lv === lv);
+  if (i < 0) return null;
+  if (i < 2) return L.slice(0, 2).find(x => !levelRec(u, x.lv).done) || L[2] || null;
+  return L[i + 1] || null;
+}
+
+function openLevel(u, L) {
+  if (L.locked) return toast('🔒 ' + L.locked + '-д нэмэгдэнэ');
+  if (L.needs === 'talk') return go('#/talk/' + talkOf(u).id);
+  if (L.needs === 'speak') { Speak.back = '#/u/' + u.key; return go('#/speak/' + encodeURIComponent('u:' + u.key)); }
+  startLesson(u.key, L.lv);
+}
 
 /* Result of one level: {done, best} or {done: false, part: '12/27'}.
    S05E19–S06 once had their 27 phrases in two parts (keys "<unit>:<lv>" and "<unit>:<lv>:p2"): a first part done
@@ -160,14 +185,7 @@ function unitDone(key, levels) {
   const u = Content.unit(key);
   return !!u && levels.every(lv => levelRec(u, lv).done);
 }
-const FRIENDS_DONE = [1, 3];   // levels that make an episode "done" in the picker
-
-// Season 1 goes straight to Lv4 (the user knows its words; the point there is catching them by ear)
-function openEpisode(u) {
-  if (u.data.season !== 1 || !hasHear(u)) return go('#/u/' + u.key);
-  State.data.opened[u.key] = Date.now(); State.save();
-  startLesson(u.key, 4);
-}
+const FRIENDS_DONE = [1, 3];   // level keys (shown as Lv1, Lv2) that make an episode "done" in the picker
 
 /* ---------- pickers: any Friends episode, any Galí section ---------- */
 const FRIENDS_SEASONS = [24, 24, 25, 24, 24, 25, 24, 24, 24, 18];   // 236 episodes
@@ -191,8 +209,7 @@ function viewPickFriends(view, season) {
     }, 'S' + s));
   });
   view.append(chips);
-  view.append(h('p.muted.small', 'Нил ягаан = бэлэн · ногоон = Lv1, Lv3 дууссан · саарал = хараахан нэмэгдээгүй' +
-    (season === 1 ? '. Дугаар дээр дарвал Lv4 (сонсгол) шууд нээгдэнэ, бусад түвшин нь доорх картуудад.' : '')));
+  view.append(h('p.muted.small', 'Нил ягаан = бэлэн · ногоон = Lv1, Lv2 дууссан · саарал = хараахан нэмэгдээгүй'));
   const grid = h('div.ep-grid');
   for (let e = 1; e <= FRIENDS_SEASONS[season - 1]; e++) {
     const code = 's' + pad2(season) + 'e' + pad2(e);
@@ -203,7 +220,7 @@ function viewPickFriends(view, season) {
     const cls = !u ? '.none' : unitDone(key, FRIENDS_DONE) ? '.done' : '.avail';
     grid.append(h('button.ep' + cls, {
       type: 'button', 'aria-label': label,
-      onclick: () => u ? openEpisode(u) : notReady(label, 'Friends ' + label + ' нэм')
+      onclick: () => u ? go('#/u/' + u.key) : notReady(label, 'Friends ' + label + ' нэм')
     }, h('span.ep-n', 'E' + e), u ? h('span.ep-t', unitDone(key, FRIENDS_DONE) ? '✓' : '▶') : null));
   }
   view.append(grid);
@@ -250,7 +267,7 @@ function notReady(label, cmd) {
 
 /* ---------- unit page ---------- */
 const LEVELS = {
-  friends: [   // no Lv2 (hear → choose the phrase): removed on the user's request; the other numbers stay as they know them
+  friends: [   // lv = key of the saved progress (2 was removed), not the number shown: see unitLevels()
     { lv: 1, name: 'Мэдэх', desc: 'Хэллэг → монгол утга (4 сонголт)', ico: '💡' },
     { lv: 3, name: 'Контекст', desc: 'Ангид гарсан өгүүлбэрт хоосон зай нөхөх', ico: '🎬' },
     { lv: 4, name: 'Сонсож ойлгох', desc: 'Ангийн жинхэнэ мөрийг сонсоод үгсээр бүрдүүлэх → яг яаж сонсогддогийг мэдэх', ico: '🎧', needs: 'hear' },
@@ -286,22 +303,14 @@ function viewUnit(view, key) {
         d.source ? h('div.page-sub.small', '📄 ' + d.source) : null)),
     h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => go('#/list/' + key) }, '📖 Жагсаалтыг харах'));
 
-  (LEVELS[u.type] || []).forEach(L => {
-    const rec = levelRec(u, L.lv), talk = L.needs === 'talk' ? talkOf(u) : null;
-    const soon = L.needs === 'hear' && !hasHear(u) ? '🎧 Одоогоор зөвхөн 1-р улиралд байгаа'
-      : L.needs === 'talk' && !talk ? '🚶 Энэ ангийн яриаг хараахан зохиогоогүй байна'
-      : L.locked ? '🔒 ' + L.locked + '-д нэмэгдэнэ' : null;
-    const open = () => {
-      if (soon) return toast(soon);
-      if (talk) { Talks.back = '#/u/' + key; return go('#/talks/' + talk.id); }
-      if (L.needs === 'speak') { Speak.back = '#/u/' + key; return go('#/speak/' + encodeURIComponent('u:' + key)); }
-      startLesson(key, L.lv);
-    };
-    view.append(h('button.card.level-card' + (soon ? '.locked' : '') + (rec.done ? '.done' : ''), { type: 'button', onclick: open },
+  unitLevels(u).forEach(L => {
+    const rec = levelRec(u, L.lv);
+    view.append(h('button.card.level-card' + (L.locked ? '.locked' : '') + (rec.done ? '.done' : ''), { type: 'button', onclick: () => openLevel(u, L) },
       h('div.level-ico', L.ico),
-      h('div.level-body', h('div.level-name', 'Lv' + L.lv + ' · ' + L.name), h('div.level-desc', L.desc)),
-      h('div.level-state', soon ? '🔒' : rec.done ? (L.needs === 'talk' || L.needs === 'speak' ? '✓' : rec.best + '%') : rec.part || '▶')));
+      h('div.level-body', h('div.level-name', 'Lv' + L.no + ' · ' + L.name), h('div.level-desc', L.desc)),
+      h('div.level-state', L.locked ? '🔒' : rec.done ? (L.needs === 'talk' || L.needs === 'speak' ? '✓' : rec.best + '%') : rec.part || '▶')));
   });
+  if (u.type === 'friends' && !talkOf(u)) view.append(h('p.muted.small', '🚶 Энэ ангийн «Замын яриа»-г хараахан зохиогоогүй байна.'));
   if (hasHear(u)) view.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/sounds') }, '👂 Ярианы 10 дууны дүрэм'));
   if (u.type !== 'friends') {
     view.append(h('button.card.level-card', { type: 'button', onclick: () => { Speak.back = '#/u/' + key; go('#/speak/' + encodeURIComponent('u:' + key)); } },
@@ -314,7 +323,7 @@ function viewUnit(view, key) {
     const favId = State.data.fav[key], fav = favId && Content.get(favId);
     view.append(h('div.card.fav',
       h('div.q-label', '⭐ Хамгийн таалагдсан хэллэг'),
-      fav ? h('div.fav-phrase', fav.phrase) : h('div.muted', 'Lv3-ийн дараа сонгоно'),
+      fav ? h('div.fav-phrase', fav.phrase) : h('div.muted', 'Одоогоор сонгоогүй'),
       h('button.btn.btn-ghost', { type: 'button', onclick: () => favPicker(view, key) }, fav ? 'Солих' : 'Сонгох')),
       h('button.card.level-card.locked', { type: 'button', onclick: () => toast('🔒 📺 Үзэх горим Үе шат 2-д нэмэгдэнэ') },
         h('div.level-ico', '📺'), h('div.level-body', h('div.level-name', 'Үзэх горим'), h('div.level-desc', 'Эхнэртэйгээ үзэхэд: хэллэг сонссон бол +1')), h('div.level-state', '🔒')));
@@ -338,13 +347,12 @@ function startLesson(key, lv) {
   const u = Content.unit(key);
   const ids = u.itemIds;
   const ofKind = k => ids.filter(id => Content.get(id).kind === k);
-  let queue, title, noRetry = false, onFinish = null;
+  let queue, title, noRetry = false;
   if (u.type === 'friends') {
     const mode = { 1: 'meaning', 3: 'cloze' }[lv];
     queue = lv === 4 ? shuffle(ofKind('hear')).map(id => ({ id, mode: 'dictate' }))
       : shuffle(friendsIds(u)).map(id => ({ id, mode }));
-    title = u.label + ' Lv' + lv;
-    if (lv === 3) onFinish = (view) => { if (!State.data.fav[key]) favPicker(view, key); };
+    title = u.label + ' Lv' + levelNo(u, lv);
   } else if (u.type === 'gali') {
     if (lv === 1) queue = shuffle(ofKind('gali_term')).map(id => ({ id, mode: 'meaning' }));
     if (lv === 2) queue = shuffle(ofKind('gali_pattern')).map(id => ({ id, mode: 'cloze' }));
@@ -364,7 +372,7 @@ function startLesson(key, lv) {
     title = u.label + ' Lv' + lv;
   }
   if (!queue || !queue.length) return toast('Энэ түвшинд контент алга');
-  Session.start({ title, type: 'lesson', queue, lessonKey: key + ':' + lv, noRetry, onFinish, back: '#/u/' + key, again: () => startLesson(key, lv) });
+  Session.start({ title, type: 'lesson', queue, lessonKey: key + ':' + lv, noRetry, next: () => nextLevel(u, lv), unit: u, back: '#/u/' + key, again: () => startLesson(key, lv) });
 }
 
 /* ---------- list ---------- */
@@ -377,7 +385,7 @@ function viewList(view, key) {
     ? [['gali_term', 'Нэр томьёо'], ['gali_pattern', 'Академик загвар'], ['layered', 'Задлах өгүүлбэр']]
     : u.type === 'lecture'
       ? [['lecture', 'Нэр томьёо'], ['insight', 'Логик тайлбар'], ['myth', 'Үнэн / Худал']]
-      : [['friends', null], ['hear', '🎧 Сонсголын мөрүүд (Lv4)']];
+      : [['friends', null], ['hear', '🎧 Сонсголын мөрүүд']];
   sections.forEach(([kind, name]) => {
     if (name) view.append(h('h2.sec', name));
     u.itemIds.filter(id => Content.get(id).kind === kind).forEach(id => {
@@ -393,7 +401,7 @@ function viewList(view, key) {
 function viewSounds(view) {
   const S = Content.sounds;
   view.append(h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => history.length > 1 ? history.back() : go('#/') }, '‹'),
-    h('div', h('div.page-kicker', '🎧 Friends Lv4'), h('h1.page-title', '👂 Ярианы 10 дууны дүрэм'))));
+    h('div', h('div.page-kicker', '🎧 Сонсож ойлгох'), h('h1.page-title', '👂 Ярианы 10 дууны дүрэм'))));
   if (!S) return view.append(h('div.card', 'Дүрмүүдийг ачаалж чадсангүй.'));
   view.append(h('p.muted', S.intro_mn));
   S.rules.forEach(r => view.append(h('div.card.rule-card',
