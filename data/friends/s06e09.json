@@ -357,5 +357,136 @@
       "gender": "m",
       "time": "≈19:34"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e09-h01",
+      "from": "f-s06e09-06",
+      "line": "then custard, which I made from scratch",
+      "mn": "дараа нь кастард, үүнийг би анхнаас нь өөрөө хийсэн",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "for",
+        "I'm"
+      ],
+      "time": "≈08:15"
+    },
+    {
+      "id": "f-s06e09-h02",
+      "from": "f-s06e09-07",
+      "line": "Oh man! Now she's gonna start all over!",
+      "mn": "Ёо! Одоо тэр бүгдийг дахин эхнээс нь эхэлнэ!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "not",
+        "she"
+      ],
+      "time": "≈09:29"
+    },
+    {
+      "id": "f-s06e09-h03",
+      "from": "f-s06e09-14",
+      "line": "Maybe because you used to be aloof",
+      "mn": "Магадгүй чи өмнө нь хөндий байдаг байсан болохоор",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "your"
+      ],
+      "time": "≈01:28"
+    },
+    {
+      "id": "f-s06e09-h04",
+      "from": "f-s06e09-16",
+      "line": "Hey, I can be pretty charming, babe",
+      "mn": "Хөөе, би нэлээд дур булаам байж чадна шүү, хонгор минь",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "can't",
+        "I'm"
+      ],
+      "time": "≈01:58"
+    },
+    {
+      "id": "f-s06e09-h05",
+      "from": "f-s06e09-17",
+      "line": "another Thanksgiving with nothing to give thanks for",
+      "mn": "талархах юмгүй өнгөрөх бас нэг Талархлын баяр",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "when",
+        "from"
+      ],
+      "time": "≈02:42"
+    },
+    {
+      "id": "f-s06e09-h06",
+      "from": "f-s06e09-18",
+      "line": "I have chosen to make a traditional English truffle!",
+      "mn": "Би уламжлалт англи амттан хийхээр сонголоо!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "had",
+        "take"
+      ],
+      "time": "≈04:01"
+    },
+    {
+      "id": "f-s06e09-h07",
+      "from": "f-s06e09-21",
+      "line": "Oh my God, the pages are stuck together!",
+      "mn": "Бурхан минь, хуудаснууд нь наалдчихаж!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "a",
+        "were"
+      ],
+      "time": "≈09:19"
+    },
+    {
+      "id": "f-s06e09-h08",
+      "from": "f-s06e09-22",
+      "line": "I'll tell 'em it wasn't Chandler who got high",
+      "mn": "мансуурсан хүн Чандлер биш байсныг би хэлье",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "I",
+        "sell"
+      ],
+      "time": "≈12:12"
+    },
+    {
+      "id": "f-s06e09-h09",
+      "from": "f-s06e09-23",
+      "line": "I'll talk to them, you distract Rach.",
+      "mn": "Би тэдэнтэй ярья, чи Рэйчелийн анхаарлыг сарниул.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "I",
+        "him"
+      ],
+      "time": "≈14:29"
+    },
+    {
+      "id": "f-s06e09-h10",
+      "from": "f-s06e09-24",
+      "line": "if anyone needs help pretending to like it",
+      "mn": "хэрэв таалагдаж байгаа дүр эсгэхэд хэн нэгэнд тусламж хэрэгтэй бол",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "look",
+        "is"
+      ],
+      "time": "≈15:31"
+    }
   ]
 }

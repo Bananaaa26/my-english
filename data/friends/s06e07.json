@@ -357,5 +357,137 @@
       "gender": "f",
       "time": "≈20:19"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e07-h01",
+      "from": "f-s06e07-04",
+      "line": "Monica had such a crush on him.",
+      "mn": "Моника түүнд ёстой сэтгэл алдарсан байсан.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "have",
+        "them"
+      ],
+      "time": "≈05:41"
+    },
+    {
+      "id": "f-s06e07-h02",
+      "from": "f-s06e07-06",
+      "line": "Why don't you just be straight with her?",
+      "mn": "Түүнд шулуухан үнэнээ хэлчихвэл яасан юм?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "your"
+      ],
+      "time": "≈06:09"
+    },
+    {
+      "id": "f-s06e07-h03",
+      "from": "f-s06e07-14",
+      "line": "Oh, you're no ordinary roommate are you?",
+      "mn": "Өө, чи ч энгийн нэг өрөөний хүн биш юм аа?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "were",
+        "your"
+      ],
+      "time": "≈01:05"
+    },
+    {
+      "id": "f-s06e07-h04",
+      "from": "f-s06e07-15",
+      "line": "It'll be like our first y'know roommate bonding thing.",
+      "mn": "Энэ бидний өрөөний хүмүүсийн хувьд дотносох анхны ажил болно.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "look",
+        "think"
+      ],
+      "time": "≈01:20"
+    },
+    {
+      "id": "f-s06e07-h05",
+      "from": "f-s06e07-16",
+      "line": "So, I just finished this fascinating book.",
+      "mn": "Би саяхан нэг маш сонирхолтой ном уншиж дууслаа.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "must",
+        "these"
+      ],
+      "time": "≈01:54"
+    },
+    {
+      "id": "f-s06e07-h06",
+      "from": "f-s06e07-17",
+      "line": "in such close quarters, it could be trouble",
+      "mn": "ийм давчуу газар асуудал үүсэж мэднэ",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "should",
+        "on"
+      ],
+      "time": "≈04:46"
+    },
+    {
+      "id": "f-s06e07-h07",
+      "from": "f-s06e07-22",
+      "line": "Did you get Monica's authorization to move all of her stuff?",
+      "mn": "Чи бүх юмыг нь зөөх зөвшөөрлийг Моникагаас авсан уу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "do",
+        "your"
+      ],
+      "time": "≈09:37"
+    },
+    {
+      "id": "f-s06e07-h08",
+      "from": "f-s06e07-24",
+      "line": "Look, we do not repel women OK?",
+      "mn": "Сонсоо, бид эмэгтэйчүүдийг зугтаалгадаггүй, за юу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "like",
+        "now"
+      ],
+      "time": "≈13:33"
+    },
+    {
+      "id": "f-s06e07-h09",
+      "from": "f-s06e07-25",
+      "line": "I'm not judging you; that's just who you are.",
+      "mn": "Би чамайг шүүж байгаа юм биш ээ, чи зүгээр л тийм хүн.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "I",
+        "now"
+      ],
+      "time": "≈15:56"
+    },
+    {
+      "id": "f-s06e07-h10",
+      "from": "f-s06e07-26",
+      "line": "All right, let's just get this out in the open okay?",
+      "mn": "За, үүнийг ил гаргаад ярьчихъя, за юу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "always",
+        "must"
+      ],
+      "time": "≈18:17"
+    }
   ]
 }

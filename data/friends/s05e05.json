@@ -162,5 +162,111 @@
       "gender": "f",
       "time": "≈19:05"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e05-h01",
+      "from": "f-s05e05-01",
+      "line": "I'm really getting tired of sneaking around.",
+      "mn": "Нууцаар уулзахаас үнэхээр залхаж байна.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "I",
+        "already"
+      ],
+      "time": "≈00:45"
+    },
+    {
+      "id": "f-s05e05-h02",
+      "from": "f-s05e05-02",
+      "line": "I'm not in charge of where the conference is held.",
+      "mn": "Хурал хаана болохыг би шийддэггүй.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "I",
+        "now"
+      ],
+      "time": "≈02:02"
+    },
+    {
+      "id": "f-s05e05-h03",
+      "from": "f-s05e05-03",
+      "line": "But I assure you I will figure it out.",
+      "mn": "Гэхдээ би заавал гарцыг нь олно гэдгийг баталж байна.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "≈02:55"
+    },
+    {
+      "id": "f-s05e05-h04",
+      "from": "f-s05e05-04",
+      "line": "it all boils down to this",
+      "mn": "бүх юм эцэстээ үүнд л тулж байна",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "always",
+        "these"
+      ],
+      "time": "≈04:39"
+    },
+    {
+      "id": "f-s05e05-h05",
+      "from": "f-s05e05-06",
+      "line": "Oh, I'm sorry, am I getting in the way of all the room switching fun?",
+      "mn": "Өө уучлаарай, би өрөө солих хөгжилд чинь саад болоод байна уу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "a",
+        "always"
+      ],
+      "time": "≈09:09"
+    },
+    {
+      "id": "f-s05e05-h06",
+      "from": "f-s05e05-09",
+      "line": "Oh, so your weekend was a total bust?",
+      "mn": "Өө, тэгэхээр амралтын өдрүүд чинь бүтэн бүтэлгүй болсон уу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "you",
+        "is"
+      ],
+      "time": "≈12:10"
+    },
+    {
+      "id": "f-s05e05-h07",
+      "from": "f-s05e05-10",
+      "line": "Well, for starters I would've said the right name at my wedding!",
+      "mn": "Юуны өмнө, би хурим дээрээ зөв нэр хэлэх байсан!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "from",
+        "say"
+      ],
+      "time": "≈17:41"
+    },
+    {
+      "id": "f-s05e05-h08",
+      "from": "f-s05e05-12",
+      "line": "I'm afraid so.",
+      "mn": "Харамсалтай нь тийм бололтой.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "I",
+        "some"
+      ],
+      "time": "≈19:05"
+    }
   ]
 }

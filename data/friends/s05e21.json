@@ -357,5 +357,137 @@
       "gender": "m",
       "time": "≈21:37"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e21-h01",
+      "from": "f-s05e21-02",
+      "line": "Oh! Good for you Pheebs, way to go!",
+      "mn": "Өө! Сайн байна Фиби, ёстой гоё!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "could",
+        "from"
+      ],
+      "time": "≈01:37"
+    },
+    {
+      "id": "f-s05e21-h02",
+      "from": "f-s05e21-06",
+      "line": "Oh, wow! Congratulations, that's quite a waste of time.",
+      "mn": "Хөөх! Баяр хүргэе, ёстой цаг үрсэн хэрэг.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "that",
+        "the"
+      ],
+      "time": "≈09:06"
+    },
+    {
+      "id": "f-s05e21-h03",
+      "from": "f-s05e21-07",
+      "line": "If you ask me, I'd move in with him.",
+      "mn": "Надаас асуувал, би түүнтэй хамт амьдарна.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "your",
+        "when"
+      ],
+      "time": "≈10:18"
+    },
+    {
+      "id": "f-s05e21-h04",
+      "from": "f-s05e21-11",
+      "line": "Come on guys! Suck it up!",
+      "mn": "Алив залуусаа! Тэвч!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "in",
+        "that"
+      ],
+      "time": "≈18:40"
+    },
+    {
+      "id": "f-s05e21-h05",
+      "from": "f-s05e21-12",
+      "line": "Oh good, great! I'll-I'll keep that in mind.",
+      "mn": "Өө, гоё! Би үүнийг санаж явъя.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "could",
+        "I"
+      ],
+      "time": "≈19:38"
+    },
+    {
+      "id": "f-s05e21-h06",
+      "from": "f-s05e21-13",
+      "line": "I'm gonna ask Phoebe to move in with me.",
+      "mn": "Би Фибитэй хамт амьдаръя гэж түүнээс асуух гэж байна.",
+      "speaker": "Gary",
+      "gender": "m",
+      "traps": [
+        "I",
+        "when"
+      ],
+      "time": "≈00:41"
+    },
+    {
+      "id": "f-s05e21-h07",
+      "from": "f-s05e21-15",
+      "line": "Still terrified, I'll take care of it.",
+      "mn": "Айсан хэвээрээ л байна, гэхдээ би зохицуулъя.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "I",
+        "make"
+      ],
+      "time": "≈02:14"
+    },
+    {
+      "id": "f-s05e21-h08",
+      "from": "f-s05e21-19",
+      "line": "You guys this cat is nothing like my grandmother's cat.",
+      "mn": "Энэ муур манай эмээгийн муурнаас шал өөр.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "your",
+        "these"
+      ],
+      "time": "≈09:25"
+    },
+    {
+      "id": "f-s05e21-h09",
+      "from": "f-s05e21-21",
+      "line": "Y'know I really want to move this relationship forward.",
+      "mn": "Би бидний харилцааг үнэхээр урагшлуулмаар байна.",
+      "speaker": "Gary",
+      "gender": "m",
+      "traps": [
+        "already",
+        "won't"
+      ],
+      "time": "≈10:41"
+    },
+    {
+      "id": "f-s05e21-h10",
+      "from": "f-s05e21-22",
+      "line": "they would only give me store credit",
+      "mn": "тэд надад зөвхөн дэлгүүрийн кредит өгнө гэсэн",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "we",
+        "will"
+      ],
+      "time": "≈12:51"
+    }
   ]
 }

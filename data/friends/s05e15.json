@@ -162,5 +162,134 @@
       "gender": "m",
       "time": "≈20:33"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e15-h01",
+      "from": "f-s05e15-01",
+      "line": "Listen, we had a good run.",
+      "mn": "Сонс, бид сайхан хугацааг өнгөрөөсөн.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "have",
+        "could"
+      ],
+      "time": "≈00:38"
+    },
+    {
+      "id": "f-s05e15-h02",
+      "from": "f-s05e15-02",
+      "line": "Ooh, I'll go in on that with you!",
+      "mn": "Өө, би чамтай хамт мөнгө нийлье!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "I",
+        "this"
+      ],
+      "time": "≈03:19"
+    },
+    {
+      "id": "f-s05e15-h03",
+      "from": "f-s05e15-03",
+      "line": "Okay, I gotta run.",
+      "mn": "За, би яарах хэрэгтэй.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "I'm"
+      ],
+      "time": "≈07:18"
+    },
+    {
+      "id": "f-s05e15-h04",
+      "from": "f-s05e15-05",
+      "line": "Yeah, so, what's that supposed to mean?!",
+      "mn": "Тэгээд, энэ юу гэсэн үг юм бэ?!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "what",
+        "this"
+      ],
+      "time": "≈07:47"
+    },
+    {
+      "id": "f-s05e15-h05",
+      "from": "f-s05e15-06",
+      "line": "Just tell me what I need to do to make things right.",
+      "mn": "Бүгдийг засахын тулд юу хийх хэрэгтэйг минь хэлээд өгөөч.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "must",
+        "sell"
+      ],
+      "time": "≈11:41"
+    },
+    {
+      "id": "f-s05e15-h06",
+      "from": "f-s05e15-08",
+      "line": "Yeah, but you're making me look bad!",
+      "mn": "Тийм, гэхдээ чи намайг муу харагдуулж байна!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that",
+        "you"
+      ],
+      "time": "≈13:40"
+    },
+    {
+      "id": "f-s05e15-h07",
+      "from": "f-s05e15-09",
+      "line": "Yeah, okay, my bad.",
+      "mn": "Тийм ээ, за, миний буруу.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "me"
+      ],
+      "time": "≈14:05"
+    },
+    {
+      "id": "f-s05e15-h08",
+      "from": "f-s05e15-10",
+      "line": "But somehow you came off as the bad guy.",
+      "mn": "Гэхдээ яагаад ч юм чи муу хүн мэт харагдчихсан.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "≈16:27"
+    },
+    {
+      "id": "f-s05e15-h09",
+      "from": "f-s05e15-11",
+      "line": "Oh, okay, see? Things are looking up already!",
+      "mn": "Өө, харсан уу? Байдал аль хэдийн сайжирч байна!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "were",
+        "us"
+      ],
+      "time": "≈16:43"
+    },
+    {
+      "id": "f-s05e15-h10",
+      "from": "f-s05e15-12",
+      "line": "Yeah, but still, cheap shot!",
+      "mn": "Тийм ээ, гэхдээ л шударга бус үг шүү!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that"
+      ],
+      "time": "≈20:33"
+    }
   ]
 }

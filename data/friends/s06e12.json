@@ -357,5 +357,136 @@
       "gender": "m",
       "time": "≈19:06"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e12-h01",
+      "from": "f-s06e12-01",
+      "line": "Yeah, they print jokes, interviews, hard-hitting journalism.",
+      "mn": "Тийм, тэд хошигнол, ярилцлага, хурц сэтгүүл зүй хэвлэдэг.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "we"
+      ],
+      "time": "≈00:29"
+    },
+    {
+      "id": "f-s06e12-h02",
+      "from": "f-s06e12-04",
+      "line": "I mean, that's got to come in handy",
+      "mn": "Энэ хэрэг болох нь лав",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "that",
+        "get"
+      ],
+      "time": "≈04:40"
+    },
+    {
+      "id": "f-s06e12-h03",
+      "from": "f-s06e12-05",
+      "line": "so I've had to cut down on some luxuries",
+      "mn": "тиймээс зарим тансаг зүйлээ танахад хүрсэн",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "I",
+        "have"
+      ],
+      "time": "≈06:25"
+    },
+    {
+      "id": "f-s06e12-h04",
+      "from": "f-s06e12-07",
+      "line": "you can just walk all over her.",
+      "mn": "чи түүнийг дураараа эргүүлж болно.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "can't"
+      ],
+      "time": "≈09:16"
+    },
+    {
+      "id": "f-s06e12-h05",
+      "from": "f-s06e12-11",
+      "line": "Joey, you can't let him get away with that.",
+      "mn": "Жой, чи түүнийг ингээд шийтгэлгүй өнгөрөөж болохгүй.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "your",
+        "can"
+      ],
+      "time": "≈20:24"
+    },
+    {
+      "id": "f-s06e12-h06",
+      "from": "f-s06e12-12",
+      "line": "I'm glad we got that all straightened out.",
+      "mn": "Үүнийг бүгдийг нь цэгцэлсэнд баяртай байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "I",
+        "get"
+      ],
+      "time": "≈20:53"
+    },
+    {
+      "id": "f-s06e12-h07",
+      "from": "f-s06e12-17",
+      "line": "And monkeys can't write out prescriptions.",
+      "mn": "Сармагчин чинь жор бичиж чадахгүй шүү дээ.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "in",
+        "can"
+      ],
+      "time": "≈05:27"
+    },
+    {
+      "id": "f-s06e12-h08",
+      "from": "f-s06e12-18",
+      "line": "I'd have to wait on all my friends.",
+      "mn": "Би бүх найзууддаа үйлчлэх болно.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "had",
+        "always"
+      ],
+      "time": "≈06:40"
+    },
+    {
+      "id": "f-s06e12-h09",
+      "from": "f-s06e12-19",
+      "line": "but it was obvious. She picked Rachel.",
+      "mn": "гэхдээ илэрхий байсан. Тэр Рэйчелийг сонгосон.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "that",
+        "is"
+      ],
+      "time": "≈07:04"
+    },
+    {
+      "id": "f-s06e12-h10",
+      "from": "f-s06e12-26",
+      "line": "it's offensive to women, and doctors, and monkeys!",
+      "mn": "энэ эмэгтэйчүүд, эмч нар, сармагчингуудыг доромжилсон байна!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "is",
+        "in"
+      ],
+      "time": "≈17:20"
+    }
   ]
 }

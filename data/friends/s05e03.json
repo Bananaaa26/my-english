@@ -162,5 +162,135 @@
       "gender": "f",
       "time": "≈20:34"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e03-h01",
+      "from": "f-s05e03-01",
+      "line": "I am so gonna miss watching you freak people out like that!",
+      "mn": "Чамайг хүмүүсийг ингэж сандаргахыг харахгүй болохоор их санана даа!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "your",
+        "about"
+      ],
+      "time": "≈00:46"
+    },
+    {
+      "id": "f-s05e03-h02",
+      "from": "f-s05e03-02",
+      "line": "I can't wait to see you.",
+      "mn": "Та нартай уулзахыг хүлээж ядаж байна.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "can",
+        "your"
+      ],
+      "time": "≈01:05"
+    },
+    {
+      "id": "f-s05e03-h03",
+      "from": "f-s05e03-03",
+      "line": "That's easy for you to say",
+      "mn": "Чамд хэлэхэд амархан л даа",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "that",
+        "from"
+      ],
+      "time": "≈02:17"
+    },
+    {
+      "id": "f-s05e03-h04",
+      "from": "f-s05e03-04",
+      "line": "I want you to know, you're gonna be in good hands.",
+      "mn": "Та найдвартай гарт байгаа гэдгээ мэдэж аваарай.",
+      "speaker": "Dr. Harad",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "your"
+      ],
+      "time": "≈03:09"
+    },
+    {
+      "id": "f-s05e03-h05",
+      "from": "f-s05e03-06",
+      "line": "You're the one who's been telling me to get over Ross and move on.",
+      "mn": "Россыг мартаад цааш яв гэж надад хэлээд байсан хүн чинь чи шүү дээ.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "you",
+        "a"
+      ],
+      "time": "≈04:31"
+    },
+    {
+      "id": "f-s05e03-h06",
+      "from": "f-s05e03-08",
+      "line": "I'm really looking forward to Saturday night!",
+      "mn": "Бямба гарагийн оройг үнэхээр тэсэн ядан хүлээж байна!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "I",
+        "already"
+      ],
+      "time": "≈13:27"
+    },
+    {
+      "id": "f-s05e03-h07",
+      "from": "f-s05e03-09",
+      "line": "She's gonna make it on time.",
+      "mn": "Тэр цагтаа амжаад ирнэ.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "she",
+        "take"
+      ],
+      "time": "≈14:58"
+    },
+    {
+      "id": "f-s05e03-h08",
+      "from": "f-s05e03-10",
+      "line": "Yeah, fair enough.",
+      "mn": "Тийм ээ, зөв л дөө.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "really"
+      ],
+      "time": "≈15:08"
+    },
+    {
+      "id": "f-s05e03-h09",
+      "from": "f-s05e03-11",
+      "line": "we're nothing, we're goofin' around.",
+      "mn": "бид юу ч биш, зүгээр л тоглож байгаа юм.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "we"
+      ],
+      "time": "≈07:56"
+    },
+    {
+      "id": "f-s05e03-h10",
+      "from": "f-s05e03-12",
+      "line": "It was a long shot.",
+      "mn": "Бүтэх магадлал бага л байсан.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "is",
+        "that"
+      ],
+      "time": "≈20:34"
+    }
   ]
 }

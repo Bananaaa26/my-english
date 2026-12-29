@@ -162,5 +162,124 @@
       "gender": "m",
       "time": "≈20:42"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e18-h01",
+      "from": "f-s05e18-01",
+      "line": "Okay, gotta go! Wish me luck!",
+      "mn": "За, явлаа! Надад амжилт хүсээрэй!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "gone",
+        "my"
+      ],
+      "time": "≈01:44"
+    },
+    {
+      "id": "f-s05e18-h02",
+      "from": "f-s05e18-02",
+      "line": "I say we throw a surprise party this weekend.",
+      "mn": "Энэ амралтын өдөр гэнэтийн үдэшлэг зохиоё гэж бодож байна.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "said",
+        "these"
+      ],
+      "time": "≈02:15"
+    },
+    {
+      "id": "f-s05e18-h03",
+      "from": "f-s05e18-06",
+      "line": "Just say you wanna get some fresh air.",
+      "mn": "Зүгээр л цэвэр агаарт гармаар байна гэж хэл.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "must",
+        "said"
+      ],
+      "time": "≈06:41"
+    },
+    {
+      "id": "f-s05e18-h04",
+      "from": "f-s05e18-07",
+      "line": "Oh wait, I change my mind!",
+      "mn": "Өө хүлээгээрэй, би бодлоо өөрчиллөө!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "I'm",
+        "me"
+      ],
+      "time": "≈07:01"
+    },
+    {
+      "id": "f-s05e18-h05",
+      "from": "f-s05e18-08",
+      "line": "So, I think I'm just gonna step aside.",
+      "mn": "Тэгэхээр би зам тавьж өгье гэж бодож байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "thing",
+        "must"
+      ],
+      "time": "≈11:58"
+    },
+    {
+      "id": "f-s05e18-h06",
+      "from": "f-s05e18-09",
+      "line": "You-you just tagged along!",
+      "mn": "Чи зүгээр л дагаад ирсэн!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "your",
+        "must"
+      ],
+      "time": "≈12:33"
+    },
+    {
+      "id": "f-s05e18-h07",
+      "from": "f-s05e18-10",
+      "line": "Yeah, I did, but y'know what? I am really, really trying to cut back, y'know?",
+      "mn": "Тийм ээ, гэхдээ мэдэж байна уу? Би үнэхээр багасгахыг хичээж байгаа.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "do",
+        "that"
+      ],
+      "time": "≈14:42"
+    },
+    {
+      "id": "f-s05e18-h08",
+      "from": "f-s05e18-11",
+      "line": "I gotta tell ya, it's no picnic.",
+      "mn": "Хэлэхэд, энэ амар ажил биш шүү.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "sell",
+        "is"
+      ],
+      "time": "≈16:06"
+    },
+    {
+      "id": "f-s05e18-h09",
+      "from": "f-s05e18-12",
+      "line": "Wait-whoa-whoa, you lost me.",
+      "mn": "Хүлээ, хүлээ, би ойлгохоо больчихлоо.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "your",
+        "my"
+      ],
+      "time": "≈20:42"
+    }
   ]
 }

@@ -357,5 +357,136 @@
       "gender": "m",
       "time": "≈20:20"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e04-h01",
+      "from": "f-s06e04-01",
+      "line": "Uh-oh, saved by the bell.",
+      "mn": "Ёо, хонх намайг аврав.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "a"
+      ],
+      "time": "≈01:23"
+    },
+    {
+      "id": "f-s06e04-h02",
+      "from": "f-s06e04-08",
+      "line": "All right, first thing we gotta do, damage control.",
+      "mn": "За, хамгийн түрүүнд хохирлыг хязгаарлах хэрэгтэй.",
+      "speaker": "Estelle",
+      "gender": "f",
+      "traps": [
+        "always",
+        "think"
+      ],
+      "time": "≈08:54"
+    },
+    {
+      "id": "f-s06e04-h03",
+      "from": "f-s06e04-10",
+      "line": "and I'll have my health insurance back in no time.",
+      "mn": "тэгээд би эрүүл мэндийн даатгалаа тун удахгүй буцааж авна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "I",
+        "had"
+      ],
+      "time": "≈09:17"
+    },
+    {
+      "id": "f-s06e04-h04",
+      "from": "f-s06e04-14",
+      "line": "Well, you know that psychic I see?",
+      "mn": "Миний очдог зөнчийг мэднэ биз дээ?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "now"
+      ],
+      "time": "≈02:45"
+    },
+    {
+      "id": "f-s06e04-h05",
+      "from": "f-s06e04-18",
+      "line": "Ugh, it's so exhausting waiting for death.",
+      "mn": "Өө, үхлээ хүлээх гэдэг ямар ядраамаар юм бэ.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "is",
+        "from"
+      ],
+      "time": "≈06:54"
+    },
+    {
+      "id": "f-s06e04-h06",
+      "from": "f-s06e04-19",
+      "line": "I'm sorry we weren't more supportive before.",
+      "mn": "Түрүүн чамайг сайн дэмжээгүйд уучлаарай.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "I",
+        "they"
+      ],
+      "time": "≈08:05"
+    },
+    {
+      "id": "f-s06e04-h07",
+      "from": "f-s06e04-23",
+      "line": "I opened my mouth and this British accent just came out.",
+      "mn": "Амаа нээсэн чинь л англи аялга гараад ирсэн.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "in",
+        "these"
+      ],
+      "time": "≈11:11"
+    },
+    {
+      "id": "f-s06e04-h08",
+      "from": "f-s06e04-25",
+      "line": "I don't want that hanging over my head.",
+      "mn": "Би тэр зүйлийг толгойдоо дарамт болгомооргүй байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "didn't",
+        "won't"
+      ],
+      "time": "≈12:51"
+    },
+    {
+      "id": "f-s06e04-h09",
+      "from": "f-s06e04-26",
+      "line": "that you're adjusting to life in America",
+      "mn": "чамайг Америкийн амьдралд дасаж байна гэж",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "this",
+        "you"
+      ],
+      "time": "≈14:24"
+    },
+    {
+      "id": "f-s06e04-h10",
+      "from": "f-s06e04-27",
+      "line": "look I was just trying to make a good first impression",
+      "mn": "би зүгээр л анхны сайхан сэтгэгдэл төрүүлэх гэж оролдсон юм",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "like",
+        "is"
+      ],
+      "time": "≈20:20"
+    }
   ]
 }

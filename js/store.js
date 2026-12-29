@@ -127,6 +127,7 @@ const Content = {
   units: [],        // [{key, type, label, title, data, itemIds}]
   galiToc: null,    // data/gali/toc.json: every chapter & section (for the picker)
   sounds: null,     // data/sounds.json: the 10 sound rules of spoken English (Friends listening level)
+  say: {},          // data/say.json: line -> [as it sounds, [[words, as they sound, Mongolian letters], …]] (scripts/make_say.py)
   items: {},        // id -> item
   order: [],        // ids in content order
 
@@ -137,7 +138,8 @@ const Content = {
     this.units = units.filter(Boolean);
     this.units.forEach(u => this.register(u));
     if (HIDDEN_TYPES.indexOf('gali') < 0) this.galiToc = await fetchJSON('data/gali/toc.json').catch(() => null);
-    this.sounds = await fetchJSON('data/sounds.json').catch(() => null);
+    const [sounds, say] = await Promise.all([fetchJSON('data/sounds.json').catch(() => null), fetchJSON('data/say.json').catch(() => ({}))]);
+    this.sounds = sounds; this.say = say;
   },
 
   add(item) {

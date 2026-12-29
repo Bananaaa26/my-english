@@ -357,5 +357,137 @@
       "gender": "f",
       "time": "≈17:25"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e01-h01",
+      "from": "f-s06e01-04",
+      "line": "Tell her she's not marriage material.",
+      "mn": "Түүнд гэрлэхэд тохирохгүй гэж хэл.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "sell",
+        "him"
+      ],
+      "time": "≈06:15"
+    },
+    {
+      "id": "f-s06e01-h02",
+      "from": "f-s06e01-06",
+      "line": "Laugh it up, but the joke's on you.",
+      "mn": "Инээгээд л бай, гэхдээ шоолуулж байгаа нь чи.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that",
+        "a"
+      ],
+      "time": "≈08:35"
+    },
+    {
+      "id": "f-s06e01-h03",
+      "from": "f-s06e01-07",
+      "line": "Maybe we should leave it up to fate again.",
+      "mn": "Магадгүй дахиад заяанд даатгах хэрэгтэй байх.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "could",
+        "they"
+      ],
+      "time": "≈09:41"
+    },
+    {
+      "id": "f-s06e01-h04",
+      "from": "f-s06e01-10",
+      "line": "This is a difference of opinion.",
+      "mn": "Энэ бол санал зөрөлдөөн.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "these",
+        "was"
+      ],
+      "time": "≈16:14"
+    },
+    {
+      "id": "f-s06e01-h05",
+      "from": "f-s06e01-11",
+      "line": "Let-let me make it up to you.",
+      "mn": "Үүнийгээ чамд нөхөөд өгье.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "take",
+        "your"
+      ],
+      "time": "≈17:10"
+    },
+    {
+      "id": "f-s06e01-h06",
+      "from": "f-s06e01-18",
+      "line": "No, we didn't get married! That's ridiculous!",
+      "mn": "Үгүй, бид гэрлээгүй! Утгагүй юм бэ!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "don't",
+        "got"
+      ],
+      "time": "≈07:44"
+    },
+    {
+      "id": "f-s06e01-h07",
+      "from": "f-s06e01-22",
+      "line": "That will be your punishment, you greedy sleeper!",
+      "mn": "Энэ чиний шийтгэл болно, шуналтай унтаа амьтан!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "this",
+        "would"
+      ],
+      "time": "≈11:46"
+    },
+    {
+      "id": "f-s06e01-h08",
+      "from": "f-s06e01-23",
+      "line": "Okay, look, how is this gonna affect you?",
+      "mn": "За сонс, энэ чамд яаж нөлөөлөх юм бэ?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "like",
+        "who"
+      ],
+      "time": "≈13:27"
+    },
+    {
+      "id": "f-s06e01-h09",
+      "from": "f-s06e01-25",
+      "line": "How could you pick up a hitchhiker?!",
+      "mn": "Чи яаж замаас танихгүй хүн суулгаж авдаг байна аа?!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "who",
+        "should"
+      ],
+      "time": "≈15:03"
+    },
+    {
+      "id": "f-s06e01-h10",
+      "from": "f-s06e01-27",
+      "line": "Y'know I can't resist that beautiful voice!",
+      "mn": "Би тэр сайхан хоолойг чинь сонсоод тэсдэггүйг мэднэ шүү дээ!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "can",
+        "this"
+      ],
+      "time": "≈17:25"
+    }
   ]
 }

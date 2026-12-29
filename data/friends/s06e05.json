@@ -357,5 +357,137 @@
       "gender": "f",
       "time": "≈20:22"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e05-h01",
+      "from": "f-s06e05-01",
+      "line": "But I just couldn't face another failed marriage.",
+      "mn": "Гэхдээ би дахин нэг бүтэлгүй гэрлэлттэй нүүр тулж чадаагүй.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that",
+        "must"
+      ],
+      "time": "≈00:41"
+    },
+    {
+      "id": "f-s06e05-h02",
+      "from": "f-s06e05-07",
+      "line": "Your honor, rest assured relationship ended like two years ago!",
+      "mn": "Эрхэм шүүгч ээ, санаа амар байгаарай, тэр харилцаа хоёр жилийн өмнө дууссан!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "you",
+        "look"
+      ],
+      "time": "≈12:07"
+    },
+    {
+      "id": "f-s06e05-h03",
+      "from": "f-s06e05-09",
+      "line": "'Cause let's face it, we're at Monica's.",
+      "mn": "Учир нь үнэнийг хэлэхэд бид Моникагийнд байна шүү дээ.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "we",
+        "that"
+      ],
+      "time": "≈16:30"
+    },
+    {
+      "id": "f-s06e05-h04",
+      "from": "f-s06e05-10",
+      "line": "Oh, little 'X's! Great! That makes up for everything!",
+      "mn": "Өө, жижиг 'X' тэмдгүүд! Гоё! Энэ бүгдийг нөхчихлөө!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "this",
+        "from"
+      ],
+      "time": "≈19:01"
+    },
+    {
+      "id": "f-s06e05-h05",
+      "from": "f-s06e05-14",
+      "line": "Joey, why don't you put them in the lost and found?",
+      "mn": "Жоуи, тэднийг гээгдлийн хайрцагт хийчихгүй юм уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "your"
+      ],
+      "time": "≈01:45"
+    },
+    {
+      "id": "f-s06e05-h06",
+      "from": "f-s06e05-15",
+      "line": "they're not actually puppies, they're Frank and Alice's triplets",
+      "mn": "тэд уг нь гөлөг биш, Фрэнк, Алис хоёрын гурван ихэр",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "they",
+        "now"
+      ],
+      "time": "≈02:35"
+    },
+    {
+      "id": "f-s06e05-h07",
+      "from": "f-s06e05-17",
+      "line": "'Cause I was kinda iffy when it was puppies.",
+      "mn": "Гөлөг гэж байхад нь ч би эргэлзэж байсан юм.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "is",
+        "where"
+      ],
+      "time": "≈02:59"
+    },
+    {
+      "id": "f-s06e05-h08",
+      "from": "f-s06e05-19",
+      "line": "One guy gave me advice about my equity investments.",
+      "mn": "Нэг хүн надад хувьцааны хөрөнгө оруулалтын талаар зөвлөгөө өгсөн.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "out"
+      ],
+      "time": "≈07:20"
+    },
+    {
+      "id": "f-s06e05-h09",
+      "from": "f-s06e05-21",
+      "line": "they can swallow one of those little parts!",
+      "mn": "тэд жижиг хэсгүүдийнх нь нэгийг залгичихаж магадгүй!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "we",
+        "can't"
+      ],
+      "time": "≈09:38"
+    },
+    {
+      "id": "f-s06e05-h10",
+      "from": "f-s06e05-25",
+      "line": "you two certainly don't qualify for an annulment",
+      "mn": "та хоёр гэрлэлт хүчингүй болгуулах шаардлагыг огт хангахгүй байна",
+      "speaker": "Judge",
+      "gender": "f",
+      "traps": [
+        "your",
+        "didn't"
+      ],
+      "time": "≈12:27"
+    }
   ]
 }

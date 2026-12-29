@@ -357,5 +357,137 @@
       "gender": "m",
       "time": "≈21:30"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e08-h01",
+      "from": "f-s06e08-01",
+      "line": "Still I could tell. She was into me.",
+      "mn": "Гэсэн ч мэдэгдсэн. Тэр надад сонирхолтой байсан.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "should",
+        "sell"
+      ],
+      "time": "≈02:39"
+    },
+    {
+      "id": "f-s06e08-h02",
+      "from": "f-s06e08-02",
+      "line": "Yeah, that's what I was afraid of..",
+      "mn": "Тийм, миний айж байсан зүйл тэр л байлаа.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "that",
+        "is"
+      ],
+      "time": "≈05:15"
+    },
+    {
+      "id": "f-s06e08-h03",
+      "from": "f-s06e08-04",
+      "line": "He introduced himself and the next thing I know, we're making out.",
+      "mn": "Тэр өөрийгөө танилцуулсан, тэгтэл гэнэт бид үнсэлцэж байсан.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "in",
+        "a"
+      ],
+      "time": "≈04:35"
+    },
+    {
+      "id": "f-s06e08-h04",
+      "from": "f-s06e08-05",
+      "line": "Look Janine I really want you to feel at home here",
+      "mn": "Жанин, чамайг энд гэртээ байгаа юм шиг санагдахыг хүсэж байна",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "like",
+        "already"
+      ],
+      "time": "≈05:18"
+    },
+    {
+      "id": "f-s06e08-h05",
+      "from": "f-s06e08-07",
+      "line": "Yes, God forbid we throw out old underwear.",
+      "mn": "Тийм, хуучин дотуур хувцас хаяхыг Бурхан өршөөг.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "about",
+        "they"
+      ],
+      "time": "≈11:58"
+    },
+    {
+      "id": "f-s06e08-h06",
+      "from": "f-s06e08-11",
+      "line": "Ohh, I've been meaning to ask you.",
+      "mn": "Өө, чамаас асуух гэж байсан юм.",
+      "speaker": "Kim",
+      "gender": "f",
+      "traps": [
+        "I",
+        "being"
+      ],
+      "time": "≈19:48"
+    },
+    {
+      "id": "f-s06e08-h07",
+      "from": "f-s06e08-15",
+      "line": "Ohh, are you setting Ross up with someone?",
+      "mn": "Өө, та нар Россыг хэн нэгэнтэй танилцуулах гэж байна уу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "were",
+        "your"
+      ],
+      "time": "≈02:46"
+    },
+    {
+      "id": "f-s06e08-h08",
+      "from": "f-s06e08-16",
+      "line": "making up flyers trying to get new massage clients",
+      "mn": "шинэ массажны үйлчлүүлэгч олох гэж сурталчилгаа бэлдэж байна",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "got",
+        "us"
+      ],
+      "time": "≈02:58"
+    },
+    {
+      "id": "f-s06e08-h09",
+      "from": "f-s06e08-19",
+      "line": "Is that like a relative or something?",
+      "mn": "Энэ чинь хамаатан чинь ч юм уу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "this",
+        "look"
+      ],
+      "time": "≈05:09"
+    },
+    {
+      "id": "f-s06e08-h10",
+      "from": "f-s06e08-26",
+      "line": "Ralph and I were an item but were not anymore.",
+      "mn": "Ральф бид хоёр үерхдэг байсан, одоо тэгэхээ больсон.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "in",
+        "are"
+      ],
+      "time": "≈20:02"
+    }
   ]
 }

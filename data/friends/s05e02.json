@@ -162,5 +162,136 @@
       "gender": "m",
       "time": "≈17:18"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e02-h01",
+      "from": "f-s05e02-01",
+      "line": "Chicken? I could eat some chicken.",
+      "mn": "Тахиа юу? Тахиа идэж болох юм байна.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "should",
+        "I'm"
+      ],
+      "time": "≈01:14"
+    },
+    {
+      "id": "f-s05e02-h02",
+      "from": "f-s05e02-02",
+      "line": "For the last time no!",
+      "mn": "Сүүлчийн удаа хэлье, үгүй!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "from",
+        "a"
+      ],
+      "time": "≈00:00"
+    },
+    {
+      "id": "f-s05e02-h03",
+      "from": "f-s05e02-03",
+      "line": "Check it out, no one will tell me where Emily is",
+      "mn": "Сонс доо, Эмили хаана байгааг хэн ч надад хэлэхгүй байна",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "about",
+        "won't"
+      ],
+      "time": "≈04:26"
+    },
+    {
+      "id": "f-s05e02-h04",
+      "from": "f-s05e02-04",
+      "line": "Well, yeah! We're cool. Totally cool.",
+      "mn": "Тийм ээ! Асуудалгүй. Огт асуудалгүй.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "we"
+      ],
+      "time": "≈04:13"
+    },
+    {
+      "id": "f-s05e02-h05",
+      "from": "f-s05e02-05",
+      "line": "I mean, it's all my fault!",
+      "mn": "Бүх юм миний буруу шүү дээ!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "is",
+        "always"
+      ],
+      "time": "≈05:19"
+    },
+    {
+      "id": "f-s05e02-h06",
+      "from": "f-s05e02-06",
+      "line": "and from now on you make all of my decisions for me.",
+      "mn": "одооноос эхлээд миний өмнөөс бүх шийдвэрийг чи гарга.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "in",
+        "not"
+      ],
+      "time": "≈05:38"
+    },
+    {
+      "id": "f-s05e02-h07",
+      "from": "f-s05e02-07",
+      "line": "What took you so long?",
+      "mn": "Яагаад ийм удаан байсан юм бэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "≈09:35"
+    },
+    {
+      "id": "f-s05e02-h08",
+      "from": "f-s05e02-09",
+      "line": "I just ran into Dave and he told me that you blew him off!",
+      "mn": "Би сая Дэйвтэй таарсан, чи түүнийг хаячихсан гэж хэлсэн!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "must",
+        "in"
+      ],
+      "time": "≈12:22"
+    },
+    {
+      "id": "f-s05e02-h09",
+      "from": "f-s05e02-10",
+      "line": "Now, I'm calling the shots!",
+      "mn": "Одоо би шийднэ!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "not",
+        "I"
+      ],
+      "time": "≈12:28"
+    },
+    {
+      "id": "f-s05e02-h10",
+      "from": "f-s05e02-12",
+      "line": "And, I came up with Atlantic City.",
+      "mn": "Атлантик Ситиг би л санаачилсан.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "in",
+        "when"
+      ],
+      "time": "≈17:18"
+    }
   ]
 }

@@ -21,10 +21,11 @@ js/store.js    State (localStorage key "fge_v1", export/import) + Content (loads
                ∞, everywhere); they are simply not loaded, files and progress stay. Empty the list to bring them back all at once.
 js/srs.js      SRS (intervals 1→3→7→14→30→60 days, wrong → 1 day), MODES per kind, Game (XP, levels, streak, goal)
 js/session.js  Session engine + question types Q.meaning/reverse/listen/cloze/write/w2/layers, startReview/Endless.
-               Layout (v1.11.0, user's request): choice questions = `.q-above` + `.q-main` + answers. The word (Lv1) or the sentence with
-               the blank (Lv2) is `.q-main`, right on top of the answers, and NEVER moves; everything about it (question, English example,
-               translation, and after answering the explanation) is in `.q-above`, which has a fixed height and scrolls inside. No text
-               between the word and the answers. Tapping the word or its example reads the sentence; it is also read after answering.
+               Layout (v1.12.0, user's request): choice questions = `.q-above` + `.q-main` + answers. `.q-main` = Lv1: only the word; Lv2: the
+               sentence with the blank and under it «🇲🇳 translation» (always visible). It is right on top of the answers and NEVER moves.
+               No instruction labels, no example sentence before the answer. `.q-above` (fixed height, scrolls inside) stays empty until the
+               answer, then holds the explanation. Tapping the word reads its sentence; in Lv1 it is also read after answering.
+               sayTricks(line, hand) = the «Ингэж хэлнэ» box (see data/say.json), used after a listening line, in lists and in 🎙️.
                `cur.pages` keeps the card of every question shown: swipe right = previous question, left = forward (onSwipe in util.js;
                app.js wires it, also for 🎙️ lines and the talk page); the phone's back gesture inside a session also goes one question
                back, ✕ leaves.
@@ -45,17 +46,21 @@ js/talks.js    🎧 "Замын яриа" #/talks, #/talks/<id> (from home: ever
 js/speak.js    🎙️ "Дуудлага" = the last level of a Friends episode, «Хэлэх», #/speak, #/speak/<set key>.
                Sets: u:<unit key> (Friends: listening lines + quotes; Galí: layered, pattern examples, term quotes; lecture: card keys,
                examples; only lines with a clip) and t:<talk id> (lines cut from the talk MP3 by its 'a' marks → WAV blobs).
-               Per line: text coloured by stress (stressNodes), «Ингэж хэлнэ» = what each colour means with this line's own words (sayHow), ▶ original (0.75×/1×), 🎙️ MediaRecorder (mic freed after each take; mp4 first on Apple), ▶ own
+               Per line: text coloured by stress (stressNodes), «Ингэж хэлнэ» = sayTricks: which words change and how to read them in Mongolian letters, ▶ original (0.75×/1×), 🎙️ MediaRecorder (mic freed after each take; mp4 first on Apple), ▶ own
                recording (nothing plays by itself), optional 🗣 speech recognition (Web Speech API, diff with compareText),
                self-rating 😀/🙂/😕 → +2 XP once per line per day, sk.speak++. Recordings stay in memory only.
                Picture (analyzeSound, drawCompare, compareTips): loudness hills + pitch dots of the original and the own recording.
                The colours and the picture were removed in v1.10.0 (the user did not understand them) and asked back in v1.11.0 WITH
-               explanations: keep the explanations next to them. No ⇄ button / automatic original → mine (the user prefers to start each one).
+               explanations. In v1.12.0 the user asked for pronunciation tricks (come and help → come 'n help «камэн хэлп») INSTEAD of the colour
+               legend: do not bring the legend back into the line card; the colours are explained on #/speak only. No ⇄ button / automatic original → mine (the user prefers to start each one).
 js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules, #/sounds, #/talks, #/talk/<id>, #/speak)
                #/rules (viewRules in views.js) explains XP/levels/goal/rank; opened by tapping the header level bar.
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
 scripts/make_icons.py, scripts/make_audio.py (edge-tts clips; requirements.txt)
 scripts/check_data.py  validate data vs sources/ (quotes must exist in transcript / book.txt), dup check, fills Friends "time"
+scripts/make_say.py    data/say.json {line: [as it sounds, [[words, as they sound, Mongolian letters], …]]} for every quote and talk line, from the
+               CMU dictionary + hand tables (REDUCE, WEAK, WORD: fix a bad reading there); also adds a `listening` list (≤ 10 of the episode's
+               own quotes, with "from": item id) to Friends files without one. Run after adding episodes/talks; `--show s05e19` = preview.
 scripts/build_index.py rebuild data/index.json from data/ folders (keeps "added" dates)
 scripts/make_talks.py  data/talks/s*.json → audio/talks/<id>.mp3 + data/talks/index.json (files, durations, marks).
                Joins edge-tts MP3 frames directly (no ffmpeg); per-sentence cache audio/talks/cache/ is gitignored.
@@ -77,7 +82,7 @@ Data files under `data/` are network-first, so new content appears without a cac
 | lecture | lecture term | meaning, listen, reverse |
 | insight | lecture logic card (question → steps → English key sentence) | explain (self-rated), order (tap steps in order) |
 | myth | lecture true/false statement (common mistakes) | truefalse |
-| hear | Friends listening line (`listening` in the episode file; only Season 1 so far) | dictate (hear → rebuild with word tiles or typing → "sounds like" + sound rule) |
+| hear | Friends listening line (`listening` in the episode file; every episode) | dictate (hear → rebuild with word tiles or typing → "sounds like" + sound rule) |
 
 ## Data schemas
 **Talks (🎧 Замын яриа)** `data/talks/s01.json` — the user asked (2026-12-15) for meaningful dialogues to listen to on the go,
@@ -105,12 +110,14 @@ Optional `"listening":[{"id":"f-s01e02-h01","line":"real short line (3–12 word
 (wanna/gonna, did you → didja, t → d, dropped h, linking …). `rule` = one id of `data/sounds.json` (10 sound rules, page #/sounds:
 gonna, you, flap, drop, h, link, of, weak, can, coulda). check_data verifies each line is in the transcript and fills `time`;
 make_audio voices it. Traps that occur in the line are useless — leave them out.
+That hand-written form is Season 1 only. S05–S06 lists (v1.12.0) come from make_say.py: `{"id","from":"<item id>","line","mn","speaker",
+"gender","traps","time"}`, no sounds/rule/tip_mn (the app takes them from data/say.json); ids are fixed once written.
 12 items per episode, or an extended set of 25–30 (check_data accepts both). On 2026-12-29 the user said 12 is not enough to follow
 an episode, so S05E19–S06E24 have 27: items 01–12 are the original phrases, 13–27 are words that help to follow the plot (useful
 single words are welcome, not only idioms). Use 27 for new episodes too. All 27 are ONE lesson (the user did not want parts 1/2,
 v1.10.0). Lesson key `<unit>:<lv>`, `n` = items asked; old `:p2` keys and 12-item scores are still read by `levelRec` in views.js.
-Friends levels (v1.11.0): the number shown is the position among the levels the episode really has (`unitLevels`), so there are never
-gaps: S1 = 1 meaning · 2 context · 3 listening · 4 🚶 talk · 5 🎙️ say it; S05E19–E23 = 1 · 2 · 3 talk · 4 say it; no talk yet = 1 · 2 · 3 say it.
+Friends levels (v1.12.0): 1 meaning · 2 context · 3 listening (word tiles) · 4 🚶 talk · 5 🎙️ say it. The user wants FIVE levels; only an episode
+without a written talk has four (S05E01–E18, S06). The number shown is the position among the levels it really has (`unitLevels`).
 The key in `lessons` (`lv` in LEVELS: 1, 3, 4, 5, 6; 2 = removed "hear → choose") is fixed: never renumber it, progress hangs on it.
 `nextLevel`: after Lv1 and Lv2 the third opens by itself, after the third the fourth, … (4 s countdown + «Энд үлдэх»; only a button when that
 level is already done). Nothing is locked: every level can also be opened by hand.
@@ -156,7 +163,7 @@ section (`data/gali/toc.json`). Tapping a unit that has no data shows the exact 
 If `sources/friends/sXXeYY.txt` is missing, fetch a public transcript into `sources/friends/` (gitignored) yourself.
 
 - **"Friends S01E02 нэм"** → read `sources/friends/s01e02.txt` (or `.srt` for timestamps) → choose 27 items (12 key phrases first, then 15 words that help to follow the episode) →
-  write `data/friends/s01e02.json` → `python scripts/check_data.py s01e02` → `python scripts/build_index.py` →
+  write `data/friends/s01e02.json` → `python scripts/make_say.py` → `python scripts/check_data.py s01e02` → `python scripts/build_index.py` →
   `python scripts/make_audio.py` → commit & push.
 - **"Galí Ch1.2 нэм"** → read that section from `sources/gali/` (book PDF page = book page + 14) →
   10 terms, 5 patterns, 3 layered sentences → JSON → check_data → build_index → make_audio → commit & push.
@@ -197,6 +204,8 @@ progress survives reload, iPhone viewport (390×844), dark mode.
       simpler 🎙️, home without "Өнөөдрийн бичих" (daily goal = 50 XP only), Galí + lectures hidden, 5 talks for S05E19–E23
 - [x] v1.11.0 (2026-12-29): levels numbered without gaps, next level opens by itself, word fixed right above the answers, 🎙️ colours +
       picture back with explanations, #/talk/<id> shows only its own episode
+- [x] v1.12.0 (2026-12-29): listening level for every episode (= 5 levels), Lv1 only the word, Lv2 «🇲🇳 translation» under the sentence,
+      pronunciation tricks in Mongolian letters instead of the colour legend; home = review, goal, Friends, then ∞ · 🎧 · 🎙️
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

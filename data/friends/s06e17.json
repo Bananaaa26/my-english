@@ -357,5 +357,137 @@
       "gender": "m",
       "time": "≈15:01"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e17-h01",
+      "from": "f-s06e17-03",
+      "line": "can't-can't you pick up, I don't know, an extra shift here?",
+      "mn": "чи энд нэмэлт ээлж авч болохгүй юу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "can",
+        "your"
+      ],
+      "time": "≈01:03"
+    },
+    {
+      "id": "f-s06e17-h02",
+      "from": "f-s06e17-09",
+      "line": "Oh that one is available now, but only identical twins are eligible.",
+      "mn": "Тэр нь одоо нээлттэй, гэхдээ зөвхөн ижил ихрүүд оролцох эрхтэй.",
+      "speaker": "Receptionist",
+      "gender": "f",
+      "traps": [
+        "this",
+        "won't"
+      ],
+      "time": "≈07:48"
+    },
+    {
+      "id": "f-s06e17-h03",
+      "from": "f-s06e17-13",
+      "line": "Twenty percent is a pretty generous tip Joe.",
+      "mn": "Хорин хувь гэдэг нэлээд өгөөмөр цайны мөнгө шүү, Жо.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "was",
+        "the"
+      ],
+      "time": "≈00:27"
+    },
+    {
+      "id": "f-s06e17-h04",
+      "from": "f-s06e17-14",
+      "line": "We went to a self-defense class today!",
+      "mn": "Бид өнөөдөр биеэ хамгаалах хичээлд явсан!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "they",
+        "the"
+      ],
+      "time": "≈02:27"
+    },
+    {
+      "id": "f-s06e17-h05",
+      "from": "f-s06e17-16",
+      "line": "there's a concept you should really be familiar with",
+      "mn": "та нарын заавал мэдэж байх ёстой нэг ойлголт бий",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "your",
+        "could"
+      ],
+      "time": "≈02:00"
+    },
+    {
+      "id": "f-s06e17-h06",
+      "from": "f-s06e17-17",
+      "line": "Unagi is a state of total awareness.",
+      "mn": "Унаги бол бүрэн сэрэмжтэй байх төлөв.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "was",
+        "the"
+      ],
+      "time": "≈03:32"
+    },
+    {
+      "id": "f-s06e17-h07",
+      "from": "f-s06e17-20",
+      "line": "so we're not looking for applicants right now",
+      "mn": "тиймээс бид одоогоор хүсэлт гаргагч авахгүй байгаа",
+      "speaker": "Receptionist",
+      "gender": "f",
+      "traps": [
+        "we",
+        "from"
+      ],
+      "time": "≈07:26"
+    },
+    {
+      "id": "f-s06e17-h08",
+      "from": "f-s06e17-21",
+      "line": "are you sure there's no studies I can participate in?",
+      "mn": "миний оролцож болох судалгаа үнэхээр байхгүй юу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "were",
+        "your"
+      ],
+      "time": "≈07:34"
+    },
+    {
+      "id": "f-s06e17-h09",
+      "from": "f-s06e17-23",
+      "line": "Do you have any thing around here that looks homemade?",
+      "mn": "Чамд энд гэртээ хийсэн юм шиг харагдах юм байна уу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "your",
+        "had"
+      ],
+      "time": "≈09:53"
+    },
+    {
+      "id": "f-s06e17-h10",
+      "from": "f-s06e17-27",
+      "line": "I got to apologize on the behalf of Carl.",
+      "mn": "Би Карлын өмнөөс уучлалт гуйх ёстой.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "get",
+        "a"
+      ],
+      "time": "≈15:01"
+    }
   ]
 }

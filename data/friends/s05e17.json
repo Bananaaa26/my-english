@@ -162,5 +162,136 @@
       "gender": "m",
       "time": "≈20:10"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e17-h01",
+      "from": "f-s05e17-01",
+      "line": "You wanna work on your interview skills?",
+      "mn": "Ярилцлагын чадвараа сайжруулах уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "in"
+      ],
+      "time": "≈00:51"
+    },
+    {
+      "id": "f-s05e17-h02",
+      "from": "f-s05e17-02",
+      "line": "Let's just say, I'm glad I'm not Chandler.",
+      "mn": "Товчхондоо, би Чандлер биш болохоор баяртай байна.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "must",
+        "said"
+      ],
+      "time": "≈01:15"
+    },
+    {
+      "id": "f-s05e17-h03",
+      "from": "f-s05e17-03",
+      "line": "Tell me about it, huh?",
+      "mn": "Битгий ярь, тийм үү?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "sell",
+        "out"
+      ],
+      "time": "≈02:38"
+    },
+    {
+      "id": "f-s05e17-h04",
+      "from": "f-s05e17-04",
+      "line": "I ended up at Ross's place.",
+      "mn": "Би эцэст нь Россынд оччихсон.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "I'm",
+        "us"
+      ],
+      "time": "≈03:25"
+    },
+    {
+      "id": "f-s05e17-h05",
+      "from": "f-s05e17-06",
+      "line": "I can't help it though he's so sweet",
+      "mn": "Аргагүй шүү дээ, тэр үнэхээр хөөрхөн",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "can",
+        "he"
+      ],
+      "time": "≈04:34"
+    },
+    {
+      "id": "f-s05e17-h06",
+      "from": "f-s05e17-07",
+      "line": "Now listen, look-look, I'm sorry if I gave you the wrong impression",
+      "mn": "Сонсоорой, хэрэв би танд буруу ойлголт төрүүлсэн бол уучлаарай",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "not",
+        "like"
+      ],
+      "time": "≈09:55"
+    },
+    {
+      "id": "f-s05e17-h07",
+      "from": "f-s05e17-08",
+      "line": "Oh we can't, we already have plans.",
+      "mn": "Өө, чадахгүй нь, бид аль хэдийн төлөвлөчихсөн.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "can",
+        "had"
+      ],
+      "time": "≈11:08"
+    },
+    {
+      "id": "f-s05e17-h08",
+      "from": "f-s05e17-10",
+      "line": "I made a huge fool of myself and I came back, that shows courage.",
+      "mn": "Би өөрийгөө маш их шоо болгосон ч эргэж ирсэн, энэ бол зориг.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "in",
+        "pack"
+      ],
+      "time": "≈16:40"
+    },
+    {
+      "id": "f-s05e17-h09",
+      "from": "f-s05e17-11",
+      "line": "Y'know what? I may regret this but uh, I'm going to give you a shot.",
+      "mn": "Мэдэж байна уу? Харамсаж магадгүй ч би танд боломж олгоё.",
+      "speaker": "Mr. Zelner",
+      "gender": "m",
+      "traps": [
+        "that",
+        "these"
+      ],
+      "time": "≈17:38"
+    },
+    {
+      "id": "f-s05e17-h10",
+      "from": "f-s05e17-12",
+      "line": "But to tell you the truth, I'm more excited about where we are right now.",
+      "mn": "Гэхдээ үнэнийг хэлэхэд, бид одоо хаана байгаадаа би илүү их баяртай байна.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "that",
+        "sell"
+      ],
+      "time": "≈20:10"
+    }
   ]
 }

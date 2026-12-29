@@ -357,5 +357,135 @@
       "gender": "m",
       "time": "≈20:29"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e23-h01",
+      "from": "f-s06e23-03",
+      "line": "Come on Ross, you're a paleontologist, dig a little deeper.",
+      "mn": "Алив Росс, чи палеонтологич шүү дээ, арай гүн ухаад үз.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "you",
+        "in"
+      ],
+      "time": "≈03:03"
+    },
+    {
+      "id": "f-s06e23-h02",
+      "from": "f-s06e23-04",
+      "line": "Well, if he's angry, he really shouldn't just cover it up.",
+      "mn": "Хэрэв тэр уурласан бол үүнийгээ нуух ёсгүй.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "already",
+        "must"
+      ],
+      "time": "≈03:22"
+    },
+    {
+      "id": "f-s06e23-h03",
+      "from": "f-s06e23-08",
+      "line": "That guy is always mooching off of us!",
+      "mn": "Тэр залуу үргэлж бидний зардлаар шалдагладаг!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "this",
+        "was"
+      ],
+      "time": "≈09:19"
+    },
+    {
+      "id": "f-s06e23-h04",
+      "from": "f-s06e23-12",
+      "line": "Oh it's water under the bridge, forget it!",
+      "mn": "Өнгөрсөн хэрэг, март!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "is",
+        "a"
+      ],
+      "time": "≈20:39"
+    },
+    {
+      "id": "f-s06e23-h05",
+      "from": "f-s06e23-14",
+      "line": "you walked in on me when I was looking at ring brochures",
+      "mn": "намайг бөгжний танилцуулга үзэж байхад чи гэнэт ороод ирсэн",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "your",
+        "where"
+      ],
+      "time": "≈00:42"
+    },
+    {
+      "id": "f-s06e23-h06",
+      "from": "f-s06e23-15",
+      "line": "once again not knocking pays off",
+      "mn": "тогшилгүй орох нь дахиад л үр дүнгээ өглөө",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "now"
+      ],
+      "time": "≈00:47"
+    },
+    {
+      "id": "f-s06e23-h07",
+      "from": "f-s06e23-16",
+      "line": "Although y'know, he-he's a private guy.",
+      "mn": "Гэхдээ тэр их дотуур хүн л дээ.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "she",
+        "the"
+      ],
+      "time": "≈01:35"
+    },
+    {
+      "id": "f-s06e23-h08",
+      "from": "f-s06e23-21",
+      "line": "this-this weepy, clingy, moist monster",
+      "mn": "энэ уйлагнасан, наалдаад салдаггүй, нойтон мангас",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "these"
+      ],
+      "time": "≈10:14"
+    },
+    {
+      "id": "f-s06e23-h09",
+      "from": "f-s06e23-23",
+      "line": "I can't believe you're trying to stifle me!",
+      "mn": "Чи намайг дарах гэж байгаад итгэхгүй байна!",
+      "speaker": "Paul",
+      "gender": "m",
+      "traps": [
+        "can",
+        "you"
+      ],
+      "time": "≈16:04"
+    },
+    {
+      "id": "f-s06e23-h10",
+      "from": "f-s06e23-24",
+      "line": "This is all just a little overwhelming.",
+      "mn": "Энэ бүхэн надад арай л их санагдаад байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "these",
+        "always"
+      ],
+      "time": "≈16:17"
+    }
   ]
 }

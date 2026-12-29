@@ -162,5 +162,136 @@
       "gender": "m",
       "time": "≈21:02"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e10-h01",
+      "from": "f-s05e10-02",
+      "line": "You've got to spread it out a little, you know.",
+      "mn": "Жаахан тарааж хийх хэрэгтэй шүү дээ.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "get",
+        "about"
+      ],
+      "time": "≈00:47"
+    },
+    {
+      "id": "f-s05e10-h02",
+      "from": "f-s05e10-03",
+      "line": "What can I say? She nailed it.",
+      "mn": "Яахав дээ? Тэр төгс тоглосон.",
+      "speaker": "Estelle",
+      "gender": "f",
+      "traps": [
+        "that",
+        "can't"
+      ],
+      "time": "≈03:42"
+    },
+    {
+      "id": "f-s05e10-h03",
+      "from": "f-s05e10-04",
+      "line": "You should make something happen for yourself.",
+      "mn": "Чи өөртөө боломжийг өөрөө бүтээх хэрэгтэй.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "your",
+        "could"
+      ],
+      "time": "≈05:26"
+    },
+    {
+      "id": "f-s05e10-h04",
+      "from": "f-s05e10-05",
+      "line": "I'll make up a schedule and make sure you stick to it.",
+      "mn": "Би хуваарь гаргаад чамайг түүнийг мөрдөж байгаа эсэхийг хянана.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "I",
+        "take"
+      ],
+      "time": "≈05:55"
+    },
+    {
+      "id": "f-s05e10-h05",
+      "from": "f-s05e10-06",
+      "line": "All right, we'll start off slow.",
+      "mn": "За, аажуухан эхэлье.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "always"
+      ],
+      "time": "≈06:07"
+    },
+    {
+      "id": "f-s05e10-h06",
+      "from": "f-s05e10-07",
+      "line": "No, but I was doing my thing and everything was going according to the plan!",
+      "mn": "Үгүй, гэхдээ би өөрийнхөөрөө явж, бүх юм төлөвлөгөөний дагуу болж байсан!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "that",
+        "is"
+      ],
+      "time": "≈06:41"
+    },
+    {
+      "id": "f-s05e10-h07",
+      "from": "f-s05e10-08",
+      "line": "All right! But uh, listen, what do you say we crank it up a notch?",
+      "mn": "За! Гэхдээ сонс, нэг шат ахиулбал ямар вэ?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "always",
+        "that"
+      ],
+      "time": "≈08:25"
+    },
+    {
+      "id": "f-s05e10-h08",
+      "from": "f-s05e10-09",
+      "line": "You should know better, Joey needs to work.",
+      "mn": "Чи ойлгох ёстой шүү дээ, Жоуи ажиллах хэрэгтэй.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "your",
+        "could"
+      ],
+      "time": "≈10:28"
+    },
+    {
+      "id": "f-s05e10-h09",
+      "from": "f-s05e10-10",
+      "line": "Why don't you cut him a little slack?",
+      "mn": "Түүнд жаахан зөөлөн хандаж болохгүй юу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "didn't",
+        "your"
+      ],
+      "time": "≈14:11"
+    },
+    {
+      "id": "f-s05e10-h10",
+      "from": "f-s05e10-12",
+      "line": "you wouldn't let me give up on myself",
+      "mn": "Чи намайг өөртөө итгэхээ болиулахгүй байсан",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "your",
+        "my"
+      ],
+      "time": "≈21:02"
+    }
   ]
 }

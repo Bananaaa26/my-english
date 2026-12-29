@@ -357,5 +357,137 @@
       "gender": "m",
       "time": "≈21:06"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e18-h01",
+      "from": "f-s06e18-03",
+      "line": "Hey-hey dude, why are you changing the subject?",
+      "mn": "Найз аа, чи яагаад сэдвээ өөрчлөөд байгаа юм?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "were",
+        "your"
+      ],
+      "time": "≈02:16"
+    },
+    {
+      "id": "f-s06e18-h02",
+      "from": "f-s06e18-04",
+      "line": "Elizabeth is very mature for her age.",
+      "mn": "Элизабет наснаасаа илүү төлөвшсөн.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "from",
+        "him"
+      ],
+      "time": "≈13:37"
+    },
+    {
+      "id": "f-s06e18-h03",
+      "from": "f-s06e18-10",
+      "line": "I mean this is just off the top of my head now",
+      "mn": "Энэ зүгээр л одоо санаанд орсон юм",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "these",
+        "must"
+      ],
+      "time": "≈15:47"
+    },
+    {
+      "id": "f-s06e18-h04",
+      "from": "f-s06e18-12",
+      "line": "For what it's worth I did appreciate you standing up for me.",
+      "mn": "Ямар ч гэсэн чи намайг өмгөөлсөнд үнэхээр талархаж байна.",
+      "speaker": "Elizabeth",
+      "gender": "f",
+      "traps": [
+        "from",
+        "that"
+      ],
+      "time": "≈20:55"
+    },
+    {
+      "id": "f-s06e18-h05",
+      "from": "f-s06e18-13",
+      "line": "I just got uh, my teacher evaluations!",
+      "mn": "Би саяхан оюутнуудын өгсөн багшийн үнэлгээгээ авлаа!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "must",
+        "get"
+      ],
+      "time": "≈00:16"
+    },
+    {
+      "id": "f-s06e18-h06",
+      "from": "f-s06e18-18",
+      "line": "most of the damage is pretty mostly contained in the bedrooms",
+      "mn": "хохирлын ихэнх нь унтлагын өрөөнүүдэд л байна",
+      "speaker": "Fireman #1",
+      "gender": "m",
+      "traps": [
+        "a",
+        "off"
+      ],
+      "time": "≈05:13"
+    },
+    {
+      "id": "f-s06e18-h07",
+      "from": "f-s06e18-21",
+      "line": "So umm, did you have a nickname for me?",
+      "mn": "Та надад хоч өгсөн байсан уу?",
+      "speaker": "Elizabeth",
+      "gender": "f",
+      "traps": [
+        "do",
+        "your"
+      ],
+      "time": "≈10:52"
+    },
+    {
+      "id": "f-s06e18-h08",
+      "from": "f-s06e18-22",
+      "line": "and to be frank I thought it would be too",
+      "mn": "илэн далангүй хэлэхэд би ч бас тэгнэ гэж бодсон",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "in",
+        "will"
+      ],
+      "time": "≈11:09"
+    },
+    {
+      "id": "f-s06e18-h09",
+      "from": "f-s06e18-23",
+      "line": "Well, we determined the cause of the fire.",
+      "mn": "Бид галын шалтгааныг тогтоолоо.",
+      "speaker": "Fireman #2",
+      "gender": "m",
+      "traps": [
+        "a",
+        "they"
+      ],
+      "time": "≈11:37"
+    },
+    {
+      "id": "f-s06e18-h10",
+      "from": "f-s06e18-24",
+      "line": "It's very not good leaving candles unattended.",
+      "mn": "Лааг хараа хяналтгүй орхих нь маш муу.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "is",
+        "now"
+      ],
+      "time": "≈13:11"
+    }
   ]
 }

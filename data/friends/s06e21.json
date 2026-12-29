@@ -357,5 +357,136 @@
       "gender": "m",
       "time": "≈19:37"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e21-h01",
+      "from": "f-s06e21-01",
+      "line": "Oh, well thank you in advance.",
+      "mn": "Урьдчилан баярлалаа.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "your",
+        "on"
+      ],
+      "time": "≈00:29"
+    },
+    {
+      "id": "f-s06e21-h02",
+      "from": "f-s06e21-03",
+      "line": "Are you judging them by their covers?",
+      "mn": "Чи тэднийг хавтсаар нь дүгнэж байна уу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "were",
+        "your"
+      ],
+      "time": "≈01:43"
+    },
+    {
+      "id": "f-s06e21-h03",
+      "from": "f-s06e21-05",
+      "line": "Wait a minute, hold the phone!",
+      "mn": "Хүлээ, зогсоо!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "really"
+      ],
+      "time": "≈02:24"
+    },
+    {
+      "id": "f-s06e21-h04",
+      "from": "f-s06e21-11",
+      "line": "Umm, all right Wayne, level with me.",
+      "mn": "За Уэйн, надад шударгаар хэлээч.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "always",
+        "when"
+      ],
+      "time": "≈14:35"
+    },
+    {
+      "id": "f-s06e21-h05",
+      "from": "f-s06e21-12",
+      "line": "Wow! I definitely did not see that one backfiring!",
+      "mn": "Хөөх! Энэ эсрэгээрээ эргэнэ гэж огт бодоогүй!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "do",
+        "now"
+      ],
+      "time": "≈15:33"
+    },
+    {
+      "id": "f-s06e21-h06",
+      "from": "f-s06e21-14",
+      "line": "I'll let you two guys get acquainted, huh?",
+      "mn": "Та хоёрыг танилцуулаад орхиё, за юу?",
+      "speaker": "The Producer",
+      "gender": "m",
+      "traps": [
+        "I",
+        "your"
+      ],
+      "time": "≈03:30"
+    },
+    {
+      "id": "f-s06e21-h07",
+      "from": "f-s06e21-16",
+      "line": "I spent two years developing this machine",
+      "mn": "би энэ машиныг бүтээхэд хоёр жил зарцуулсан",
+      "speaker": "Wayne",
+      "gender": "m",
+      "traps": [
+        "these",
+        "I'm"
+      ],
+      "time": "≈04:06"
+    },
+    {
+      "id": "f-s06e21-h08",
+      "from": "f-s06e21-24",
+      "line": "And anyhow, I'm sorry I was so harsh before",
+      "mn": "Ямар ч байсан, түрүүн хатуу хандсанд уучлаарай",
+      "speaker": "Paul",
+      "gender": "m",
+      "traps": [
+        "in",
+        "is"
+      ],
+      "time": "≈16:10"
+    },
+    {
+      "id": "f-s06e21-h09",
+      "from": "f-s06e21-25",
+      "line": "Carol and I are on excellent terms",
+      "mn": "Кэрол бид хоёр маш сайн харилцаатай",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "in",
+        "were"
+      ],
+      "time": "≈16:37"
+    },
+    {
+      "id": "f-s06e21-h10",
+      "from": "f-s06e21-26",
+      "line": "I have treated her with nothing but respect!",
+      "mn": "Би түүнтэй зөвхөн хүндэтгэлтэй харьцаж ирсэн!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "had",
+        "him"
+      ],
+      "time": "≈20:31"
+    }
   ]
 }

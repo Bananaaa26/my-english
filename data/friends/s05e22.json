@@ -357,5 +357,136 @@
       "gender": "m",
       "time": "≈19:19"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e22-h01",
+      "from": "f-s05e22-04",
+      "line": "All right! Let's get this over with!",
+      "mn": "За! Үүнийг хурдхан дуусгачихъя!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "always",
+        "got"
+      ],
+      "time": "≈03:41"
+    },
+    {
+      "id": "f-s05e22-h02",
+      "from": "f-s05e22-09",
+      "line": "Is this movie gonna be my big break?",
+      "mn": "Энэ кино миний том боломж болох уу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "these",
+        "was"
+      ],
+      "time": "≈12:17"
+    },
+    {
+      "id": "f-s05e22-h03",
+      "from": "f-s05e22-13",
+      "line": "Well, my eye is a little itchy.",
+      "mn": "Нүд минь жаахан загатнаад байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "me",
+        "was"
+      ],
+      "time": "≈00:31"
+    },
+    {
+      "id": "f-s05e22-h04",
+      "from": "f-s05e22-15",
+      "line": "You got the lead in a movie?",
+      "mn": "Чи кинонд гол дүр авчихсан уу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "your",
+        "get"
+      ],
+      "time": "≈02:35"
+    },
+    {
+      "id": "f-s05e22-h05",
+      "from": "f-s05e22-17",
+      "line": "You don't have to ask for my permission.",
+      "mn": "Чи надаас зөвшөөрөл асуух шаардлагагүй.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "your",
+        "didn't"
+      ],
+      "time": "≈03:31"
+    },
+    {
+      "id": "f-s05e22-h06",
+      "from": "f-s05e22-18",
+      "line": "We're gonna be late for the eye doctor appointment!",
+      "mn": "Бид нүдний эмчийн цагаасаа хоцрох нь!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "we",
+        "from"
+      ],
+      "time": "≈03:37"
+    },
+    {
+      "id": "f-s05e22-h07",
+      "from": "f-s05e22-20",
+      "line": "I can't decide which route to take to Vegas.",
+      "mn": "Вегас руу аль замаар явахаа шийдэж чадахгүй байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "can",
+        "make"
+      ],
+      "time": "≈04:27"
+    },
+    {
+      "id": "f-s05e22-h08",
+      "from": "f-s05e22-21",
+      "line": "You've got a small, minor infection in that left eye.",
+      "mn": "Таны зүүн нүд бага зэрэг үрэвссэн байна.",
+      "speaker": "Dr. Miller",
+      "gender": "m",
+      "traps": [
+        "get",
+        "this"
+      ],
+      "time": "≈07:52"
+    },
+    {
+      "id": "f-s05e22-h09",
+      "from": "f-s05e22-22",
+      "line": "So we don't have a real big budget.",
+      "mn": "Тэгээд бид тийм ч их төсөвгүй.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "didn't",
+        "had"
+      ],
+      "time": "≈09:29"
+    },
+    {
+      "id": "f-s05e22-h10",
+      "from": "f-s05e22-27",
+      "line": "Umm, slight change of plans. We've shut down.",
+      "mn": "Төлөвлөгөө бага зэрэг өөрчлөгдлөө. Бид зогсчихсон.",
+      "speaker": "Stanley",
+      "gender": "m",
+      "traps": [
+        "off"
+      ],
+      "time": "≈19:19"
+    }
   ]
 }

@@ -162,5 +162,110 @@
       "gender": "m",
       "time": "≈20:45"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e01-h01",
+      "from": "f-s05e01-01",
+      "line": "Shall I go on?",
+      "mn": "Үргэлжлүүлэх үү?",
+      "speaker": "Minister",
+      "gender": "m",
+      "traps": [
+        "I'm",
+        "gone"
+      ],
+      "time": "≈00:45"
+    },
+    {
+      "id": "f-s05e01-h02",
+      "from": "f-s05e01-02",
+      "line": "It could've been worse, he could've shot her.",
+      "mn": "Үүнээс ч дор байж болох л байсан, тэр түүнийг буудчихаж болох байсан.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "being",
+        "him"
+      ],
+      "time": "≈02:22"
+    },
+    {
+      "id": "f-s05e01-h03",
+      "from": "f-s05e01-03",
+      "line": "That's all right, no honey, you take your time sweetie.",
+      "mn": "Зүгээр ээ, хонгор минь, яарах хэрэггүй шүү.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that",
+        "always"
+      ],
+      "time": "≈03:09"
+    },
+    {
+      "id": "f-s05e01-h04",
+      "from": "f-s05e01-05",
+      "line": "Sorry, things aren't working out so well.",
+      "mn": "Уучлаарай, юм тийм ч сайн болж өгөхгүй байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "about",
+        "some"
+      ],
+      "time": "≈06:59"
+    },
+    {
+      "id": "f-s05e01-h05",
+      "from": "f-s05e01-06",
+      "line": "Of course, I mean, she's gonna get over this, y'know?",
+      "mn": "Мэдээж, тэр үүнийг давчихна шүү дээ, тийм биз?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "she",
+        "got"
+      ],
+      "time": "≈07:07"
+    },
+    {
+      "id": "f-s05e01-h06",
+      "from": "f-s05e01-07",
+      "line": "The man's got a point.",
+      "mn": "Энэ залуугийн хэлсэнд үндэс байна.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "get"
+      ],
+      "time": "≈06:54"
+    },
+    {
+      "id": "f-s05e01-h07",
+      "from": "f-s05e01-08",
+      "line": "Well, we're-we're hanging out in here!",
+      "mn": "Бид энд зүгээр л сууж байна шүү дээ!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "we",
+        "about"
+      ],
+      "time": "≈10:42"
+    },
+    {
+      "id": "f-s05e01-h08",
+      "from": "f-s05e01-12",
+      "line": "God, I could use a friend.",
+      "mn": "Бурхан минь, надад найз хэрэгтэй байна.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "should",
+        "I'm"
+      ],
+      "time": "≈20:45"
+    }
   ]
 }

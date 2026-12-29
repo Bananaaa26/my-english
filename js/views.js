@@ -53,8 +53,8 @@ function viewHome(view) {
       h('div.goal-text',
         h('div.goal-title', d.goal ? 'Зорилго биеллээ ☕' : 'Өнөөдрийн зорилго'),
         goalRow('⭐', Math.min(d.xp, GOAL_XP) + ' / ' + GOAL_XP + ' XP', p >= 1),
-        h('div.goal-streak', '🔥 Streak: ' + Game.streak() + ' өдөр'))),
-
+        h('div.goal-streak', '🔥 Streak: ' + Game.streak() + ' өдөр'))));
+  const extras = h('div.home-extras',      // below Friends (the user's order)
     h('button.card.talk-home', { type: 'button', onclick: startEndless },
       h('span.tile-ico', '∞'),
       h('span', h('b', 'Төгсгөлгүй горим'), h('br'), h('span.muted.small', 'Сурсан бүхнээ хүссэн хэрээрээ давт')),
@@ -77,6 +77,7 @@ function viewHome(view) {
     recent.forEach(u => view.append(unitCard(u)));
     view.append(h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => go(pickHash) }, pickLabel));
   });
+  view.append(extras);
   const lectures = Content.units.filter(u => u.type === 'lecture');
   if (lectures.length) {
     view.append(h('h2.sec', '🎓 Лекц'));
@@ -135,7 +136,7 @@ function talkOf(u) { const t = Talks.list.find(x => x.unit === u.key); return t 
 function friendsIds(u) { return u.itemIds.filter(id => Content.get(id).kind === 'friends'); }
 
 /* The levels an episode really has, numbered 1, 2, 3 … without gaps (`no` = the number on the screen; `lv` = the fixed key
-   progress is saved under, never renumber it). Listening exists only in Season 1, the talk only where one was written. */
+   progress is saved under, never renumber it). All five where a talk was written, four without one. */
 function unitLevels(u) {
   return (LEVELS[u.type] || [])
     .filter(L => L.needs === 'hear' ? hasHear(u) : L.needs === 'talk' ? !!talkOf(u) : true)
@@ -333,7 +334,7 @@ function viewUnit(view, key) {
 function favPicker(view, key) {
   const u = Content.unit(key);
   const box = h('div.card.fav-picker.slide-in', h('div.q-label', '⭐ Аль хэллэг хамгийн их таалагдсан бэ?'));
-  u.itemIds.forEach(id => {
+  friendsIds(u).forEach(id => {
     const it = Content.get(id);
     box.append(h('button.opt' + (State.data.fav[key] === id ? '.ok' : ''), {
       type: 'button', onclick: () => { State.data.fav[key] = id; State.save(); toast('⭐ ' + it.phrase); go('#/u/' + key); }

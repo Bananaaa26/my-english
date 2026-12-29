@@ -162,5 +162,136 @@
       "gender": "m",
       "time": "≈21:37"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e14-h01",
+      "from": "f-s05e14-01",
+      "line": "I'd say from the looks of it; our naked buddy is moving.",
+      "mn": "Байдлаас нь харвал манай нүцгэн найз нүүж байх шиг байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "said",
+        "for"
+      ],
+      "time": "≈00:24"
+    },
+    {
+      "id": "f-s05e14-h02",
+      "from": "f-s05e14-03",
+      "line": "So umm, how-how are we gonna mess with them?",
+      "mn": "За, бид тэднийг яаж шоглох вэ?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "who",
+        "were"
+      ],
+      "time": "≈04:51"
+    },
+    {
+      "id": "f-s05e14-h03",
+      "from": "f-s05e14-04",
+      "line": "And hats off to Phoebe.",
+      "mn": "Бас Фибид малгай өргөе.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "in"
+      ],
+      "time": "≈20:55"
+    },
+    {
+      "id": "f-s05e14-h04",
+      "from": "f-s05e14-06",
+      "line": "Like if I would strike up a conversation about say umm, sandwiches.",
+      "mn": "Жишээ нь би сэндвичний тухай яриа өдвөл.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "look",
+        "will"
+      ],
+      "time": "≈11:24"
+    },
+    {
+      "id": "f-s05e14-h05",
+      "from": "f-s05e14-07",
+      "line": "I wouldn't bring that up, it would probably just bum him out.",
+      "mn": "Би тэрийг хөндөхгүй байсан, түүний сэтгэлийг л гутаана.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "this",
+        "will"
+      ],
+      "time": "≈12:01"
+    },
+    {
+      "id": "f-s05e14-h06",
+      "from": "f-s05e14-08",
+      "line": "I'll have to get back to you on that.",
+      "mn": "Энэ талаар дараа хариу өгье.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "I",
+        "had"
+      ],
+      "time": "≈12:47"
+    },
+    {
+      "id": "f-s05e14-h07",
+      "from": "f-s05e14-09",
+      "line": "Oh yeah, they're totally gonna back down!",
+      "mn": "Тийм, тэд заавал ухарна!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "they",
+        "pack"
+      ],
+      "time": "≈14:17"
+    },
+    {
+      "id": "f-s05e14-h08",
+      "from": "f-s05e14-10",
+      "line": "Relax, she-she's gonna give in way before you do!",
+      "mn": "Тайвшир, тэр чамаас хамаагүй түрүүнд бууж өгнө!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "he",
+        "your"
+      ],
+      "time": "≈16:07"
+    },
+    {
+      "id": "f-s05e14-h09",
+      "from": "f-s05e14-11",
+      "line": "Listen, this is totally getting out of hand!",
+      "mn": "Сонс, энэ бүр хяналтаас гарч байна!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "these",
+        "about"
+      ],
+      "time": "≈18:07"
+    },
+    {
+      "id": "f-s05e14-h10",
+      "from": "f-s05e14-12",
+      "line": "And that whole rage thing is definitely behind me.",
+      "mn": "Тэр уур хилэнгийн асуудал надад бүрэн өнгөрсөн зүйл.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "in",
+        "this"
+      ],
+      "time": "≈21:37"
+    }
   ]
 }

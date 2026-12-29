@@ -357,5 +357,137 @@
       "gender": "f",
       "time": "≈21:36"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e11-h01",
+      "from": "f-s06e11-01",
+      "line": "Honey, we have been through this before!",
+      "mn": "Хонгор минь, бид үүнийг өмнө нь ярилцсан шүү дээ!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "had",
+        "being"
+      ],
+      "time": "≈00:24"
+    },
+    {
+      "id": "f-s06e11-h02",
+      "from": "f-s06e11-02",
+      "line": "She's made it pretty clear, it is not going to happen.",
+      "mn": "Тэр болохгүй гэдгийг нэлээн тодорхой ойлгуулсан.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "she",
+        "now"
+      ],
+      "time": "≈00:30"
+    },
+    {
+      "id": "f-s06e11-h03",
+      "from": "f-s06e11-06",
+      "line": "I can't handle two nights in a row with them.",
+      "mn": "Би тэдэнтэй хоёр орой дараалан байж тэсэхгүй.",
+      "speaker": "Janine",
+      "gender": "f",
+      "traps": [
+        "can",
+        "when"
+      ],
+      "time": "≈05:02"
+    },
+    {
+      "id": "f-s06e11-h04",
+      "from": "f-s06e11-08",
+      "line": "Ross come on, you gotta loosen the purse strings a little.",
+      "mn": "Росс алив, түрийвчээ жаахан сулруулах хэрэгтэй.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "in"
+      ],
+      "time": "≈09:06"
+    },
+    {
+      "id": "f-s06e11-h05",
+      "from": "f-s06e11-12",
+      "line": "I really want you guys to get along.",
+      "mn": "Та нарыг эвтэй байгаасай гэж үнэхээр хүсэж байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "already",
+        "won't"
+      ],
+      "time": "≈13:43"
+    },
+    {
+      "id": "f-s06e11-h06",
+      "from": "f-s06e11-13",
+      "line": "do you guys think I have a chance with Janine?",
+      "mn": "та нарын бодлоор надад Жанинтай болох боломж байна уу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "your",
+        "thing"
+      ],
+      "time": "≈00:20"
+    },
+    {
+      "id": "f-s06e11-h07",
+      "from": "f-s06e11-16",
+      "line": "She thinks her furniture should have a history, a story behind it.",
+      "mn": "Тэр тавилга нь түүхтэй, цаанаа нэг үлгэртэй байх ёстой гэж боддог.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "he",
+        "him"
+      ],
+      "time": "≈02:54"
+    },
+    {
+      "id": "f-s06e11-h08",
+      "from": "f-s06e11-17",
+      "line": "You bought your sheets at a flea market?",
+      "mn": "Чи даавуугаа хуучин барааны захаас авсан юм уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "that",
+        "the"
+      ],
+      "time": "≈09:03"
+    },
+    {
+      "id": "f-s06e11-h09",
+      "from": "f-s06e11-23",
+      "line": "if you ever decide you need to redecorate",
+      "mn": "хэрэв чи хэзээ нэгэн цагт гэрээ дахин тохижуулахаар шийдвэл",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "is"
+      ],
+      "time": "≈15:25"
+    },
+    {
+      "id": "f-s06e11-h10",
+      "from": "f-s06e11-27",
+      "line": "I cannot believe you broke up with her just like that.",
+      "mn": "Чи түүнтэй ингээд л шууд салчихсанд итгэхгүй нь.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "your",
+        "when"
+      ],
+      "time": "≈21:36"
+    }
   ]
 }

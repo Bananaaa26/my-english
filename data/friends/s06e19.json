@@ -357,5 +357,136 @@
       "gender": "f",
       "time": "≈21:25"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e19-h01",
+      "from": "f-s06e19-02",
+      "line": "but it really means a lot to me that you like her.",
+      "mn": "гэхдээ та нарт тэр таалагдсан нь надад их чухал.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "already",
+        "this"
+      ],
+      "time": "≈04:10"
+    },
+    {
+      "id": "f-s06e19-h02",
+      "from": "f-s06e19-07",
+      "line": "I drove down, sold T-shirts, had a blast.",
+      "mn": "Машинаар очоод, футболк зарж, маш хөгжилтэй өнгөрүүлсэн.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "have",
+        "I'm"
+      ],
+      "time": "≈15:11"
+    },
+    {
+      "id": "f-s06e19-h03",
+      "from": "f-s06e19-10",
+      "line": "Okay! Okay! We can take a hint!",
+      "mn": "За за! Бид ойлголоо!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "can't",
+        "make"
+      ],
+      "time": "≈17:20"
+    },
+    {
+      "id": "f-s06e19-h04",
+      "from": "f-s06e19-12",
+      "line": "and I swear to God more often than not it's just milk.",
+      "mn": "тангараглая, ихэнхдээ зүгээр л сүү байдаг.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "in",
+        "now"
+      ],
+      "time": "≈20:37"
+    },
+    {
+      "id": "f-s06e19-h05",
+      "from": "f-s06e19-13",
+      "line": "Anyway, there's this big charity ball this weekend",
+      "mn": "Ямар ч байсан, энэ амралтын өдрөөр буяны том үдэшлэг болно",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "these"
+      ],
+      "time": "≈01:52"
+    },
+    {
+      "id": "f-s06e19-h06",
+      "from": "f-s06e19-15",
+      "line": "Does Ralph mumble when you're not paying attention?",
+      "mn": "Ральф чамайг анхаарахгүй байхад л бувтнадаг юм уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "where",
+        "you"
+      ],
+      "time": "≈02:06"
+    },
+    {
+      "id": "f-s06e19-h07",
+      "from": "f-s06e19-16",
+      "line": "Why would our guy be a weirdo?",
+      "mn": "Манай хүн яагаад хачин этгээд байх ёстой гэж?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "will",
+        "the"
+      ],
+      "time": "≈04:53"
+    },
+    {
+      "id": "f-s06e19-h08",
+      "from": "f-s06e19-17",
+      "line": "My guy is a lawyer who has volunteer work.",
+      "mn": "Миний хүн сайн дурын ажил хийдэг хуульч.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "how",
+        "had"
+      ],
+      "time": "≈05:05"
+    },
+    {
+      "id": "f-s06e19-h09",
+      "from": "f-s06e19-20",
+      "line": "And I got custody of the kid, right?",
+      "mn": "Тэгээд би хүүхдийнхээ асрамжийг авсан гэе, за юу?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "in",
+        "get"
+      ],
+      "time": "≈06:48"
+    },
+    {
+      "id": "f-s06e19-h10",
+      "from": "f-s06e19-21",
+      "line": "Ross, I think you misunderstood what I was saying.",
+      "mn": "Росс, чи миний хэлснийг буруу ойлгосон бололтой.",
+      "speaker": "Elizabeth",
+      "gender": "f",
+      "traps": [
+        "thing",
+        "your"
+      ],
+      "time": "≈10:14"
+    }
   ]
 }

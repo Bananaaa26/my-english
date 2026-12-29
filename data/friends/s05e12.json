@@ -162,5 +162,135 @@
       "gender": "m",
       "time": "≈21:53"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e12-h01",
+      "from": "f-s05e12-01",
+      "line": "Look at us all dressed up for the big office party!",
+      "mn": "Оффисын том үдэшлэгт зориулж гангарсан биднийг хараач!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "like",
+        "always"
+      ],
+      "time": "≈02:17"
+    },
+    {
+      "id": "f-s05e12-h02",
+      "from": "f-s05e12-02",
+      "line": "Oh, we had a lot of liquor left over from the Christmas party.",
+      "mn": "Зул сарын үдэшлэгээс маш их архи үлдсэн юм.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "have",
+        "for"
+      ],
+      "time": "≈02:24"
+    },
+    {
+      "id": "f-s05e12-h03",
+      "from": "f-s05e12-03",
+      "line": "Am I on fire today or what?!",
+      "mn": "Би өнөөдөр гал шиг байна уу, үгүй юу?!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "that",
+        "I'm"
+      ],
+      "time": "≈07:45"
+    },
+    {
+      "id": "f-s05e12-h04",
+      "from": "f-s05e12-04",
+      "line": "Oh yes, sir! Put me out of my misery.",
+      "mn": "Тийм ээ, ноёнтон! Намайг энэ зовлонгоос гаргаач.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "about",
+        "off"
+      ],
+      "time": "≈08:17"
+    },
+    {
+      "id": "f-s05e12-h05",
+      "from": "f-s05e12-05",
+      "line": "He obviously lost his mind.",
+      "mn": "Тэр илт солиорчихож.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "she"
+      ],
+      "time": "≈12:06"
+    },
+    {
+      "id": "f-s05e12-h06",
+      "from": "f-s05e12-06",
+      "line": "Okay, Janice and I have a lot in common!",
+      "mn": "За, Жанис бид хоёр олон ижил зүйлтэй!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "had",
+        "I'm"
+      ],
+      "time": "≈12:10"
+    },
+    {
+      "id": "f-s05e12-h07",
+      "from": "f-s05e12-07",
+      "line": "Phoebe! Don't put ideas in his head!",
+      "mn": "Фиби! Түүний толгойд санаа битгий суулга!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "didn't",
+        "on"
+      ],
+      "time": "≈12:19"
+    },
+    {
+      "id": "f-s05e12-h08",
+      "from": "f-s05e12-08",
+      "line": "Wow, that feels so good to get off my chest!",
+      "mn": "Хөөх, сэтгэлээ онгойлгоод ямар сайхан байна!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "this",
+        "could"
+      ],
+      "time": "≈12:45"
+    },
+    {
+      "id": "f-s05e12-h09",
+      "from": "f-s05e12-10",
+      "line": "Oh, you get used to it.",
+      "mn": "Өө, дасчихна аа.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "your",
+        "got"
+      ],
+      "time": "≈15:44"
+    },
+    {
+      "id": "f-s05e12-h10",
+      "from": "f-s05e12-12",
+      "line": "No strings attached.",
+      "mn": "Ямар ч болзолгүй.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "really"
+      ],
+      "time": "≈21:53"
+    }
   ]
 }

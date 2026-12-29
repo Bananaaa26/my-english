@@ -360,5 +360,134 @@
       "gender": "m",
       "time": "E16 ≈13:21"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e15-h01",
+      "from": "f-s06e15-02",
+      "line": "and he said I had a knack for stocks.",
+      "mn": "тэр намайг хувьцаанд авьяастай гэж хэлсэн.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "in",
+        "say"
+      ],
+      "time": "≈02:51"
+    },
+    {
+      "id": "f-s06e15-h02",
+      "from": "f-s06e15-06",
+      "line": "Still going through that dry spell with Carol?",
+      "mn": "Кэролтой гандуу үеээ туулсаар байна уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "doing",
+        "this"
+      ],
+      "time": "≈13:51"
+    },
+    {
+      "id": "f-s06e15-h03",
+      "from": "f-s06e15-07",
+      "line": "Maybe you need to spice things up a little.",
+      "mn": "Магадгүй чи жаахан шинэлэг юм нэмэх хэрэгтэй байх.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "us"
+      ],
+      "time": "≈14:07"
+    },
+    {
+      "id": "f-s06e15-h04",
+      "from": "f-s06e15-09",
+      "line": "rubbing gross naked people for chump change",
+      "mn": "өчүүхэн мөнгөний төлөө нүцгэн хүмүүсийг иллэх",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "from"
+      ],
+      "time": "E16 ≈04:45"
+    },
+    {
+      "id": "f-s06e15-h05",
+      "from": "f-s06e15-10",
+      "line": "Oh, I wouldn't miss it for the world.",
+      "mn": "Юу ч болсон алгасахгүй.",
+      "speaker": "Susan",
+      "gender": "f",
+      "traps": [
+        "from",
+        "a"
+      ],
+      "time": "E16 ≈07:21"
+    },
+    {
+      "id": "f-s06e15-h06",
+      "from": "f-s06e15-13",
+      "line": "she caught him cheating on her with someone else",
+      "mn": "тэр түүнийг өөр хүнтэй явалдаж байхад нь барьчихжээ",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "he",
+        "them"
+      ],
+      "time": "≈01:16"
+    },
+    {
+      "id": "f-s06e15-h07",
+      "from": "f-s06e15-14",
+      "line": "as a way of releasing the tension",
+      "mn": "хуримтлагдсан стрессээ тайлах арга болгож",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "off"
+      ],
+      "time": "≈01:55"
+    },
+    {
+      "id": "f-s06e15-h08",
+      "from": "f-s06e15-17",
+      "line": "Joey just hired Chandler to be his assistant!",
+      "mn": "Жоуи сая Чандлерийг туслахаараа авлаа!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "must"
+      ],
+      "time": "≈08:16"
+    },
+    {
+      "id": "f-s06e15-h09",
+      "from": "f-s06e15-18",
+      "line": "Phoebe, are you having a heart attack?!",
+      "mn": "Фиби, чиний зүрх шигдэж байна уу?!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "were",
+        "your"
+      ],
+      "time": "≈12:34"
+    },
+    {
+      "id": "f-s06e15-h10",
+      "from": "f-s06e15-26",
+      "line": "And I came to a TV star's apartment to have an affair!",
+      "mn": "Тэгээд би телевизийн одны гэрт нууцаар явалдах гэж ирсэн!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "in",
+        "had"
+      ],
+      "time": "E16 ≈12:32"
+    }
   ]
 }

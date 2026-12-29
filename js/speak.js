@@ -1,8 +1,9 @@
 /* speak.js — 🎙️ "Дуудлага" (the last level of a Friends episode, «Хэлэх»): hear a line, say it after the speaker, and if you
    like record it and listen to yourself. The original and your own recording each have their own button; nothing plays by itself.
-   The words are coloured by stress, with a legend for this very line (sayHow), and a picture shows the loudness hills (rhythm)
-   and pitch dots (intonation) of both. The colours and the picture were removed in v1.10.0 because nothing explained them,
-   and came back with explanations in v1.11.0 on the user's request; the "original → mine" autoplay stays out.
+   «Ингэж хэлнэ» (sayTricks in session.js) shows which words change in speech and how to read them in Mongolian letters
+   (come and help → come 'n help «камэн хэлп»); it replaced the legend of the stress colours in v1.12.0 on the user's request.
+   The words are still coloured by stress, and a picture shows the loudness hills (rhythm) and pitch dots (intonation) of both sounds.
+   The "original → mine" autoplay stays out.
    Lines come from what the user already studied (no new material):
      u:<unit key>  Friends episode (Lv4 lines + quotes) · Galí section (sentences) · lecture (key sentences)
      t:<talk id>   🎧 Замын яриа dialogue (lines cut out of the talk MP3 by its marks)
@@ -55,19 +56,6 @@ function stressNodes(text) {
     h('span' + (x.weak ? '.sw-weak' : '.sw-strong') + (x.nuc ? '.sw-nuc' : ''), x.w),
     x.link ? h('span.sw-link', '‿') : ' '
   ]);
-}
-
-// how to say this line: what each colour means, with the words of the line itself
-function sayHow(text) {
-  const W = stressWords(text), clean = w => w.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g, '');
-  const list = f => W.filter(f).map(x => clean(x.w)).filter((w, i, a) => w && a.indexOf(w) === i).join(', ');
-  const links = W.map((x, i) => x.link ? clean(x.w) + '‿' + clean(W[i + 1].w) : null).filter(Boolean).join(', ');
-  const row = (mark, how, words) => words ? h('div.say-row', h('span.say-mark', mark), h('span', how, ': ', h('b', words))) : null;
-  return h('div.say-how', h('div.q-label', '🗣 Ингэж хэлнэ'),
-    row(h('span.sw-nuc.sw-strong', 'Улбар шар'), 'хамгийн хүчтэй, дуугаа өргөж хэл', list(x => x.nuc)),
-    row(h('span.sw-strong', 'Тод'), 'хүчтэй, уртавтар', list(x => !x.weak && !x.nuc)),
-    row(h('span.sw-weak', 'Саарал'), 'сул, богино, хурдан', list(x => x.weak)),
-    row(h('span.sw-link', '‿'), 'завсаргүй холбож', links));
 }
 
 /* ---------- audio helpers ---------- */
@@ -246,7 +234,7 @@ const isApple = /iP(hone|ad|od)/.test(navigator.userAgent) ||
 function speakUnitLines(u) {
   const d = u.data, L = [];
   if (u.type === 'friends') {
-    (d.listening || []).forEach(x => L.push({ key: x.id, en: x.line, mn: x.mn, who: x.speaker, src: 'Сонсголын мөр', sounds: x.sounds, tip: x.tip_mn, clip: x.line }));
+    (d.listening || []).filter(x => !x.from).forEach(x => L.push({ key: x.id, en: x.line, mn: x.mn, who: x.speaker, src: 'Сонсголын мөр', hand: x, clip: x.line }));   // from = one of the quotes below
     (d.items || []).forEach(x => L.push({ key: x.id, en: x.quote, mn: x.quote_mn, who: x.speaker, src: 'Ишлэл · ' + x.phrase, clip: x.quote }));
   } else if (u.type === 'gali') {
     (d.layered || []).forEach(x => L.push({ key: x.id, en: x.full, mn: x.layers[x.layers.length - 1].mn, src: 'Galí · p.' + x.page, clip: x.full }));
@@ -552,10 +540,8 @@ const Speak = {
     const kids = [];
     kids.push(h('div.sp-kicker', h('span', line.src + (line.who ? ' · ' + line.who : '')), h('span', (this.i + 1) + ' / ' + s.lines.length)));
     kids.push(h('div.sp-text', { lang: 'en' }, stressNodes(line.en)));
-    if (line.sounds) kids.push(h('div.sounds-like.small', '👂 Ингэж сонсогдоно: ' + line.sounds));
-    if (line.tip) kids.push(h('div.sp-tip', line.tip));
     if (line.mn) kids.push(h('div.sp-mn', line.mn));
-    kids.push(sayHow(line.en));
+    kids.push(sayTricks(line.en, line.hand));
 
     const rate = State.data.settings.speakRate || 1;
     v.btnOrig = h('button.sp-btn', { type: 'button', onclick: () => this.playOrig(line, State.data.settings.speakRate || 1) }, '▶ Эх дуу');
@@ -602,7 +588,7 @@ const Speak = {
         h('button.btn.btn-ghost', { type: 'button', disabled: this.i === 0 ? true : null, onclick: () => this.goLine(this.i - 1) }, '‹ Өмнөх'),
         h('button.btn.btn-ghost', { type: 'button', disabled: this.i === s.lines.length - 1 ? true : null, onclick: () => this.goLine(this.i + 1) }, 'Дараах ›')));
 
-    v.card.replaceChildren(...kids);
+    v.card.replaceChildren(...kids.filter(Boolean));
     this.paintRec();
     this.paintPics(line);
     this.origFor(line).then(() => this.paintPics(line)).catch(() => {
@@ -638,6 +624,7 @@ function viewSpeak(view, key) {
     h('div.q-label', 'Яаж хийх вэ'),
     h('ol',
       h('li', '▶ Эх дууг сонс (удаанаар бол 🐢 0.75×).'),
+      h('li', '«Ингэж хэлнэ» хэсгээс аль үг яаж өөрчлөгдөхийг хар: ', h('b', 'come and help'), ' → ', h('i', "come 'n help"), ' «камэн хэлп».'),
       h('li', 'Өнгийг нь дагаж чангаар хэл: ', h('span.sw-nuc.sw-strong', 'улбар шар'), ' = хамгийн хүчтэй, ', h('span.sw-strong', 'тод'), ' = хүчтэй, урт, ',
         h('span.sw-weak', 'саарал'), ' = сул, богино, ', h('span.sw-link', '‿'), ' = холбож.'),
       h('li', 'Хүсвэл 🎙️ бичиж аваад өөрийгөө сонсож, дууны зургаа эхтэй нь харьцуул.'),

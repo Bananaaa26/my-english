@@ -357,5 +357,137 @@
       "gender": "m",
       "time": "≈21:22"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e03-h01",
+      "from": "f-s06e03-02",
+      "line": "What do you have against the beautiful guest room?",
+      "mn": "Чамд тэр гоё зочны өрөөний эсрэг юу байгаа юм бэ?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "≈05:21"
+    },
+    {
+      "id": "f-s06e03-h02",
+      "from": "f-s06e03-07",
+      "line": "You can call off the roommate search!",
+      "mn": "Хамт амьдрагч хайхаа цуцалж болно!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "your",
+        "can't"
+      ],
+      "time": "≈12:19"
+    },
+    {
+      "id": "f-s06e03-h03",
+      "from": "f-s06e03-08",
+      "line": "Do you really want to throw that all away over a room?",
+      "mn": "Та нар нэг өрөөний төлөө бүгдийг хаяхыг үнэхээр хүсэж байна уу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "your",
+        "already"
+      ],
+      "time": "≈14:05"
+    },
+    {
+      "id": "f-s06e03-h04",
+      "from": "f-s06e03-13",
+      "line": "I just comforted her, as a friend.",
+      "mn": "Би зүгээр л найзынхаа хувьд түүнийг тайтгаруулсан.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "must",
+        "him"
+      ],
+      "time": "≈02:16"
+    },
+    {
+      "id": "f-s06e03-h05",
+      "from": "f-s06e03-14",
+      "line": "I can't believe you won't just admit it!",
+      "mn": "Чи зүгээр л хүлээн зөвшөөрчихгүй байгаад итгэхгүй байна!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "can",
+        "your"
+      ],
+      "time": "≈08:10"
+    },
+    {
+      "id": "f-s06e03-h06",
+      "from": "f-s06e03-16",
+      "line": "Let's discuss it before we reject it completely.",
+      "mn": "Бүрмөсөн няцаахаасаа өмнө ярилцъя.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "that",
+        "they"
+      ],
+      "time": "≈04:58"
+    },
+    {
+      "id": "f-s06e03-h07",
+      "from": "f-s06e03-19",
+      "line": "this whole apartment thing is just a nightmare!",
+      "mn": "энэ байр хайх гэдэг чинь жинхэнэ хар дарсан зүүд!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "these",
+        "think"
+      ],
+      "time": "≈06:43"
+    },
+    {
+      "id": "f-s06e03-h08",
+      "from": "f-s06e03-22",
+      "line": "I wouldn't want to ruin the ambiance over here at Grandma's place!",
+      "mn": "Эмээгийн гэрийн уур амьсгалыг сүйтгэмээргүй байна!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "a"
+      ],
+      "time": "≈11:39"
+    },
+    {
+      "id": "f-s06e03-h09",
+      "from": "f-s06e03-25",
+      "line": "I really appreciate your offer to let me move in and everything",
+      "mn": "Намайг нүүж ирээч гэсэнд чинь үнэхээр талархаж байна",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "already",
+        "you"
+      ],
+      "time": "≈15:18"
+    },
+    {
+      "id": "f-s06e03-h10",
+      "from": "f-s06e03-27",
+      "line": "I have narrowed it down and you are one of the finalists!",
+      "mn": "Би сонголтоо цөөлсөн, чи шалгарсан хүмүүсийн нэг нь!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "had",
+        "in"
+      ],
+      "time": "≈21:22"
+    }
   ]
 }

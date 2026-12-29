@@ -360,5 +360,137 @@
       "gender": "m",
       "time": "E24 ≈14:48"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e23-h01",
+      "from": "f-s05e23-02",
+      "line": "I just don't want anything to spoil that.",
+      "mn": "Юу ч үүнийг сүйтгэхийг хүсэхгүй байна.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "must",
+        "didn't"
+      ],
+      "time": "≈03:28"
+    },
+    {
+      "id": "f-s05e23-h02",
+      "from": "f-s05e23-05",
+      "line": "Can we, can we just forget this ever happened?",
+      "mn": "Ийм юм болоогүй юм шиг мартаж болох уу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "can't",
+        "must"
+      ],
+      "time": "≈11:06"
+    },
+    {
+      "id": "f-s05e23-h03",
+      "from": "f-s05e23-07",
+      "line": "This is obviously just a big misunderstanding.",
+      "mn": "Энэ илт том үл ойлголцол байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "these",
+        "must"
+      ],
+      "time": "≈14:14"
+    },
+    {
+      "id": "f-s05e23-h04",
+      "from": "f-s05e23-10",
+      "line": "Y'know, I-I can't really put a price on that Joe.",
+      "mn": "Мэдэж байна уу, Жо, би үүнд үнэ тогтоож чадахгүй нь.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "can",
+        "already"
+      ],
+      "time": "≈20:27"
+    },
+    {
+      "id": "f-s05e23-h05",
+      "from": "f-s05e23-13",
+      "line": "I forgive ya! Don't come out here!",
+      "mn": "Би чамайг уучилсан! Наашаа битгий ирээрэй!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "didn't",
+        "about"
+      ],
+      "time": "≈01:56"
+    },
+    {
+      "id": "f-s05e23-h06",
+      "from": "f-s05e23-15",
+      "line": "Because it would totally freak him out and tomorrow's our anniversary.",
+      "mn": "Яагаад гэвэл тэр сандарч орхино, тэгээд маргааш бидний ой.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "will",
+        "them"
+      ],
+      "time": "≈03:24"
+    },
+    {
+      "id": "f-s05e23-h07",
+      "from": "f-s05e23-16",
+      "line": "One year ago today I was just your annoying friend Chandler.",
+      "mn": "Яг жилийн өмнө би чиний зүгээр л нэг ядаргаатай найз Чандлер байсан.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "is"
+      ],
+      "time": "≈03:45"
+    },
+    {
+      "id": "f-s05e23-h08",
+      "from": "f-s05e23-18",
+      "line": "I've got tickets to the Van Gogh exhibit!",
+      "mn": "Надад Ван Гогийн үзэсгэлэнгийн тасалбар байгаа!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "I",
+        "get"
+      ],
+      "time": "≈05:29"
+    },
+    {
+      "id": "f-s05e23-h09",
+      "from": "f-s05e23-21",
+      "line": "I just want to lay down a couple of ground rules.",
+      "mn": "Би хэдэн үндсэн дүрэм тогтоочихмоор байна.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "must",
+        "won't"
+      ],
+      "time": "≈10:17"
+    },
+    {
+      "id": "f-s05e23-h10",
+      "from": "f-s05e23-27",
+      "line": "Someone is going to have to convince my hand twin to cooperate!",
+      "mn": "Хэн нэгэн миний \"гар ихэр\"-ийг хамтран ажиллахад ятгах хэрэгтэй!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "doing",
+        "had"
+      ],
+      "time": "E24 ≈14:48"
+    }
   ]
 }

@@ -162,5 +162,137 @@
       "gender": "f",
       "time": "≈17:47"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e06-h01",
+      "from": "f-s05e06-02",
+      "line": "That didn't happen, I made that up!",
+      "mn": "Тийм юм болоогүй, би зохиочихлоо!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "this",
+        "don't"
+      ],
+      "time": "≈02:20"
+    },
+    {
+      "id": "f-s05e06-h02",
+      "from": "f-s05e06-03",
+      "line": "Oh, umm, I'm just getting rid of a couple of things.",
+      "mn": "Өө, би зүгээр хэдэн юмнаас салж байгаа юм.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "I",
+        "must"
+      ],
+      "time": "≈02:33"
+    },
+    {
+      "id": "f-s05e06-h03",
+      "from": "f-s05e06-04",
+      "line": "Oh my God! You got off easy!",
+      "mn": "Бурхан минь! Чи хөнгөхөн өнгөрсөн байна!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "get"
+      ],
+      "time": "≈03:16"
+    },
+    {
+      "id": "f-s05e06-h04",
+      "from": "f-s05e06-05",
+      "line": "Storage rooms give me the creeps!",
+      "mn": "Агуулахын өрөөнүүд намайг айлгадаг!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "a",
+        "my"
+      ],
+      "time": "≈04:22"
+    },
+    {
+      "id": "f-s05e06-h05",
+      "from": "f-s05e06-06",
+      "line": "I'm totally on board.",
+      "mn": "Би бүрэн дэмжиж байна.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "I",
+        "in"
+      ],
+      "time": "≈05:48"
+    },
+    {
+      "id": "f-s05e06-h06",
+      "from": "f-s05e06-07",
+      "line": "Y'know, you always stick up for the people we fog!",
+      "mn": "Чи үргэлж бидний хор цацсан хүмүүсийг өмгөөлдөг юм аа!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "your",
+        "from"
+      ],
+      "time": "≈07:42"
+    },
+    {
+      "id": "f-s05e06-h07",
+      "from": "f-s05e06-09",
+      "line": "If you just kept this to yourself none of this would've happened.",
+      "mn": "Хэрэв чи үүнийг дотроо хадгалсан бол ийм юм болохгүй байсан.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "your",
+        "must"
+      ],
+      "time": "≈12:54"
+    },
+    {
+      "id": "f-s05e06-h08",
+      "from": "f-s05e06-10",
+      "line": "Look, we were way out of line, we totally support you.",
+      "mn": "Сонсооч, бид их хэтэрсэн, бид чамайг бүрэн дэмжиж байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "like",
+        "are"
+      ],
+      "time": "≈16:08"
+    },
+    {
+      "id": "f-s05e06-h09",
+      "from": "f-s05e06-11",
+      "line": "Y'know what? I'm really not in the mood.",
+      "mn": "Мэдэж байна уу? Надад үнэхээр сэтгэл алга.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that",
+        "I"
+      ],
+      "time": "≈15:49"
+    },
+    {
+      "id": "f-s05e06-h10",
+      "from": "f-s05e06-12",
+      "line": "she would flip out and you know it.",
+      "mn": "тэр уурандаа галзуурна гэдгийг чи мэдэж байгаа.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "he",
+        "will"
+      ],
+      "time": "≈17:47"
+    }
   ]
 }

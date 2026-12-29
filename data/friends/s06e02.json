@@ -357,5 +357,137 @@
       "gender": "m",
       "time": "≈20:15"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e02-h01",
+      "from": "f-s06e02-02",
+      "line": "You're just gonna order me around all the time?",
+      "mn": "Чи намайг үргэлж ингэж захирах юм уу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "you",
+        "must"
+      ],
+      "time": "≈03:47"
+    },
+    {
+      "id": "f-s06e02-h02",
+      "from": "f-s06e02-04",
+      "line": "Could ya just, could ya just lay off, please?",
+      "mn": "Намайг зовоохоо больж болохгүй юу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "should",
+        "must"
+      ],
+      "time": "≈06:20"
+    },
+    {
+      "id": "f-s06e02-h03",
+      "from": "f-s06e02-05",
+      "line": "This-this embarrassment thing is all in your head!",
+      "mn": "Энэ ичгүүр бол зөвхөн чиний толгойд л байгаа юм!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "these",
+        "think"
+      ],
+      "time": "≈07:11"
+    },
+    {
+      "id": "f-s06e02-h04",
+      "from": "f-s06e02-07",
+      "line": "Oh yeah? Well, how'd she take it?",
+      "mn": "Тийм үү? Тэр яаж хүлээж авсан бэ?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "he",
+        "make"
+      ],
+      "time": "≈15:11"
+    },
+    {
+      "id": "f-s06e02-h05",
+      "from": "f-s06e02-12",
+      "line": "I do not have feelings for Rachel!",
+      "mn": "Би Рэйчелд сэтгэлгүй!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "now",
+        "had"
+      ],
+      "time": "≈20:37"
+    },
+    {
+      "id": "f-s06e02-h06",
+      "from": "f-s06e02-14",
+      "line": "When it comes to sweets, he's surprisingly strict.",
+      "mn": "Чихрийн тухайд бол тэр гайхмаар хатуу.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "where",
+        "he"
+      ],
+      "time": "≈03:15"
+    },
+    {
+      "id": "f-s06e02-h07",
+      "from": "f-s06e02-15",
+      "line": "I feel it's my responsibility to tell you the truth about him!",
+      "mn": "Түүний тухай үнэнийг хэлэх нь миний үүрэг гэж бодож байна!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "is",
+        "sell"
+      ],
+      "time": "≈04:58"
+    },
+    {
+      "id": "f-s06e02-h08",
+      "from": "f-s06e02-20",
+      "line": "I am so attracted to him right now.",
+      "mn": "Би яг одоо түүнд үнэхээр татагдаж байна.",
+      "speaker": "Karin",
+      "gender": "f",
+      "traps": [
+        "them",
+        "not"
+      ],
+      "time": "≈12:31"
+    },
+    {
+      "id": "f-s06e02-h09",
+      "from": "f-s06e02-23",
+      "line": "And we'll need you and Rachel to testify before a judge.",
+      "mn": "Та Рэйчел хоёр шүүгчийн өмнө мэдүүлэг өгөх шаардлагатай.",
+      "speaker": "Russell",
+      "gender": "m",
+      "traps": [
+        "in",
+        "your"
+      ],
+      "time": "≈16:57"
+    },
+    {
+      "id": "f-s06e02-h10",
+      "from": "f-s06e02-25",
+      "line": "An era is defined as a significant period of time.",
+      "mn": "Эрин үе гэдэг бол чухал цаг хугацааны үе гэж тодорхойлогддог.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "and",
+        "was"
+      ],
+      "time": "≈18:37"
+    }
   ]
 }

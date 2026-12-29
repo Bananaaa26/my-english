@@ -357,5 +357,137 @@
       "gender": "m",
       "time": "≈21:42"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e13-h01",
+      "from": "f-s06e13-07",
+      "line": "Fine, then let's just say he's not my type.",
+      "mn": "За, тэгвэл тэр миний төрлийн хүн биш гэе.",
+      "speaker": "Jill",
+      "gender": "f",
+      "traps": [
+        "must",
+        "said"
+      ],
+      "time": "≈14:12"
+    },
+    {
+      "id": "f-s06e13-h02",
+      "from": "f-s06e13-09",
+      "line": "Hey, y'know who doesn't have to job hunt?",
+      "mn": "Хэн ажил хайх шаардлагагүй байгааг мэдэх үү?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "how",
+        "had"
+      ],
+      "time": "≈13:17"
+    },
+    {
+      "id": "f-s06e13-h03",
+      "from": "f-s06e13-14",
+      "line": "Is this the spoiled one or that's bitter?",
+      "mn": "Энэ нь нөгөө эрх нь үү, гомдолтой нь үү?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "these",
+        "a"
+      ],
+      "time": "≈03:39"
+    },
+    {
+      "id": "f-s06e13-h04",
+      "from": "f-s06e13-16",
+      "line": "I'm the only daughter dad is proud of!",
+      "mn": "Би аавын бахархдаг ганц охин нь!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "I",
+        "a"
+      ],
+      "time": "≈04:47"
+    },
+    {
+      "id": "f-s06e13-h05",
+      "from": "f-s06e13-17",
+      "line": "Oh please, I memorized those numbers when I was 15.",
+      "mn": "Юу гэж дээ, би тэр дугааруудыг 15 настайдаа цээжилчихсэн.",
+      "speaker": "Jill",
+      "gender": "f",
+      "traps": [
+        "where",
+        "is"
+      ],
+      "time": "≈06:15"
+    },
+    {
+      "id": "f-s06e13-h06",
+      "from": "f-s06e13-18",
+      "line": "when you know she's trying to quit",
+      "mn": "түүнийг болих гэж хичээж байгааг мэдсээр байж",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "where",
+        "your"
+      ],
+      "time": "≈07:12"
+    },
+    {
+      "id": "f-s06e13-h07",
+      "from": "f-s06e13-19",
+      "line": "that way you'll just really learn the lesson",
+      "mn": "ингэвэл чи үнэхээр сургамж авна",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "this",
+        "must"
+      ],
+      "time": "≈08:31"
+    },
+    {
+      "id": "f-s06e13-h08",
+      "from": "f-s06e13-21",
+      "line": "I can't have sex with a sick person either, that's disgusting!",
+      "mn": "Би ч бас өвчтэй хүнтэй унтаж чадахгүй, жигшүүртэй!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "can",
+        "had"
+      ],
+      "time": "≈10:33"
+    },
+    {
+      "id": "f-s06e13-h09",
+      "from": "f-s06e13-25",
+      "line": "No! No I, no Ross is not a geek!",
+      "mn": "Үгүй! Үгүй ээ, Росс номын хорхойтон биш!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "now",
+        "I'm"
+      ],
+      "time": "≈14:10"
+    },
+    {
+      "id": "f-s06e13-h10",
+      "from": "f-s06e13-26",
+      "line": "You are no longer authorized to distribute birthday muffins.",
+      "mn": "Чамд төрсөн өдрийн маффин тараах эрх цаашид байхгүй.",
+      "speaker": "Gunther",
+      "gender": "m",
+      "traps": [
+        "your",
+        "were"
+      ],
+      "time": "≈16:47"
+    }
   ]
 }

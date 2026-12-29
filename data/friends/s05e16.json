@@ -162,5 +162,137 @@
       "gender": "f",
       "time": "≈20:20"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e16-h01",
+      "from": "f-s05e16-01",
+      "line": "You guys should probably keep talking; this could take a while.",
+      "mn": "Та нар ярьсаар байгаарай, энэ жаахан удаж магадгүй.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "these"
+      ],
+      "time": "≈01:48"
+    },
+    {
+      "id": "f-s05e16-h02",
+      "from": "f-s05e16-03",
+      "line": "Something didn't quite add up there.",
+      "mn": "Тэнд нэг юм таарахгүй байна.",
+      "speaker": "The Salesman",
+      "gender": "m",
+      "traps": [
+        "don't",
+        "that"
+      ],
+      "time": "≈05:05"
+    },
+    {
+      "id": "f-s05e16-h03",
+      "from": "f-s05e16-04",
+      "line": "Not that it's any of your business, but we did go out.",
+      "mn": "Чамд хамаагүй л дээ, гэхдээ бид үерхэж байсан.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "now",
+        "this"
+      ],
+      "time": "≈05:22"
+    },
+    {
+      "id": "f-s05e16-h04",
+      "from": "f-s05e16-05",
+      "line": "Oh, come on! You've been acting strange all day!",
+      "mn": "Алив! Чи өдөржин хачин аашлаад байна!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "being",
+        "always"
+      ],
+      "time": "≈09:04"
+    },
+    {
+      "id": "f-s05e16-h05",
+      "from": "f-s05e16-06",
+      "line": "Well there you have it!",
+      "mn": "За, ингээд л боллоо!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "≈10:47"
+    },
+    {
+      "id": "f-s05e16-h06",
+      "from": "f-s05e16-07",
+      "line": "So, all right, keep up the good work.",
+      "mn": "За тэгэхээр, сайн ажлаа үргэлжлүүлээрэй.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "always",
+        "a"
+      ],
+      "time": "≈12:40"
+    },
+    {
+      "id": "f-s05e16-h07",
+      "from": "f-s05e16-09",
+      "line": "Oh, but once you find it, ohh it's so worth the wait.",
+      "mn": "Гэхдээ олчихвол хүлээсний үнэ цэнэ үнэхээр бий.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "≈15:09"
+    },
+    {
+      "id": "f-s05e16-h08",
+      "from": "f-s05e16-10",
+      "line": "Well, I brought the next best thing.",
+      "mn": "За, би дараагийн хамгийн сайн хувилбарыг авчирлаа.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "a",
+        "think"
+      ],
+      "time": "≈15:36"
+    },
+    {
+      "id": "f-s05e16-h09",
+      "from": "f-s05e16-11",
+      "line": "Y'know what? Just-just follow my lead.",
+      "mn": "Мэдэж байна уу? Зүгээр л намайг дагаад хий.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that",
+        "must"
+      ],
+      "time": "≈16:13"
+    },
+    {
+      "id": "f-s05e16-h10",
+      "from": "f-s05e16-12",
+      "line": "Wow! I didn't see that coming!",
+      "mn": "Хөөх! Үүнийг огт хүлээгээгүй!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "don't",
+        "this"
+      ],
+      "time": "≈20:20"
+    }
   ]
 }

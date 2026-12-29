@@ -221,7 +221,7 @@ function nextLevelButton(u, L, anchor) {
 }
 
 /* ---------- info shown in intro cards & after answers ---------- */
-// skip: {word, quote} = leave out what already stands above the answers
+// skip: {word, quote} = leave out what already stands above the answers (quote = the sentence and its translation)
 function infoBlock(it, big, skip) {
   skip = skip || {};
   const box = h('div.info' + (big ? '.big' : ''));
@@ -244,8 +244,7 @@ function infoBlock(it, big, skip) {
   }
   if (it.kind === 'hear') {
     box.append(h('div.info-quote', it.line, speakBtn(it.line)),
-      h('div.sounds-like', '👂 ', it.sounds), h('div.info-mn', it.mn),
-      h('div.info-tip', '💡 ' + it.tip_mn), ruleButton(it.rule),
+      h('div.info-mn', it.mn), sayTricks(it.line, it), ruleButton(it.rule),
       h('div.info-src', '— ' + it.speaker + (it.time ? ' · ' + it.time : '')));
     return box;
   }
@@ -261,7 +260,7 @@ function infoBlock(it, big, skip) {
   if (it.tip_mn && big) box.append(h('div.info-tip', '💡 ' + it.tip_mn));
   if (quote) {
     if (!skip.quote) box.append(h('div.info-quote', '“' + quote + '”', speakBtn(quote)));
-    if (it.quote_mn || it.example_mn) box.append(h('div.info-quote-mn', it.quote_mn || it.example_mn, skip.quote ? speakBtn(quote) : null));
+    if (!skip.quote && (it.quote_mn || it.example_mn)) box.append(h('div.info-quote-mn', it.quote_mn || it.example_mn));
     if (it.speaker) box.append(h('div.info-src', '— ' + it.speaker + (it.time ? ' · ' + it.time : '')));
     else if (it.page) box.append(h('div.info-src', 'Galí, p.' + it.page));
   }
@@ -301,7 +300,7 @@ function clozeParts(it) {
 
 /* ---------- multiple choice ----------
    main = the word or sentence asked about: right above the answers, and it never moves.
-   above = everything that belongs to it (question, example, translation); after the answer the explanation is there. */
+   above = empty until the answer (the user wants only the word and the choices), then the explanation is there. */
 function mc(ctx, above, main, opts, answer, cls) {
   const { card } = ctx;
   card.append(ctx.above = h('div.q-above', above), ctx.main = h('div.q-main', main));
@@ -334,10 +333,10 @@ function label(text) { return h('div.q-label', text); }
 const Q = {
   meaning(ctx) {
     const it = ctx.item;
-    // its English sentence stands above the word; tapping the word or the sentence reads the sentence aloud
+    // nothing but the word and the answers; tapping the word reads its sentence aloud
     const ex = it.quote || it.example, say = { role: 'button', onclick: () => Speech.say(ex, 1) };
     ctx.skip = { word: true };
-    mc(ctx, [label('Утга нь аль вэ?'), ex ? h('div.word-ex', say, '“', markPart(ex, it.in_quote), '”') : null],
+    mc(ctx, null,
       h('div.prompt-en', ex ? h('span.word-tap', say, it.en) : it.en, speakBtn(cleanSpeak(it.en))),
       options(it, 'mn'), it.mn, 'mn');
     if (it.kind !== 'insight' && it.kind !== 'myth') Speech.auto(cleanSpeak(it.en || ''));   // hear the English first
@@ -366,10 +365,10 @@ const Q = {
     const it = ctx.item, c = clozeParts(it);
     if (!c.sentence || !c.part) return Q.meaning(ctx);
     const box = h('div.prompt-quote', clozeNode(c.sentence, c.part));
-    ctx.skip = { quote: true };               // the sentence itself stays: only its blank is filled in
-    ctx.onAnswer = () => box.replaceChildren(markPart(c.sentence, c.part));
-    mc(ctx, [label('Хоосон зайг нөх'),        // the translation is always visible, above the sentence
-      c.mn ? h('div.prompt-tr', c.mn) : it.page ? h('div.info-src', 'Galí, p.' + it.page) : null], box, options(it, c.field), c.part);
+    ctx.skip = { quote: !!c.mn };             // the sentence and its translation stay: only the blank is filled in
+    ctx.onAnswer = () => box.replaceChildren(markPart(c.sentence, c.part), ' ', speakBtn(c.sentence));
+    mc(ctx, !c.mn && it.page ? h('div.info-src', 'Galí, p.' + it.page) : null,
+      [box, c.mn ? h('div.prompt-tr', '🇲🇳 ' + c.mn) : null], options(it, c.field), c.part);   // translation under the English
   },
 
   write(ctx) {
@@ -624,16 +623,26 @@ Object.assign(Q, {
 // after answering: how the line really sounds, why, and where it is in the episode
 function hearReveal(it) {
   return h('div.fb-info.hear-reveal',
-    h('div.q-label', '👂 Яг ингэж сонсогддог'),
-    h('div.sounds-like', it.sounds),
     h('div.speed',
       h('button.chip', { type: 'button', onclick: () => Speech.say(it.line, 0.7) }, '🐢 0.7x'),
       h('button.chip', { type: 'button', onclick: () => Speech.say(it.line, 1) }, '🔊 1.0x')),
     h('div.info-en', it.line), h('div.info-mn', it.mn),
-    h('div.info-tip', '💡 ' + it.tip_mn),
+    sayTricks(it.line, it),
     ruleButton(it.rule),
     h('p.small.muted', '🗣 Одоо дуутай нь зэрэг чангаар дагаж хэлээрэй (2–3 удаа).'),
     h('div.info-src', '📺 Жинхэнэ ангид: ' + (it.time || '') + ' · ' + it.speaker));
+}
+
+/* «Ингэж хэлнэ»: the whole line as it sounds + which words change and how they are read in Mongolian letters
+   ("come and help" → come 'n help «камэн хэлп»). hand = {sounds, tip_mn} written by hand (Season 1 listening lines) comes first,
+   every other line is in data/say.json. */
+function sayTricks(line, hand) {
+  const S = Content.say[line] || [], sounds = (hand && hand.sounds) || S[0], rows = S[1] || [];
+  if (!sounds) return null;
+  return h('div.say-how', h('div.q-label', '🗣 Ингэж хэлнэ'),
+    sounds !== line ? h('div.sounds-like', sounds) : null,
+    hand && hand.tip_mn ? h('div', '💡 ' + hand.tip_mn)
+      : rows.map(([en, as, mn]) => h('div.say-row', h('b', en), ' → ', as !== en ? [h('i', as), ' '] : null, h('span.say-mn', '«' + mn + '»'))));
 }
 
 function soundRule(id) { return Content.sounds && Content.sounds.rules.find(r => r.id === id); }

@@ -357,5 +357,137 @@
       "gender": "f",
       "time": "≈21:34"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e14-h01",
+      "from": "f-s06e14-01",
+      "line": "Because rumor has it you guys shut the drapes!",
+      "mn": "Учир нь та хоёр хөшгөө татсан гэж ярьж байна!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "had",
+        "your"
+      ],
+      "time": "≈01:48"
+    },
+    {
+      "id": "f-s06e14-h02",
+      "from": "f-s06e14-02",
+      "line": "And-and she was definitely giving me the vibe.",
+      "mn": "Тэр надад гарцаагүй дохио өгч байсан.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "in",
+        "he"
+      ],
+      "time": "≈02:06"
+    },
+    {
+      "id": "f-s06e14-h03",
+      "from": "f-s06e14-03",
+      "line": "Come on man there's gotta be something that gets you choked up!",
+      "mn": "Алив найз аа, чамайг сэтгэл хөдлөөж уйлуулах ямар нэг юм байх л ёстой!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "this",
+        "your"
+      ],
+      "time": "≈04:39"
+    },
+    {
+      "id": "f-s06e14-h04",
+      "from": "f-s06e14-04",
+      "line": "All the other puppies pick on me.",
+      "mn": "Бусад гөлөгнүүд бүгд намайг дээрэлхдэг.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "always",
+        "a"
+      ],
+      "time": "≈04:53"
+    },
+    {
+      "id": "f-s06e14-h05",
+      "from": "f-s06e14-06",
+      "line": "He's a real up-and-comer in Human Resources.",
+      "mn": "Тэр Хүний нөөцийн хэлтэст жинхэнэ ирээдүйтэй залуу.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "he",
+        "the"
+      ],
+      "time": "≈07:33"
+    },
+    {
+      "id": "f-s06e14-h06",
+      "from": "f-s06e14-07",
+      "line": "But you know what might really cheer me up?",
+      "mn": "Гэхдээ миний сэтгэлийг юу үнэхээр сэргээж болохыг чи мэдэх үү?",
+      "speaker": "Jill",
+      "gender": "f",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "≈15:38"
+    },
+    {
+      "id": "f-s06e14-h07",
+      "from": "f-s06e14-09",
+      "line": "Umm, they've really taken a liking to me.",
+      "mn": "Тэдэнд би их таалагдсан.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "already",
+        "the"
+      ],
+      "time": "≈15:08"
+    },
+    {
+      "id": "f-s06e14-h08",
+      "from": "f-s06e14-13",
+      "line": "I might be teaching another class this semester!",
+      "mn": "Би энэ улиралд бас нэг хичээл заах байх!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "these",
+        "I'm"
+      ],
+      "time": "≈03:34"
+    },
+    {
+      "id": "f-s06e14-h09",
+      "from": "f-s06e14-16",
+      "line": "but I just got Phoebe Buffay's autograph!",
+      "mn": "харин би саяхан Фиби Буффэйгийн гарын үсгийг авчихлаа!",
+      "speaker": "The Fan",
+      "gender": "m",
+      "traps": [
+        "that",
+        "must"
+      ],
+      "time": "≈06:33"
+    },
+    {
+      "id": "f-s06e14-h10",
+      "from": "f-s06e14-22",
+      "line": "You had me doubting how smart I was!",
+      "mn": "Чи намайг өөрийнхөө ухаанд эргэлзэхэд хүргэсэн!",
+      "speaker": "Jill",
+      "gender": "f",
+      "traps": [
+        "your",
+        "have"
+      ],
+      "time": "≈08:30"
+    }
   ]
 }

@@ -357,5 +357,136 @@
       "gender": "f",
       "time": "≈21:46"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e19-h01",
+      "from": "f-s05e19-01",
+      "line": "Wow! You look nice. What's the occasion?",
+      "mn": "Хөөх! Гоё харагдаж байна. Ямар баяр вэ?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "your",
+        "like"
+      ],
+      "time": "≈00:17"
+    },
+    {
+      "id": "f-s05e19-h02",
+      "from": "f-s05e19-02",
+      "line": "Made a few calls, pulled some strings",
+      "mn": "Хэд хэдэн газар залгаж, танилаа ашигласан",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "the"
+      ],
+      "time": "≈00:28"
+    },
+    {
+      "id": "f-s05e19-h03",
+      "from": "f-s05e19-05",
+      "line": "I think it's okay that we see other people.",
+      "mn": "Бид өөр хүмүүстэй болзох нь зүгээр гэж бодож байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "thing",
+        "is"
+      ],
+      "time": "≈02:48"
+    },
+    {
+      "id": "f-s05e19-h04",
+      "from": "f-s05e19-06",
+      "line": "Oh umm, my big scene is coming up.",
+      "mn": "Өө, миний том хэсэг удахгүй гарна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "me",
+        "was"
+      ],
+      "time": "≈06:57"
+    },
+    {
+      "id": "f-s05e19-h05",
+      "from": "f-s05e19-09",
+      "line": "Oh, I'm so glad we cleared that up.",
+      "mn": "Өө, үүнийг тодруулсан нь ямар сайн бэ.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "I",
+        "this"
+      ],
+      "time": "≈12:53"
+    },
+    {
+      "id": "f-s05e19-h06",
+      "from": "f-s05e19-11",
+      "line": "Umm, I just ran into Caitlin in the hallway",
+      "mn": "Би сая коридорт Кейтлинтэй таарлаа",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "must",
+        "a"
+      ],
+      "time": "≈19:00"
+    },
+    {
+      "id": "f-s05e19-h07",
+      "from": "f-s05e19-12",
+      "line": "Thanks for picking out the earrings man.",
+      "mn": "Ээмэг сонгож өгсөнд баярлалаа, найз аа.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "from",
+        "about"
+      ],
+      "time": "≈21:56"
+    },
+    {
+      "id": "f-s05e19-h08",
+      "from": "f-s05e19-15",
+      "line": "that was just casual conversation between two people",
+      "mn": "тэр бол хоёр хүний л энгийн яриа байсан",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "this",
+        "is"
+      ],
+      "time": "≈01:37"
+    },
+    {
+      "id": "f-s05e19-h09",
+      "from": "f-s05e19-19",
+      "line": "I was saving them for something special.",
+      "mn": "Би тэднийг онцгой үед зүүх гэж хадгалж байсан юм.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "is",
+        "him"
+      ],
+      "time": "≈04:51"
+    },
+    {
+      "id": "f-s05e19-h10",
+      "from": "f-s05e19-21",
+      "line": "I'm not allowed to borrow her stuff!",
+      "mn": "Надад түүний юмыг авч хэрэглэх зөвшөөрөл байхгүй!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "I",
+        "now"
+      ],
+      "time": "≈06:30"
+    }
   ]
 }

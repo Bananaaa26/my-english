@@ -357,5 +357,136 @@
       "gender": "m",
       "time": "≈15:47"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e20-h01",
+      "from": "f-s06e20-01",
+      "line": "You've made some errors in judgment too!",
+      "mn": "Чи ч бас буруу шийдвэр гаргаж байсан!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "on"
+      ],
+      "time": "≈12:29"
+    },
+    {
+      "id": "f-s06e20-h02",
+      "from": "f-s06e20-02",
+      "line": "Y'know they really lucked out that the initials spell cheese.",
+      "mn": "Эхний үсгүүд нь cheese гэж бичигдсэн нь тэдний аз байлаа.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "we",
+        "already"
+      ],
+      "time": "≈01:39"
+    },
+    {
+      "id": "f-s06e20-h03",
+      "from": "f-s06e20-03",
+      "line": "Well, don't get your hopes up, because probably not gonna happen.",
+      "mn": "Хэт их найдах хэрэггүй, болохгүй байх магадлалтай.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "didn't",
+        "got"
+      ],
+      "time": "≈01:54"
+    },
+    {
+      "id": "f-s06e20-h04",
+      "from": "f-s06e20-04",
+      "line": "You really had me going there!",
+      "mn": "Чи намайг үнэхээр хуурчихлаа!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "your",
+        "already"
+      ],
+      "time": "≈20:23"
+    },
+    {
+      "id": "f-s06e20-h05",
+      "from": "f-s06e20-07",
+      "line": "This part could've turned my whole career around!",
+      "mn": "Энэ дүр миний бүх карьерыг эргүүлж чадах байсан!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "these",
+        "me"
+      ],
+      "time": "≈10:43"
+    },
+    {
+      "id": "f-s06e20-h06",
+      "from": "f-s06e20-13",
+      "line": "I don't want to be over rehearsed.",
+      "mn": "Би хэт их давтчихмааргүй байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "didn't",
+        "won't"
+      ],
+      "time": "≈00:56"
+    },
+    {
+      "id": "f-s06e20-h07",
+      "from": "f-s06e20-18",
+      "line": "The callback isn't until tomorrow at five.",
+      "mn": "Дараагийн шатны сонсголт маргааш таван цагт л болно.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "a",
+        "that"
+      ],
+      "time": "≈05:30"
+    },
+    {
+      "id": "f-s06e20-h08",
+      "from": "f-s06e20-19",
+      "line": "I feel like my head is going to explode!",
+      "mn": "Толгой минь дэлбэрэх гэж байгаа юм шиг байна!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "look",
+        "doing"
+      ],
+      "time": "≈05:33"
+    },
+    {
+      "id": "f-s06e20-h09",
+      "from": "f-s06e20-25",
+      "line": "Apparently you're not very good at it!",
+      "mn": "Чи үүндээ тийм ч сайн биш бололтой!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "you",
+        "now"
+      ],
+      "time": "≈14:44"
+    },
+    {
+      "id": "f-s06e20-h10",
+      "from": "f-s06e20-27",
+      "line": "and you had rambled on for 18 pages",
+      "mn": "тэгээд чи 18 хуудас нуршсан байсан",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "in",
+        "your"
+      ],
+      "time": "≈15:47"
+    }
   ]
 }

@@ -162,5 +162,136 @@
       "gender": "m",
       "time": "≈07:04"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e08-h01",
+      "from": "f-s05e08-01",
+      "line": "I couldn't possibly eat another bite.",
+      "mn": "Би дахиад ганц ч халбага идэж чадахгүй нь.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "I'm"
+      ],
+      "time": "≈00:24"
+    },
+    {
+      "id": "f-s05e08-h02",
+      "from": "f-s05e08-02",
+      "line": "It wouldn't be Thanksgiving without Chandler bumming us out!",
+      "mn": "Чандлер биднийг гунигтуулахгүй бол Талархлын баяр болохгүй шүү дээ!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "about",
+        "that"
+      ],
+      "time": "≈02:12"
+    },
+    {
+      "id": "f-s05e08-h03",
+      "from": "f-s05e08-03",
+      "line": "Hey, it's not like it sounds.",
+      "mn": "Хөөе, сонсогдож байгаа шиг биш шүү.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "is",
+        "now"
+      ],
+      "time": "≈04:17"
+    },
+    {
+      "id": "f-s05e08-h04",
+      "from": "f-s05e08-05",
+      "line": "Not for me. Chip and I broke up!",
+      "mn": "Надад биш. Чип бид хоёр салчихлаа!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "now",
+        "from"
+      ],
+      "time": "≈07:44"
+    },
+    {
+      "id": "f-s05e08-h05",
+      "from": "f-s05e08-06",
+      "line": "Y'know what? I've just had it with high school boys!",
+      "mn": "Мэдэж байна уу? Ахлах сургуулийн хөвгүүдэд би залхчихлаа!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "that",
+        "I"
+      ],
+      "time": "≈09:54"
+    },
+    {
+      "id": "f-s05e08-h06",
+      "from": "f-s05e08-07",
+      "line": "Well, as long as the pilgrims didn't eat it, I'm in.",
+      "mn": "За, мөргөлчид идээгүй л юм бол би идье.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "a",
+        "don't"
+      ],
+      "time": "≈09:04"
+    },
+    {
+      "id": "f-s05e08-h07",
+      "from": "f-s05e08-08",
+      "line": "Monica, why don't you finish off these pies?",
+      "mn": "Моника, чи эдгээр бялууг идэж дуусгачих л даа?",
+      "speaker": "Mrs. Geller",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "your"
+      ],
+      "time": "≈12:04"
+    },
+    {
+      "id": "f-s05e08-h08",
+      "from": "f-s05e08-09",
+      "line": "You totally got him back for calling you fat!",
+      "mn": "Чамайг тарган гэснийх нь хариуг чи бүрэн барилаа!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "your",
+        "get"
+      ],
+      "time": "≈15:14"
+    },
+    {
+      "id": "f-s05e08-h09",
+      "from": "f-s05e08-10",
+      "line": "Oh, I'm not falling for that one!",
+      "mn": "Өө, би тэрэнд чинь хууртахгүй!",
+      "speaker": "Mr. Geller",
+      "gender": "m",
+      "traps": [
+        "I",
+        "now"
+      ],
+      "time": "≈19:28"
+    },
+    {
+      "id": "f-s05e08-h10",
+      "from": "f-s05e08-11",
+      "line": "Yeah, just leave me alone for a while.",
+      "mn": "Тийм, намайг хэсэг ганцааранг минь орхи.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "must",
+        "from"
+      ],
+      "time": "≈20:22"
+    }
   ]
 }

@@ -162,5 +162,137 @@
       "gender": "f",
       "time": "≈20:50"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e04-h01",
+      "from": "f-s05e04-01",
+      "line": "Y'know what, just give me a second and I'll be out of your hair.",
+      "mn": "Нэг секунд л хүлээ, тэгээд би саад болохоо больж явчихна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "that",
+        "must"
+      ],
+      "time": "≈01:05"
+    },
+    {
+      "id": "f-s05e04-h02",
+      "from": "f-s05e04-02",
+      "line": "Did he get in touch with Emily?",
+      "mn": "Тэр Эмилитэй холбогдож чадсан уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "do",
+        "got"
+      ],
+      "time": "≈01:42"
+    },
+    {
+      "id": "f-s05e04-h03",
+      "from": "f-s05e04-03",
+      "line": "Way to suck up to the family.",
+      "mn": "Гэр бүлд нь ямар сайхан долигонож байна аа.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "a",
+        "us"
+      ],
+      "time": "≈01:00"
+    },
+    {
+      "id": "f-s05e04-h04",
+      "from": "f-s05e04-04",
+      "line": "y'know what, what you up to Joe?",
+      "mn": "Аа тийм, чи юу хийж байгаа юм бэ, Жо?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "≈02:36"
+    },
+    {
+      "id": "f-s05e04-h05",
+      "from": "f-s05e04-05",
+      "line": "Yeah, well sorry to burst that bubble, Pheebs, but selfless good deeds don't exist.",
+      "mn": "Сэтгэлийг чинь гонсойлгосонд уучлаарай Фийбс, гэхдээ аминч бус сайн үйл гэж байдаггүй.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "this",
+        "could"
+      ],
+      "time": "≈04:38"
+    },
+    {
+      "id": "f-s05e04-h06",
+      "from": "f-s05e04-07",
+      "line": "It's driving me crazy!",
+      "mn": "Энэ намайг галзууруулах нь!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "is",
+        "my"
+      ],
+      "time": "≈21:07"
+    },
+    {
+      "id": "f-s05e04-h07",
+      "from": "f-s05e04-09",
+      "line": "Y'know what, champ? I think I'll pass.",
+      "mn": "Мэдэж байна уу, аварга аа? Би болъё доо.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "that",
+        "thing"
+      ],
+      "time": "≈13:47"
+    },
+    {
+      "id": "f-s05e04-h08",
+      "from": "f-s05e04-10",
+      "line": "Don't count on it.",
+      "mn": "Битгий найд.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "in"
+      ],
+      "time": "≈16:50"
+    },
+    {
+      "id": "f-s05e04-h09",
+      "from": "f-s05e04-11",
+      "line": "Look, maybe I got carried away before.",
+      "mn": "Сонсооч, магадгүй би түрүүн хэтрүүлчихсэн байх.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "like",
+        "get"
+      ],
+      "time": "≈18:27"
+    },
+    {
+      "id": "f-s05e04-h10",
+      "from": "f-s05e04-12",
+      "line": "Come on, the bottom line here is that you love her.",
+      "mn": "Болиоч, хамгийн гол нь чи түүнд хайртай.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "a",
+        "this"
+      ],
+      "time": "≈20:50"
+    }
   ]
 }

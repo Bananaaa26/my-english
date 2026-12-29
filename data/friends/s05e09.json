@@ -162,5 +162,134 @@
       "gender": "m",
       "time": "≈20:44"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e09-h01",
+      "from": "f-s05e09-01",
+      "line": "That's it! I'm tired of covering for you two!",
+      "mn": "Боллоо! Та хоёрыг халхлахаас залхлаа!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "that",
+        "I"
+      ],
+      "time": "≈01:33"
+    },
+    {
+      "id": "f-s05e09-h02",
+      "from": "f-s05e09-02",
+      "line": "All this lying has been hard on us too.",
+      "mn": "Энэ бүх худал хэлэх бидэнд ч бас хэцүү байсан.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "always",
+        "these"
+      ],
+      "time": "≈02:27"
+    },
+    {
+      "id": "f-s05e09-h03",
+      "from": "f-s05e09-03",
+      "line": "Okay, look you wanna hold onto your food?",
+      "mn": "За, хоолоо алдахгүй байхыг хүсэж байна уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "like"
+      ],
+      "time": "≈05:16"
+    },
+    {
+      "id": "f-s05e09-h04",
+      "from": "f-s05e09-04",
+      "line": "You gotta scare people off.",
+      "mn": "Хүмүүсийг айлгаж холдуулах хэрэгтэй.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your"
+      ],
+      "time": "≈05:19"
+    },
+    {
+      "id": "f-s05e09-h05",
+      "from": "f-s05e09-05",
+      "line": "Well, that's sort of a given, but yes.",
+      "mn": "Тэр бол ойлгомжтой л доо, гэхдээ тийм.",
+      "speaker": "The Teacher",
+      "gender": "m",
+      "traps": [
+        "that",
+        "off"
+      ],
+      "time": "≈06:55"
+    },
+    {
+      "id": "f-s05e09-h06",
+      "from": "f-s05e09-07",
+      "line": "It was a simple mistake. It could happen to anyone.",
+      "mn": "Энгийн л алдаа байсан. Хэнд ч тохиолдож болно.",
+      "speaker": "Dr. Leedbetter",
+      "gender": "m",
+      "traps": [
+        "is",
+        "should"
+      ],
+      "time": "≈12:51"
+    },
+    {
+      "id": "f-s05e09-h07",
+      "from": "f-s05e09-08",
+      "line": "Everybody just calm down.",
+      "mn": "Бүгдээрээ тайвширцгаа.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "must"
+      ],
+      "time": "≈18:48"
+    },
+    {
+      "id": "f-s05e09-h08",
+      "from": "f-s05e09-09",
+      "line": "Wait a minute, they're making you take time off work?",
+      "mn": "Хүлээгээрэй, тэд чамайг ажлаас чөлөө авахыг шаардаж байгаа юм уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "they",
+        "your"
+      ],
+      "time": "≈16:11"
+    },
+    {
+      "id": "f-s05e09-h09",
+      "from": "f-s05e09-10",
+      "line": "I can't believe you let me go on and on like that!",
+      "mn": "Намайг тэгж нуршихыг чи зүгээр харж байсанд итгэж чадахгүй нь!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "can",
+        "your"
+      ],
+      "time": "≈16:35"
+    },
+    {
+      "id": "f-s05e09-h10",
+      "from": "f-s05e09-11",
+      "line": "You weren't taking the class seriously.",
+      "mn": "Чи хичээлд нухацтай хандаагүй.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "a"
+      ],
+      "time": "≈16:49"
+    }
   ]
 }

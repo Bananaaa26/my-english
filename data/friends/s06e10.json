@@ -357,5 +357,136 @@
       "gender": "f",
       "time": "≈20:17"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e10-h01",
+      "from": "f-s06e10-04",
+      "line": "The important thing to remember – stay cool.",
+      "mn": "Санах ёстой гол зүйл – тайван бай.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "a",
+        "think"
+      ],
+      "time": "≈05:24"
+    },
+    {
+      "id": "f-s06e10-h02",
+      "from": "f-s06e10-07",
+      "line": "She's fair game if you ask me, sorry buddy!",
+      "mn": "Надаас асуувал тэр хэний ч бай, уучлаарай найз аа!",
+      "speaker": "Tall Guy",
+      "gender": "m",
+      "traps": [
+        "she",
+        "your"
+      ],
+      "time": "≈13:37"
+    },
+    {
+      "id": "f-s06e10-h03",
+      "from": "f-s06e10-09",
+      "line": "Okay, it all comes down to this.",
+      "mn": "За, бүх юм үүнээс шалтгаална.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "always",
+        "these"
+      ],
+      "time": "≈16:50"
+    },
+    {
+      "id": "f-s06e10-h04",
+      "from": "f-s06e10-13",
+      "line": "Wow, Monica's letting other people help decorate her tree!",
+      "mn": "Хөөх, Моника гацуураа бусдаар чимэглүүлж байна шүү!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "him"
+      ],
+      "time": "≈00:31"
+    },
+    {
+      "id": "f-s06e10-h05",
+      "from": "f-s06e10-14",
+      "line": "some people trace the Christmas tree back to the Egyptians",
+      "mn": "зарим хүн зул сарын гацуурын эхийг египетчүүд хүртэл мөшгидөг",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "a",
+        "pack"
+      ],
+      "time": "≈01:20"
+    },
+    {
+      "id": "f-s06e10-h06",
+      "from": "f-s06e10-16",
+      "line": "You are aware that she's not a monkey, right?",
+      "mn": "Тэр чинь сармагчин биш гэдгийг мэдэж байгаа биз дээ?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "your",
+        "were"
+      ],
+      "time": "≈02:16"
+    },
+    {
+      "id": "f-s06e10-h07",
+      "from": "f-s06e10-21",
+      "line": "birds have a very good sense of direction",
+      "mn": "шувууд зүг чигийг их сайн баримжаалдаг",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "had",
+        "could"
+      ],
+      "time": "≈17:20"
+    },
+    {
+      "id": "f-s06e10-h08",
+      "from": "f-s06e10-22",
+      "line": "you'd be better if you just loosened your hips a little",
+      "mn": "ташаагаа жаахан сулалчихвал чи илүү сайн бүжиглэнэ",
+      "speaker": "Janine",
+      "gender": "f",
+      "traps": [
+        "must",
+        "is"
+      ],
+      "time": "≈09:48"
+    },
+    {
+      "id": "f-s06e10-h09",
+      "from": "f-s06e10-23",
+      "line": "Ross, we haven't done the routine since middle school.",
+      "mn": "Росс, бид тэр бүжгээ дунд сургуулиас хойш хийгээгүй шүү дээ.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "a",
+        "they"
+      ],
+      "time": "≈14:22"
+    },
+    {
+      "id": "f-s06e10-h10",
+      "from": "f-s06e10-24",
+      "line": "it's gonna be the countdown to new years",
+      "mn": "шинэ жилийн цаг тоолох мөч болно",
+      "speaker": "Director",
+      "gender": "m",
+      "traps": [
+        "is",
+        "a"
+      ],
+      "time": "≈15:33"
+    }
   ]
 }

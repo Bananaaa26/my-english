@@ -108,16 +108,26 @@ def check_friends(path, d, seen):
 SOUND_RULES = {"gonna", "you", "flap", "drop", "h", "link", "of", "weak", "can", "coulda"}   # data/sounds.json
 
 
+SAY = json.loads((ROOT / "data" / "say.json").read_text(encoding="utf-8")) if (ROOT / "data" / "say.json").exists() else {}
+
+
 def check_listening(path, d, tn, covers):
-    """Lv4 listening lines: one short real line from the episode, how it sounds, the sound rule."""
+    """Listening lines: one short real line from the episode, how it sounds, the sound rule.
+    Lines with "from" were taken from the episode's quotes by make_say.py: their sounds are in data/say.json."""
+    quotes = {x["id"]: x["quote"] for x in d["items"]}
     for x in d.get("listening", []):
-        for k in ("id", "line", "sounds", "rule", "tip_mn", "mn", "speaker", "gender"):
+        auto = "from" in x
+        for k in ("id", "line", "mn", "speaker", "gender") + (() if auto else ("sounds", "rule", "tip_mn")):
             if not x.get(k):
                 problems.append(f"{x.get('id')}: missing {k}")
-        if x.get("rule") not in SOUND_RULES:
+        if auto and quotes.get(x["from"]) != x["line"]:
+            problems.append(f"{x['id']}: line differs from the quote of {x['from']}")
+        if auto and x["line"] not in SAY:
+            problems.append(f"{x['id']}: not in data/say.json (run make_say.py)")
+        if not auto and x.get("rule") not in SOUND_RULES:
             problems.append(f"{x['id']}: unknown rule {x.get('rule')}")
         n = len(re.findall(r"[A-Za-z']+", x["line"]))
-        if not 3 <= n <= 12:
+        if not 3 <= n <= (15 if auto else 12):
             problems.append(f"{x['id']}: line has {n} words (want 3–12)")
         if tn:
             i = find(tn, x["line"])

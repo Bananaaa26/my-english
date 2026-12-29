@@ -357,5 +357,136 @@
       "gender": "m",
       "time": "≈21:45"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e22-h01",
+      "from": "f-s06e22-02",
+      "line": "Okay, maybe this will jog your memory, huh?",
+      "mn": "За, энэ санааг чинь сэргээх байх, тийм үү?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "these",
+        "would"
+      ],
+      "time": "≈04:10"
+    },
+    {
+      "id": "f-s06e22-h02",
+      "from": "f-s06e22-04",
+      "line": "There's a two-year waiting list.",
+      "mn": "Хоёр жилийн хүлээлгийн жагсаалттай.",
+      "speaker": "The Museum Official",
+      "gender": "f",
+      "traps": [
+        "the"
+      ],
+      "time": "≈06:00"
+    },
+    {
+      "id": "f-s06e22-h03",
+      "from": "f-s06e22-06",
+      "line": "Yeah hon, it can't hurt to put your name down!",
+      "mn": "Тийм хонгор минь, нэрээ бүртгүүлэх нь гэм болохгүй!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "can",
+        "you"
+      ],
+      "time": "≈06:33"
+    },
+    {
+      "id": "f-s06e22-h04",
+      "from": "f-s06e22-07",
+      "line": "Don't even get me started on yours!",
+      "mn": "Чиний найз залуугийн тухай яриад ч хэрэггүй!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "got"
+      ],
+      "time": "≈07:01"
+    },
+    {
+      "id": "f-s06e22-h05",
+      "from": "f-s06e22-08",
+      "line": "Whoa, that Diet Coke just went straight to my head!",
+      "mn": "Хөөх, тэр Диет Кок шууд толгой руу цохичихлоо!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "this",
+        "must"
+      ],
+      "time": "≈13:25"
+    },
+    {
+      "id": "f-s06e22-h06",
+      "from": "f-s06e22-11",
+      "line": "and that we could move up our wedding",
+      "mn": "бид хуримаа урагшлуулж болно гэсэн",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "in",
+        "this"
+      ],
+      "time": "≈17:15"
+    },
+    {
+      "id": "f-s06e22-h07",
+      "from": "f-s06e22-13",
+      "line": "But I have plans; Elizabeth and I are going out of town.",
+      "mn": "Гэхдээ би төлөвлөгөөтэй, Элизабет бид хоёр хотоос гарна.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that",
+        "had"
+      ],
+      "time": "≈01:18"
+    },
+    {
+      "id": "f-s06e22-h08",
+      "from": "f-s06e22-19",
+      "line": "It showed them as terrorists and villains!",
+      "mn": "Тэднийг алан хядагч, муу санаатан болгож харуулсан!",
+      "speaker": "The Dry Cleaner",
+      "gender": "m",
+      "traps": [
+        "him",
+        "in"
+      ],
+      "time": "≈07:28"
+    },
+    {
+      "id": "f-s06e22-h09",
+      "from": "f-s06e22-25",
+      "line": "you come up here to work on that term paper or something?",
+      "mn": "чи нөгөө улирлын бие даалтаа хийх гэж ирсэн юм уу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "your",
+        "this"
+      ],
+      "time": "≈13:04"
+    },
+    {
+      "id": "f-s06e22-h10",
+      "from": "f-s06e22-27",
+      "line": "I just came in for a cup of coffee to go",
+      "mn": "би зүгээр л авч явах кофе авах гэж орж ирсэн",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "must",
+        "from"
+      ],
+      "time": "≈21:45"
+    }
   ]
 }

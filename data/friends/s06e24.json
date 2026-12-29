@@ -360,5 +360,137 @@
       "gender": "m",
       "time": "E25 ≈18:35"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e24-h01",
+      "from": "f-s06e24-03",
+      "line": "All jokes aside, where is this relationship going?",
+      "mn": "Хошигнолоо орхиод хэлэхэд, энэ харилцаа хаашаа явж байна?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "always",
+        "when"
+      ],
+      "time": "≈03:02"
+    },
+    {
+      "id": "f-s06e24-h02",
+      "from": "f-s06e24-04",
+      "line": "Well, I hope you're gonna bid on some things Rachel.",
+      "mn": "Рэйчел, чи хэдэн юманд үнэ санал болгоно гэж найдаж байна.",
+      "speaker": "Mr. Thompson",
+      "gender": "m",
+      "traps": [
+        "you",
+        "I'm"
+      ],
+      "time": "≈05:57"
+    },
+    {
+      "id": "f-s06e24-h03",
+      "from": "f-s06e24-05",
+      "line": "and then you're just gonna pay the difference.",
+      "mn": "тэгээд чи зүгээр л зөрүүг нь төлнө.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "in",
+        "you"
+      ],
+      "time": "≈14:43"
+    },
+    {
+      "id": "f-s06e24-h04",
+      "from": "f-s06e24-07",
+      "line": "She doesn't know for sure, so just throw her off the track.",
+      "mn": "Тэр баттай мэдэхгүй байгаа, тиймээс зүгээр л будилуул.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "he",
+        "now"
+      ],
+      "time": "≈21:26"
+    },
+    {
+      "id": "f-s06e24-h05",
+      "from": "f-s06e24-11",
+      "line": "Don't make any rash decisions, okay?",
+      "mn": "Яаруу шийдвэр бүү гаргаарай, за юу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "take"
+      ],
+      "time": "E25 ≈14:22"
+    },
+    {
+      "id": "f-s06e24-h06",
+      "from": "f-s06e24-12",
+      "line": "Well she said she had to think things over.",
+      "mn": "Тэр сайн бодож үзэх хэрэгтэй гэсэн.",
+      "speaker": "Richard",
+      "gender": "m",
+      "traps": [
+        "he",
+        "say"
+      ],
+      "time": "E25 ≈17:31"
+    },
+    {
+      "id": "f-s06e24-h07",
+      "from": "f-s06e24-17",
+      "line": "I'm Chandler; I make jokes when I'm uncomfortable.",
+      "mn": "Намайг Чандлер гэдэг, би эвгүйцэхээрээ хошигнодог.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "take",
+        "where"
+      ],
+      "time": "≈12:10"
+    },
+    {
+      "id": "f-s06e24-h08",
+      "from": "f-s06e24-20",
+      "line": "Convince her that you're a little coward!",
+      "mn": "Өөрийгөө хулчгар амьтан гэж түүнд итгүүл!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "him",
+        "this"
+      ],
+      "time": "≈21:40"
+    },
+    {
+      "id": "f-s06e24-h09",
+      "from": "f-s06e24-21",
+      "line": "marriage and how totally unnecessary it is",
+      "mn": "гэрлэлт, бас тэр нь ямар хэрэггүй юм болох тухай",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "in",
+        "who"
+      ],
+      "time": "E25 ≈01:20"
+    },
+    {
+      "id": "f-s06e24-h10",
+      "from": "f-s06e24-26",
+      "line": "So what do you say we make a pact?",
+      "mn": "Тэгвэл бид хоёр тохиролцоо хийх үү?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "E25 ≈10:01"
+    }
   ]
 }

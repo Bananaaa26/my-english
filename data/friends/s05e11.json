@@ -162,5 +162,110 @@
       "gender": "f",
       "time": "≈19:25"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e11-h01",
+      "from": "f-s05e11-01",
+      "line": "Y'know what? I'm gonna go out on a limb and say no divorces in '99!",
+      "mn": "Мэдэж байна уу? Би зориглоод хэлье: 99 онд нэг ч салалт байхгүй!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that",
+        "I"
+      ],
+      "time": "≈02:14"
+    },
+    {
+      "id": "f-s05e11-h02",
+      "from": "f-s05e11-02",
+      "line": "That my friends is my New Year's resolution.",
+      "mn": "Найзууд минь, энэ бол миний Шинэ жилийн амлалт.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "this",
+        "me"
+      ],
+      "time": "≈02:34"
+    },
+    {
+      "id": "f-s05e11-h03",
+      "from": "f-s05e11-03",
+      "line": "I'll take that bet my friend.",
+      "mn": "Мөрийцье, найз минь.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "I",
+        "make"
+      ],
+      "time": "≈03:14"
+    },
+    {
+      "id": "f-s05e11-h04",
+      "from": "f-s05e11-04",
+      "line": "And she's gonna be really needing these to keep an eye on that boyfriend",
+      "mn": "Тэр найз залуугаа хянахад эдгээр нь үнэхээр хэрэг болно",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "in",
+        "she"
+      ],
+      "time": "≈03:51"
+    },
+    {
+      "id": "f-s05e11-h05",
+      "from": "f-s05e11-06",
+      "line": "That's not what I had in mind!",
+      "mn": "Миний бодож байсан зүйл тэр биш!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "that",
+        "now"
+      ],
+      "time": "≈08:01"
+    },
+    {
+      "id": "f-s05e11-h06",
+      "from": "f-s05e11-08",
+      "line": "Oh, fine! Take his side!",
+      "mn": "За, болж байна! Түүний талд ор л доо!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "make"
+      ],
+      "time": "≈12:31"
+    },
+    {
+      "id": "f-s05e11-h07",
+      "from": "f-s05e11-09",
+      "line": "I am putting out fires all over the place.",
+      "mn": "Би хаа сайгүй гал унтрааж (асуудал шийдэж) байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "about",
+        "always"
+      ],
+      "time": "≈15:29"
+    },
+    {
+      "id": "f-s05e11-h08",
+      "from": "f-s05e11-11",
+      "line": "Oh good, okay, I can't take it anymore.",
+      "mn": "За, болж байна, би цаашид тэвчиж чадахгүй нь.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "could",
+        "can"
+      ],
+      "time": "≈21:35"
+    }
   ]
 }

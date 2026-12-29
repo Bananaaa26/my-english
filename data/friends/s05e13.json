@@ -162,5 +162,136 @@
       "gender": "f",
       "time": "≈19:28"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e13-h01",
+      "from": "f-s05e13-01",
+      "line": "Oh! Look at that, time's up!",
+      "mn": "Өө! Хараач, хугацаа дууслаа!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "like",
+        "this"
+      ],
+      "time": "≈00:27"
+    },
+    {
+      "id": "f-s05e13-h02",
+      "from": "f-s05e13-02",
+      "line": "Y'know, I don't like to brag about it, but I give the best massages!",
+      "mn": "Онгирох дургүй ч гэсэн, би хамгийн сайн иллэг хийдэг!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "look"
+      ],
+      "time": "≈00:35"
+    },
+    {
+      "id": "f-s05e13-h03",
+      "from": "f-s05e13-03",
+      "line": "Okay, I'm not gonna screw that up by y'know, telling the truth.",
+      "mn": "Үнэнээ хэлээд үүнийг сүйтгэхгүй ээ.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "I",
+        "now"
+      ],
+      "time": "≈01:29"
+    },
+    {
+      "id": "f-s05e13-h04",
+      "from": "f-s05e13-04",
+      "line": "And I'm up for the part of this real cool like suave international guy.",
+      "mn": "Би нэг их дажгүй, гоёмсог олон улсын залуугийн дүрд нэр дэвшиж байгаа.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "in",
+        "I"
+      ],
+      "time": "≈02:03"
+    },
+    {
+      "id": "f-s05e13-h05",
+      "from": "f-s05e13-05",
+      "line": "See I already thought she was dead so I kinda made my peace with it.",
+      "mn": "Би түүнийг аль хэдийн нас барсан гэж бодоод үүнтэй эвлэрчихсэн байсан.",
+      "speaker": "Ursula",
+      "gender": "f",
+      "traps": [
+        "he",
+        "is"
+      ],
+      "time": "≈06:06"
+    },
+    {
+      "id": "f-s05e13-h06",
+      "from": "f-s05e13-06",
+      "line": "Hey, how are you holding up?",
+      "mn": "Хөөе, яаж тэсэж байна?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "who",
+        "were"
+      ],
+      "time": "≈08:04"
+    },
+    {
+      "id": "f-s05e13-h07",
+      "from": "f-s05e13-07",
+      "line": "He's gonna stick around and talk to the daughter he abandoned!",
+      "mn": "Тэр хаяж явсан охинтойгоо үлдэж ярилцана гэж үү!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "in",
+        "a"
+      ],
+      "time": "≈10:23"
+    },
+    {
+      "id": "f-s05e13-h08",
+      "from": "f-s05e13-08",
+      "line": "Well, maybe he just didn't want to hurt your feelings.",
+      "mn": "Магадгүй тэр зүгээр л чиний сэтгэлийг шархлуулахыг хүсээгүй байх.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "must",
+        "don't"
+      ],
+      "time": "≈13:17"
+    },
+    {
+      "id": "f-s05e13-h09",
+      "from": "f-s05e13-09",
+      "line": "Okay, hear me out.",
+      "mn": "За, эхлээд намайг сонс.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "about",
+        "my"
+      ],
+      "time": "≈15:50"
+    },
+    {
+      "id": "f-s05e13-h10",
+      "from": "f-s05e13-11",
+      "line": "Yes. Well, that's neither here nor there.",
+      "mn": "Тийм. За, тэр хамаагүй.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "that"
+      ],
+      "time": "≈19:18"
+    }
   ]
 }

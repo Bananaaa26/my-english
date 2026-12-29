@@ -1,1 +1,2 @@
 edge-tts>=7.0
+cmudict>=1.0

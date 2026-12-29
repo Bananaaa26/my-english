@@ -357,5 +357,137 @@
       "gender": "m",
       "time": "≈21:46"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s06e06-h01",
+      "from": "f-s06e06-03",
+      "line": "My God, I can't get a minute of peace around this place.",
+      "mn": "Бурхан минь, энд ганц минут ч амар заяа олдохгүй юм.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "can",
+        "got"
+      ],
+      "time": "≈03:38"
+    },
+    {
+      "id": "f-s06e06-h02",
+      "from": "f-s06e06-08",
+      "line": "But deep down you're still really sad.",
+      "mn": "Гэхдээ сэтгэлийн гүнд та нар үнэхээр гунигтай байгаа.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "that",
+        "you"
+      ],
+      "time": "≈14:09"
+    },
+    {
+      "id": "f-s06e06-h03",
+      "from": "f-s06e06-09",
+      "line": "Oh that's right. You're still set on that?",
+      "mn": "Өө тийм. Чи одоо ч гэсэн тэгэхээр шийдсэн хэвээр юү?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "you",
+        "this"
+      ],
+      "time": "≈17:16"
+    },
+    {
+      "id": "f-s06e06-h04",
+      "from": "f-s06e06-10",
+      "line": "I think beginner's luck, very important in Cups.",
+      "mn": "Аяганы тоглоомд анхлан тоглогчийн аз их чухал гэж бодож байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "thing",
+        "I'm"
+      ],
+      "time": "≈18:33"
+    },
+    {
+      "id": "f-s06e06-h05",
+      "from": "f-s06e06-12",
+      "line": "Chandler, what kind of an idiot do you take me for?",
+      "mn": "Чандлер, чи намайг ямар тэнэг гэж бодоо вэ?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "≈21:28"
+    },
+    {
+      "id": "f-s06e06-h06",
+      "from": "f-s06e06-16",
+      "line": "But I have to trick him into taking it",
+      "mn": "Гэхдээ би түүнийг мэхлээд авахуулах хэрэгтэй болно",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "that",
+        "had"
+      ],
+      "time": "≈01:52"
+    },
+    {
+      "id": "f-s06e06-h07",
+      "from": "f-s06e06-17",
+      "line": "Why don't you hire him as an actor?",
+      "mn": "Түүнийг жүжигчнээр хөлсөлж болохгүй юм уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "your"
+      ],
+      "time": "≈01:56"
+    },
+    {
+      "id": "f-s06e06-h08",
+      "from": "f-s06e06-19",
+      "line": "do you think I'd just use my son as-as an excuse?",
+      "mn": "намайг хүүгээ зүгээр л шалтаг болгож байна гэж бодож байна уу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "your",
+        "thing"
+      ],
+      "time": "≈05:43"
+    },
+    {
+      "id": "f-s06e06-h09",
+      "from": "f-s06e06-21",
+      "line": "Oh, I'd better wash it and shrink it!",
+      "mn": "Өө, угаагаад жижигрүүлсэн нь дээр байх!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "in",
+        "that"
+      ],
+      "time": "≈10:38"
+    },
+    {
+      "id": "f-s06e06-h10",
+      "from": "f-s06e06-25",
+      "line": "giving it to me at a reasonable price",
+      "mn": "надад боломжийн үнээр өгөх",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "that",
+        "my"
+      ],
+      "time": "≈19:11"
+    }
   ]
 }

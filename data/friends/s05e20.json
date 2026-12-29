@@ -357,5 +357,137 @@
       "gender": "m",
       "time": "≈20:05"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e20-h01",
+      "from": "f-s05e20-07",
+      "line": "You want Ross out of the picture.",
+      "mn": "Чи Россыг замаас зайлуулахыг хүсэж байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "your",
+        "won't"
+      ],
+      "time": "≈14:45"
+    },
+    {
+      "id": "f-s05e20-h02",
+      "from": "f-s05e20-09",
+      "line": "This is, this is just a drop in the bucket mister!",
+      "mn": "Энэ бол зүгээр л далайд дусал шүү, ноёнтон!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "these",
+        "must"
+      ],
+      "time": "≈16:00"
+    },
+    {
+      "id": "f-s05e20-h03",
+      "from": "f-s05e20-13",
+      "line": "You got to go on a ride along?!",
+      "mn": "Чи цагдаагийн эргүүлд хамт явсан юм уу?!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "your",
+        "get"
+      ],
+      "time": "≈01:11"
+    },
+    {
+      "id": "f-s05e20-h04",
+      "from": "f-s05e20-14",
+      "line": "I thought tonight we could finally organize these photos!",
+      "mn": "Өнөө орой нэг юм эдгээр зургаа цэгцэлье гэж бодлоо!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "should",
+        "I'm"
+      ],
+      "time": "≈01:49"
+    },
+    {
+      "id": "f-s05e20-h05",
+      "from": "f-s05e20-18",
+      "line": "Hey, do you mind? We're under cover here.",
+      "mn": "Хөөе, болиоч. Бид энд нууцаар ажиллаж байна.",
+      "speaker": "Gary",
+      "gender": "m",
+      "traps": [
+        "your",
+        "we"
+      ],
+      "time": "≈07:44"
+    },
+    {
+      "id": "f-s05e20-h06",
+      "from": "f-s05e20-19",
+      "line": "I mean, we have to erase that!",
+      "mn": "Бид үүнийг устгах хэрэгтэй!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "had",
+        "this"
+      ],
+      "time": "≈08:34"
+    },
+    {
+      "id": "f-s05e20-h07",
+      "from": "f-s05e20-21",
+      "line": "it just says that you can't sue the city",
+      "mn": "хотын захиргааг шүүхэд өгч болохгүй гэж л бичсэн байгаа",
+      "speaker": "Gary",
+      "gender": "m",
+      "traps": [
+        "must",
+        "this"
+      ],
+      "time": "≈10:35"
+    },
+    {
+      "id": "f-s05e20-h08",
+      "from": "f-s05e20-23",
+      "line": "So you risked your life, for a sandwich!",
+      "mn": "Тэгэхээр чи сэндвичийн төлөө амиа эрсдэлд оруулсан хэрэг үү!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "from",
+        "some"
+      ],
+      "time": "≈15:43"
+    },
+    {
+      "id": "f-s05e20-h09",
+      "from": "f-s05e20-26",
+      "line": "I had an actual near death experience!",
+      "mn": "Би жинхэнэ үхлийн ирмэг дээр очлоо!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "have",
+        "I'm"
+      ],
+      "time": "≈17:21"
+    },
+    {
+      "id": "f-s05e20-h10",
+      "from": "f-s05e20-27",
+      "line": "Maybe today is just, close call day.",
+      "mn": "Магадгүй өнөөдөр зүгээр л \"арай л мултрах\" өдөр байх.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "must",
+        "was"
+      ],
+      "time": "≈20:05"
+    }
   ]
 }

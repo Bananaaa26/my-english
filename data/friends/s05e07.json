@@ -162,5 +162,135 @@
       "gender": "m",
       "time": "≈18:37"
     }
+  ],
+  "listening": [
+    {
+      "id": "f-s05e07-h01",
+      "from": "f-s05e07-01",
+      "line": "Emily's cousin kicked me out!",
+      "mn": "Эмилигийн үеэл намайг хөөчихлөө!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "about",
+        "my"
+      ],
+      "time": "≈00:33"
+    },
+    {
+      "id": "f-s05e07-h02",
+      "from": "f-s05e07-02",
+      "line": "so that we can make fun of your hair!",
+      "mn": "тэгвэл бид чиний үсийг шоолж чадна!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "this",
+        "can't"
+      ],
+      "time": "≈01:03"
+    },
+    {
+      "id": "f-s05e07-h03",
+      "from": "f-s05e07-03",
+      "line": "Okay, knock yourself out, Larry.",
+      "mn": "За, хүссэнээрээ шалга, Ларри.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "about"
+      ],
+      "time": "≈01:55"
+    },
+    {
+      "id": "f-s05e07-h04",
+      "from": "f-s05e07-04",
+      "line": "I don't go for guys right after they get divorced.",
+      "mn": "Би дөнгөж салсан эрчүүдэд дурладаггүй.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "from"
+      ],
+      "time": "≈03:39"
+    },
+    {
+      "id": "f-s05e07-h05",
+      "from": "f-s05e07-05",
+      "line": "But the power, that is still up for grabs.",
+      "mn": "Гэхдээ эрх мэдэл нь хэний гарт орох нь тодорхойгүй хэвээр.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "a",
+        "this"
+      ],
+      "time": "≈04:55"
+    },
+    {
+      "id": "f-s05e07-h06",
+      "from": "f-s05e07-06",
+      "line": "Oh, thanks! We'll try to stop by.",
+      "mn": "Өө, баярлалаа! Нэг ороод гарахыг хичээнэ.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "really"
+      ],
+      "time": "≈07:37"
+    },
+    {
+      "id": "f-s05e07-h07",
+      "from": "f-s05e07-07",
+      "line": "Great. So the ball is in his court?",
+      "mn": "Гоё. Тэгэхээр одоо түүний ээлж гэсэн үг үү?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "a",
+        "some"
+      ],
+      "time": "≈08:22"
+    },
+    {
+      "id": "f-s05e07-h08",
+      "from": "f-s05e07-09",
+      "line": "I'll go downstairs and fill out an application.",
+      "mn": "Доошоо очоод өргөдөл бөглөе.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "I",
+        "in"
+      ],
+      "time": "≈14:11"
+    },
+    {
+      "id": "f-s05e07-h09",
+      "from": "f-s05e07-11",
+      "line": "You two could really hit it off!",
+      "mn": "Та хоёр үнэхээр таарч магадгүй!",
+      "speaker": "Danny",
+      "gender": "m",
+      "traps": [
+        "your",
+        "should"
+      ],
+      "time": "≈19:10"
+    },
+    {
+      "id": "f-s05e07-h10",
+      "from": "f-s05e07-12",
+      "line": "Oh wow, you look great! Glad you could make it.",
+      "mn": "Хөөх, чи их гоё харагдаж байна! Ирж чадсанд баяртай байна.",
+      "speaker": "Danny",
+      "gender": "m",
+      "traps": [
+        "your",
+        "like"
+      ],
+      "time": "≈18:37"
+    }
   ]
 }
