@@ -13,7 +13,7 @@ function defaultState() {
     xp: 0,
     items: {},     // id -> {s, due, n, ok, bad, m, added, last}
     days: {},      // 'YYYY-MM-DD' -> {xp, newN, writeN, sk:{listen,speak,read,write}, goal}
-    lessons: {},   // 'friends/s01e01:1' -> {best, done, date}
+    lessons: {},   // 'friends/s01e01:1' -> {best, done, date, n: items asked}
     fav: {},       // unit key -> item id
     layered: {},   // layered id -> {myMn, myEn}
     opened: {},    // unit key -> last opened (ms)
@@ -119,6 +119,10 @@ const State = {
    Every exercisable thing is an "item" with a kind:
    friends | gali_term | gali_pattern | layered | w2 | lecture (term) | insight (logic card) | myth (true/false)
    w2 items (write English from Mongolian) are derived from Friends quotes and layered sentences. */
+// Sources switched off for now (the user asked 2026-12-29): not loaded, so they are nowhere in the app — home, reviews, ∞.
+// Their files and the user's progress stay; empty this list to bring everything back at once.
+const HIDDEN_TYPES = ['gali', 'lecture'];
+
 const Content = {
   units: [],        // [{key, type, label, title, data, itemIds}]
   galiToc: null,    // data/gali/toc.json: every chapter & section (for the picker)
@@ -128,11 +132,11 @@ const Content = {
 
   async load() {
     const idx = await fetchJSON('data/index.json');
-    const units = await Promise.all(idx.units.map(u =>
+    const units = await Promise.all(idx.units.filter(u => HIDDEN_TYPES.indexOf(u.type) < 0).map(u =>
       fetchJSON(u.file).then(data => Object.assign({}, u, { data }), () => null)));
     this.units = units.filter(Boolean);
     this.units.forEach(u => this.register(u));
-    this.galiToc = await fetchJSON('data/gali/toc.json').catch(() => null);
+    if (HIDDEN_TYPES.indexOf('gali') < 0) this.galiToc = await fetchJSON('data/gali/toc.json').catch(() => null);
     this.sounds = await fetchJSON('data/sounds.json').catch(() => null);
   },
 

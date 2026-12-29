@@ -1,58 +1,15 @@
-/* speak.js — 🎙️ "Дуудлага": hear a line, record yourself, compare with the original.
+/* speak.js — 🎙️ "Дуудлага" (Friends Lv6 «Хэлэх»): hear a line, say it after the speaker, and if you like record it and
+   listen to yourself. The original and your own recording each have their own button; nothing plays by itself.
+   (The first version also drew a rhythm/intonation picture, coloured the stressed words and played both in a row;
+   the user found that confusing and asked to remove it, 2026-12-29.)
    Lines come from what the user already studied (no new material):
      u:<unit key>  Friends episode (Lv4 lines + quotes) · Galí section (sentences) · lecture (key sentences)
      t:<talk id>   🎧 Замын яриа dialogue (lines cut out of the talk MP3 by its marks)
-   Compare = play original → mine, plus a picture of both: loudness hills (stress, rhythm) and pitch dots (intonation),
-   and short tips (speed, pauses, flat intonation). Optional speech recognition shows which words were understood.
+   Optional speech recognition shows which words were understood.
    Nothing recorded leaves the phone (recordings live in memory only); speech recognition uses the browser's service. */
 'use strict';
 
 const SPEAK_XP = 2;   // per line rated, once per line per day
-
-/* ---------- sentence stress (approximate, from word class) ----------
-   Content words (nouns, verbs, adjectives, adverbs, negatives, wh-words) are stressed;
-   function words are weak and short. The last stressed word of a clause carries the main stress. */
-const WEAK_WORDS = new Set(('a an the and but or nor if as than that to of in on at for from with by into onto about ' +
-  'is am are was were be been being do does did have has had will would shall should can could may might must ' +
-  'i me my you your he him his she her it its we us our they them their ' +
-  "i'm you're he's she's it's we're they're i've you've we've they've i'll you'll he'll she'll it'll we'll they'll " +
-  "i'd you'd he'd she'd we'd they'd that's there's there let's " +
-  'gonna wanna gotta lemme gimme ya just so some').split(/\s+/));
-// these are strong again at the end of a clause ("Yes, I am." "Do you?")
-const AUX_WORDS = new Set('is am are was were be been do does did have has had will would shall should can could may might must'.split(' '));
-const H_WEAK = new Set(['he', 'him', 'his', 'her', 'have', 'has', 'had']);
-
-function stressWords(text) {
-  const words = String(text).replace(/\*/g, '').split(/\s+/).filter(Boolean);
-  const info = words.map(w => {
-    const core = w.toLowerCase().replace(/[‘’ʼ`]/g, "'").replace(/^[^a-z0-9']+|[^a-z0-9']+$/g, '').replace(/^'+|'+$/g, '');
-    const end = /[.!?…]["”’)]*$/.test(w) ? 2 : /[,;:—–"”)]$/.test(w) ? 1 : 0;   // 2 = sentence end, 1 = pause
-    let weak = WEAK_WORDS.has(core) && !/n't$/.test(core);
-    if (weak && end && AUX_WORDS.has(core)) weak = false;
-    return { w, core, end, weak: weak || !core };
-  });
-  let last = -1;
-  info.forEach((x, i) => {
-    if (!x.weak && /[a-z]/.test(x.core) && !/^[(\[]/.test(x.w)) last = i;
-    if ((x.end === 2 || i === info.length - 1) && last >= 0) { info[last].nuc = true; last = -1; }
-  });
-  info.forEach((x, i) => {
-    const nx = info[i + 1];
-    if (!nx || x.end || !x.core) return;
-    const vowel = /^[aeiou]/.test(nx.core) && !/^(one|once|use|used|uses|using|usual|unit|univers|union|unique|euro)/.test(nx.core);
-    const silentH = /^(hour|honest|honor|honour)/.test(nx.core);
-    const hDrop = H_WEAK.has(nx.core) && /[bcdfgklmnprstvxz]$/.test(x.core);   // tell him → «тэлим»
-    x.link = vowel || silentH || hDrop;
-  });
-  return info;
-}
-
-function stressNodes(text) {
-  return stressWords(text).map(x => [
-    h('span' + (x.weak ? '.sw-weak' : '.sw-strong') + (x.nuc ? '.sw-nuc' : ''), x.w),
-    x.link ? h('span.sw-link', '‿') : ' '
-  ]);
-}
 
 /* ---------- audio helpers ---------- */
 function decodeAudio(ctx, ab) {
@@ -91,135 +48,6 @@ function cutSound(snd, t0, t1) {
   while (e > s && rms[e] < max * 0.04) e--;
   const pad = Math.round(snd.sr * 0.12);
   return { sr: snd.sr, data: d.slice(Math.max(0, s * win - pad), Math.min(d.length, (e + 1) * win + pad)) };
-}
-
-/* Loudness (10 ms frames) and pitch (autocorrelation, 70–400 Hz) of a sound.
-   → {dur, env, max, st (semitones from the speaker's own median; NaN = no voice), range, gaps} */
-function analyzeSound(snd) {
-  const k = Math.max(1, Math.round(snd.sr / 12000)), sr = snd.sr / k;
-  const n = Math.floor(snd.data.length / k), x = new Float32Array(n);
-  for (let i = 0; i < n; i++) { let s = 0; for (let j = 0; j < k; j++) s += snd.data[i * k + j]; x[i] = s / k; }
-  const hop = Math.round(sr * 0.01), W = Math.round(sr * 0.03);
-  const minLag = Math.floor(sr / 400), maxLag = Math.ceil(sr / 70);
-  const F = Math.max(1, Math.floor((n - W - maxLag) / hop));
-  const env = new Float32Array(F), f0 = new Float32Array(F);
-  let max = 0;
-  for (let f = 0; f < F; f++) {
-    let s = 0; const o = f * hop;
-    for (let i = o; i < o + W; i++) s += x[i] * x[i];
-    env[f] = Math.sqrt(s / W); if (env[f] > max) max = env[f];
-  }
-  if (!max) return null;
-  // trim silence at both ends
-  let a = 0, b = F - 1;
-  while (a < F && env[a] < max * 0.06) a++;
-  while (b > a && env[b] < max * 0.06) b--;
-  const nsdf = new Float32Array(maxLag + 1);
-  for (let f = a; f <= b; f++) {
-    if (env[f] < max * 0.12) continue;
-    const o = f * hop;
-    let e0 = 0; for (let i = o; i < o + W; i++) e0 += x[i] * x[i];
-    let best = 0;
-    for (let lag = minLag; lag <= maxLag; lag++) {
-      let r = 0, e1 = 0;
-      for (let i = o; i < o + W; i++) { const y = x[i + lag]; r += x[i] * y; e1 += y * y; }
-      nsdf[lag] = 2 * r / (e0 + e1 || 1);
-      if (nsdf[lag] > best) best = nsdf[lag];
-    }
-    if (best < 0.6) continue;
-    // first peak close to the best one (avoids octave errors)
-    for (let lag = minLag + 1; lag < maxLag; lag++) {
-      if (nsdf[lag] >= best * 0.9 && nsdf[lag] >= nsdf[lag - 1] && nsdf[lag] >= nsdf[lag + 1]) { f0[f] = sr / lag; break; }
-    }
-  }
-  // smooth: median of 5, drop voiced runs shorter than 40 ms
-  const sm = new Float32Array(F);
-  for (let f = a; f <= b; f++) {
-    if (!f0[f]) continue;
-    const w = [];
-    for (let j = f - 2; j <= f + 2; j++) if (j >= 0 && j < F && f0[j]) w.push(f0[j]);
-    w.sort((p, q) => p - q); sm[f] = w[w.length >> 1];
-  }
-  for (let f = a; f <= b;) {
-    if (!sm[f]) { f++; continue; }
-    let g = f; while (g <= b && sm[g]) g++;
-    if (g - f < 4) for (let j = f; j < g; j++) sm[j] = 0;
-    f = g;
-  }
-  let voiced = []; for (let f = a; f <= b; f++) if (sm[f]) voiced.push(sm[f]);
-  voiced.sort((p, q) => p - q);
-  const med0 = voiced.length ? voiced[voiced.length >> 1] : 0;
-  if (med0) {
-    voiced = [];
-    for (let f = a; f <= b; f++) {
-      if (!sm[f]) continue;
-      if (sm[f] > med0 * 1.75) sm[f] /= 2; else if (sm[f] < med0 * 0.57) sm[f] *= 2;
-      voiced.push(sm[f]);
-    }
-    voiced.sort((p, q) => p - q);
-  }
-  const med = voiced.length ? voiced[voiced.length >> 1] : 0;
-  const L = b - a + 1, envT = new Float32Array(L), st = new Float32Array(L), sts = [];
-  for (let f = a; f <= b; f++) {
-    envT[f - a] = env[f] / max;
-    st[f - a] = sm[f] && med ? 12 * Math.log2(sm[f] / med) : NaN;
-    if (!isNaN(st[f - a])) sts.push(st[f - a]);
-  }
-  sts.sort((p, q) => p - q);
-  const range = sts.length > 10 ? sts[Math.floor(sts.length * 0.9)] - sts[Math.floor(sts.length * 0.1)] : 0;
-  // pauses inside the speech: ≥ 250 ms quiet
-  let gaps = 0, run = 0;
-  for (let i = 0; i < L; i++) { if (envT[i] < 0.05) run++; else { if (run >= 25) gaps++; run = 0; } }
-  return { dur: L * 0.01, env: envT, st, range, gaps, voiced: voiced.length };
-}
-
-function drawCompare(canvas, A, B) {
-  const dpr = window.devicePixelRatio || 1, W = canvas.clientWidth || 320, rowH = 74, gap = 10, H = rowH * 2 + gap;
-  canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); canvas.style.height = H + 'px';
-  const c = canvas.getContext('2d');
-  c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
-  const css = getComputedStyle(document.documentElement), v = k => css.getPropertyValue(k).trim();
-  const cols = [v('--primary'), v('--accent')], bg = v('--card2'), muted = v('--muted');
-  const dur = Math.max(A ? A.dur : 0, B ? B.dur : 0) || 1;
-  [[A, 'Эх'], [B, 'Таных']].forEach(([X, name], r) => {
-    const y0 = r * (rowH + gap);
-    c.fillStyle = bg; c.beginPath();
-    if (c.roundRect) c.roundRect(0, y0, W, rowH, 10); else c.rect(0, y0, W, rowH);
-    c.fill();
-    c.font = '700 12px -apple-system, Segoe UI, Roboto, sans-serif';
-    c.fillStyle = muted;
-    c.fillText(name + (X ? ' · ' + X.dur.toFixed(1) + ' с' : ''), 8, y0 + 15);
-    if (!X) { c.fillText(r ? '🎙️ бичлэг хийгээрэй' : 'ачаалж байна…', 8, y0 + rowH / 2 + 8); return; }
-    const sx = (W - 8) / dur, base = y0 + rowH - 4;
-    // loudness hills
-    c.beginPath(); c.moveTo(4, base);
-    for (let i = 0; i < X.env.length; i++) c.lineTo(4 + i * 0.01 * sx, base - Math.sqrt(X.env[i]) * (rowH - 22));
-    c.lineTo(4 + X.env.length * 0.01 * sx, base); c.closePath();
-    c.globalAlpha = 0.3; c.fillStyle = cols[r]; c.fill(); c.globalAlpha = 1;
-    // pitch dots (±9 semitones around the speaker's middle)
-    c.fillStyle = cols[r];
-    const mid = y0 + rowH / 2 + 6, half = (rowH - 24) / 2;
-    for (let i = 0; i < X.st.length; i++) {
-      if (isNaN(X.st[i])) continue;
-      const y = mid - Math.max(-1, Math.min(1, X.st[i] / 9)) * half;
-      c.beginPath(); c.arc(4 + i * 0.01 * sx, y, 2, 0, 6.3); c.fill();
-    }
-  });
-}
-
-// short tips from the two pictures
-function compareTips(A, B) {
-  const tips = [];
-  const r = B.dur / A.dur;
-  if (r > 1.3) tips.push('🐢 Таных эх дуунаас ' + r.toFixed(1) + ' дахин удаан. Саарал (сул) үгсийг богино, хурдан хэлээрэй.');
-  else if (r < 0.8) tips.push('⚡ Таных арай хурдан (' + r.toFixed(1) + '×). ТОД үгсээ тод, урт хэлээрэй.');
-  else tips.push('👍 Хурд ойролцоо (' + r.toFixed(1) + '×).');
-  if (B.gaps > A.gaps + 1) tips.push('✂️ Та дундуур нь ' + B.gaps + ' удаа зогссон (эх нь ' + A.gaps + '). ‿ тэмдэгтэй газруудыг холбож, нэг амьсгаагаар хэлээрэй.');
-  if (A.range > 3 && B.voiced > 20) {
-    if (B.range < A.range * 0.6) tips.push('📉 Аялга хэт тэгш (таных ' + Math.round(B.range) + ', эх нь ' + Math.round(A.range) + ' хагас ая). Улбар шар үгэн дээр дуугаа өргөөрэй.');
-    else tips.push('🎵 Аялгын өргөн ойролцоо (' + Math.round(B.range) + ' / ' + Math.round(A.range) + ' хагас ая). Цэгүүдийн хэлбэр (дээш/доош) адил эсэхийг хараарай.');
-  }
-  return tips;
 }
 
 /* ---------- sets and lines ---------- */
@@ -276,9 +104,10 @@ function speakSet(key) {
 const Speak = {
   set: null, i: 0,
   audio: null, dctx: null,
-  orig: {},        // line key -> Promise<{url, an}>
+  back: '#/speak', // where ‹ leads: the episode page when opened as its Lv6
+  orig: {},        // line key -> Promise<{url, dur}>
   talks: {},       // talk id -> Promise (decodes the whole talk once and cuts every line)
-  mine: {},        // line key -> {url, an}
+  mine: {},        // line key -> {url}
   heard: {},       // line key -> {text, res}
   rec: null,       // {mr, stream, timer, tick, line, cancel}
   sr: null,        // speech recognition while listening
@@ -328,17 +157,13 @@ const Speak = {
     v.btnMine.classList.toggle('on', which === 'mine');
   },
 
-  // the original sound of a line: {url, an}
+  // the original sound of a line: {url, dur in seconds}
   origFor(line) {
     if (this.orig[line.key]) return this.orig[line.key];
     if (line.talk) { this.loadTalk(line.talk); return this.orig[line.key] || Promise.reject(new Error('talk')); }
     const f = Speech.clips[line.clip.trim()];
-    const p = this.orig[line.key] = fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.arrayBuffer(); }).then(ab => {
-      const url = URL.createObjectURL(new Blob([ab], { type: 'audio/mpeg' }));
-      const ctx = this.decoder();
-      if (!ctx) return { url, an: null };
-      return decodeAudio(ctx, ab).then(b => ({ url, an: analyzeSound(toMono(b)) }), () => ({ url, an: null }));
-    });
+    const p = this.orig[line.key] = fetch(f).then(r => { if (!r.ok) throw new Error(f); return r.arrayBuffer(); })
+      .then(ab => ({ url: URL.createObjectURL(new Blob([ab], { type: 'audio/mpeg' })), dur: ab.byteLength / 6000 }));   // clips are 48 kbit/s
     p.catch(() => { delete this.orig[line.key]; });
     return p;
   },
@@ -350,7 +175,7 @@ const Speak = {
     lines.forEach(l => {
       const p = this.orig[l.key] = whole.then(snd => {
         const piece = cutSound(snd, l.seg[0], l.seg[1]);
-        return { url: URL.createObjectURL(wavBlob(piece)), an: analyzeSound(piece) };
+        return { url: URL.createObjectURL(wavBlob(piece)), dur: piece.data.length / piece.sr };
       });
       p.catch(() => { delete this.orig[l.key]; });
     });
@@ -362,7 +187,7 @@ const Speak = {
     if (this.rec) return;
     const f = !line.talk && Speech.clips[line.clip.trim()];
     const o = this.orig[line.key];
-    if (f && !o) { this.play(f, rate, 'orig'); this.origFor(line).then(() => this.paintPics(line)).catch(() => {}); return; }
+    if (f && !o) { this.play(f, rate, 'orig'); this.origFor(line).catch(() => {}); return; }
     this.origFor(line).then(x => this.play(x.url, rate, 'orig'), () => toast('📡 Эх дууг ачаалж чадсангүй — интернэтээ шалгана уу'));
   },
   playMine(line) {
@@ -370,15 +195,6 @@ const Speak = {
     if (!m) return toast('🎙️ Эхлээд бичлэг хийгээрэй');
     this.play(m.url, 1, 'mine');
   },
-  // original → mine, one after the other
-  playBoth(line) {
-    const m = this.mine[line.key];
-    if (!m) return toast('🎙️ Эхлээд бичлэг хийгээрэй');
-    this.origFor(line).then(x => this.play(x.url, 1, 'orig', () => setTimeout(() => {
-      if (this.view && this.view.line === line) this.play(m.url, 1, 'mine');
-    }, 350)), () => this.play(m.url, 1, 'mine'));
-  },
-
   /* ----- recording ----- */
   async toggleRec(line) {
     if (this.rec) return this.stopRec();
@@ -416,7 +232,7 @@ const Speak = {
     // stop by itself after a generous time
     const o = this.orig[line.key];
     rec.timer = setTimeout(() => this.stopRec(), 30000);
-    if (o) o.then(x => { if (x.an && this.rec === rec) { clearTimeout(rec.timer); rec.timer = setTimeout(() => this.stopRec(), Math.min(30, x.an.dur * 2.5 + 4) * 1000); } }).catch(() => {});
+    if (o) o.then(x => { if (this.rec === rec) { clearTimeout(rec.timer); rec.timer = setTimeout(() => this.stopRec(), Math.min(30, x.dur * 2.5 + 4) * 1000); } }).catch(() => {});
     rec.tick = setInterval(() => this.paintRec(), 250);
     this.paintRec();
   },
@@ -432,12 +248,8 @@ const Speak = {
   gotRec(line, blob) {
     const old = this.mine[line.key];
     if (old) URL.revokeObjectURL(old.url);
-    const m = this.mine[line.key] = { url: URL.createObjectURL(blob), an: null, busy: true };
-    if (this.view && this.view.line === line) { this.paintLine(); this.playBoth(line); }
-    const ctx = this.decoder();
-    (ctx ? blob.arrayBuffer().then(ab => decodeAudio(ctx, ab)) : Promise.reject(new Error('no decoder')))
-      .then(b => { m.an = analyzeSound(toMono(b)); }, () => { m.an = null; m.fail = true; })
-      .then(() => { m.busy = false; if (this.view && this.view.line === line) this.paintPics(line); });
+    this.mine[line.key] = { url: URL.createObjectURL(blob) };
+    if (this.view && this.view.line === line) this.paintLine();
     const r = this.lineRec(line, true);
     r.n = (r.n || 0) + 1; State.save();
   },
@@ -483,7 +295,7 @@ const Speak = {
       if (this.view && this.view.line === line) this.paintLine();
     };
     try { r.start(); } catch (e) { this.sr = null; return toast('😕 Яриа таних ажилласангүй'); }
-    this.origFor(line).then(x => { r.timer = setTimeout(() => { try { r.stop(); } catch (e) {} }, Math.min(25, (x.an ? x.an.dur : 6) * 3 + 3) * 1000); }).catch(() => {});
+    this.origFor(line).then(x => { r.timer = setTimeout(() => { try { r.stop(); } catch (e) {} }, Math.min(25, x.dur * 3 + 3) * 1000); }).catch(() => {});
     this.paintLine();
   },
 
@@ -542,7 +354,7 @@ const Speak = {
     });
     const kids = [];
     kids.push(h('div.sp-kicker', h('span', line.src + (line.who ? ' · ' + line.who : '')), h('span', (this.i + 1) + ' / ' + s.lines.length)));
-    kids.push(h('div.sp-text', { lang: 'en' }, stressNodes(line.en)));
+    kids.push(h('div.sp-text', { lang: 'en' }, line.en));
     if (line.sounds) kids.push(h('div.sounds-like.small', '👂 Ингэж сонсогдоно: ' + line.sounds));
     if (line.tip) kids.push(h('div.sp-tip', line.tip));
     if (line.mn) kids.push(h('div.sp-mn', line.mn));
@@ -557,16 +369,9 @@ const Speak = {
       }
     }, l)));
     v.btnRec = h('button.sp-rec', { type: 'button', onclick: () => this.toggleRec(line) });
-    v.btnMine = h('button.sp-btn', { type: 'button', onclick: () => this.playMine(line) }, '▶ Таных');
-    const btnBoth = h('button.sp-btn', { type: 'button', onclick: () => this.playBoth(line) }, '⇄ Эх → Таных');
-    kids.push(h('div.sp-row', v.btnOrig, speed), v.btnRec, h('div.sp-row', v.btnMine, btnBoth));
-
-    // the picture
-    v.canvas = h('canvas.sp-canvas', { 'aria-label': 'Эх дуу болон таны бичлэгийн хэмнэл, аялгын зураг' });
-    v.tips = h('div.sp-tips');
-    kids.push(h('div.sp-pic', v.canvas,
-      h('div.sp-legend', h('span', '⛰ толгод = дууны хүч (өндөр = өргөлттэй үе)'), h('span', '•• цэг = аялга (дуу дээш / доош)')),
-      v.tips));
+    v.btnMine = h('button.sp-btn', { type: 'button', onclick: () => this.playMine(line) }, '▶ Өөрийнхөө бичлэгийг сонсох');
+    v.btnMine.disabled = !this.mine[line.key];
+    kids.push(h('div.sp-row', v.btnOrig, speed), v.btnRec, h('div.sp-row', v.btnMine));
 
     // speech recognition
     v.heardBox = h('div.sp-heard');
@@ -575,7 +380,7 @@ const Speak = {
       v.heardBox.append(h('div.sp-score', '🗣 Апп ' + Math.round(hd.res.accuracy * 100) + '% ойлголоо'),
         h('div.sp-words', hd.res.target.map(w => h('span.w' + (w.ok ? '.ok' : '.miss'), w.raw))),
         h('div.small.muted', 'Апп сонссон нь: «' + hd.text + '»'),
-        hd.res.accuracy < 1 ? h('div.small', 'Улаан үгсийг эх дуунаас дахин сонсоод, тэр үгээ л давтаарай.') : null);
+        hd.res.accuracy < 1 ? h('div.small', 'Улаан үгсийг эх дуунаас дахин сонсоод давтаарай.') : null);
     }
     if (this.canListen()) {
       kids.push(h('button.btn.btn-ghost.btn-block.sp-listen' + (this.sr ? '.on' : ''), { type: 'button', onclick: () => this.listen(line) },
@@ -594,44 +399,23 @@ const Speak = {
 
     v.card.replaceChildren(...kids);
     this.paintRec();
-    this.paintPics(line);
-    this.origFor(line).then(() => this.paintPics(line)).catch(() => {
-      if (this.view && this.view.line === line) v.tips.replaceChildren(h('div', '📡 Эх дууг ачаалж чадсангүй — интернэтээ шалгана уу.'));
-    });
-  },
-  paintPics(line) {
-    const v = this.view;
-    if (!v || v.line !== line) return;
-    const m = this.mine[line.key];
-    const draw = (A) => {
-      if (!this.view || this.view.line !== line) return;
-      drawCompare(v.canvas, A, m && m.an);
-      const tips = [];
-      if (m && m.busy) tips.push('⏳ Таны бичлэгийг шинжилж байна…');
-      else if (m && m.fail) tips.push('🙈 Энэ утсан дээр бичлэгийн зургийг гаргаж чадсангүй. Чихээрээ харьцуулаарай (⇄).');
-      else if (m && m.an && A) tips.push(...compareTips(A, m.an));
-      else if (!m) tips.push('1) ▶ Эх дууг 2–3 удаа сонс  2) 🎙️ бичиж ав  3) ⇄ харьцуул, зургийг хар.');
-      v.tips.replaceChildren(...tips.map(t => h('div', t)));
-    };
-    const o = this.orig[line.key];
-    if (o) o.then(x => draw(x.an), () => draw(null)); else draw(null);
+    this.origFor(line).catch(() => {});   // get the sound ready
   }
 };
 
 /* ---------- #/speak (list) and #/speak/<key> (practice) ---------- */
 function viewSpeak(view, key) {
   if (key) return viewSpeakSet(view, key);
+  Speak.back = '#/speak';
   view.append(h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/') }, '‹'),
     h('div', h('div.page-kicker', '🎙️ Ярих'), h('h1.page-title', 'Дуудлага'))));
   view.append(h('div.card.sp-how',
     h('div.q-label', 'Яаж хийх вэ'),
     h('ol',
-      h('li', '▶ Эх дууг 2–3 удаа сонс. ', h('b', 'ТОД'), ' үг = хүчтэй, урт; ', h('span.sw-weak', 'саарал'), ' үг = сул, богино; ',
-        h('span.sw-nuc', 'улбар шар'), ' = гол өргөлт; ', h('span.sw-link', '‿'), ' = холбож хэл.'),
-      h('li', '🎙️ Бичиж ав — нэг өгүүлбэр, нэг амьсгаа.'),
-      h('li', '⇄ Эх → Таных дарааллаар сонсож, зургийг харьцуул: толгод = хэмнэл, цэг = аялга.'),
-      h('li', 'Өөрийгөө үнэлээд дараагийн мөр рүү. Нэг удаад нэг л зүйлд анхаар (эхлээд өргөлт, дараа нь хэмнэл).')),
-    h('p.small.muted', 'ℹ️ Өргөлтийг үгийн төрлөөр нь ойролцоогоор тэмдэглэсэн. Эцсийн шүүгч нь эх дуу.')));
+      h('li', '▶ Эх дууг сонс (удаанаар бол 🐢 0.75×).'),
+      h('li', 'Дагаад чангаар хэл. Хэдэн ч удаа давтаж болно.'),
+      h('li', 'Хүсвэл 🎙️ бичиж аваад өөрийгөө сонс.'),
+      h('li', 'Өөрийгөө үнэлээд дараагийн мөр рүү.'))));
 
   const last = (State.data.speakLast || '').split('|')[0];
   const wait = h('div.loading', h('div.spinner'), 'Ачаалж байна…');
@@ -672,7 +456,7 @@ function viewSpeak(view, key) {
 }
 
 function viewSpeakSet(view, key) {
-  const head = h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/speak') }, '‹'));
+  const head = h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go(Speak.back) }, '‹'));
   view.append(head);
   const wait = h('div.loading', h('div.spinner'), 'Ачаалж байна…');
   view.append(wait);
@@ -696,8 +480,5 @@ function viewSpeakSet(view, key) {
     if (s.lines[0].talk) Speak.loadTalk(s.lines[0].talk).catch(() => {});
     Speak.paintLine();
     const on = chips[start]; if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest', inline: 'center' });
-    // redraw the picture when the phone turns
-    const re = () => { if (Speak.view && Speak.view.line) Speak.paintPics(Speak.view.line); else window.removeEventListener('resize', re); };
-    window.addEventListener('resize', re);
   }, () => { wait.textContent = '⚠️ Ачаалж чадсангүй. Интернэтээ шалгана уу.'; });
 }

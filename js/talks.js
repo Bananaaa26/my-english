@@ -12,6 +12,7 @@ const Talks = {
   loading: null,
   audio: null,
   cur: null,          // talk id in the player
+  back: '#/',         // where ‹ leads: the episode page when the talk was opened as its Lv5
   auto: true,         // play the next talk when one ends
   view: null,         // DOM refs of the player while #/talks is open
 
@@ -160,7 +161,7 @@ function talkText(s) {
 
 /* ---------- #/talks and #/talks/<id> ---------- */
 function viewTalks(view, id) {
-  view.append(h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/') }, '‹'),
+  view.append(h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go(Talks.back) }, '‹'),
     h('div', h('div.page-kicker', '🎧 Сонсгол'), h('h1.page-title', 'Замын яриа'))));
   const wait = h('div.loading', h('div.spinner'), 'Ачаалж байна…');
   view.append(wait);
@@ -278,6 +279,6 @@ function talkPlayer(t) {
 
   Talks.view = { id: t.id, bar, time, playBtn, parts, lines, box, lineNow: null };
   setTimeout(() => Talks.paint(), 0);
-  const speakBtn2 = h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/speak/' + encodeURIComponent('t:' + t.id)) }, '🎙️ Энэ яриаг мөр мөрөөр дуудаж давтах');
+  const speakBtn2 = h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { Speak.back = '#/talks/' + t.id; go('#/speak/' + encodeURIComponent('t:' + t.id)); } }, '🎙️ Энэ яриаг мөр мөрөөр дуудаж давтах');
   return h('div', card, speakBtn2, showBtn, box);
 }

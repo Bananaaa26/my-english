@@ -289,6 +289,25 @@ const Sfx = {
   }
 };
 
+/* ---------- sideways swipe ----------
+   fn(+1) = finger moved right (back), fn(-1) = left (forward). Rows that scroll sideways and text fields are left alone;
+   touches that start at the screen edge belong to the phone's own back gesture (route() handles that one). */
+function onSwipe(el, fn) {
+  let s = null;
+  el.addEventListener('touchstart', e => {
+    const t = e.touches[0];
+    s = e.touches.length === 1 && t.clientX > 24 && t.clientX < innerWidth - 24 && !e.target.closest('.chips, .tp-bar, input, textarea')
+      ? { x: t.clientX, y: t.clientY, at: Date.now() } : null;
+  }, { passive: true });
+  el.addEventListener('touchcancel', () => { s = null; }, { passive: true });
+  el.addEventListener('touchend', e => {
+    if (!s) return;
+    const t = e.changedTouches[0], dx = t.clientX - s.x, dy = t.clientY - s.y, ms = Date.now() - s.at;
+    s = null;
+    if (ms < 800 && Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.8) fn(dx > 0 ? 1 : -1);
+  }, { passive: true });
+}
+
 /* ---------- toast / overlay / confetti ---------- */
 function toast(msg, ms) {
   const t = h('div.toast', msg);

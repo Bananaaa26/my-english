@@ -9,6 +9,7 @@ const Session = {
   start(opts) {
     this.cur = {
       opts, queue: opts.queue.slice(), i: 0,
+      pages: [],          // one {card, foot, done} per question shown so far: a swipe brings an earlier one back as it was
       first: {}, retried: {}, combo: 0, maxCombo: 0, xp: 0, asked: 0, okFirst: 0
     };
     if (opts.type === 'endless' && !this.cur.queue.length) this.cur.queue.push(opts.gen());
@@ -22,12 +23,13 @@ const Session = {
     const c = this.cur;
     if (c.opts.type === 'endless' && c.asked > 0) return this.finish();
     if (c.asked === 0) { this.cur = null; return go(c.opts.back || '#/'); }
-    const total = c.queue.length, left = Math.max(0, total - c.i);
-    const pct = Math.round(c.i / total * 100);
+    const at = Math.max(c.i, c.pages.length - 1);   // the furthest question (the user may be looking at an earlier one)
+    const total = c.queue.length, left = Math.max(0, total - at);
+    const pct = Math.round(at / total * 100);
     askSheet({
       emoji: left <= 3 ? '🏁' : '🥺',
       title: left <= 3 ? 'So close! Just ' + left + ' to go' : 'Leaving already?',
-      text: 'You\'ve answered ' + c.i + ' of ' + total + '. Everything you answered is saved.',
+      text: 'You\'ve answered ' + at + ' of ' + total + '. Everything you answered is saved.',
       extra: h('div.ask-progress',
         h('div.progress', h('div.progress-bar', { style: 'width:' + pct + '%' })),
         h('div.ask-stats', h('span', '⭐ +' + c.xp + ' XP'), h('span', '🔥 combo ' + c.combo))),
@@ -41,32 +43,63 @@ const Session = {
     });
   },
 
-  render() {
+  // dir: 'back' | 'fwd' = moving between questions already shown (only changes the animation)
+  render(dir) {
     const c = this.cur, view = $('#view');
     if (!c) return go('#/');
     if (c.i >= c.queue.length) {
       if (c.opts.type === 'endless') c.queue.push(c.opts.gen());
       else return this.finish();
     }
-    const q = c.queue[c.i], item = Content.get(q.id);
-    Speech.prefetch([cleanSpeak(item.en || ''), item.quote, item.example, item.full, item.key]);
     const total = c.opts.type === 'endless' ? null : c.queue.length;
+    const at = Math.max(c.i, c.pages.length - 1);
     view.innerHTML = '';
     const top = h('div.s-top',
       h('button.btn-icon', { type: 'button', 'aria-label': 'Гарах', onclick: () => this.exit() }, '✕'),
-      total ? h('div.progress', h('div.progress-bar', { style: 'width:' + Math.round(c.i / total * 100) + '%' }))
+      total ? h('div.progress', h('div.progress-bar', { style: 'width:' + Math.round(at / total * 100) + '%' }))
         : h('div.s-endless', '∞ ' + c.asked + ' асуулт'),
       h('div.combo' + (c.combo >= 5 ? '.hot' : ''), c.combo >= 5 ? '🔥×2' : (c.combo ? c.combo + '✓' : '')));
+    window.scrollTo(0, 0);
+    const old = c.pages[c.i];
+    if (old) {
+      old.card.classList.remove('slide-in', 'slide-back', 'slide-fwd');
+      if (dir) old.card.classList.add(dir === 'back' ? 'slide-back' : 'slide-fwd');
+      view.append(top, old.card, old.foot);
+      return;
+    }
+    const q = c.queue[c.i], item = Content.get(q.id);
+    Speech.prefetch([cleanSpeak(item.en || ''), item.quote, item.example, item.full, item.key]);
     const card = h('div.card.q-card.slide-in');
     const foot = h('div.s-foot');
+    const page = c.pages[c.i] = { card, foot, done: false };
     view.append(top, card, foot);
-    const ctx = { q, item, card, foot, done: (ok, extra) => this.answer(q, item, ok, ctx, extra) };
+    const ctx = { q, item, card, foot, page, done: (ok, extra) => this.answer(q, item, ok, ctx, extra) };
     if (q.intro) return this.renderIntro(ctx);
     (Q[q.mode] || Q.meaning)(ctx);
+  },
+  // draw the current (unanswered) question again
+  redraw() { const c = this.cur; if (c) { c.pages.length = c.i; this.render(); } },
+
+  // swipe right: the previous question; false when there is none
+  back() {
+    const c = this.cur;
+    if (!c || c.i === 0) return false;
+    if (Speech.audio) Speech.audio.pause();
+    c.i--; this.render('back');
+    return true;
+  },
+  // swipe left: forward again, never past an unanswered question
+  forward() {
+    const c = this.cur;
+    if (!c || !c.pages[c.i] || !c.pages[c.i].done) return false;
+    c.i++; this.render('fwd');
+    return true;
   },
 
   renderIntro(ctx) {
     const { item, card, foot } = ctx;
+    ctx.page.done = true;
+    card.classList.add('is-intro');
     card.append(h('div.badge.badge-new', 'ШИНЭ'), infoBlock(item, true));
     if (['friends', 'gali_term', 'gali_pattern', 'lecture'].indexOf(item.kind) >= 0) Speech.auto(cleanSpeak(item.en || ''));
     foot.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => { this.cur.i++; this.render(); } }, 'Ойлголоо ▶'));
@@ -99,19 +132,24 @@ const Session = {
 
     // feedback
     const { card, foot } = ctx;
-    card.classList.add(ok ? 'is-ok' : 'is-bad');
+    ctx.page.done = true;
+    card.classList.add('answered', ok ? 'is-ok' : 'is-bad');
     const banner = h('div.fb-banner' + (ok ? '.ok' : '.bad'),
       ok ? ('Зөв! +' + gain + ' XP' + (gain > 10 ? ' 🔥' : '')) : 'Буруу — дараа дахин асууна');
-    card.insertBefore(banner, card.firstChild);
-    let info = null;
-    if (!(extra && extra.noInfo)) card.append(info = h('div.fb-info', infoBlock(item, false)));
+    // the explanation goes to the top of the card; in choice questions it takes the place of the prompt,
+    // so the answer buttons stay where they are
+    const info = extra && extra.noInfo ? null : h('div.fb-info', infoBlock(item, false));
+    if (info && ctx.body) ctx.body.replaceChildren(banner, info);
+    else card.prepend(banner, info || '');
     foot.innerHTML = '';
     const next = h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => { c.i++; this.render(); } }, 'Цааш ▶');
     foot.append(next);
     if (c.opts.type === 'endless') foot.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => this.finish() }, 'Дуусгах'));
     setTimeout(() => next.focus({ preventScroll: true }), 50);
-    // bring the explanation into view at once (no manual scrolling); scroll-margin keeps it above the sticky button
-    if (info) setTimeout(() => info.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 120);
+    setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 60);   // the explanation is at the top
+    // Lv1: after choosing the meaning, hear the word inside its sentence
+    const ex = item.quote || item.example;
+    if (q.mode === 'meaning' && ex) setTimeout(() => { if (this.cur === c && c.pages[c.i] === ctx.page) Speech.auto(ex); }, 450);
     updateHeaderStats();
   },
 
@@ -122,6 +160,9 @@ const Session = {
     const pct = c.asked ? Math.round(c.okFirst / c.asked * 100) : 0;
     if (o.type === 'lesson' && o.lessonKey) {
       const L = State.data.lessons[o.lessonKey] || { best: 0 };
+      const n = new Set(o.queue.map(x => x.id)).size;
+      if (n > SESSION_MAX && L.n !== n) L.best = 0;   // the old score was for the first 12 phrases only
+      L.n = n;
       L.best = Math.max(L.best || 0, pct); L.done = true; L.date = today();
       State.data.lessons[o.lessonKey] = L;
     }
@@ -182,11 +223,12 @@ function infoBlock(it, big) {
     box.append(h('div.info-quote', it.full, speakBtn(it.full)), h('div.info-mn', it.mn), h('div.info-src', 'Galí, p.' + it.page));
     return box;
   }
-  box.append(h('div.info-en', it.en, speakBtn(cleanSpeak(it.en))), h('div.info-mn', it.mn));
+  const quote = it.quote || it.example;
+  box.append(h('div.info-en', quote ? h('span.word-tap', { onclick: () => Speech.say(quote, 1) }, it.en) : it.en, speakBtn(cleanSpeak(it.en))),
+    h('div.info-mn', it.mn));
   if (it.en_simple) box.append(h('div.info-simple', '= ' + it.en_simple));
   if (it.explain_mn) box.append(h('div.info-simple', it.explain_mn));
   if (it.tip_mn && big) box.append(h('div.info-tip', '💡 ' + it.tip_mn));
-  const quote = it.quote || it.example;
   if (quote) {
     box.append(h('div.info-quote', '“' + quote + '”', speakBtn(quote)));
     if (it.quote_mn || it.example_mn) box.append(h('div.info-quote-mn', it.quote_mn || it.example_mn));
@@ -230,7 +272,7 @@ function clozeParts(it) {
 /* ---------- multiple choice ---------- */
 function mc(ctx, prompt, opts, answer, cls) {
   const { card } = ctx;
-  card.append(prompt);
+  card.append(ctx.body = h('div.q-body', prompt));   // prompt in the middle, answers at the bottom (thumb reach)
   const list = h('div.options');
   let locked = false;
   opts.forEach(text => {
@@ -253,7 +295,13 @@ function label(text) { return h('div.q-label', text); }
 const Q = {
   meaning(ctx) {
     const it = ctx.item;
-    mc(ctx, h('div', label('Утга нь аль вэ?'), h('div.prompt-en', it.en, speakBtn(cleanSpeak(it.en)))),
+    // tap the word → its English sentence appears below and is read aloud
+    const ex = it.quote || it.example, exBox = h('div.word-ex');
+    const word = ex ? h('span.word-tap', {
+      role: 'button', onclick: () => { exBox.textContent = '“' + ex + '”'; Speech.say(ex, 1); }
+    }, it.en) : it.en;
+    mc(ctx, h('div', label('Утга нь аль вэ?'), h('div.prompt-en', word, speakBtn(cleanSpeak(it.en))),
+      ex ? exBox : null, ex ? h('div.word-hint', '👆 Үгийг дарвал өгүүлбэрээр нь уншина') : null),
       options(it, 'mn'), it.mn, 'mn');
     if (it.kind !== 'insight' && it.kind !== 'myth') Speech.auto(cleanSpeak(it.en || ''));   // hear the English first
   },
@@ -280,7 +328,7 @@ const Q = {
     const it = ctx.item, c = clozeParts(it);
     if (!c.sentence || !c.part) return Q.meaning(ctx);
     const prompt = h('div', label('Хоосон зайг нөх'), h('div.prompt-quote', clozeNode(c.sentence, c.part)));
-    if (c.mn) prompt.append(hint(c.mn));
+    if (c.mn) prompt.append(h('div.prompt-tr', c.mn));   // Lv3: the translation is always visible
     else if (it.page) prompt.append(h('div.info-src', 'Galí, p.' + it.page));
     mc(ctx, prompt, options(it, c.field), c.part);
   },
@@ -297,12 +345,12 @@ const Q = {
       if (!inp.value.trim()) return inp.focus();
       inp.disabled = true;
       const res = compareText(c.part, inp.value);
-      if (!res.exact) card.append(diffView(res));
+      if (!res.exact) card.prepend(diffView(res));
       ctx.done(res.exact);
     };
     inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
     foot.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: check }, 'Шалгах'),
-      h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { inp.value = ''; inp.disabled = true; card.append(diffView(compareText(c.part, ''))); ctx.done(false); } }, 'Мэдэхгүй байна'));
+      h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { inp.value = ''; inp.disabled = true; card.prepend(diffView(compareText(c.part, ''))); ctx.done(false); } }, 'Мэдэхгүй байна'));
     setTimeout(() => inp.focus(), 300);
   },
 
@@ -319,8 +367,9 @@ const Q = {
       ta.disabled = true;
       const res = compareText(it.en, ta.value);
       const dv = diffView(res);
-      card.append(dv);
-      setTimeout(() => dv.scrollIntoView({ behavior: 'smooth', block: 'center' }), 50);
+      card.prepend(dv);
+      card.classList.add('answered');
+      setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 50);
       foot.innerHTML = '';
       if (res.accuracy >= 0.8) return ctx.done(true, { noInfo: true });
       foot.append(
@@ -471,12 +520,13 @@ Object.assign(Q, {
     const typing = State.data.settings.dictType === 'type';
     let rate = 1;
     const play = (r) => { rate = r || rate; Speech.say(it.line, rate); };
-    card.append(h('div.listen-box', label('🎧 Сонсоод юу гэснийг бүрдүүл'),
+    const listenBox = h('div.listen-box', label('🎧 Сонсоод юу гэснийг бүрдүүл'),
       h('button.play-big', { type: 'button', 'aria-label': 'Тоглуулах', onclick: () => play() }, '🔊'),
       h('div.speed',
         h('button.chip', { type: 'button', onclick: () => play(0.7) }, '🐢 0.7x'),
         h('button.chip', { type: 'button', onclick: () => play(1) }, '1.0x')),
-      h('div.info-src', '— ' + it.speaker)));
+      h('div.info-src', '— ' + it.speaker));
+    card.append(listenBox);
 
     let getAnswer, lock, hasAnswer;
     const checkBtn = h('button.btn.btn-primary.btn-block', { type: 'button', disabled: true, onclick: () => check() }, 'Шалгах');
@@ -513,7 +563,7 @@ Object.assign(Q, {
       lock = () => { ta.disabled = true; };
     }
     const switchBtn = h('button.btn.btn-ghost.btn-small', {
-      type: 'button', onclick: () => { State.data.settings.dictType = typing ? 'tiles' : 'type'; State.save(); Session.render(); }
+      type: 'button', onclick: () => { State.data.settings.dictType = typing ? 'tiles' : 'type'; State.save(); Session.redraw(); }
     }, typing ? '🧩 Үгээр бүрдүүлэх' : '⌨️ Бичиж оруулах');
     card.append(h('div.dict-switch', switchBtn));
 
@@ -521,12 +571,11 @@ Object.assign(Q, {
       lock(); switchBtn.remove();
       const res = compareText(it.line, giveUp ? '' : getAnswer());
       const ok = !giveUp && (res.exact || (typing && res.accuracy >= 0.85));
-      if (!res.exact) card.append(diffView(res));
-      const rev = hearReveal(it);
-      card.append(rev);
+      // the explanation (with its own play buttons) replaces the player at the top; the user's tiles stay below
+      listenBox.replaceWith(hearReveal(it));
+      if (!res.exact) card.prepend(diffView(res));
       foot.innerHTML = '';
       ctx.done(ok, { noInfo: true });
-      setTimeout(() => rev.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 120);
     }
     foot.append(checkBtn, h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => check(true) }, 'Сонсогдсонгүй — хариуг харах'));
     play(1);   // inside the tap that opened the question (iOS)
@@ -606,16 +655,4 @@ function startEndless() {
       return { id, mode: pick(MODES[Content.get(id).kind]) };
     }
   });
-}
-
-function startWriting() {
-  const t = today();
-  const all = Content.ofKind('w2');
-  const known = all.filter(w => State.data.items[w.base]);
-  const due = all.filter(w => State.data.items[w.id] && State.data.items[w.id].due <= t);
-  const fresh = known.filter(w => !State.data.items[w.id]);
-  const cand = due.length ? due : fresh.length ? fresh : known;
-  if (!cand.length) { toast('Эхлээд Friends Lv1 эсвэл Galí Lv3 хийгээрэй'); return; }
-  const w = pick(cand);
-  Session.start({ title: '✍️ Өнөөдрийн бичих', type: 'write', queue: [{ id: w.id, mode: 'w2' }], noRetry: true });
 }

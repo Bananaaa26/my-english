@@ -60,7 +60,9 @@ async def clip(text: str, voice: str, sem) -> list:
         async with sem:
             for attempt in range(4):
                 try:
-                    await edge_tts.Communicate(text, voice).save(str(path))
+                    part = path.with_suffix(".part")     # a broken download must not look like a finished clip
+                    await edge_tts.Communicate(text, voice).save(str(part))
+                    part.replace(path)
                     break
                 except Exception as e:      # network hiccup: retry
                     if attempt == 3:

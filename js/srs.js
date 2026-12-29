@@ -122,7 +122,7 @@ const Game = {
 
   checkGoal() {
     const d = State.day();
-    if (!d.goal && d.xp >= GOAL_XP && d.writeN >= 1) {
+    if (!d.goal && d.xp >= GOAL_XP) {
       d.goal = true;
       setTimeout(() => { Sfx.play('done'); celebrate('Өнөөдрийн зорилго биеллээ!', '☕ Аяга дүүрлээ · 🔥 ' + this.streak() + ' өдөр', '☕'); }, 600);
     }

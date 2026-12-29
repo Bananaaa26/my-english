@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.9.0';
+const APP_VERSION = '1.10.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -15,6 +15,12 @@ function route() {
   const view = $('#view');
   const hash = location.hash || '#/';
   const inSession = hash === '#/session';
+  // the phone's own back gesture inside a session: one question back, not out of the lesson (✕ leaves it)
+  if (!inSession && Session.cur && Session.cur.i > 0) {
+    history.pushState(null, '', '#/session');
+    Session.back();
+    return;
+  }
   document.body.classList.toggle('in-session', inSession);
   if (inSession) { if (Session.cur) return Session.render(); return go('#/'); }
   if (Session.cur) Session.cur = null;            // left a session with the back button
@@ -34,7 +40,7 @@ function route() {
   else if ((m = hash.match(/^#\/u\/(.+)$/))) viewUnit(view, decodeURIComponent(m[1]));
   else if ((m = hash.match(/^#\/list\/(.+)$/))) viewList(view, decodeURIComponent(m[1]));
   else if ((m = hash.match(/^#\/pick\/friends(?:\/(\d+))?$/))) viewPickFriends(view, m[1] ? +m[1] : 0);
-  else if (hash === '#/pick/gali') viewPickGali(view);
+  else if (hash === '#/pick/gali' && HIDDEN_TYPES.indexOf('gali') < 0) viewPickGali(view);
   else if (hash === '#/settings') viewSettings(view);
   else viewHome(view);
   updateHeaderStats();
@@ -54,7 +60,7 @@ async function init() {
   document.addEventListener('touchend', () => { if (State.data.settings.sound) Sfx.ensure(); }, { once: true, passive: true });
 
   try {
-    await Promise.all([Content.load(), Speech.loadClips()]);
+    await Promise.all([Content.load(), Speech.loadClips(), Talks.load().catch(() => {})]);
   } catch (e) {
     $('#view').innerHTML = '';
     $('#view').append(h('div.card', h('h2', '⚠️ Контент ачаалж чадсангүй'),
@@ -65,6 +71,13 @@ async function init() {
   // a reload during a session lands on home
   if (location.hash === '#/session') history.replaceState(null, '', '#/');
   window.addEventListener('hashchange', route);
+  // sideways swipe = one step back (left = forward again): questions, 🎙️ lines, the 🎧 talk page
+  onSwipe($('#view'), dir => {
+    if (Session.cur) {
+      if (!(dir > 0 ? Session.back() : Session.forward()) && dir > 0) toast('Энэ бол эхний асуулт');
+    } else if (location.hash.indexOf('#/speak/') === 0 && Speak.view) Speak.goLine(Speak.i - dir);
+    else if (location.hash.indexOf('#/talks/') === 0 && dir > 0) go(Talks.back);
+  });
   route();
   // a new day may start while the app stays open
   document.addEventListener('visibilitychange', () => {

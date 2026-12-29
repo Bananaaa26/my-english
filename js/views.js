@@ -33,8 +33,8 @@ function cupSVG(p, full) {
 function viewHome(view) {
   const d = State.day();
   const n = SRS.todayCount();
-  const xpP = Math.min(d.xp, GOAL_XP) / GOAL_XP, wP = Math.min(d.writeN, 1);
-  const p = (xpP + wP) / 2;
+  if (!d.goal && d.xp >= GOAL_XP) { d.goal = true; State.save(); }   // XP earned before the goal became XP only
+  const p = Math.min(d.xp, GOAL_XP) / GOAL_XP;
 
   const pf = State.data.profile;
   view.append(
@@ -52,25 +52,25 @@ function viewHome(view) {
       h('div.goal-cup', { html: cupSVG(p, d.goal) }),
       h('div.goal-text',
         h('div.goal-title', d.goal ? 'Зорилго биеллээ ☕' : 'Өнөөдрийн зорилго'),
-        goalRow('⭐', Math.min(d.xp, GOAL_XP) + ' / ' + GOAL_XP + ' XP', xpP >= 1),
-        goalRow('✍️', Math.min(d.writeN, 1) + ' / 1 бичих дасгал', wP >= 1),
+        goalRow('⭐', Math.min(d.xp, GOAL_XP) + ' / ' + GOAL_XP + ' XP', p >= 1),
         h('div.goal-streak', '🔥 Streak: ' + Game.streak() + ' өдөр'))),
 
-    h('div.grid2',
-      h('button.tile', { type: 'button', onclick: startEndless }, h('span.tile-ico', '∞'), h('span', 'Төгсгөлгүй горим')),
-      h('button.tile', { type: 'button', onclick: startWriting }, h('span.tile-ico', '✍️'), h('span', 'Өнөөдрийн бичих'))),
-    h('button.card.talk-home', { type: 'button', onclick: () => go('#/talks') },
+    h('button.card.talk-home', { type: 'button', onclick: startEndless },
+      h('span.tile-ico', '∞'),
+      h('span', h('b', 'Төгсгөлгүй горим'), h('br'), h('span.muted.small', 'Сурсан бүхнээ хүссэн хэрээрээ давт')),
+      h('span.chev', '›')),
+    h('button.card.talk-home', { type: 'button', onclick: () => { Talks.back = '#/'; go('#/talks'); } },
       h('span.tile-ico', '🎧'),
       h('span', h('b', 'Замын яриа'), h('br'), h('span.muted.small', 'Үзсэн ангиудын хэллэгээр зохиосон яриа — замдаа сонс')),
       h('span.chev', '›')),
     h('button.card.talk-home', { type: 'button', onclick: () => go('#/speak') },
       h('span.tile-ico', '🎙️'),
-      h('span', h('b', 'Дуудлага'), h('br'), h('span.muted.small', 'Эх дууг сонсоод өөрийгөө бичиж ав — хэмнэл, аялгаа харьцуул')),
+      h('span', h('b', 'Дуудлага'), h('br'), h('span.muted.small', 'Эх дууг сонс → дагаж хэл → өөрийгөө сонс')),
       h('span.chev', '›')));
 
   // Friends & Galí: the last opened units + a picker for any episode / section
   [['friends', '📺 Friends', '🎬 Анги сонгох (1–10-р улирал)', '#/pick/friends'],
-   ['gali', '📘 Galí (2015)', '📖 Бүлэг сонгох (1–9-р бүлэг)', '#/pick/gali']].forEach(([type, name, pickLabel, pickHash]) => {
+   ['gali', '📘 Galí (2015)', '📖 Бүлэг сонгох (1–9-р бүлэг)', '#/pick/gali']].filter(x => HIDDEN_TYPES.indexOf(x[0]) < 0).forEach(([type, name, pickLabel, pickHash]) => {
     view.append(h('h2.sec', name));
     const recent = recentUnits(type, 2);
     if (recent.length) view.append(h('div.sec-note', 'Сүүлд нээсэн'));
@@ -106,7 +106,7 @@ function goalRow(ico, text, done) {
 }
 
 function unitCard(u) {
-  const levels = hasHear(u) ? [1, 2, 3, 4] : [1, 2, 3];
+  const levels = u.type === 'friends' ? [1, 3].concat(hasHear(u) ? 4 : [], talkOf(u) ? 5 : []) : [1, 2, 3];
   const learned = u.itemIds.filter(id => State.data.items[id]).length;
   return h('button.card.unit-card', { type: 'button', onclick: () => go('#/u/' + u.key) },
     h('div.unit-label', u.label),
@@ -114,7 +114,7 @@ function unitCard(u) {
       h('div.unit-title', u.title),
       h('div.unit-meta', levels.map(lv => {
         const L = levelRec(u, lv);
-        return h('span.lv-dot' + (L.done ? '.done' : ''), 'Lv' + lv + (L.done ? ' ' + L.best + '%' : ''));
+        return h('span.lv-dot' + (L.done ? '.done' : ''), 'Lv' + lv + (L.done ? ' ' + (lv === 5 ? '✓' : L.best + '%') : ''));
       }), h('span.unit-count', learned + '/' + u.itemIds.length))),
     h('div.chev', '›'));
 }
@@ -129,29 +129,44 @@ function recentUnits(type, n) {
     .slice(0, n).map(x => x.u);
 }
 
-/* A Friends episode with more than 12 phrases is done in parts, so one lesson stays 5–10 minutes:
-   part 1 = the first 12 (keeps the old lesson key, so finished lessons stay finished), then up to SESSION_MAX at a time. */
-const PART1 = 12;
-function unitParts(u) {
-  if (u.type !== 'friends') return [null];
-  const ids = u.itemIds.filter(id => Content.get(id).kind === 'friends');
-  if (ids.length <= SESSION_MAX) return [ids];
-  const parts = [ids.slice(0, PART1)];
-  for (let i = PART1; i < ids.length; i += SESSION_MAX) parts.push(ids.slice(i, i + SESSION_MAX));
-  return parts;
-}
-function lessonKey(key, lv, part) { return key + ':' + lv + (part ? ':p' + (part + 1) : ''); }
+// the 🎧 dialogue written from this episode's phrases (Friends Lv5), if there is one
+function talkOf(u) { const t = Talks.list.find(x => x.unit === u.key); return t && Talks.audioIdx[t.id] ? t : null; }
 
-// one level over all its parts: done only when every part is done, best = average
+function friendsIds(u) { return u.itemIds.filter(id => Content.get(id).kind === 'friends'); }
+
+/* Result of one level: {done, best} or {done: false, part: '12/27'}.
+   S05E19–S06 once had their 27 phrases in two parts (keys "<unit>:<lv>" and "<unit>:<lv>:p2"): a first part done
+   alone does not finish the merged lesson, both parts together do. */
 function levelRec(u, lv) {
-  const recs = (lv <= 3 ? unitParts(u) : [null]).map((_, p) => State.data.lessons[lessonKey(u.key, lv, p)]);
-  if (!recs.every(L => L && L.done)) return { done: false };
-  return { done: true, best: Math.round(recs.reduce((a, L) => a + L.best, 0) / recs.length) };
+  const rec = State.data.lessons, L = rec[u.key + ':' + lv];
+  if (u.type === 'friends' && lv === 5) {
+    const t = talkOf(u), r = t && State.data.talks[t.id];
+    return { done: !!(r && r.n), best: 100 };
+  }
+  if (u.type === 'friends' && lv === 6) {
+    const lines = speakUnitLines(u), n = lines.filter(l => (State.data.speak[l.key] || {}).r).length;
+    return n && n === lines.length ? { done: true, best: 100 } : { done: false, part: n ? n + '/' + lines.length : '' };
+  }
+  const n = u.type === 'friends' && lv <= 3 ? friendsIds(u).length : 0;
+  if (n > SESSION_MAX && !(L && L.n >= n)) {
+    const P = rec[u.key + ':' + lv + ':p2'], a = !!(L && L.done), b = !!(P && P.done);
+    if (a && b) return { done: true, best: Math.round((L.best + P.best) / 2) };
+    return { done: false, part: a ? '12/' + n : b ? (n - 12) + '/' + n : '' };
+  }
+  return L && L.done ? { done: true, best: L.best } : { done: false };
 }
 
 function unitDone(key, levels) {
   const u = Content.unit(key);
   return !!u && levels.every(lv => levelRec(u, lv).done);
+}
+const FRIENDS_DONE = [1, 3];   // levels that make an episode "done" in the picker
+
+// Season 1 goes straight to Lv4 (the user knows its words; the point there is catching them by ear)
+function openEpisode(u) {
+  if (u.data.season !== 1 || !hasHear(u)) return go('#/u/' + u.key);
+  State.data.opened[u.key] = Date.now(); State.save();
+  startLesson(u.key, 4);
 }
 
 /* ---------- pickers: any Friends episode, any Galí section ---------- */
@@ -176,7 +191,8 @@ function viewPickFriends(view, season) {
     }, 'S' + s));
   });
   view.append(chips);
-  view.append(h('p.muted.small', 'Нил ягаан = бэлэн · ногоон = 3 түвшин дууссан · саарал = хараахан нэмэгдээгүй'));
+  view.append(h('p.muted.small', 'Нил ягаан = бэлэн · ногоон = Lv1, Lv3 дууссан · саарал = хараахан нэмэгдээгүй' +
+    (season === 1 ? '. Дугаар дээр дарвал Lv4 (сонсгол) шууд нээгдэнэ, бусад түвшин нь доорх картуудад.' : '')));
   const grid = h('div.ep-grid');
   for (let e = 1; e <= FRIENDS_SEASONS[season - 1]; e++) {
     const code = 's' + pad2(season) + 'e' + pad2(e);
@@ -184,11 +200,11 @@ function viewPickFriends(view, season) {
     const u = Content.unit('friends/' + code) || Content.units.find(x => x.covers && x.covers.indexOf(code) >= 0);
     const key = u ? u.key : 'friends/' + code;
     const label = 'S' + pad2(season) + 'E' + pad2(e);
-    const cls = !u ? '.none' : unitDone(key, [1, 2, 3]) ? '.done' : '.avail';
+    const cls = !u ? '.none' : unitDone(key, FRIENDS_DONE) ? '.done' : '.avail';
     grid.append(h('button.ep' + cls, {
       type: 'button', 'aria-label': label,
-      onclick: () => u ? go('#/u/' + key) : notReady(label, 'Friends ' + label + ' нэм')
-    }, h('span.ep-n', 'E' + e), u ? h('span.ep-t', unitDone(key, [1, 2, 3]) ? '✓' : '▶') : null));
+      onclick: () => u ? openEpisode(u) : notReady(label, 'Friends ' + label + ' нэм')
+    }, h('span.ep-n', 'E' + e), u ? h('span.ep-t', unitDone(key, FRIENDS_DONE) ? '✓' : '▶') : null));
   }
   view.append(grid);
   const ready = Content.units.filter(u => u.type === 'friends' && u.data.season === season);
@@ -234,12 +250,12 @@ function notReady(label, cmd) {
 
 /* ---------- unit page ---------- */
 const LEVELS = {
-  friends: [
+  friends: [   // no Lv2 (hear → choose the phrase): removed on the user's request; the other numbers stay as they know them
     { lv: 1, name: 'Мэдэх', desc: 'Хэллэг → монгол утга (4 сонголт)', ico: '💡' },
-    { lv: 2, name: 'Таних', desc: 'Сонсоод аль хэллэг болохыг сонгох', ico: '🎧' },
     { lv: 3, name: 'Контекст', desc: 'Ангид гарсан өгүүлбэрт хоосон зай нөхөх', ico: '🎬' },
     { lv: 4, name: 'Сонсож ойлгох', desc: 'Ангийн жинхэнэ мөрийг сонсоод үгсээр бүрдүүлэх → яг яаж сонсогддогийг мэдэх', ico: '🎧', needs: 'hear' },
-    { lv: 5, name: 'Хэлэх', desc: 'Сонсоод давтах, бичлэг хийх', ico: '🎙', locked: 'Үе шат 2' }
+    { lv: 5, name: 'Замын яриа', desc: 'Энэ ангийн хэллэгээр зохиосон яриа: сонсох → асуулт → давтах', ico: '🚶', needs: 'talk' },
+    { lv: 6, name: 'Хэлэх', desc: 'Эх дууг сонсоод дагаж хэлэх, өөрийгөө бичиж сонсох', ico: '🎙️', needs: 'speak' }
   ],
   gali: [
     { lv: 1, name: 'Нэр томьёо', desc: 'Нэр томьёоны утгыг сонгох', ico: '🔤' },
@@ -270,43 +286,28 @@ function viewUnit(view, key) {
         d.source ? h('div.page-sub.small', '📄 ' + d.source) : null)),
     h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => go('#/list/' + key) }, '📖 Жагсаалтыг харах'));
 
-  const levelCard = (L, part) => {
-    const rec = State.data.lessons[lessonKey(key, L.lv, part)];
-    const locked = L.locked || (L.needs === 'hear' && !hasHear(u) ? 'soon' : null);
-    view.append(h('button.card.level-card' + (locked ? '.locked' : '') + (L.needs ? '.level-new' : '') + (rec && rec.done ? '.done' : ''), {
-      type: 'button', onclick: () => locked === 'soon' ? toast('🎧 Одоогоор зөвхөн 1-р улиралд байгаа') : locked ? toast('🔒 ' + locked + '-д нэмэгдэнэ') : startLesson(key, L.lv, part)
-    },
+  (LEVELS[u.type] || []).forEach(L => {
+    const rec = levelRec(u, L.lv), talk = L.needs === 'talk' ? talkOf(u) : null;
+    const soon = L.needs === 'hear' && !hasHear(u) ? '🎧 Одоогоор зөвхөн 1-р улиралд байгаа'
+      : L.needs === 'talk' && !talk ? '🚶 Энэ ангийн яриаг хараахан зохиогоогүй байна'
+      : L.locked ? '🔒 ' + L.locked + '-д нэмэгдэнэ' : null;
+    const open = () => {
+      if (soon) return toast(soon);
+      if (talk) { Talks.back = '#/u/' + key; return go('#/talks/' + talk.id); }
+      if (L.needs === 'speak') { Speak.back = '#/u/' + key; return go('#/speak/' + encodeURIComponent('u:' + key)); }
+      startLesson(key, L.lv);
+    };
+    view.append(h('button.card.level-card' + (soon ? '.locked' : '') + (rec.done ? '.done' : ''), { type: 'button', onclick: open },
       h('div.level-ico', L.ico),
       h('div.level-body', h('div.level-name', 'Lv' + L.lv + ' · ' + L.name), h('div.level-desc', L.desc)),
-      h('div.level-state', locked ? '🔒' : rec && rec.done ? rec.best + '%' : '▶')));
-  };
-  const levels = LEVELS[u.type] || [], parts = unitParts(u);
-  if (parts.length === 1) levels.forEach(L => levelCard(L, 0));
-  else {
-    parts.forEach((ids, p) => {
-      view.append(h('div.part-head', h('b', (p + 1) + '-р хэсэг'), h('span', ids.length + (p ? ' шинэ үг, хэллэг' : ' хэллэг'))));
-      levels.filter(L => L.lv <= 3).forEach(L => levelCard(L, p));
-    });
-    view.append(h('div.part-head', h('b', 'Бусад дасгал')));
-    levels.filter(L => L.lv > 3).forEach(L => levelCard(L, 0));
-  }
+      h('div.level-state', soon ? '🔒' : rec.done ? (L.needs === 'talk' || L.needs === 'speak' ? '✓' : rec.best + '%') : rec.part || '▶')));
+  });
   if (hasHear(u)) view.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/sounds') }, '👂 Ярианы 10 дууны дүрэм'));
-  view.append(h('button.card.level-card.level-new', { type: 'button', onclick: () => go('#/speak/' + encodeURIComponent('u:' + key)) },
-    h('div.level-ico', '🎙️'),
-    h('div.level-body', h('div.level-name', 'Дуудлага'), h('div.level-desc', 'Энэ хэсгийн өгүүлбэрүүдийг эх дуутай харьцуулж уншаад бичиж ав')),
-    h('div.level-state', '▶')));
-  if (u.type === 'friends') {
-    // 🎧 the on-the-go dialogue written from this episode's phrases (if there is one)
-    const slot = h('div');
-    view.append(slot);
-    Talks.load().then(() => {
-      const t = Talks.list.find(x => x.unit === key);
-      if (!t || !Talks.audioIdx[t.id]) return;
-      slot.append(h('button.card.level-card.level-new', { type: 'button', onclick: () => go('#/talks/' + t.id) },
-        h('div.level-ico', '🚶'),
-        h('div.level-body', h('div.level-name', 'Замын яриа'), h('div.level-desc', 'Энэ ангийн хэллэгээр зохиосон яриа: сонсох → асуулт → давтах')),
-        h('div.level-state', '▶')));
-    }, () => {});
+  if (u.type !== 'friends') {
+    view.append(h('button.card.level-card', { type: 'button', onclick: () => { Speak.back = '#/u/' + key; go('#/speak/' + encodeURIComponent('u:' + key)); } },
+      h('div.level-ico', '🎙️'),
+      h('div.level-body', h('div.level-name', 'Дуудлага'), h('div.level-desc', 'Энэ хэсгийн өгүүлбэрүүдийг сонсоод дагаж хэлэх')),
+      h('div.level-state', '▶')));
   }
 
   if (u.type === 'friends') {
@@ -333,17 +334,16 @@ function favPicker(view, key) {
   box.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
-function startLesson(key, lv, part) {
-  part = part || 0;
+function startLesson(key, lv) {
   const u = Content.unit(key);
   const ids = u.itemIds;
   const ofKind = k => ids.filter(id => Content.get(id).kind === k);
   let queue, title, noRetry = false, onFinish = null;
   if (u.type === 'friends') {
-    const mode = { 1: 'meaning', 2: 'listen', 3: 'cloze' }[lv];
+    const mode = { 1: 'meaning', 3: 'cloze' }[lv];
     queue = lv === 4 ? shuffle(ofKind('hear')).map(id => ({ id, mode: 'dictate' }))
-      : shuffle(unitParts(u)[part] || []).map(id => ({ id, mode }));
-    title = u.label + ' Lv' + lv + (lv <= 3 && unitParts(u).length > 1 ? ' · ' + (part + 1) + '-р хэсэг' : '');
+      : shuffle(friendsIds(u)).map(id => ({ id, mode }));
+    title = u.label + ' Lv' + lv;
     if (lv === 3) onFinish = (view) => { if (!State.data.fav[key]) favPicker(view, key); };
   } else if (u.type === 'gali') {
     if (lv === 1) queue = shuffle(ofKind('gali_term')).map(id => ({ id, mode: 'meaning' }));
@@ -364,7 +364,7 @@ function startLesson(key, lv, part) {
     title = u.label + ' Lv' + lv;
   }
   if (!queue || !queue.length) return toast('Энэ түвшинд контент алга');
-  Session.start({ title, type: 'lesson', queue, lessonKey: lessonKey(key, lv, part), noRetry, onFinish, back: '#/u/' + key, again: () => startLesson(key, lv, part) });
+  Session.start({ title, type: 'lesson', queue, lessonKey: key + ':' + lv, noRetry, onFinish, back: '#/u/' + key, again: () => startLesson(key, lv) });
 }
 
 /* ---------- list ---------- */
@@ -474,7 +474,7 @@ function viewRules(view) {
 
     h('h2.sec', '☕ Өдрийн зорилго ба 🔥 streak'),
     h('div.card.rules',
-      h('p', 'Өдрийн зорилго = ', h('b', GOAL_XP + ' XP'), ' + ', h('b', '1 бичих дасгал'), '. Хоёулаа биелбэл аяга дүүрнэ.'),
+      h('p', 'Өдрийн зорилго = ', h('b', GOAL_XP + ' XP'), '. Биелбэл аяга дүүрнэ.'),
       h('p', '🔥 Streak = зорилгоо дараалан биелүүлсэн өдрийн тоо. Нэг өдөр алгасвал 0-ээс эхэлнэ.')),
 
     h('h2.sec', '🏆 Ранк'),
