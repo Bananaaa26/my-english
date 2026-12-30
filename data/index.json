@@ -937,6 +937,78 @@
       "label": "L1a · II",
       "title": "Staggered pricing, Calvo and the New Keynesian Phillips curve",
       "added": "2026-12-15"
+    },
+    {
+      "key": "read/n01",
+      "type": "read",
+      "file": "data/read/n01.json",
+      "label": "☀️1",
+      "title": "The Fed raises interest rates",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/n02",
+      "type": "read",
+      "file": "data/read/n02.json",
+      "label": "☀️2",
+      "title": "Prices are rising, but not all costs reach the customer",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/n03",
+      "type": "read",
+      "file": "data/read/n03.json",
+      "label": "☀️3",
+      "title": "Shoppers are careful, and housing is weak",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p01",
+      "type": "read",
+      "file": "data/read/p01.json",
+      "label": "📄1",
+      "title": "Cushion, Not Spree? Stock Market Wealth and Household Spending",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p02",
+      "type": "read",
+      "file": "data/read/p02.json",
+      "label": "📄2",
+      "title": "When productivity booms, do interest rates rise?",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p03",
+      "type": "read",
+      "file": "data/read/p03.json",
+      "label": "📄3",
+      "title": "The Effect of Oil Prices on Core Inflation",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/g01",
+      "type": "read",
+      "file": "data/read/g01.json",
+      "label": "📘1",
+      "title": "Galí 1.1 · Why central bankers did not believe the RBC model",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/g02",
+      "type": "read",
+      "file": "data/read/g02.json",
+      "label": "📘2",
+      "title": "Galí 1.2 · What is new in the New Keynesian model",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/g03",
+      "type": "read",
+      "file": "data/read/g03.json",
+      "label": "📘3",
+      "title": "Galí 3.1 · Building the basic model: households",
+      "added": "2026-12-30"
     }
   ]
 }

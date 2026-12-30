@@ -196,17 +196,50 @@ def check_lecture(path, d, seen):
             problems.append(f"{x['id']}: truth must be true/false")
 
 
+def check_read(path, d, book_n):
+    """Reading texts (📖 Унших). Real texts (with a url) must match sources/read/<id>.txt word for word, 📘 sentences the Galí book."""
+    src = SRC / "read" / f"{d['id']}.txt"
+    src_n = norm(src.read_text(encoding="utf-8")) if src.exists() else None
+    if d.get("url") and not src_n:
+        problems.append(f"{path.name}: no original text in sources/read/")
+    full = [" ".join(c[0] for c in s["c"]) for s in d["sents"]]
+    for i, (s, en) in enumerate(zip(d["sents"], full), 1):
+        if not s.get("mn") or any(not c[0] or not c[1] for c in s["c"]):
+            problems.append(f"{d['id']} sentence {i}: a translation is missing")
+        if not any(len(c) > 2 for c in s["c"]):
+            problems.append(f"{d['id']} sentence {i}: no core chunk")
+        text_n = src_n if d.get("url") else book_n if s.get("page") else None
+        if text_n and norm(en) not in text_n:
+            problems.append(f"{d['id']} sentence {i}: differs from the original: {en[:70]}")
+    for x in d["words"]:
+        if x["in_quote"].lower() not in full[x["s"]].lower():
+            problems.append(f"{x['id']}: in_quote not in sentence {x['s'] + 1}")
+    if len({x["mn"] for x in d["words"]}) != len(d["words"]):
+        problems.append(f"{path.name}: two words with the same translation")
+    for x in d["questions"]:
+        if len(set(x["opts"])) != 4 or not x.get("why_mn") or not 0 <= x["s"] < len(full):
+            problems.append(f"{x['id']}: needs 4 different answers, why_mn and a sentence number")
+    for i in d["build"]:
+        if not 3 <= len(d["sents"][i]["c"]) <= 10:
+            problems.append(f"{d['id']}: build sentence {i + 1} has {len(d['sents'][i]['c'])} chunks (want 3–10)")
+    if any(not 0 <= i < len(d["words"]) for i in d["type_words"]):
+        problems.append(f"{path.name}: type_words out of range")
+    for w in d["summary"]["use"]:
+        if w.lower() not in d["summary"]["model"].lower():
+            problems.append(f"{d['id']}: summary word '{w}' is not in the model")
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")        # Windows consoles default to cp1252
     only = sys.argv[1] if len(sys.argv) > 1 else ""
     book = SRC / "gali" / "book.txt"
     book_n = norm(book.read_text(encoding="utf-8")) if book.exists() else None
     all_ids, f_seen, g_seen = {}, {}, {}
-    files = sorted((ROOT / "data" / "friends").glob("s*.json")) + sorted((ROOT / "data" / "gali").glob("ch*.json")) + sorted((ROOT / "data" / "lecture").glob("*.json"))
+    files = sorted((ROOT / "data" / "friends").glob("s*.json")) + sorted((ROOT / "data" / "gali").glob("ch*.json")) + sorted((ROOT / "data" / "lecture").glob("*.json")) + sorted((ROOT / "data" / "read").glob("*.json"))
     for path in files:
         d = json.loads(path.read_text(encoding="utf-8"))
         items = (d.get("items", []) + d.get("terms", []) + d.get("patterns", []) + d.get("layered", [])
-                 + d.get("cards", []) + d.get("myths", []) + d.get("listening", []))
+                 + d.get("cards", []) + d.get("myths", []) + d.get("listening", []) + d.get("words", []) + d.get("questions", []))
         for x in items:
             if x["id"] in all_ids:
                 problems.append(f"{x['id']}: id also in {all_ids[x['id']]}")
@@ -223,6 +256,8 @@ def main():
             path.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         elif d["type"] == "lecture":
             check_lecture(path, d, g_seen)
+        elif d["type"] == "read":
+            check_read(path, d, book_n)
         else:
             check_gali(path, d, g_seen, book_n)
     print(f"{len(files)} files, {len(all_ids)} items checked")

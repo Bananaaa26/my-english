@@ -276,6 +276,10 @@ function infoBlock(it, big, skip) {
     if (it.ref) box.append(h('div.info-src', it.ref));
     return box;
   }
+  if (it.kind === 'rq') {
+    box.append(h('div.info-simple', it.why_mn), h('div.info-quote', it.sent, speakBtn(it.sent)), h('div.info-quote-mn', it.sent_mn));
+    return box;
+  }
   if (it.kind === 'hear') {
     box.append(h('div.info-quote', it.line, speakBtn(it.line)),
       h('div.info-mn', it.mn), sayTricks(it.line, it), ruleButton(it.rule),
@@ -795,7 +799,7 @@ function startReview() {
 }
 
 function startEndless() {
-  const pool = SRS.learned().filter(id => Content.get(id).kind !== 'layered');
+  const pool = SRS.learned().filter(id => ['layered', 'rq', 'rsent', 'rsum'].indexOf(Content.get(id).kind) < 0);
   if (pool.length < 4) { toast('Эхлээд хэдэн хичээл хийгээрэй (4+ item хэрэгтэй)'); return; }
   let last = null;
   Session.start({

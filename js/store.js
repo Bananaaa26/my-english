@@ -27,6 +27,7 @@ function defaultState() {
     speak: {},                    // 🎙️ line key -> {r: ok|half|no, best: % understood by speech recognition, n: recordings, day: last XP day}
     speakPos: {},                 // 🎙️ set key -> line index where it was left
     speakLast: null,              // '<set key>|<line index>' last practised
+    reads: {},                    // 📖 text id -> {pos: sentence where it was left, runs: [[date, words a minute, ok|half|no]], text: own summary, day: last XP day}
     cloud: { code: '', at: 0 }    // server backup: secret recovery code + last upload (ms), see cloud.js
   };
 }
@@ -102,6 +103,13 @@ const State = {
     take('talks', (x, y) => (x.n || 0) !== (y.n || 0) ? (x.n || 0) > (y.n || 0) : (x.pos || 0) > (y.pos || 0));
     take('speak', (x, y) => (x.day || '') > (y.day || ''));
     take('opened', (x, y) => x > y);
+    for (const id in o.reads) {
+      const x = o.reads[id], y = a.reads[id];
+      if (!y) { a.reads[id] = x; continue; }
+      if (x.runs.length > y.runs.length) { y.runs = x.runs; y.pos = x.pos; }
+      if (!y.text) y.text = x.text;
+      if (x.day > y.day) y.day = x.day;
+    }
     ['fav', 'layered', 'speakPos'].forEach(k => take(k));
     a.xp = Math.max(a.xp, o.xp, Object.keys(a.days).reduce((s, k) => s + (a.days[k].xp || 0), 0));
     this.save(true);
@@ -169,6 +177,13 @@ const Content = {
       (d.items || []).forEach(x => push(Object.assign({ kind: 'lecture', unit: u.key, en: x.term }, x)));
       (d.cards || []).forEach(x => push(Object.assign({ kind: 'insight', unit: u.key, en: x.key, mn: x.q }, x)));
       (d.myths || []).forEach(x => push(Object.assign({ kind: 'myth', unit: u.key, mn: x.claim }, x)));
+    } else if (u.type === 'read') {        // 📖 the words are the unit's items; questions and writing tasks only belong to its lessons
+      d.full = d.sents.map(s => s.c.map(c => c[0]).join(' '));
+      d.words.forEach(x => push(Object.assign({ kind: 'rword', unit: u.key, en: x.phrase, quote: d.full[x.s], quote_mn: d.sents[x.s].mn }, x)));
+      const task = it => { this.add(Object.assign({ unit: u.key }, it)); return it.id; };
+      u.askIds = d.questions.map(x => task(Object.assign({ kind: 'rq', sent: d.full[x.s], sent_mn: d.sents[x.s].mn }, x)));
+      u.buildIds = d.build.map(i => task({ id: 'r-' + d.id + '-b' + i, kind: 'rsent', c: d.sents[i].c, en: d.full[i], mn: d.sents[i].mn }));
+      u.sumId = task(Object.assign({ id: 'r-' + d.id + '-sum', kind: 'rsum' }, d.summary));
     }
   },
 

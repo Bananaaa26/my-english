@@ -1,0 +1,227 @@
+{
+ "id": "n03",
+ "type": "read",
+ "shelf": "news",
+ "order": 3,
+ "level": 2,
+ "title": "Shoppers are careful, and housing is weak",
+ "title_mn": "Худалдан авагчид болгоомжтой, орон сууц сул байна",
+ "source": "Federal Reserve · Beige Book, Overall Economic Activity (хэсэг) · 2026-11",
+ "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm",
+ "intro_mn": "Нэг догол мөрөнд салбар бүрийг нэг нэг өгүүлбэрээр хэлж байна. Эдийн засгийн мэдээ ингэж бичигддэг: «юу + яаж өөрчлөгдсөн + яагаад». Өөрчлөлтийн үгсийг ажиглаарай.",
+ "sents": [
+  {
+   "c": [
+    ["Consumer spending", "Хэрэглээний зарцуулалт", 1],
+    ["was little changed,", "бараг өөрчлөгдсөнгүй", 1],
+    ["as households remained price sensitive", "учир нь өрхүүд үнэд мэдрэг хэвээр байсан"],
+    ["and were increasingly selective", "бөгөөд улам сонгомол болсон"],
+    ["in discretionary purchases.", "заавал биш худалдан авалтдаа"]
+   ],
+   "mn": "Өрхүүд үнэд мэдрэг хэвээр байж, заавал шаардлагагүй зүйл авахдаа улам сонгомол болсон тул хэрэглээний зарцуулалт бараг өөрчлөгдсөнгүй."
+  },
+  {
+   "c": [
+    ["Tourism and travel activity", "Аялал жуулчлалын идэвх", 1],
+    ["was solid", "сайн байв", 1],
+    ["while entertainment and hospitality spending", "харин зугаа цэнгэл, зочлох үйлчилгээний зарцуулалт", 1],
+    ["was mixed overall.", "ерөнхийдөө харилцан адилгүй байв", 1]
+   ],
+   "mn": "Аялал жуулчлалын идэвх сайн байсан бол зугаа цэнгэл, зочлох үйлчилгээний зарцуулалт харилцан адилгүй байв."
+  },
+  {
+   "c": [
+    ["Auto sales", "Автомашины борлуулалт", 1],
+    ["softened,", "суларлаа", 1],
+    ["which contacts attributed to", "үүнийг бизнесүүд …-тай холбон тайлбарлав"],
+    ["elevated fuel prices", "өндөр байгаа шатахууны үнэ"],
+    ["and higher interest rates.", "болон өссөн хүү"]
+   ],
+   "mn": "Автомашины борлуулалт суларсан бөгөөд бизнесүүд үүнийг шатахууны өндөр үнэ, өссөн хүүтэй холбон тайлбарлав."
+  },
+  {
+   "c": [
+    ["Residential real estate activity", "Орон сууцны зах зээлийн идэвх", 1],
+    ["weakened", "суларлаа", 1],
+    ["as affordability challenges suppressed demand,", "худалдан авах чадварын бэрхшээл эрэлтийг дарсан тул"],
+    ["while commercial real estate activity", "харин худалдааны үл хөдлөхийн идэвх", 1],
+    ["was mixed.", "харилцан адилгүй байв", 1]
+   ],
+   "mn": "Худалдан авах чадварын бэрхшээл эрэлтийг дарсан тул орон сууцны зах зээл суларсан бол худалдааны үл хөдлөх харилцан адилгүй байв."
+  },
+  {
+   "c": [
+    ["Construction activity", "Барилгын идэвх", 1],
+    ["declined", "буурав", 1],
+    ["amid higher borrowing costs", "зээлийн зардал өссөн"],
+    ["and elevated construction costs.", "мөн барилгын зардал өндөр байгаа нөхцөлд"]
+   ],
+   "mn": "Зээлийн болон барилгын зардал өндөр байгаа нөхцөлд барилгын идэвх буурав."
+  },
+  {
+   "c": [
+    ["Manufacturing activity", "Үйлдвэрлэлийн идэвх", 1],
+    ["grew modestly", "бага зэрэг өсөв", 1],
+    ["overall,", "ерөнхийдөө"],
+    ["as robust demand", "учир нь хүчтэй эрэлт"],
+    ["in several industrial segments", "аж үйлдвэрийн хэд хэдэн хэсэг дэх"],
+    ["offset weakness", "сулралыг нөхөв"],
+    ["in consumer-facing and housing-related goods.", "хэрэглээний болон орон сууцтай холбоотой барааны"]
+   ],
+   "mn": "Аж үйлдвэрийн хэд хэдэн хэсгийн хүчтэй эрэлт хэрэглээний болон орон сууцтай холбоотой барааны сулралыг нөхсөн тул үйлдвэрлэл ерөнхийдөө бага зэрэг өсөв."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-n03-w01",
+   "phrase": "little changed",
+   "mn": "бараг өөрчлөгдөөгүй",
+   "en_simple": "almost the same as before",
+   "in_quote": "little changed",
+   "s": 0
+  },
+  {
+   "id": "r-n03-w02",
+   "phrase": "discretionary",
+   "mn": "заавал биш, хүсвэл авдаг",
+   "en_simple": "that you want but do not need",
+   "in_quote": "discretionary",
+   "s": 0
+  },
+  {
+   "id": "r-n03-w03",
+   "phrase": "mixed",
+   "mn": "харилцан адилгүй, зарим нь сайн зарим нь муу",
+   "en_simple": "some parts good, some parts bad",
+   "in_quote": "mixed",
+   "s": 1
+  },
+  {
+   "id": "r-n03-w04",
+   "phrase": "soften",
+   "mn": "сулрах, бага зэрэг буурах",
+   "en_simple": "to become a little weaker",
+   "in_quote": "softened",
+   "s": 2
+  },
+  {
+   "id": "r-n03-w05",
+   "phrase": "attribute to",
+   "mn": "-аас болсон гэж үзэх",
+   "en_simple": "to say that something is the cause",
+   "in_quote": "attributed to",
+   "s": 2
+  },
+  {
+   "id": "r-n03-w06",
+   "phrase": "suppress",
+   "mn": "дарах, хязгаарлах",
+   "en_simple": "to hold something down",
+   "in_quote": "suppressed",
+   "s": 3
+  },
+  {
+   "id": "r-n03-w07",
+   "phrase": "amid",
+   "mn": "…-ын дунд, … нөхцөлд",
+   "en_simple": "during, while something else is happening",
+   "in_quote": "amid",
+   "s": 4
+  },
+  {
+   "id": "r-n03-w08",
+   "phrase": "offset",
+   "mn": "нөхөх, тэнцвэржүүлэх",
+   "en_simple": "to balance the effect of something",
+   "in_quote": "offset",
+   "s": 5
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-n03-q01",
+   "q": "Which sector had a clear fall?",
+   "q_mn": "Аль салбар илт буурсан бэ?",
+   "opts": [
+    "Construction",
+    "Tourism",
+    "Manufacturing",
+    "Commercial real estate"
+   ],
+   "why_mn": "«declined» = буурсан. Бусад нь solid (сайн), grew (өссөн), mixed (харилцан адилгүй).",
+   "s": 4
+  },
+  {
+   "id": "r-n03-q02",
+   "q": "According to businesses, why did car sales get weaker?",
+   "q_mn": "Бизнесүүдийн хэлснээр машины борлуулалт яагаад суларсан бэ?",
+   "opts": [
+    "Fuel and loans were expensive",
+    "People moved to other cities",
+    "New cars were not available",
+    "Cars became too cheap"
+   ],
+   "why_mn": "«attributed to elevated fuel prices and higher interest rates»: attribute A to B = А-г Б-ээс болсон гэж үзэх.",
+   "s": 2
+  },
+  {
+   "id": "r-n03-q03",
+   "q": "\"Auto sales softened, which contacts attributed to …\" What does \"which\" refer to?",
+   "q_mn": "«which» юуг зааж байна вэ?",
+   "opts": [
+    "the weaker car sales",
+    "fuel prices",
+    "the contacts",
+    "interest rates"
+   ],
+   "why_mn": "Таслалын дараах which өмнөх санааг бүхэлд нь заана: борлуулалт суларсан явдал.",
+   "s": 2
+  },
+  {
+   "id": "r-n03-q04",
+   "q": "Manufacturing grew because …",
+   "q_mn": "Үйлдвэрлэл өссөн нь …",
+   "opts": [
+    "strong industries balanced the weak ones",
+    "every industry was strong",
+    "people bought more houses",
+    "consumer goods were strong"
+   ],
+   "why_mn": "«robust demand … offset weakness …»: хүчтэй хэсэг нь сул хэсгээ нөхсөн.",
+   "s": 5
+  },
+  {
+   "id": "r-n03-q05",
+   "q": "What is the main idea of the text?",
+   "q_mn": "Текстийн гол санаа юу вэ?",
+   "opts": [
+    "The economy is uneven: some parts grow, others weaken",
+    "All parts of the economy are growing fast",
+    "The economy is in a deep crisis",
+    "Only tourism matters for the economy"
+   ],
+   "why_mn": "solid, mixed, softened, weakened, declined, grew modestly: зураг нэг жигд биш байна.",
+   "s": 1
+  }
+ ],
+ "build": [
+  2,
+  4,
+  5
+ ],
+ "type_words": [
+  0,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Монголын эдийн засгийн нэг салбарын тухай ийм маягаар 2–3 өгүүлбэр бич: юу, яаж өөрчлөгдсөн, яагаад?",
+  "use": [
+   "softened",
+   "amid",
+   "offset"
+  ],
+  "model": "Housing sales softened amid higher interest rates. However, strong mining exports offset this weakness. Overall, the economy grew modestly.",
+  "model_mn": "Хүү өссөн нөхцөлд орон сууцны борлуулалт суларлаа. Гэхдээ уул уурхайн хүчтэй экспорт энэ сулралыг нөхөв. Ерөнхийдөө эдийн засаг бага зэрэг өслөө. (Зохиосон жишээ, бодит мэдээ биш.)"
+ }
+}

@@ -78,6 +78,13 @@ function viewHome(view) {
     if (recent.length) view.append(h('div.sec-note', 'Сүүлд нээсэн'));
     recent.forEach(u => view.append(unitCard(u)));
   });
+  if (Content.units.some(u => u.type === 'read')) {
+    view.append(h('h2.sec', '📖 Унших'), h('button.card.talk-home', { type: 'button', onclick: () => go('#/read') },
+      h('span.tile-ico', '📖'),
+      h('span', h('b', 'Мэдээ · paper · Galí'), h('br'), h('span.muted.small', 'Унш → ойлго → өөрийн үгээр бич')),
+      h('span.chev', '›')));
+    recentUnits('read', 1).filter(u => State.data.opened[u.key]).forEach(u => view.append(unitCard(u)));
+  }
   view.append(extras);
   const lectures = Content.units.filter(u => u.type === 'lecture');
   if (lectures.length) {
@@ -116,7 +123,7 @@ function unitCard(u) {
       h('div.unit-title', u.title),
       h('div.unit-meta', levels.map(x => {
         const L = levelRec(u, x.lv), P = levelProgress(u, x.lv);
-        return h('span.lv-dot' + (L.done ? '.done' : P.pct ? '.part' : ''), 'Lv' + x.no + (L.done ? ' ' + (x.needs === 'talk' ? '✓' : L.best + '%') : P.pct ? ' ' + P.part : ''));
+        return h('span.lv-dot' + (L.done ? '.done' : P.pct ? '.part' : ''), 'Lv' + x.no + (L.done ? ' ' + (x.needs === 'talk' || x.needs === 'reader' ? '✓' : L.best + '%') : P.pct ? ' ' + P.part : ''));
       }), h('span.unit-count', learned + '/' + u.itemIds.length))),
     h('div.chev', '›'));
 }
@@ -149,9 +156,10 @@ function levelNo(u, lv) { const L = unitLevels(u).find(x => x.lv === lv); return
 
 // what opens by itself after a level: Lv1 and Lv2 (in any order) → Lv3 → Lv4 → …
 function nextLevel(u, lv) {
-  if (!u || u.type !== 'friends') return null;
+  if (!u || (u.type !== 'friends' && u.type !== 'read')) return null;
   const L = unitLevels(u), i = L.findIndex(x => x.lv === lv);
   if (i < 0) return null;
+  if (u.type === 'read') return L[i + 1] || null;
   if (i < 2) return L.slice(0, 2).find(x => !levelRec(u, x.lv).done) || L[2] || null;
   return L[i + 1] || null;
 }
@@ -160,6 +168,7 @@ function openLevel(u, L) {
   if (L.locked) return toast('🔒 ' + L.locked + '-д нэмэгдэнэ');
   Speak.unlock();                                       // inside the tap: the 🎙️ lines may play by themselves later (iOS)
   if (L.needs === 'talk') return go('#/talk/' + talkOf(u).id);
+  if (L.needs === 'reader') return go('#/reader/' + u.data.id);
   if (L.needs === 'speak') { Speak.back = '#/u/' + u.key; return go('#/speak/' + encodeURIComponent('u:' + u.key)); }
   startLesson(u.key, L.lv);
 }
@@ -189,6 +198,10 @@ function levelProgress(u, lv) {
     const lines = speakUnitLines(u), rs = lines.map(l => State.data.speak[l.key]).filter(speakDone), sc = rs.filter(r => r.best != null);
     return { pct: rec.done ? 100 : rs.length ? part(rs.length / lines.length) : 0, part: rs.length + '/' + lines.length,
       score: sc.length ? Math.round(sc.reduce((s, r) => s + r.best, 0) / sc.length) : null };
+  }
+  if (u.type === 'read' && lv === 2) {
+    const n = u.data.sents.length, pos = Math.min(n, (State.data.reads[u.data.id] || {}).pos || 0);
+    return { pct: pos ? part(pos / n) : rec.done ? 100 : 0, score: null, part: pos + '/' + n };
   }
   const run = levelRun(u, lv);
   if (run && run.asked) return { pct: part(run.asked / run.n), score: Math.round(run.ok / run.asked * 100), part: run.asked + '/' + run.n };
@@ -316,6 +329,12 @@ const LEVELS = {
     { lv: 6, name: 'Хэлэх', desc: 'Эх дууг сонсоод дагаж хэлэх, өөрийгөө бичиж сонсох', ico: '🎙️', needs: 'speak', practice: true, cls: 'say' },
     { lv: 7, name: 'Бичих', desc: 'Монгол орчуулгыг нь хараад өгүүлбэрийг англиар бүтнээр нь бичих', ico: '✍️', practice: true, cls: 'write' }
   ],
+  read: [
+    { lv: 1, name: 'Үг', desc: 'Текстийн түлхүүр 8 үг', ico: '🔤' },
+    { lv: 2, name: 'Унших', desc: 'Өгүүлбэр бүрийг задалж ойлгоод, бүтнээр нь унших', ico: '👓', needs: 'reader' },
+    { lv: 3, name: 'Ойлгох', desc: '5 асуулт: гол санаа, холбоос үг, дүгнэлт', ico: '🧠' },
+    { lv: 4, name: 'Бичих', desc: 'Өгүүлбэр угсрах → үг бичих → өөрийн үгээр 2–3 өгүүлбэр', ico: '✍️' }
+  ],
   gali: [
     { lv: 1, name: 'Нэр томьёо', desc: 'Нэр томьёоны утгыг сонгох', ico: '🔤' },
     { lv: 2, name: 'Академик загвар', desc: 'Хоосон зайд зөв хэллэгийг сонгох', ico: '🧩' },
@@ -334,9 +353,10 @@ function viewUnit(view, key) {
   if (!u) return go('#/');
   const d = u.data;
   State.data.opened[key] = Date.now(); State.save();
-  const back = u.type === 'friends' ? '#/pick/friends/' + d.season : u.type === 'gali' ? '#/pick/gali' : '#/';
+  const back = u.type === 'friends' ? '#/pick/friends/' + d.season : u.type === 'gali' ? '#/pick/gali' : u.type === 'read' ? '#/read' : '#/';
   const kicker = u.type === 'friends' ? 'Friends · ' + u.label
     : u.type === 'gali' ? 'Galí · ' + u.label + ' · p.' + d.pages
+    : u.type === 'read' ? READ_SHELVES.find(S => S.id === d.shelf).name + ' · ' + READ_LEVEL[d.level] + ' · ' + readWords(u) + ' үг'
     : '🎓 ' + (d.course ? d.course + ' · ' : '') + u.label;
   view.append(
     h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go(back) }, '‹'),
@@ -344,6 +364,7 @@ function viewUnit(view, key) {
         h('h1.page-title', d.title), d.title_mn ? h('div.page-sub', d.title_mn) : null,
         d.source ? h('div.page-sub.small', '📄 ' + d.source) : null)),
     h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => go('#/list/' + key) }, '📖 Жагсаалтыг харах'));
+  if (u.type === 'read') view.append(h('div.card.read-intro', d.intro_mn));
 
   const levelCard = L => {
     const rec = levelRec(u, L.lv);
@@ -358,7 +379,10 @@ function viewUnit(view, key) {
   if (hasHear(u)) view.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/sounds') }, '👂 Ярианы 10 дууны дүрэм'));
   const practice = unitPractice(u);
   if (practice.length) view.append(h('h2.sec', '💪 Өөрөө хэлж, бичиж үзэх'), ...practice.map(levelCard));
-  if (u.type !== 'friends') {
+  if (u.type === 'read') {
+    if (d.url) view.append(h('a.btn.btn-ghost.btn-block', { href: d.url, target: '_blank', rel: 'noopener' }, '🌐 Эх бичвэрийг нээх'));
+    if (d.book) view.append(h('div.card.read-intro', '📘 ' + d.book));
+  } else if (u.type !== 'friends') {
     view.append(h('button.card.level-card', { type: 'button', onclick: () => { Speak.unlock(); Speak.back = '#/u/' + key; go('#/speak/' + encodeURIComponent('u:' + key)); } },
       h('div.level-ico', '🎙️'),
       h('div.level-body', h('div.level-name', 'Дуудлага'), h('div.level-desc', 'Энэ хэсгийн өгүүлбэрүүдийг сонсоод дагаж хэлэх')),
@@ -416,6 +440,13 @@ function startLesson(key, lv, fresh) {
     }
     title = u.label + ' Lv' + lv;
   }
+  if (u.type === 'read') {
+    if (lv === 1) queue = shuffle(ids).map(id => ({ id, mode: 'meaning' }));
+    if (lv === 3) queue = u.askIds.map(id => ({ id, mode: 'choice' }));
+    if (lv === 4) queue = u.buildIds.map(id => ({ id, mode: 'chunks' }))
+      .concat(u.data.type_words.map(i => ({ id: ids[i], mode: 'write' })), { id: u.sumId, mode: 'summary' });
+    title = u.label + ' Lv' + lv;
+  }
   if (!queue || !queue.length) return toast('Энэ түвшинд контент алга');
   let run = fresh ? null : levelRun(u, lv);
   if (run && run.n !== new Set(queue.map(x => x.id)).size) run = null;      // the content of the lesson has changed
@@ -438,6 +469,7 @@ function viewList(view, key) {
     ? [['gali_term', 'Нэр томьёо'], ['gali_pattern', 'Академик загвар'], ['layered', 'Задлах өгүүлбэр']]
     : u.type === 'lecture'
       ? [['lecture', 'Нэр томьёо'], ['insight', 'Логик тайлбар'], ['myth', 'Үнэн / Худал']]
+      : u.type === 'read' ? [['rword', null]]
       : [['friends', null], ['hear', '🎧 Сонсголын мөрүүд']];
   sections.forEach(([kind, name]) => {
     if (name) view.append(h('h2.sec', name));
@@ -544,7 +576,7 @@ function viewRules(view) {
 
     h('h2.sec', '⭐ XP яаж авах вэ'),
     h('div.card.rules',
-      h('table', row('Зөв хариулт', '+10 XP'), row('5 удаа дараалан зөв (🔥×2)', 'дараагийн зөв бүр +20 XP'), row('Буруу хариулт', '0 XP'), row('🎧 Замын яриаг дуустал сонсох', '+5 XP (яриа бүрт өдөрт 1 удаа)'), row('🎙️ Дуудлагын мөр үнэлэх', '+2 XP (мөр бүрт өдөрт 1 удаа)')),
+      h('table', row('Зөв хариулт', '+10 XP'), row('5 удаа дараалан зөв (🔥×2)', 'дараагийн зөв бүр +20 XP'), row('Буруу хариулт', '0 XP'), row('🎧 Замын яриаг дуустал сонсох', '+5 XP (яриа бүрт өдөрт 1 удаа)'), row('📖 Текстийг бүтнээр нь унших', '+10 XP (текст бүрт өдөрт 1 удаа)'), row('🎙️ Дуудлагын мөр үнэлэх', '+2 XP (мөр бүрт өдөрт 1 удаа)')),
       h('p.muted.small', 'Буруу хариулсан асуулт тухайн давталтын төгсгөлд дахин гарна. Буруу хариулт combo-г 0 болгоно.')),
 
     h('h2.sec', '🏅 Level (цол)'),

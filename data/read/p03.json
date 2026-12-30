@@ -1,0 +1,214 @@
+{
+ "id": "p03",
+ "type": "read",
+ "shelf": "paper",
+ "order": 3,
+ "level": 3,
+ "title": "The Effect of Oil Prices on Core Inflation",
+ "title_mn": "Газрын тосны үнэ суурь инфляцад яаж нөлөөлдөг вэ",
+ "source": "FEDS Notes · 2026-11-09 · оршлоос",
+ "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-effect-of-oil-prices-on-core-inflation-recent-evidence-from-the-advanced-economies-20261109.html",
+ "intro_mn": "Өгүүлбэрүүд нь урт ч бүтэц нь энгийн. Арга: эхлээд гол цөмийг (хэн + юу хийсэн) ол, дараа нь үлдсэнийг нэмж унш. «Задлах» товч яг үүнийг харуулна.",
+ "sents": [
+  {
+   "c": [
+    ["Elevated oil prices and heightened geopolitical uncertainty", "Газрын тосны өндөр үнэ, нэмэгдсэн геополитикийн тодорхойгүй байдал", 1],
+    ["have renewed interest", "сонирхлыг сэргээсэн", 1],
+    ["in a longstanding policy question:", "бодлогын эртний асуултыг сонирхох"],
+    ["do supply shocks like oil-price increases", "газрын тосны үнийн өсөлт мэт нийлүүлэлтийн цочрол"],
+    ["pose a transitory or a persistent threat", "түр зуурын уу, удаан үргэлжлэх аюул учруулдаг уу"],
+    ["to price stability?", "үнийн тогтвортой байдалд"]
+   ],
+   "mn": "Газрын тосны өндөр үнэ, нэмэгдсэн геополитикийн тодорхойгүй байдал бодлогын эртний нэг асуултыг дахин сөхлөө: газрын тосны үнийн өсөлт мэт нийлүүлэлтийн цочрол үнийн тогтвортой байдалд түр зуурын аюул уу, удаан үргэлжлэх аюул уу?"
+  },
+  {
+   "c": [
+    ["This note", "Энэ өгүүлэл", 1],
+    ["sheds light on", "тодруулна", 1],
+    ["this question", "энэ асуултыг", 1],
+    ["by providing new evidence", "шинэ нотолгоо өгөх замаар"],
+    ["on whether the inflation process has changed.", "инфляцын үйл явц өөрчлөгдсөн эсэх тухай"]
+   ],
+   "mn": "Энэ өгүүлэл инфляцын үйл явц өөрчлөгдсөн эсэх тухай шинэ нотолгоо өгч, энэ асуултыг тодруулна."
+  },
+  {
+   "c": [
+    ["We find that", "Бид олж тогтоов", 1],
+    ["the pass-through", "дамжилт", 1],
+    ["from oil prices to core inflation,", "газрын тосны үнээс суурь инфляц руу"],
+    ["which was statistically indistinguishable from zero", "статистикийн хувьд тэгээс ялгагдахгүй байсан"],
+    ["before the pandemic,", "цар тахлаас өмнө"],
+    ["rose", "өссөн", 1],
+    ["to an economically and statistically significant level", "эдийн засаг, статистикийн хувьд ач холбогдолтой түвшинд"],
+    ["afterwards.", "түүнээс хойш"]
+   ],
+   "p": 1,
+   "mn": "Газрын тосны үнээс суурь инфляц руу дамжих нөлөө цар тахлаас өмнө статистикийн хувьд тэгээс ялгагдахгүй байсан бол түүнээс хойш эдийн засаг, статистикийн хувьд ач холбогдолтой түвшинд хүртэл өссөн гэж бид олж тогтоов."
+  },
+  {
+   "c": [
+    ["Our estimated model", "Бидний үнэлсэн загвар", 1],
+    ["implies that", "харуулж байна", 1],
+    ["the recent rise in oil prices", "газрын тосны үнийн саяхны өсөлт", 1],
+    ["could significantly raise core inflation", "суурь инфляцыг ихээхэн өсгөж болзошгүйг", 1],
+    ["in the advanced economies", "хөгжингүй орнуудад"],
+    ["over the next few years", "ойрын хэдэн жилд"],
+    ["were the greater persistence and higher pass-through to continue.", "хэрэв илүү удаан үргэлжлэх шинж, илүү их дамжилт хэвээр үргэлжилбэл"]
+   ],
+   "mn": "Хэрэв инфляцын удаан үргэлжлэх шинж, илүү их дамжилт цаашид хэвээр байвал газрын тосны үнийн саяхны өсөлт ойрын хэдэн жилд хөгжингүй орнуудын суурь инфляцыг ихээхэн өсгөж болзошгүйг бидний үнэлсэн загвар харуулж байна."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p03-w01",
+   "phrase": "heightened",
+   "mn": "нэмэгдсэн, хурцадсан",
+   "en_simple": "stronger or greater than before",
+   "in_quote": "heightened",
+   "s": 0
+  },
+  {
+   "id": "r-p03-w02",
+   "phrase": "longstanding",
+   "mn": "эртний, удаан үргэлжилсэн",
+   "en_simple": "existing for a long time",
+   "in_quote": "longstanding",
+   "s": 0
+  },
+  {
+   "id": "r-p03-w03",
+   "phrase": "transitory",
+   "mn": "түр зуурын",
+   "en_simple": "lasting only a short time",
+   "in_quote": "transitory",
+   "s": 0
+  },
+  {
+   "id": "r-p03-w04",
+   "phrase": "persistent",
+   "mn": "удаан үргэлжилдэг",
+   "en_simple": "lasting for a long time",
+   "in_quote": "persistent",
+   "s": 0
+  },
+  {
+   "id": "r-p03-w05",
+   "phrase": "shed light on",
+   "mn": "тодруулах, ойлгоход туслах",
+   "en_simple": "to help people understand something",
+   "in_quote": "sheds light on",
+   "s": 1
+  },
+  {
+   "id": "r-p03-w06",
+   "phrase": "indistinguishable from",
+   "mn": "-аас ялгагдахгүй",
+   "en_simple": "so similar that you cannot see a difference",
+   "in_quote": "indistinguishable from",
+   "s": 2
+  },
+  {
+   "id": "r-p03-w07",
+   "phrase": "significant",
+   "mn": "ач холбогдолтой (статистикт: тэгээс ялгаатай)",
+   "en_simple": "large enough to matter",
+   "in_quote": "significant",
+   "s": 2
+  },
+  {
+   "id": "r-p03-w08",
+   "phrase": "imply",
+   "mn": "утга илэрхийлэх, … гэсэн үг болох",
+   "en_simple": "to mean something as a logical result",
+   "in_quote": "implies",
+   "s": 3
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p03-q01",
+   "q": "What is the policy question?",
+   "q_mn": "Бодлогын асуулт нь юу вэ?",
+   "opts": [
+    "Is the effect of oil shocks short or long?",
+    "Who should set the price of oil?",
+    "Should countries stop using oil?",
+    "Is price stability important?"
+   ],
+   "why_mn": "«transitory or a persistent threat» = түр зуурын уу, удаан уу.",
+   "s": 0
+  },
+  {
+   "id": "r-p03-q02",
+   "q": "What was the pass-through before the pandemic?",
+   "q_mn": "Цар тахлаас өмнө дамжилт хэр байсан бэ?",
+   "opts": [
+    "About zero",
+    "Very high",
+    "Negative",
+    "Nobody measured it"
+   ],
+   "why_mn": "«statistically indistinguishable from zero» = статистикийн хувьд тэг гэж үзэж болно.",
+   "s": 2
+  },
+  {
+   "id": "r-p03-q03",
+   "q": "What is the core of sentence 3?",
+   "q_mn": "3-р өгүүлбэрийн гол цөм аль вэ?",
+   "opts": [
+    "The pass-through rose",
+    "Oil prices were zero",
+    "The pandemic rose",
+    "Inflation is significant"
+   ],
+   "why_mn": "«which was …» таслал хоорондын нэмэлт. Түүнийг алгасвал: the pass-through … rose.",
+   "s": 2
+  },
+  {
+   "id": "r-p03-q04",
+   "q": "\"… were the greater persistence and higher pass-through to continue.\" This means …",
+   "q_mn": "Энэ хэсэг ямар утгатай вэ?",
+   "opts": [
+    "if they continue",
+    "because they continued",
+    "although they continue",
+    "they did continue"
+   ],
+   "why_mn": "Албан бичгийн if: «were X to continue» = «if X were to continue». Paper-т их гардаг.",
+   "s": 3
+  },
+  {
+   "id": "r-p03-q05",
+   "q": "Why should a central bank care about this result?",
+   "q_mn": "Төв банк яагаад энэ үр дүнг анхаарах ёстой вэ?",
+   "opts": [
+    "Oil shocks may now affect core inflation for longer",
+    "Oil shocks no longer matter",
+    "Core inflation is always zero",
+    "Oil prices are falling quickly"
+   ],
+   "why_mn": "Хуучин дүрэм «нийлүүлэлтийн цочролыг тоохгүй өнгөрөөж болно» гэдэг. Дамжилт өссөн бол энэ нь эрсдэлтэй болно.",
+   "s": 3
+  }
+ ],
+ "build": [
+  0,
+  1,
+  3
+ ],
+ "type_words": [
+  2,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Төв банкны хурал дээр энэ үр дүнг 2–3 өгүүлбэрээр танилцуул.",
+  "use": [
+   "pass-through",
+   "before the pandemic",
+   "persistent"
+  ],
+  "model": "Before the pandemic, the pass-through from oil prices to core inflation was almost zero. Now it is significant. This implies that oil shocks may have a more persistent effect on inflation.",
+  "model_mn": "Цар тахлаас өмнө газрын тосны үнээс суурь инфляц руу дамжих нөлөө бараг тэг байв. Одоо ач холбогдолтой болсон. Энэ нь газрын тосны цочрол инфляцад илүү удаан нөлөөлж болзошгүй гэсэн үг."
+ }
+}

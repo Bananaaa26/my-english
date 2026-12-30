@@ -1,0 +1,214 @@
+{
+ "id": "n02",
+ "type": "read",
+ "shelf": "news",
+ "order": 2,
+ "level": 2,
+ "title": "Prices are rising, but not all costs reach the customer",
+ "title_mn": "Үнэ өсөж байгаа ч бүх зардал худалдан авагчид хүрэхгүй байна",
+ "source": "Federal Reserve · Beige Book, Prices · 2026-11",
+ "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm",
+ "intro_mn": "Beige Book бол Fed-ийн жилд 8 удаа гаргадаг тойм: аж ахуйн нэгжүүдээс «бизнес ямар байна?» гэж асуугаад бичдэг. Энд үнийн тухай хэсэг бүтнээрээ байна.",
+ "sents": [
+  {
+   "c": [
+    ["Prices", "Үнэ", 1],
+    ["increased moderately", "дунд зэрэг өсөв", 1],
+    ["overall,", "ерөнхийдөө"],
+    ["as in the prior reporting period.", "өмнөх тайлант үеийн адил"]
+   ],
+   "mn": "Өмнөх тайлант үеийн адил үнэ ерөнхийдөө дунд зэрэг өсөв."
+  },
+  {
+   "c": [
+    ["Contacts", "Ярилцсан бизнесүүд", 1],
+    ["across a range of sectors", "олон салбарын"],
+    ["reported sustained cost pressure", "зардлын дарамт үргэлжилж байгааг мэдээлэв", 1],
+    ["from energy, transportation, healthcare, insurance,", "эрчим хүч, тээвэр, эрүүл мэнд, даатгал"],
+    ["and tariff-related expenses.", "болон тарифтай холбоотой зардлаас"]
+   ],
+   "mn": "Олон салбарын бизнесүүд эрчим хүч, тээвэр, эрүүл мэнд, даатгал, тарифтай холбоотой зардлын дарамт үргэлжилж байгааг мэдээлэв."
+  },
+  {
+   "c": [
+    ["Raw materials, metals, freight, and specialized imports", "Түүхий эд, металл, ачаа тээвэр, тусгай импортын бараа", 1],
+    ["also contributed to", "бас нэмэр болов", 1],
+    ["operating cost pressures.", "үйл ажиллагааны зардлын дарамтад", 1]
+   ],
+   "mn": "Түүхий эд, металл, ачаа тээвэр, тусгай импортын бараа ч үйл ажиллагааны зардлыг нэмэгдүүлэв."
+  },
+  {
+   "c": [
+    ["Input cost growth", "Орцын зардлын өсөлт", 1],
+    ["generally outpaced", "ерөнхийдөө түрүүлж байв", 1],
+    ["increases in selling prices,", "борлуулах үнийн өсөлтөөс", 1],
+    ["as competitive pressures and customer price sensitivity", "учир нь өрсөлдөөн ба худалдан авагчийн үнэд мэдрэг байдал"],
+    ["limited firms' ability", "пүүсүүдийн чадварыг хязгаарлав"],
+    ["to fully pass through higher costs.", "өссөн зардлаа бүрэн шилжүүлэх"]
+   ],
+   "mn": "Өрсөлдөөн болон худалдан авагчдын үнэд мэдрэг байдал пүүсүүдэд өссөн зардлаа бүрэн шилжүүлэх боломж олгоогүй тул орцын зардал борлуулах үнээс хурдан өсөв."
+  },
+  {
+   "c": [
+    ["Contacts", "Бизнесүүд", 1],
+    ["expected", "хүлээж байв", 1],
+    ["both expenses and prices to continue rising", "зардал, үнэ хоёул үргэлжлэн өснө гэж", 1],
+    ["in the coming months.", "ойрын саруудад"]
+   ],
+   "mn": "Бизнесүүд ойрын саруудад зардал, үнэ хоёул үргэлжлэн өснө гэж хүлээж байв."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-n02-w01",
+   "phrase": "moderately",
+   "mn": "дунд зэрэг, зэрэг зэрэг",
+   "en_simple": "not a little, not a lot",
+   "in_quote": "moderately",
+   "s": 0
+  },
+  {
+   "id": "r-n02-w02",
+   "phrase": "prior",
+   "mn": "өмнөх",
+   "en_simple": "earlier, before this one",
+   "in_quote": "prior",
+   "s": 0
+  },
+  {
+   "id": "r-n02-w03",
+   "phrase": "sustained",
+   "mn": "тасралтгүй үргэлжилсэн",
+   "en_simple": "continuing for a long time",
+   "in_quote": "sustained",
+   "s": 1
+  },
+  {
+   "id": "r-n02-w04",
+   "phrase": "contribute to",
+   "mn": "нэмэр болох, шалтгааны нэг нь болох",
+   "en_simple": "to be one of the causes of something",
+   "in_quote": "contributed to",
+   "s": 2
+  },
+  {
+   "id": "r-n02-w05",
+   "phrase": "freight",
+   "mn": "ачаа тээвэр",
+   "en_simple": "goods carried by truck, ship or train",
+   "in_quote": "freight",
+   "s": 2
+  },
+  {
+   "id": "r-n02-w06",
+   "phrase": "input cost",
+   "mn": "орцын зардал",
+   "en_simple": "money a firm pays to make its product",
+   "in_quote": "Input cost",
+   "s": 3
+  },
+  {
+   "id": "r-n02-w07",
+   "phrase": "outpace",
+   "mn": "-аас хурдан өсөх, түрүүлэх",
+   "en_simple": "to grow faster than something else",
+   "in_quote": "outpaced",
+   "s": 3
+  },
+  {
+   "id": "r-n02-w08",
+   "phrase": "pass through",
+   "mn": "(зардлаа үнэд) шилжүүлэх",
+   "en_simple": "to move a cost into the price customers pay",
+   "in_quote": "pass through",
+   "s": 3
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-n02-q01",
+   "q": "Which grew faster?",
+   "q_mn": "Аль нь хурдан өссөн бэ?",
+   "opts": [
+    "The costs of firms",
+    "The selling prices of firms",
+    "Both grew at the same speed",
+    "Neither grew"
+   ],
+   "why_mn": "«Input cost growth outpaced increases in selling prices»: outpace = түрүүлэх, хурдан өсөх.",
+   "s": 3
+  },
+  {
+   "id": "r-n02-q02",
+   "q": "Why did firms not raise their prices more?",
+   "q_mn": "Пүүсүүд яагаад үнээ илүү өсгөөгүй вэ?",
+   "opts": [
+    "They were afraid of losing customers",
+    "The government did not allow it",
+    "Their costs were falling",
+    "They did not know their costs"
+   ],
+   "why_mn": "Өрсөлдөөн (competitive pressures) ба үнэд мэдрэг худалдан авагч (price sensitivity) саад болсон.",
+   "s": 3
+  },
+  {
+   "id": "r-n02-q03",
+   "q": "\"… as competitive pressures … limited firms' ability …\" What does \"as\" mean here?",
+   "q_mn": "Энд «as» ямар утгатай вэ?",
+   "opts": [
+    "because",
+    "like",
+    "when",
+    "than"
+   ],
+   "why_mn": "Таслалын дараах as + бүтэн өгүүлбэр = «учир нь». Мэдээнд маш их гардаг.",
+   "s": 3
+  },
+  {
+   "id": "r-n02-q04",
+   "q": "What do firms expect next?",
+   "q_mn": "Пүүсүүд цаашид юу хүлээж байна вэ?",
+   "opts": [
+    "Higher costs and higher prices",
+    "Higher costs but lower prices",
+    "Lower costs and lower prices",
+    "No change at all"
+   ],
+   "why_mn": "«both expenses and prices to continue rising»: both … and … = хоёул.",
+   "s": 4
+  },
+  {
+   "id": "r-n02-q05",
+   "q": "What probably happened to the profit on each product?",
+   "q_mn": "Нэг бүтээгдэхүүний ашиг юу болсон байх вэ?",
+   "opts": [
+    "It became smaller",
+    "It became bigger",
+    "It did not change",
+    "It doubled"
+   ],
+   "why_mn": "Текстэд шууд хэлээгүй, дүгнэх асуулт: зардал үнээс хурдан өсвөл ашгийн зөрүү (margin) багасна.",
+   "s": 3
+  }
+ ],
+ "build": [
+  0,
+  3,
+  4
+ ],
+ "type_words": [
+  2,
+  6,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Хураангуйл: пүүсүүдийн зардал, үнэ хоёр яаж өөрчлөгдсөн, яагаад ялгаатай вэ? (2–3 өгүүлбэр)",
+  "use": [
+   "costs",
+   "faster than",
+   "pass through"
+  ],
+  "model": "Costs grew faster than selling prices. Firms could not fully pass through their higher costs because customers were sensitive to prices. They expect both costs and prices to keep rising.",
+  "model_mn": "Зардал борлуулах үнээс хурдан өсөв. Худалдан авагчид үнэд мэдрэг байсан тул пүүсүүд өссөн зардлаа бүрэн шилжүүлж чадсангүй. Тэд зардал, үнэ хоёул үргэлжлэн өснө гэж хүлээж байна."
+ }
+}

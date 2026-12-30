@@ -1,0 +1,249 @@
+{
+ "id": "n01",
+ "type": "read",
+ "shelf": "news",
+ "order": 1,
+ "level": 1,
+ "title": "The Fed raises interest rates",
+ "title_mn": "Fed бодлогын хүүгээ өсгөлөө",
+ "source": "Federal Reserve · FOMC statement · 2026-12-09",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+ "intro_mn": "АНУ-ын төв банкны жинхэнэ мэдэгдэл, бүтнээрээ. Дэлхийн санхүүгийн мэдээ бараг бүгд ийм мэдэгдлээс эхэлдэг. Үг хэллэг нь удаа бүр давтагддаг тул нэгийг ойлговол дараагийнх нь амархан.",
+ "sents": [
+  {
+   "c": [
+    ["The Committee", "Хороо", 1],
+    ["decided to raise", "өсгөхөөр шийдэв", 1],
+    ["the target range", "зорилтот хязгаарыг", 1],
+    ["for the federal funds rate", "холбооны сангийн хүүгийн"],
+    ["by 1/4 percentage point", "0.25 нэгж хувиар"],
+    ["to 4 to 4-1/4 percent,", "4–4.25 хувь болгож"],
+    ["in support of the Federal Reserve's dual mandate.", "Fed-ийн хос зорилтыг дэмжихийн тулд"]
+   ],
+   "mn": "Хороо Fed-ийн хос зорилтыг дэмжиж, холбооны сангийн хүүгийн зорилтот хязгаарыг 0.25 нэгж хувиар өсгөн 4–4.25 хувь болгохоор шийдэв."
+  },
+  {
+   "c": [
+    ["The Committee", "Хороо", 1],
+    ["is continuing its policy", "бодлогоо үргэлжлүүлж байна", 1],
+    ["of maintaining ample reserves", "хангалттай нөөц барих"],
+    ["in the banking system.", "банкны системд"]
+   ],
+   "mn": "Хороо банкны системд хангалттай нөөц барих бодлогоо үргэлжлүүлж байна."
+  },
+  {
+   "c": [
+    ["Economic activity", "Эдийн засгийн идэвх", 1],
+    ["is expanding", "тэлж байна", 1],
+    ["at a strong pace.", "хүчтэй хурдаар"]
+   ],
+   "p": 1,
+   "mn": "Эдийн засгийн идэвх хүчтэй хурдаар тэлж байна."
+  },
+  {
+   "c": [
+    ["While uncertainty remains elevated", "Тодорхойгүй байдал өндөр хэвээр байгаа ч"],
+    ["owing, in part, to geopolitical developments,", "зарим талаар геополитикийн үйл явдлаас болж"],
+    ["domestic spending", "дотоодын зарцуулалт", 1],
+    ["has been resilient.", "тэсвэртэй байна", 1]
+   ],
+   "mn": "Зарим талаар геополитикийн үйл явдлаас болж тодорхойгүй байдал өндөр хэвээр байгаа ч дотоодын зарцуулалт буураагүй, тэсвэртэй байна."
+  },
+  {
+   "c": [
+    ["Productivity growth", "Бүтээмжийн өсөлт", 1],
+    ["is strong,", "хүчтэй байна", 1],
+    ["and capital investment", "мөн капиталын хөрөнгө оруулалт", 1],
+    ["is robust.", "эрчимтэй байна", 1]
+   ],
+   "mn": "Бүтээмжийн өсөлт хүчтэй, капиталын хөрөнгө оруулалт эрчимтэй байна."
+  },
+  {
+   "c": [
+    ["Job gains", "Ажлын байрны өсөлт", 1],
+    ["have kept pace with the workforce,", "ажиллах хүчний өсөлттэй хөл нийлүүлэв", 1],
+    ["and the unemployment rate", "мөн ажилгүйдлийн түвшин", 1],
+    ["has changed little.", "бараг өөрчлөгдсөнгүй", 1]
+   ],
+   "mn": "Ажлын байр ажиллах хүчинтэй хөл нийлүүлэн өсөж, ажилгүйдлийн түвшин бараг өөрчлөгдсөнгүй."
+  },
+  {
+   "c": [
+    ["Inflation", "Инфляц", 1],
+    ["remains elevated.", "өндөр хэвээр байна", 1]
+   ],
+   "p": 1,
+   "mn": "Инфляц өндөр хэвээр байна."
+  },
+  {
+   "c": [
+    ["Today's policy action", "Өнөөдрийн бодлогын шийдвэр", 1],
+    ["will help support", "дэмжихэд тусална", 1],
+    ["a timely return of inflation", "инфляц цагтаа буцаж очихыг", 1],
+    ["to the Committee's 2 percent goal.", "Хорооны 2 хувийн зорилтод"]
+   ],
+   "mn": "Өнөөдрийн бодлогын шийдвэр инфляцыг цагт нь Хорооны 2 хувийн зорилтод буцааж хүргэхэд тусална."
+  },
+  {
+   "c": [
+    ["The Committee", "Хороо", 1],
+    ["will deliver", "бий болгоно (амлалтаа биелүүлнэ)", 1],
+    ["price stability.", "үнийн тогтвортой байдлыг", 1]
+   ],
+   "mn": "Хороо үнийн тогтвортой байдлыг хангана."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-n01-w01",
+   "phrase": "target range",
+   "mn": "зорилтот хязгаар",
+   "en_simple": "the lowest and highest level a bank aims for",
+   "in_quote": "target range",
+   "s": 0
+  },
+  {
+   "id": "r-n01-w02",
+   "phrase": "percentage point",
+   "mn": "нэгж хувь (4% → 5% = 1 нэгж хувь)",
+   "en_simple": "the simple difference between two percentages",
+   "in_quote": "percentage point",
+   "s": 0
+  },
+  {
+   "id": "r-n01-w03",
+   "phrase": "ample",
+   "mn": "хангалттай, элбэг",
+   "en_simple": "more than enough",
+   "in_quote": "ample",
+   "s": 1
+  },
+  {
+   "id": "r-n01-w04",
+   "phrase": "remain elevated",
+   "mn": "өндөр хэвээр байх",
+   "en_simple": "to stay higher than normal",
+   "in_quote": "remains elevated",
+   "s": 6
+  },
+  {
+   "id": "r-n01-w05",
+   "phrase": "owing to",
+   "mn": "-аас болж, -ын улмаас",
+   "en_simple": "because of",
+   "in_quote": "owing, in part, to",
+   "s": 3
+  },
+  {
+   "id": "r-n01-w06",
+   "phrase": "resilient",
+   "mn": "тэсвэртэй, цочролыг давж чаддаг",
+   "en_simple": "able to stay strong in bad times",
+   "in_quote": "resilient",
+   "s": 3
+  },
+  {
+   "id": "r-n01-w07",
+   "phrase": "robust",
+   "mn": "эрчимтэй, бат бөх",
+   "en_simple": "strong and healthy",
+   "in_quote": "robust",
+   "s": 4
+  },
+  {
+   "id": "r-n01-w08",
+   "phrase": "keep pace with",
+   "mn": "хөл нийлүүлэх, хоцрохгүй өсөх",
+   "en_simple": "to grow as fast as something else",
+   "in_quote": "kept pace with",
+   "s": 5
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-n01-q01",
+   "q": "What did the Committee do?",
+   "q_mn": "Хороо юу хийсэн бэ?",
+   "opts": [
+    "It raised its interest rate",
+    "It lowered its interest rate",
+    "It kept its interest rate the same",
+    "It stopped using interest rates"
+   ],
+   "why_mn": "«decided to raise» = өсгөхөөр шийдсэн. Мэдэгдлийн эхний өгүүлбэр үргэлж шийдвэрээ хэлдэг.",
+   "s": 0
+  },
+  {
+   "id": "r-n01-q02",
+   "q": "What was the target range before this decision?",
+   "q_mn": "Энэ шийдвэрээс өмнө зорилтот хязгаар хэд байсан бэ?",
+   "opts": [
+    "3-3/4 to 4 percent",
+    "4 to 4-1/4 percent",
+    "4-1/4 to 4-1/2 percent",
+    "2 percent"
+   ],
+   "why_mn": "«by 1/4 … to 4 to 4-1/4»: by = хэдээр, to = хэд болтол. Тиймээс өмнө нь 0.25-аар бага байсан.",
+   "s": 0
+  },
+  {
+   "id": "r-n01-q03",
+   "q": "\"While uncertainty remains elevated …, domestic spending has been resilient.\" What does \"while\" mean here?",
+   "q_mn": "Энд «while» ямар утгатай вэ?",
+   "opts": [
+    "although",
+    "at the same time every day",
+    "because",
+    "until"
+   ],
+   "why_mn": "Энд while = «хэдий … ч». Гол санаа нь таслалын дараа байна: зарцуулалт тэсвэртэй.",
+   "s": 3
+  },
+  {
+   "id": "r-n01-q04",
+   "q": "What happened to unemployment?",
+   "q_mn": "Ажилгүйдэл яасан бэ?",
+   "opts": [
+    "It was almost the same",
+    "It rose quickly",
+    "It fell a lot",
+    "The text does not say"
+   ],
+   "why_mn": "«has changed little» = бараг өөрчлөгдөөгүй. «little» (a-гүй) = бараг үгүй.",
+   "s": 5
+  },
+  {
+   "id": "r-n01-q05",
+   "q": "Why did the Committee raise rates?",
+   "q_mn": "Хороо яагаад хүүгээ өсгөсөн бэ?",
+   "opts": [
+    "Inflation was above its goal",
+    "The economy was too weak",
+    "Banks had no reserves",
+    "Unemployment was too high"
+   ],
+   "why_mn": "Инфляц «remains elevated», шийдвэр нь түүнийг 2 хувийн зорилтод буцаахад тусална.",
+   "s": 7
+  }
+ ],
+ "build": [
+  2,
+  4,
+  7
+ ],
+ "type_words": [
+  1,
+  5,
+  6
+ ],
+ "summary": {
+  "ask_mn": "Энэ мэдэгдлийг хамт ажиллагчдаа 2–3 өгүүлбэрээр хэл: юу шийдсэн, яагаад?",
+  "use": [
+   "raised",
+   "inflation",
+   "remains elevated"
+  ],
+  "model": "The Fed raised its interest rate by a quarter of a percentage point. The economy is strong, but inflation remains elevated. The Fed wants to bring inflation back to 2 percent.",
+  "model_mn": "Fed хүүгээ 0.25 нэгж хувиар өсгөв. Эдийн засаг хүчтэй ч инфляц өндөр хэвээр байна. Fed инфляцыг 2 хувьд буцааж хүргэхийг хүсэж байна."
+ }
+}

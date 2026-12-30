@@ -1,0 +1,246 @@
+{
+ "id": "g03",
+ "type": "read",
+ "shelf": "gali",
+ "order": 3,
+ "level": 3,
+ "title": "Galí 3.1 · Building the basic model: households",
+ "title_mn": "Үндсэн загварыг босгох нь: өрх",
+ "source": "Galí (2015), 3.1, p.52–54 · хялбаршуулсан дүгнэлт + номын жинхэнэ өгүүлбэр 📘",
+ "book": "Номынхоо 52–53-р хуудсыг нээгээд 📘 өгүүлбэрүүдийг олоорой.",
+ "intro_mn": "Энэ текстийн тал нь номын жинхэнэ өгүүлбэр. Математик нь танд танил тул утгыг томьёогоор нь төсөөлж уншаарай.",
+ "sents": [
+  {
+   "c": [
+    ["Chapter 3", "3-р бүлэг", 1],
+    ["builds the basic New Keynesian model", "Шинэ Кейнсийн үндсэн загварыг босгодог", 1],
+    ["step by step.", "алхам алхмаар"]
+   ],
+   "mn": "3-р бүлэг Шинэ Кейнсийн үндсэн загварыг алхам алхмаар босгодог."
+  },
+  {
+   "c": [
+    ["It", "Энэ нь", 1],
+    ["starts from the classical model of chapter 2", "2-р бүлгийн сонгодог загвараас эхэлж", 1],
+    ["and changes two things.", "хоёр зүйлийг өөрчилдөг", 1]
+   ],
+   "mn": "Энэ нь 2-р бүлгийн сонгодог загвараас эхэлж, хоёр зүйлийг өөрчилдөг."
+  },
+  {
+   "c": [
+    ["First,", "Нэгдүгээрт"],
+    ["imperfect competition in the goods market", "барааны зах зээл дэх төгс бус өрсөлдөөнийг", 1],
+    ["is introduced", "нэвтрүүлнэ", 1],
+    ["by assuming that each firm produces a differentiated good", "пүүс бүр ялгаатай бараа үйлдвэрлэдэг гэж үзэх замаар"],
+    ["for which it sets the price", "түүнийхээ үнийг өөрөө тогтоодог"],
+    ["(instead of taking the price as given),", "(үнийг өгөгдсөн гэж авахын оронд)"],
+    ["given a demand constraint.", "эрэлтийн хязгаарлалт өгөгдсөн үед"]
+   ],
+   "page": 52,
+   "mn": "Нэгдүгээрт, пүүс бүр эрэлтийн хязгаарлалтын дор үнийг нь (өгөгдсөн гэж авахын оронд) өөрөө тогтоодог ялгаатай бараа үйлдвэрлэдэг гэж үзэх замаар барааны зах зээлд төгс бус өрсөлдөөнийг нэвтрүүлнэ."
+  },
+  {
+   "c": [
+    ["Second,", "Хоёрдугаарт"],
+    ["a form of price stickiness", "үнийн хөшүүн байдлын нэг хэлбэрийг", 1],
+    ["is introduced", "нэвтрүүлнэ", 1],
+    ["by assuming that only a fraction of firms", "пүүсүүдийн зөвхөн нэг хэсэг нь … гэж үзэх замаар"],
+    ["can reset their prices", "үнээ шинэчилж чадна"],
+    ["in any given period.", "аливаа нэг үед"]
+   ],
+   "page": 52,
+   "mn": "Хоёрдугаарт, аливаа нэг үед пүүсүүдийн зөвхөн нэг хэсэг нь үнээ шинэчилж чадна гэж үзэх замаар үнийн хөшүүн байдлын нэг хэлбэрийг нэвтрүүлнэ."
+  },
+  {
+   "c": [
+    ["In other words,", "Өөрөөр хэлбэл"],
+    ["in every period", "үе бүрд"],
+    ["some firms keep their old prices,", "зарим пүүс хуучин үнээ хэвээр үлдээдэг", 1],
+    ["even when they want to change them.", "өөрчлөхийг хүссэн ч гэсэн"]
+   ],
+   "mn": "Өөрөөр хэлбэл, үе бүрд зарим пүүс өөрчлөхийг хүссэн ч хуучин үнээ хэвээр үлдээдэг."
+  },
+  {
+   "c": [
+    ["The household side of the model", "Загварын өрхийн тал", 1],
+    ["is almost the same as before.", "бараг өмнөхтэйгөө адил", 1]
+   ],
+   "p": 1,
+   "mn": "Загварын өрхийн тал бараг өмнөхтэйгөө адил."
+  },
+  {
+   "c": [
+    ["In addition to the consumption/savings and labor supply decisions", "Хэрэглээ/хадгаламж ба хөдөлмөрийн нийлүүлэлтийн шийдвэрээс гадна"],
+    ["already analyzed in chapter 2,", "2-р бүлэгт аль хэдийн шинжилсэн"],
+    ["the household", "өрх", 1],
+    ["now must decide", "одоо шийдэх ёстой", 1],
+    ["how to allocate its consumption expenditures", "хэрэглээний зардлаа хэрхэн хуваарилахаа", 1],
+    ["among the different goods.", "өөр өөр барааны хооронд"]
+   ],
+   "page": 53,
+   "mn": "2-р бүлэгт шинжилсэн хэрэглээ/хадгаламж ба хөдөлмөрийн нийлүүлэлтийн шийдвэрээс гадна өрх одоо хэрэглээний зардлаа өөр өөр барааны хооронд хэрхэн хуваарилахаа шийдэх ёстой."
+  },
+  {
+   "c": [
+    ["When the price of one good goes up,", "Нэг барааны үнэ өсөхөд"],
+    ["the household", "өрх", 1],
+    ["buys less of it", "түүнийг бага авч", 1],
+    ["and more of the others.", "бусдыг нь илүү авдаг", 1]
+   ],
+   "mn": "Нэг барааны үнэ өсөхөд өрх түүнийг бага, бусдыг нь илүү авдаг."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-g03-w01",
+   "phrase": "differentiated good",
+   "mn": "ялгаатай бараа",
+   "en_simple": "a product a little different from the others",
+   "in_quote": "differentiated good",
+   "s": 2
+  },
+  {
+   "id": "r-g03-w02",
+   "phrase": "take as given",
+   "mn": "өгөгдсөн гэж авах, нөлөөлж чадахгүй",
+   "en_simple": "to accept something you cannot change",
+   "in_quote": "taking the price as given",
+   "s": 2
+  },
+  {
+   "id": "r-g03-w03",
+   "phrase": "constraint",
+   "mn": "хязгаарлалт",
+   "en_simple": "a limit on what you can do",
+   "in_quote": "constraint",
+   "s": 2
+  },
+  {
+   "id": "r-g03-w04",
+   "phrase": "a fraction of",
+   "mn": "-ын нэг хэсэг",
+   "en_simple": "a part of the whole",
+   "in_quote": "a fraction of",
+   "s": 3
+  },
+  {
+   "id": "r-g03-w05",
+   "phrase": "reset",
+   "mn": "дахин тогтоох, шинэчлэх",
+   "en_simple": "to set again",
+   "in_quote": "reset",
+   "s": 3
+  },
+  {
+   "id": "r-g03-w06",
+   "phrase": "in other words",
+   "mn": "өөрөөр хэлбэл",
+   "en_simple": "said in a simpler way",
+   "in_quote": "In other words",
+   "s": 4
+  },
+  {
+   "id": "r-g03-w07",
+   "phrase": "in addition to",
+   "mn": "-аас гадна",
+   "en_simple": "as well as, plus",
+   "in_quote": "In addition to",
+   "s": 6
+  },
+  {
+   "id": "r-g03-w08",
+   "phrase": "allocate",
+   "mn": "хуваарилах",
+   "en_simple": "to divide and give to different uses",
+   "in_quote": "allocate",
+   "s": 6
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-g03-q01",
+   "q": "What does \"for which it sets the price\" describe?",
+   "q_mn": "«for which it sets the price» юуг тодорхойлж байна вэ?",
+   "opts": [
+    "the differentiated good",
+    "the goods market",
+    "the demand constraint",
+    "the household"
+   ],
+   "why_mn": "for which = for the good. Пүүс тэр бараандаа үнийг өөрөө тогтооно.",
+   "s": 2
+  },
+  {
+   "id": "r-g03-q02",
+   "q": "How does the book add imperfect competition?",
+   "q_mn": "Ном төгс бус өрсөлдөөнийг яаж оруулдаг вэ?",
+   "opts": [
+    "Each firm makes its own kind of good",
+    "There is only one firm in the economy",
+    "Households set all the prices",
+    "The government controls the prices"
+   ],
+   "why_mn": "«X is introduced by assuming that …» = X-ийг … гэж үзэх замаар оруулна. Galí-д маш олон гардаг хэлбэр.",
+   "s": 2
+  },
+  {
+   "id": "r-g03-q03",
+   "q": "In any given period, who can change prices?",
+   "q_mn": "Аливаа үед хэн үнээ өөрчилж чадах вэ?",
+   "opts": [
+    "Only some of the firms",
+    "All of the firms",
+    "None of the firms",
+    "Only the biggest firm"
+   ],
+   "why_mn": "«only a fraction of firms can reset their prices»: Calvo-гийн 1 − θ.",
+   "s": 3
+  },
+  {
+   "id": "r-g03-q04",
+   "q": "What is the household's new decision?",
+   "q_mn": "Өрхийн шинэ шийдвэр юу вэ?",
+   "opts": [
+    "How to divide spending among goods",
+    "How much to save",
+    "How much to work",
+    "Which firm to own"
+   ],
+   "why_mn": "Хадгаламж, хөдөлмөрийн шийдвэр 2-р бүлэгт байсан (already analyzed). Шинэ нь allocate … among the different goods.",
+   "s": 6
+  },
+  {
+   "id": "r-g03-q05",
+   "q": "If the price of one good rises, the household …",
+   "q_mn": "Нэг барааны үнэ өсвөл өрх …",
+   "opts": [
+    "buys less of that good",
+    "buys more of that good",
+    "stops buying all goods",
+    "works fewer hours"
+   ],
+   "why_mn": "Эрэлтийн муруйн санаа: C(i) нь P(i)/P-ээс урвуу хамаарна.",
+   "s": 7
+  }
+ ],
+ "build": [
+  3,
+  6,
+  7
+ ],
+ "type_words": [
+  3,
+  5,
+  7
+ ],
+ "summary": {
+  "ask_mn": "3-р бүлгийн загвар 2-р бүлгийнхээс юугаараа ялгаатай вэ? 2–3 өгүүлбэрээр бич.",
+  "use": [
+   "set their own prices",
+   "a fraction of",
+   "In addition"
+  ],
+  "model": "In chapter 3, firms set their own prices because their goods are different. Only a fraction of firms can change prices in each period. In addition, households must decide how to allocate their spending among many goods.",
+  "model_mn": "3-р бүлэгт бараа нь ялгаатай тул пүүсүүд үнээ өөрсдөө тогтооно. Үе бүрд пүүсүүдийн зөвхөн нэг хэсэг нь үнээ өөрчилж чадна. Үүнээс гадна өрхүүд зардлаа олон барааны хооронд хэрхэн хуваарилахаа шийднэ."
+ }
+}

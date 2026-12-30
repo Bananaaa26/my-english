@@ -1,0 +1,245 @@
+{
+ "id": "g01",
+ "type": "read",
+ "shelf": "gali",
+ "order": 1,
+ "level": 1,
+ "title": "Galí 1.1 · Why central bankers did not believe the RBC model",
+ "title_mn": "Төв банкныхан яагаад RBC загварт итгээгүй вэ",
+ "source": "Galí (2015), 1.1, p.1–4 · хялбаршуулсан дүгнэлт + номын жинхэнэ өгүүлбэр 📘",
+ "book": "Номынхоо 1–4-р хуудсыг нээгээд энэ санааг олж уншаарай.",
+ "intro_mn": "Эхлээд хялбар англиар санааг нь ойлго, дараа нь номын жинхэнэ өгүүлбэртэй (📘) тулгар. Ингэвэл номын хуудас айдас төрүүлэхээ болино.",
+ "sents": [
+  {
+   "c": [
+    ["For many years,", "Олон жилийн турш"],
+    ["macroeconomics", "макро эдийн засгийг", 1],
+    ["was led by", "тэргүүлж байв", 1],
+    ["Real Business Cycle theory.", "Бодит бизнесийн мөчлөгийн онол", 1]
+   ],
+   "mn": "Олон жилийн турш макро эдийн засгийг Бодит бизнесийн мөчлөгийн (RBC) онол тэргүүлж байв."
+  },
+  {
+   "c": [
+    ["This theory", "Энэ онол", 1],
+    ["says that", "хэлдэг", 1],
+    ["changes in technology", "технологийн өөрчлөлт", 1],
+    ["cause", "үүсгэдэг гэж", 1],
+    ["most booms and recessions.", "ихэнх өсөлт, уналтыг", 1]
+   ],
+   "mn": "Энэ онолоор ихэнх өсөлт, уналтыг технологийн өөрчлөлт үүсгэдэг."
+  },
+  {
+   "c": [
+    ["In an RBC model,", "RBC загварт"],
+    ["markets are perfect", "зах зээл төгс", 1],
+    ["and prices move freely.", "бөгөөд үнэ чөлөөтэй хөдөлдөг", 1]
+   ],
+   "mn": "RBC загварт зах зээл төгс бөгөөд үнэ чөлөөтэй хөдөлдөг."
+  },
+  {
+   "c": [
+    ["So a recession", "Тиймээс уналт", 1],
+    ["is not a mistake;", "алдаа биш", 1],
+    ["it is an efficient response", "энэ бол үр ашигтай хариу үйлдэл", 1],
+    ["of the economy.", "эдийн засгийн"]
+   ],
+   "mn": "Тиймээс уналт бол алдаа биш, эдийн засгийн үр ашигтай хариу үйлдэл юм."
+  },
+  {
+   "c": [
+    ["That view", "Тэр үзэл", 1],
+    ["had an important corollary:", "чухал мөрдлөгөөтэй байв", 1],
+    ["stabilization policies", "тогтворжуулах бодлого", 1],
+    ["may not be necessary or desirable,", "шаардлагагүй, хүсүүштэй ч биш байж болно", 1],
+    ["and they could even be counterproductive.", "тэр ч байтугай эсрэг үр дагавартай байж болно", 1]
+   ],
+   "page": 3,
+   "mn": "Тэр үзлээс чухал дүгнэлт гардаг: тогтворжуулах бодлого шаардлагагүй, хүсүүштэй ч биш байж болох бөгөөд тэр ч байтугай эсрэг үр дагавартай байж мэднэ."
+  },
+  {
+   "c": [
+    ["When economists added money to this model,", "Эдийн засагчид энэ загварт мөнгө нэмэхэд"],
+    ["monetary policy", "мөнгөний бодлого", 1],
+    ["had almost no effect", "бараг нөлөөгүй байв", 1],
+    ["on output or jobs.", "үйлдвэрлэл, ажлын байранд"]
+   ],
+   "p": 1,
+   "mn": "Эдийн засагчид энэ загварт мөнгө нэмэхэд мөнгөний бодлого үйлдвэрлэл, ажлын байранд бараг нөлөөгүй гарчээ."
+  },
+  {
+   "c": [
+    ["That finding", "Тэр үр дүн", 1],
+    ["is at odds with", "зөрчилддөг", 1],
+    ["the widely held belief", "өргөн тархсан итгэл үнэмшилтэй", 1],
+    ["(certainly among central bankers)", "(төв банкныхны дунд бол лавтай)"],
+    ["in the power of that policy", "тэр бодлогын хүчинд итгэх"],
+    ["to influence output and employment developments,", "үйлдвэрлэл, ажил эрхлэлтийн өөрчлөлтөд нөлөөлөх"],
+    ["at least in the short run.", "ядаж богино хугацаанд"]
+   ],
+   "page": 4,
+   "mn": "Тэр үр дүн нь бодлого ядаж богино хугацаанд үйлдвэрлэл, ажил эрхлэлтэд нөлөөлж чадна гэсэн өргөн тархсан (төв банкныхны дунд бол лавтай) итгэл үнэмшилтэй зөрчилддөг."
+  },
+  {
+   "c": [
+    ["This conflict", "Энэ зөрчил", 1],
+    ["is the starting point", "эхлэх цэг нь юм", 1],
+    ["of the New Keynesian model.", "Шинэ Кейнсийн загварын"]
+   ],
+   "mn": "Энэ зөрчлөөс Шинэ Кейнсийн загвар эхэлдэг."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-g01-w01",
+   "phrase": "recession",
+   "mn": "эдийн засгийн уналт",
+   "en_simple": "a time when the economy gets smaller",
+   "in_quote": "recessions",
+   "s": 1
+  },
+  {
+   "id": "r-g01-w02",
+   "phrase": "efficient",
+   "mn": "үр ашигтай",
+   "en_simple": "with no waste; as good as possible",
+   "in_quote": "efficient",
+   "s": 3
+  },
+  {
+   "id": "r-g01-w03",
+   "phrase": "corollary",
+   "mn": "мөрдлөгөө, дагаж гарах дүгнэлт",
+   "en_simple": "a result that follows from an idea",
+   "in_quote": "corollary",
+   "s": 4
+  },
+  {
+   "id": "r-g01-w04",
+   "phrase": "desirable",
+   "mn": "хүсүүштэй",
+   "en_simple": "good to have or do",
+   "in_quote": "desirable",
+   "s": 4
+  },
+  {
+   "id": "r-g01-w05",
+   "phrase": "counterproductive",
+   "mn": "эсрэг үр дагавартай",
+   "en_simple": "giving the opposite of what you want",
+   "in_quote": "counterproductive",
+   "s": 4
+  },
+  {
+   "id": "r-g01-w06",
+   "phrase": "at odds with",
+   "mn": "-тай зөрчилдөх",
+   "en_simple": "not agreeing with something",
+   "in_quote": "at odds with",
+   "s": 6
+  },
+  {
+   "id": "r-g01-w07",
+   "phrase": "widely held",
+   "mn": "өргөн тархсан (үзэл)",
+   "en_simple": "believed by many people",
+   "in_quote": "widely held",
+   "s": 6
+  },
+  {
+   "id": "r-g01-w08",
+   "phrase": "in the short run",
+   "mn": "богино хугацаанд",
+   "en_simple": "for a short period, not forever",
+   "in_quote": "in the short run",
+   "s": 6
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-g01-q01",
+   "q": "In RBC theory, what causes most recessions?",
+   "q_mn": "RBC онолоор ихэнх уналт юунаас болдог вэ?",
+   "opts": [
+    "Changes in technology",
+    "Mistakes of central banks",
+    "Sticky prices",
+    "Too much money"
+   ],
+   "why_mn": "«changes in technology cause most booms and recessions».",
+   "s": 1
+  },
+  {
+   "id": "r-g01-q02",
+   "q": "Why does RBC theory not need stabilization policy?",
+   "q_mn": "RBC онолд тогтворжуулах бодлого яагаад хэрэггүй вэ?",
+   "opts": [
+    "The recession is already an efficient response",
+    "The government has no money",
+    "Policy always works too slowly",
+    "Prices never change"
+   ],
+   "why_mn": "Уналт нь үр ашигтай хариу юм бол засах зүйл байхгүй. Засах гэвэл counterproductive.",
+   "s": 3
+  },
+  {
+   "id": "r-g01-q03",
+   "q": "\"That finding\" in sentence 7 refers to …",
+   "q_mn": "7-р өгүүлбэрийн «That finding» юуг зааж байна вэ?",
+   "opts": [
+    "money has almost no effect on output",
+    "recessions are very long",
+    "central bankers are right",
+    "technology is slow"
+   ],
+   "why_mn": "That / this + нэр үг = өмнөх өгүүлбэрийн санаа. Унших үедээ заавал буцаж нэг хар.",
+   "s": 5
+  },
+  {
+   "id": "r-g01-q04",
+   "q": "\"At odds with\" means …",
+   "q_mn": "«At odds with» гэдэг нь …",
+   "opts": [
+    "does not agree with",
+    "is the same as",
+    "is a result of",
+    "is close to"
+   ],
+   "why_mn": "Санаа хоорондын зөрчлийг хэлэх академик хэллэг.",
+   "s": 6
+  },
+  {
+   "id": "r-g01-q05",
+   "q": "What do most central bankers believe?",
+   "q_mn": "Төв банкныхны ихэнх нь юунд итгэдэг вэ?",
+   "opts": [
+    "Policy can affect output in the short run",
+    "Policy can never affect output",
+    "Policy affects output only in the long run",
+    "Technology is not important"
+   ],
+   "why_mn": "«the power of that policy to influence output …, at least in the short run».",
+   "s": 6
+  }
+ ],
+ "build": [
+  3,
+  5,
+  6
+ ],
+ "type_words": [
+  0,
+  5,
+  7
+ ],
+ "summary": {
+  "ask_mn": "RBC онол ба төв банкныхны үзэл юугаараа зөрдөг вэ? 2–3 өгүүлбэрээр бич.",
+  "use": [
+   "RBC",
+   "central bankers",
+   "in the short run"
+  ],
+  "model": "In RBC theory, monetary policy has almost no effect on output. Central bankers disagree. They believe that policy can influence output and jobs in the short run.",
+  "model_mn": "RBC онолд мөнгөний бодлого үйлдвэрлэлд бараг нөлөөгүй. Төв банкныхан үүнтэй санал нийлдэггүй. Тэд бодлого богино хугацаанд үйлдвэрлэл, ажлын байранд нөлөөлж чадна гэж үздэг."
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "id": "p02",
+ "type": "read",
+ "shelf": "paper",
+ "order": 2,
+ "level": 3,
+ "title": "When productivity booms, do interest rates rise?",
+ "title_mn": "Бүтээмж огцом өсөхөд хүү өсдөг үү?",
+ "source": "FEDS Notes · 2026-11-20 · оршлоос",
+ "url": "https://www.federalreserve.gov/econres/notes/feds-notes/when-productivity-booms-do-interest-rates-rise-20261120.html",
+ "intro_mn": "Эхлээд «стандарт онол юу гэдэг вэ», дараа нь «бид эсрэгийг нь олсон». «Contrary to …» гэдэг үгийг харвал анхаарлаа төвлөрүүл: paper-ийн гол шинэ санаа тэнд байна. r* бол Galí-ийн natural rate-тэй ойролцоо ойлголт.",
+ "sents": [
+  {
+   "c": [
+    ["Long-term interest rates", "Урт хугацааны хүү", 1],
+    ["have risen sharply", "огцом өссөн", 1],
+    ["since the COVID period.", "КОВИД-ын үеэс хойш"]
+   ],
+   "mn": "КОВИД-ын үеэс хойш урт хугацааны хүү огцом өссөн."
+  },
+  {
+   "c": [
+    ["Concurrently,", "Үүнтэй зэрэгцэн"],
+    ["advances in artificial intelligence (AI)", "хиймэл оюуны дэвшил", 1],
+    ["have raised the prospect", "магадлалыг бий болгосон", 1],
+    ["of a sustained increase in productivity growth.", "бүтээмжийн өсөлт тогтвортой нэмэгдэх"]
+   ],
+   "mn": "Үүнтэй зэрэгцэн хиймэл оюуны дэвшил бүтээмжийн өсөлт тогтвортой нэмэгдэж болох төлөвийг бий болгосон."
+  },
+  {
+   "c": [
+    ["As many observers have noted,", "Олон ажиглагчийн тэмдэглэснээр"],
+    ["standard macroeconomic theory", "стандарт макро эдийн засгийн онол", 1],
+    ["predicts that", "таамагладаг", 1],
+    ["expectations of faster productivity growth", "бүтээмж илүү хурдан өснө гэсэн хүлээлт", 1],
+    ["should push interest rates higher.", "хүүг өсгөх ёстой гэж", 1]
+   ],
+   "mn": "Олон ажиглагчийн тэмдэглэснээр, бүтээмж илүү хурдан өснө гэсэн хүлээлт хүүг өсгөх ёстой гэж стандарт макро онол таамагладаг."
+  },
+  {
+   "c": [
+    ["Expecting higher future incomes,", "Ирээдүйд орлого өснө гэж хүлээсэн учраас"],
+    ["households", "өрхүүд", 1],
+    ["may boost current spending", "одоогийн зарцуулалтаа нэмж", 1],
+    ["and reduce their saving rate.", "хадгаламжийн хувиа бууруулж магадгүй", 1]
+   ],
+   "mn": "Ирээдүйн орлого өснө гэж хүлээсэн өрхүүд одоогийн зарцуулалтаа нэмж, хадгаламжийн хувиа бууруулж магадгүй."
+  },
+  {
+   "c": [
+    ["Simultaneously,", "Үүний зэрэгцээ"],
+    ["firms", "пүүсүүд", 1],
+    ["anticipating higher returns on capital", "капиталын өгөөж өснө гэж хүлээж буй"],
+    ["may front-load investment.", "хөрөнгө оруулалтаа урагшлуулж эрт хийж магадгүй", 1]
+   ],
+   "mn": "Үүний зэрэгцээ капиталын өгөөж өснө гэж хүлээж буй пүүсүүд хөрөнгө оруулалтаа урагшлуулж эрт хийж магадгүй."
+  },
+  {
+   "c": [
+    ["Together,", "Хамтдаа"],
+    ["the combination", "хослол нь", 1],
+    ["of lower saving supply and higher investment demand", "хадгаламжийн нийлүүлэлт буурч, хөрөнгө оруулалтын эрэлт өссөн"],
+    ["should exert upward pressure", "өсөх дарамт үзүүлэх ёстой", 1],
+    ["on interest rates.", "хүүд"]
+   ],
+   "mn": "Хадгаламжийн нийлүүлэлт буурч, хөрөнгө оруулалтын эрэлт өсөх нь хамтдаа хүүг өсгөх дарамт үзүүлэх ёстой."
+  },
+  {
+   "c": [
+    ["Contrary to standard theory,", "Стандарт онолоос эсрэгээр"],
+    ["we find that", "бид олж тогтоов", 1],
+    ["shocks", "цочролууд", 1],
+    ["that lead to a persistent increase in total factor productivity (TFP) growth,", "нийт хүчин зүйлийн бүтээмжийн өсөлтийг удаан хугацаанд нэмэгдүүлдэг"],
+    ["and that are foreseen by the public,", "мөн олон нийт урьдчилан мэдсэн"],
+    ["result in declines", "бууралтад хүргэдэг", 1],
+    ["in both the 10-year Treasury yield", "10 жилийн засгийн газрын бондын өгөөж"],
+    ["and the expected real short rate 5-to-10 years ahead—a common measure of r*,", "ба 5–10 жилийн дараах хүлээгдэж буй бодит богино хүү (r*-ийн түгээмэл хэмжүүр) хоёулангийнх нь"],
+    ["the long-run equilibrium level of the real federal funds rate (see Figure 1).", "r* = холбооны сангийн бодит хүүгийн урт хугацааны тэнцвэрт түвшин"]
+   ],
+   "p": 1,
+   "mn": "Стандарт онолоос эсрэгээр, бүтээмжийн (TFP) өсөлтийг удаан хугацаанд нэмэгдүүлдэг бөгөөд олон нийт урьдчилан мэдсэн цочрол нь 10 жилийн бондын өгөөж болон 5–10 жилийн дараах хүлээгдэж буй бодит богино хүү (r*-ийн түгээмэл хэмжүүр) хоёуланг бууруулдаг гэж бид олж тогтоов."
+  },
+  {
+   "c": [
+    ["It follows that,", "Эндээс дүгнэвэл"],
+    ["from the model's point of view,", "загварын үүднээс"],
+    ["the recent rise in interest rates", "хүүгийн саяхны өсөлтийг", 1],
+    ["cannot be explained", "тайлбарлаж болохгүй", 1],
+    ["by anticipated higher productivity growth.", "хүлээгдэж буй бүтээмжийн өндөр өсөлтөөр"]
+   ],
+   "mn": "Эндээс дүгнэвэл, загварын үүднээс хүүгийн саяхны өсөлтийг бүтээмж хурдан өснө гэсэн хүлээлтээр тайлбарлаж болохгүй."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p02-w01",
+   "phrase": "sharply",
+   "mn": "огцом",
+   "en_simple": "quickly and by a large amount",
+   "in_quote": "sharply",
+   "s": 0
+  },
+  {
+   "id": "r-p02-w02",
+   "phrase": "concurrently",
+   "mn": "зэрэгцэн, нэгэн зэрэг",
+   "en_simple": "at the same time",
+   "in_quote": "Concurrently",
+   "s": 1
+  },
+  {
+   "id": "r-p02-w03",
+   "phrase": "prospect",
+   "mn": "боломж, төлөв",
+   "en_simple": "the chance that something will happen",
+   "in_quote": "prospect",
+   "s": 1
+  },
+  {
+   "id": "r-p02-w04",
+   "phrase": "boost",
+   "mn": "нэмэгдүүлэх",
+   "en_simple": "to make something increase",
+   "in_quote": "boost",
+   "s": 3
+  },
+  {
+   "id": "r-p02-w05",
+   "phrase": "anticipate",
+   "mn": "урьдчилан хүлээх",
+   "en_simple": "to expect something before it happens",
+   "in_quote": "anticipating",
+   "s": 4
+  },
+  {
+   "id": "r-p02-w06",
+   "phrase": "front-load",
+   "mn": "урагшлуулж эрт хийх",
+   "en_simple": "to do most of something at the beginning",
+   "in_quote": "front-load",
+   "s": 4
+  },
+  {
+   "id": "r-p02-w07",
+   "phrase": "contrary to",
+   "mn": "-аас эсрэгээр",
+   "en_simple": "opposite to",
+   "in_quote": "Contrary to",
+   "s": 6
+  },
+  {
+   "id": "r-p02-w08",
+   "phrase": "it follows that",
+   "mn": "эндээс дүгнэвэл",
+   "en_simple": "the logical result is that",
+   "in_quote": "It follows that",
+   "s": 7
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p02-q01",
+   "q": "What does standard theory say?",
+   "q_mn": "Стандарт онол юу гэдэг вэ?",
+   "opts": [
+    "Expected faster productivity growth pushes rates up",
+    "Expected faster productivity growth pushes rates down",
+    "Productivity and rates are never linked",
+    "Rates decide how fast productivity grows"
+   ],
+   "why_mn": "«predicts that expectations of faster productivity growth should push interest rates higher».",
+   "s": 2
+  },
+  {
+   "id": "r-p02-q02",
+   "q": "In the theory, why do households save less?",
+   "q_mn": "Онолоор өрхүүд яагаад бага хадгалдаг вэ?",
+   "opts": [
+    "They expect to be richer in the future",
+    "They have lost their jobs",
+    "Interest rates are zero",
+    "Firms ask them to spend"
+   ],
+   "why_mn": "«Expecting higher future incomes, households …»: -ing-ээр эхэлсэн хэсэг шалтгааныг хэлж байна. Euler тэгшитгэлийн санаа.",
+   "s": 3
+  },
+  {
+   "id": "r-p02-q03",
+   "q": "What do the authors find?",
+   "q_mn": "Зохиогчид юу олсон бэ?",
+   "opts": [
+    "Long-term yields fall after such shocks",
+    "Long-term yields rise after such shocks",
+    "Yields do not react at all",
+    "Only short-term rates matter"
+   ],
+   "why_mn": "«Contrary to standard theory … result in declines in …». Шууд онолын эсрэг.",
+   "s": 6
+  },
+  {
+   "id": "r-p02-q04",
+   "q": "In sentence 7, what is the main verb of \"shocks\"?",
+   "q_mn": "7-р өгүүлбэрт «shocks»-ийн гол үйл үг аль вэ?",
+   "opts": [
+    "result in",
+    "lead to",
+    "are foreseen",
+    "find"
+   ],
+   "why_mn": "«that lead to …, and that are foreseen …» хоёр нь зөвхөн shocks-ийг тодорхойлно. Тэднийг алгасвал: shocks … result in declines.",
+   "s": 6
+  },
+  {
+   "id": "r-p02-q05",
+   "q": "Can AI optimism explain the recent rise in rates, in this model?",
+   "q_mn": "Энэ загвараар хиймэл оюуны өөдрөг хүлээлт хүүгийн саяхны өсөлтийг тайлбарлах уу?",
+   "opts": [
+    "No, it would make rates fall",
+    "Yes, it is the main reason",
+    "Yes, but only for short rates",
+    "The authors do not discuss it"
+   ],
+   "why_mn": "«It follows that … cannot be explained by anticipated higher productivity growth».",
+   "s": 7
+  }
+ ],
+ "build": [
+  2,
+  3,
+  7
+ ],
+ "type_words": [
+  2,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Онол юу гэдэг, зохиогчид юу олсныг «However»-оор холбож 2–3 өгүүлбэр бич.",
+  "use": [
+   "theory predicts",
+   "However",
+   "find"
+  ],
+  "model": "Standard theory predicts that faster productivity growth raises interest rates. However, the authors find the opposite: long-term rates fall. So expected productivity growth cannot explain the recent rise in rates.",
+  "model_mn": "Стандарт онол бүтээмжийн хурдан өсөлт хүүг өсгөнө гэж таамагладаг. Гэвч зохиогчид эсрэгийг нь олжээ: урт хугацааны хүү буурдаг. Тиймээс бүтээмжийн хүлээлтээр хүүгийн саяхны өсөлтийг тайлбарлаж болохгүй."
+ }
+}

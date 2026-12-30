@@ -1,0 +1,244 @@
+{
+ "id": "g02",
+ "type": "read",
+ "shelf": "gali",
+ "order": 2,
+ "level": 2,
+ "title": "Galí 1.2 · What is new in the New Keynesian model",
+ "title_mn": "Шинэ Кейнсийн загварт юу нь шинэ вэ",
+ "source": "Galí (2015), 1.2, p.5–10 · хялбаршуулсан дүгнэлт + номын жинхэнэ өгүүлбэр 📘",
+ "book": "Номынхоо 5–6 ба 10-р хуудсыг нээгээд 📘 өгүүлбэрүүдийг олоорой.",
+ "intro_mn": "Хоёр шинэ таамаглалаас бүх зүйл урган гарна: пүүс үнээ өөрөө тогтоодог, гэхдээ хүссэн үедээ өөрчилж чаддаггүй. Шалтгаан → үр дагаврын холбоос үгсийг ажиглаарай (so, because, as a result).",
+ "sents": [
+  {
+   "c": [
+    ["The New Keynesian model", "Шинэ Кейнсийн загвар", 1],
+    ["keeps the basic structure", "үндсэн бүтцийг хэвээр үлдээдэг", 1],
+    ["of the RBC model,", "RBC загварын"],
+    ["but it adds two important assumptions.", "гэхдээ хоёр чухал таамаглал нэмдэг", 1]
+   ],
+   "mn": "Шинэ Кейнсийн загвар RBC загварын үндсэн бүтцийг хэвээр үлдээж, хоёр чухал таамаглал нэмдэг."
+  },
+  {
+   "c": [
+    ["First,", "Нэгдүгээрт"],
+    ["firms have some market power,", "пүүсүүд зах зээлийн тодорхой хүчтэй", 1],
+    ["so they choose their own prices.", "тиймээс үнээ өөрсдөө сонгодог", 1]
+   ],
+   "mn": "Нэгдүгээрт, пүүсүүд зах зээлийн тодорхой хүчтэй тул үнээ өөрсдөө сонгодог."
+  },
+  {
+   "c": [
+    ["Second,", "Хоёрдугаарт"],
+    ["firms", "пүүсүүд", 1],
+    ["cannot change their prices", "үнээ өөрчилж чаддаггүй", 1],
+    ["whenever they want.", "хүссэн үедээ"]
+   ],
+   "mn": "Хоёрдугаарт, пүүсүүд хүссэн үедээ үнээ өөрчилж чаддаггүй."
+  },
+  {
+   "c": [
+    ["Because prices are sticky,", "Үнэ хөшүүн учраас"],
+    ["a change in the nominal interest rate", "нэрлэсэн хүүгийн өөрчлөлт", 1],
+    ["also changes the real interest rate.", "бодит хүүг ч өөрчилдөг", 1]
+   ],
+   "mn": "Үнэ хөшүүн учраас нэрлэсэн хүүгийн өөрчлөлт бодит хүүг ч өөрчилдөг."
+  },
+  {
+   "c": [
+    ["As a result,", "Үүний үр дүнд"],
+    ["households and firms", "өрх, пүүсүүд", 1],
+    ["change their spending,", "зарцуулалтаа өөрчилж", 1],
+    ["and output moves.", "үйлдвэрлэл хөдөлдөг", 1]
+   ],
+   "mn": "Үүний үр дүнд өрх, пүүсүүд зарцуулалтаа өөрчилж, үйлдвэрлэл хөдөлдөг."
+  },
+  {
+   "c": [
+    ["In the long run, however,", "Гэвч урт хугацаанд"],
+    ["all prices and wages adjust,", "бүх үнэ, цалин тохирч өөрчлөгдөөд", 1],
+    ["and the economy reverts back", "эдийн засаг буцаж очдог", 1],
+    ["to its natural equilibrium,", "байгалийн тэнцвэртээ"],
+    ["that is, the equilibrium", "өөрөөр хэлбэл, тэр тэнцвэр нь"],
+    ["that would prevail", "тогтох байсан"],
+    ["in the absence of nominal rigidities.", "нэрлэсэн хөшүүн байдал байхгүй үед"]
+   ],
+   "page": 6,
+   "mn": "Гэвч урт хугацаанд бүх үнэ, цалин тохирч, эдийн засаг байгалийн тэнцвэртээ, өөрөөр хэлбэл нэрлэсэн хөшүүн байдал байгаагүй бол тогтох байсан тэнцвэртээ буцаж очдог."
+  },
+  {
+   "c": [
+    ["Economists", "Эдийн засагчид", 1],
+    ["also look for evidence", "бас нотолгоо хайдаг", 1],
+    ["in the data:", "өгөгдлөөс"],
+    ["after a policy tightening,", "бодлого чангарсны дараа"],
+    ["prices respond very slowly.", "үнэ маш удаан хариу үзүүлдэг", 1]
+   ],
+   "p": 1,
+   "mn": "Эдийн засагчид өгөгдлөөс ч нотолгоо хайдаг: бодлого чангарсны дараа үнэ маш удаан хариу үзүүлдэг."
+  },
+  {
+   "c": [
+    ["That estimated sluggish response", "Тэр үнэлэгдсэн удаан хариу үйлдэл", 1],
+    ["of prices to the policy tightening", "бодлогын чангаралтад үнийн үзүүлэх"],
+    ["is generally interpreted as", "ерөнхийдөө … гэж тайлбарладаг", 1],
+    ["evidence of substantial price rigidities.", "үнийн ихээхэн хөшүүн байдлын нотолгоо", 1]
+   ],
+   "page": 10,
+   "mn": "Бодлогын чангаралтад үнийн үзүүлэх тэр удаан хариу үйлдлийг ерөнхийдөө үнийн ихээхэн хөшүүн байдлын нотолгоо гэж тайлбарладаг."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-g02-w01",
+   "phrase": "assumption",
+   "mn": "таамаглал",
+   "en_simple": "something a model takes as true",
+   "in_quote": "assumptions",
+   "s": 0
+  },
+  {
+   "id": "r-g02-w02",
+   "phrase": "sticky",
+   "mn": "хөшүүн (үнэ, цалин)",
+   "en_simple": "slow to change",
+   "in_quote": "sticky",
+   "s": 3
+  },
+  {
+   "id": "r-g02-w03",
+   "phrase": "as a result",
+   "mn": "үүний үр дүнд",
+   "en_simple": "because of this",
+   "in_quote": "As a result",
+   "s": 4
+  },
+  {
+   "id": "r-g02-w04",
+   "phrase": "revert back to",
+   "mn": "буцаж хуучин байдалдаа орох",
+   "en_simple": "to return to an earlier state",
+   "in_quote": "reverts back to",
+   "s": 5
+  },
+  {
+   "id": "r-g02-w05",
+   "phrase": "prevail",
+   "mn": "тогтох, ноёрхох",
+   "en_simple": "to exist or be the normal situation",
+   "in_quote": "prevail",
+   "s": 5
+  },
+  {
+   "id": "r-g02-w06",
+   "phrase": "in the absence of",
+   "mn": "… байхгүй үед",
+   "en_simple": "without",
+   "in_quote": "in the absence of",
+   "s": 5
+  },
+  {
+   "id": "r-g02-w07",
+   "phrase": "tightening",
+   "mn": "(бодлогын) чангаралт",
+   "en_simple": "making policy stricter, for example higher rates",
+   "in_quote": "tightening",
+   "s": 6
+  },
+  {
+   "id": "r-g02-w08",
+   "phrase": "sluggish",
+   "mn": "удаан, залхуу",
+   "en_simple": "slower than normal",
+   "in_quote": "sluggish",
+   "s": 7
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-g02-q01",
+   "q": "What are the two new assumptions?",
+   "q_mn": "Хоёр шинэ таамаглал юу вэ?",
+   "opts": [
+    "Firms set prices, and prices are sticky",
+    "Prices are free, and markets are perfect",
+    "Money is neutral, and wages are flexible",
+    "Technology is fixed, and firms are equal"
+   ],
+   "why_mn": "First … Second … гэсэн дараалал. Томьёолол: monopolistic competition + nominal rigidities.",
+   "s": 1
+  },
+  {
+   "id": "r-g02-q02",
+   "q": "Why does policy affect output in this model?",
+   "q_mn": "Энэ загварт бодлого яагаад үйлдвэрлэлд нөлөөлдөг вэ?",
+   "opts": [
+    "Because it changes the real interest rate",
+    "Because it changes technology",
+    "Because it makes prices perfect",
+    "Because firms have no market power"
+   ],
+   "why_mn": "Гинж: үнэ хөшүүн → i өөрчлөгдвөл r өөрчлөгдөнө → зарцуулалт → үйлдвэрлэл.",
+   "s": 3
+  },
+  {
+   "id": "r-g02-q03",
+   "q": "What happens in the long run?",
+   "q_mn": "Урт хугацаанд юу болдог вэ?",
+   "opts": [
+    "The economy returns to its natural equilibrium",
+    "Output keeps growing because of money",
+    "Prices stay fixed forever",
+    "The real interest rate becomes zero"
+   ],
+   "why_mn": "«reverts back to its natural equilibrium». however = богино хугацаанаас ялгаатай гэдгийг хэлж байна.",
+   "s": 5
+  },
+  {
+   "id": "r-g02-q04",
+   "q": "What does \"that is\" do in sentence 6?",
+   "q_mn": "6-р өгүүлбэрт «that is» ямар үүрэгтэй вэ?",
+   "opts": [
+    "It explains the same idea in other words",
+    "It gives an opposite idea",
+    "It asks a question",
+    "It starts a new topic"
+   ],
+   "why_mn": "that is, = «өөрөөр хэлбэл». Дараа нь тодорхойлолт гарна.",
+   "s": 5
+  },
+  {
+   "id": "r-g02-q05",
+   "q": "What do slow price changes after tightening show?",
+   "q_mn": "Чангаралтын дараа үнэ удаан өөрчлөгдөх нь юуг харуулдаг вэ?",
+   "opts": [
+    "Prices are rigid",
+    "Policy has no power",
+    "Prices are flexible",
+    "The data is wrong"
+   ],
+   "why_mn": "«evidence of substantial price rigidities».",
+   "s": 7
+  }
+ ],
+ "build": [
+  3,
+  4,
+  7
+ ],
+ "type_words": [
+  1,
+  5,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Мөнгөний бодлого богино хугацаанд яагаад нөлөөтэйг дарааллаар нь 2–3 өгүүлбэрээр тайлбарла.",
+  "use": [
+   "sticky",
+   "real interest rate",
+   "As a result"
+  ],
+  "model": "Prices are sticky, so a higher nominal rate raises the real interest rate. As a result, households and firms spend less, and output falls. In the long run, prices adjust and output returns to its natural level.",
+  "model_mn": "Үнэ хөшүүн тул нэрлэсэн хүү өсөхөд бодит хүү өснө. Үүний үр дүнд өрх, пүүсүүд бага зарцуулж, үйлдвэрлэл буурна. Урт хугацаанд үнэ тохирч, үйлдвэрлэл байгалийн түвшиндээ буцна."
+ }
+}

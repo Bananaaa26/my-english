@@ -6,6 +6,7 @@ the profile name must be English letters A–Z). Hosted on GitHub Pages. Pure HT
 
 ## Principles (follow in every decision)
 1. Only 3 sources: **Friends**, **Galí (2015)**, **lectures**. Never add outside material.
+   Exception since 2026-12-30: 📖 Унших also uses real news and papers, because the user asked to learn to read them (see “Reading texts”).
 2. One app, one item bank; everything learned is reviewed with spaced repetition.
 3. A session is 5–10 minutes (`SESSION_MAX = 15` questions).
 4. All 4 skills (listen, speak, read, write) use the same vocabulary.
@@ -67,6 +68,10 @@ js/speak.js    🎙️ "Дуудлага" = «Хэлэх» of a Friends episode 
                The colours and the picture were removed in v1.10.0 (the user did not understand them) and asked back in v1.11.0 WITH
                explanations. In v1.12.0 the user asked for pronunciation tricks (come and help → come 'n help «камэн хэлп») INSTEAD of the colour
                legend: do not bring the legend back into the line card; the colours are explained on #/speak only.
+js/read.js     📖 "Унших" #/read (shelves ☀️ news · 📄 paper · 📘 Galí), #/reader/<id> = level 2 of a text: one sentence per screen (the one before it
+               in grey), 🔍 Задлах = chunks in English order with the core in bold, tap = Mongolian of that chunk; 🇲🇳, 🔊 only on tap; then the
+               whole text against the clock (words/min) + self-rating, +10 XP once per text per day. Q.choice / Q.chunks / Q.summary.
+               Its words are reviewed by their own button on #/read, never in the daily Friends review, and do not use up `newPerDay`.
 js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules, #/sounds, #/talks, #/talk/<id>, #/speak)
                #/rules (viewRules in views.js) explains XP/levels/goal/rank; opened by tapping the header level bar.
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
@@ -174,6 +179,21 @@ order so the order game works; `key` without brackets or a lone X/Y — it is sp
 "Түгээмэл алдаа", a few true ones). Write everything in your own short words; never paste long passages from the notes or slides.
 Levels: Lv1 terms (meaning) · Lv2 cards (explain) · Lv3 order + true/false. Audio: term, example, key (Ava).
 
+**Reading texts (📖 Унших, v1.17.0)** `data/read/<n|p|g><nn>.json`, unit key `read/n01`, 4–9 sentences, 80–170 words:
+```json
+{"id":"n01","type":"read","shelf":"news|paper|gali","order":1,"level":1,"title","title_mn","source","url"?,"book"?,"intro_mn":"what to notice",
+ "sents":[{"c":[["chunk","mn",1]],"mn":"whole sentence","p":1,"page":4}],
+ "words":[{"id":"r-n01-w01","phrase","mn","en_simple","in_quote","s":0}],
+ "questions":[{"id":"r-n01-q01","q","q_mn","opts":["the right one FIRST", "…3 more"],"why_mn","s":0}],
+ "build":[2,4,7],"type_words":[1,5,6],"summary":{"ask_mn","use":["word"],"model","model_mn"}}
+```
+`1` in a chunk = core (who + did what); chunks joined by a space = the sentence; `p` = new paragraph; `page` = real Galí sentence (📘); `s`, `build`,
+`type_words` count from 0. 8 words, 5 questions (at least one about a linking word or what “this/that/which” refers to, one inference), 3 + 3 + 1 writing tasks.
+Copyright: whole real texts only from the public domain (federalreserve.gov: statements, Beige Book, FEDS Notes; name the source, link it). Never paste
+newspaper articles or journal papers. Galí = own easy sentences + 2–3 short quotes. Real texts are checked word for word against `sources/read/<id>.txt`
+(gitignored; save the page text there first). Never write invented news: an invented example must say so.
+**"Унших нэм: [сэдэв / линк]"** → text → JSON → check_data → build_index → make_audio → commit & push.
+
 ## Content commands (the user says these in Mongolian)
 The app has pickers for every Friends episode (S1–S10, 236; `FRIENDS_SEASONS` in views.js) and every Galí
 section (`data/gali/toc.json`). Tapping a unit that has no data shows the exact command to copy, e.g.
@@ -198,7 +218,7 @@ Selection rules:
 - Validate JSON (`python -m json.tool file`) and check `in_quote`/`blank` occur in their sentence.
 
 ## Progress state (localStorage "fge_v1")
-`{settings:{theme,goalXp,reviewMax,newPerDay,sound,rank,autoplay,talkRate,speakRate}, cloud:{code,at}, talks, talkLast, speak:{lineKey:{r,best,n,day}}, speakPos:{set:i}, speakLast:'<set>|<i>', runs:{"<unit>:<lv>":{i,q,bad,asked,ok,n,xp,max}}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal,rev}}, lessons:{"<unit>:<lv>":{best,done,date,n}}, fav, layered, couple, listenLevel, writings}`.
+`{reads:{<text id>:{pos,runs:[[date,wpm,rating]],text,day}}, settings:{theme,goalXp,reviewMax,newPerDay,sound,rank,autoplay,talkRate,speakRate}, cloud:{code,at}, talks, talkLast, speak:{lineKey:{r,best,n,day}}, speakPos:{set:i}, speakLast:'<set>|<i>', runs:{"<unit>:<lv>":{i,q,bad,asked,ok,n,xp,max}}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal,rev}}, lessons:{"<unit>:<lv>":{best,done,date,n}}, fav, layered, couple, listenLevel, writings}`.
 Add new fields with defaults in `defaultState()` — `State.merge` fills them for old saves. Never rename item ids.
 Adding content never deletes progress (it is keyed by item id). Safety: `fge_v1_prev` = copy from the first save of
 each day, used if the main save is unreadable; `navigator.storage.persist()`; automatic server backup with a recovery code (cloud.js);
@@ -242,6 +262,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] v1.15.1 (2026-12-30): daily review also from S05E21–E24
 - [x] v1.16.0 (2026-12-30): S01 (27 items, long talks) and S06 (talks) brought to the full set of S03E16–E25; both in the daily review.
       Only S05E01–E18 still has 12 items and no talks; S03E01–E15 and S02, S04 are not made
+- [x] v1.17.0 (2026-12-30): 📖 Унших, first version: 3 news, 3 paper, 3 Galí texts; reading + writing in one path of 4 levels
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

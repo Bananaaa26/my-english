@@ -1,0 +1,221 @@
+{
+ "id": "p01",
+ "type": "read",
+ "shelf": "paper",
+ "order": 1,
+ "level": 2,
+ "title": "Cushion, Not Spree? Stock Market Wealth and Household Spending",
+ "title_mn": "Дэр үү, үрэлгэн үү? Хөрөнгийн зах зээлийн баялаг ба өрхийн зарцуулалт",
+ "source": "FEDS Notes · 2026-12-23 · эхний догол мөр + гол үр дүнгээс",
+ "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html",
+ "intro_mn": "Paper-ийн эхлэл бараг үргэлж нэг хэлбэртэй: (1) яагаад чухал → (2) юу асууж байна → (3) юу олсон. Энэ гурвыг олж чадвал paper-ийн 80 хувийг ойлголоо гэсэн үг.",
+ "sents": [
+  {
+   "c": [
+    ["The recent resilience", "Саяхны тэсвэртэй байдал", 1],
+    ["of US consumers' spending", "АНУ-ын хэрэглэгчдийн зарцуулалтын"],
+    ["has received a lot of attention,", "их анхаарал татсан", 1],
+    ["and some discussions have focused on", "зарим хэлэлцүүлэг төвлөрсөн", 1],
+    ["whether the strong stock market is supporting it.", "хүчтэй хөрөнгийн зах зээл үүнийг дэмжиж байгаа эсэхэд"]
+   ],
+   "mn": "АНУ-ын хэрэглэгчдийн зарцуулалт саяхан тэсвэртэй байгаа нь их анхаарал татсан бөгөөд зарим хэлэлцүүлэг хүчтэй хөрөнгийн зах зээл үүнийг дэмжиж байгаа эсэхэд төвлөрчээ."
+  },
+  {
+   "c": [
+    ["In this note,", "Энэ өгүүлэлд"],
+    ["I ask", "би асууна", 1],
+    ["whether families with more stock wealth", "илүү их хувьцааны баялагтай өрхүүд … эсэхийг"],
+    ["spend more than similar families", "төстэй өрхүүдээс илүү зарцуулдаг"],
+    ["and whether their spending has picked up", "мөн тэдний зарцуулалт өссөн эсэхийг"],
+    ["after recent stock market gains.", "хөрөнгийн зах зээлийн саяхны өсөлтийн дараа"]
+   ],
+   "mn": "Энэ өгүүлэлд би хувьцааны баялаг ихтэй өрхүүд төстэй өрхүүдээс илүү зарцуулдаг эсэх, мөн хөрөнгийн зах зээлийн саяхны өсөлтийн дараа тэдний зарцуулалт нэмэгдсэн эсэхийг асууна."
+  },
+  {
+   "c": [
+    ["I find", "Би олж тогтоов", 1],
+    ["that they spend more,", "тэд илүү зарцуулдгийг", 1],
+    ["but little evidence", "харин бараг нотолгоо олсонгүй", 1],
+    ["that their spending has risen more", "тэдний зарцуулалт илүү өссөн гэх"],
+    ["than that of other families.", "бусад өрхийнхөөс"]
+   ],
+   "mn": "Тэд илүү зарцуулдаг боловч тэдний зарцуулалт бусад өрхийнхөөс илүү өссөн гэх нотолгоо бараг олдсонгүй."
+  },
+  {
+   "c": [
+    ["In transaction records,", "Гүйлгээний бүртгэлд"],
+    ["retail spending", "жижиглэнгийн зарцуулалт", 1],
+    ["in the ZIP codes with the most stock wealth", "хувьцааны баялаг хамгийн ихтэй шуудангийн дүүргүүдийн"],
+    ["did not pull ahead of", "түрүүлж гараагүй", 1],
+    ["other ZIP codes", "бусад дүүргээс", 1],
+    ["between 2019 and 2025.", "2019–2025 оны хооронд"]
+   ],
+   "p": 1,
+   "mn": "Гүйлгээний бүртгэлээс харахад хувьцааны баялаг хамгийн ихтэй дүүргүүдийн жижиглэнгийн зарцуулалт 2019–2025 онд бусад дүүргээс түрүүлж гараагүй."
+  },
+  {
+   "c": [
+    ["Taken together,", "Нийтэд нь авч үзвэл"],
+    ["these findings", "эдгээр үр дүн", 1],
+    ["fit", "нийцэж байна", 1],
+    ["stock wealth acting", "хувьцааны баялаг үйлчилдэг гэсэн санаатай", 1],
+    ["more as a cushion", "илүү дэр (хамгаалалт) болж"],
+    ["than as fuel for spending.", "зарцуулалтын түлш болохоосоо"]
+   ],
+   "mn": "Нийтэд нь авч үзвэл эдгээр үр дүн хувьцааны баялаг зарцуулалтыг хөөргөдөг түлш гэхээсээ илүү хамгаалах дэр болдог гэсэн санаатай нийцэж байна."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p01-w01",
+   "phrase": "focus on",
+   "mn": "…-д төвлөрөх",
+   "en_simple": "to give most attention to something",
+   "in_quote": "focused on",
+   "s": 0
+  },
+  {
+   "id": "r-p01-w02",
+   "phrase": "whether",
+   "mn": "… эсэх",
+   "en_simple": "if (yes or no)",
+   "in_quote": "whether",
+   "s": 1
+  },
+  {
+   "id": "r-p01-w03",
+   "phrase": "pick up",
+   "mn": "өсөх, сэргэх",
+   "en_simple": "to increase or get better after being slow",
+   "in_quote": "picked up",
+   "s": 1
+  },
+  {
+   "id": "r-p01-w04",
+   "phrase": "gain",
+   "mn": "өсөлт, ашиг",
+   "en_simple": "an increase in value",
+   "in_quote": "gains",
+   "s": 1
+  },
+  {
+   "id": "r-p01-w05",
+   "phrase": "little evidence",
+   "mn": "бараг нотолгоогүй",
+   "en_simple": "almost no proof",
+   "in_quote": "little evidence",
+   "s": 2
+  },
+  {
+   "id": "r-p01-w06",
+   "phrase": "pull ahead of",
+   "mn": "-аас түрүүлж гарах",
+   "en_simple": "to move in front of others",
+   "in_quote": "pull ahead of",
+   "s": 3
+  },
+  {
+   "id": "r-p01-w07",
+   "phrase": "taken together",
+   "mn": "нийтэд нь авч үзвэл",
+   "en_simple": "looking at all the results at once",
+   "in_quote": "Taken together",
+   "s": 4
+  },
+  {
+   "id": "r-p01-w08",
+   "phrase": "cushion",
+   "mn": "дэр; цочролыг зөөллөх хамгаалалт",
+   "en_simple": "something that makes a shock softer",
+   "in_quote": "cushion",
+   "s": 4
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p01-q01",
+   "q": "Which sentence gives the research question?",
+   "q_mn": "Аль өгүүлбэр судалгааны асуултыг хэлж байна вэ?",
+   "opts": [
+    "In this note, I ask whether …",
+    "The recent resilience of …",
+    "I find that …",
+    "Taken together, …"
+   ],
+   "why_mn": "«In this note / In this paper, I ask / we study …» = судалгааны асуултын дохио.",
+   "s": 1
+  },
+  {
+   "id": "r-p01-q02",
+   "q": "What did the author find?",
+   "q_mn": "Зохиогч юу олсон бэ?",
+   "opts": [
+    "Stock-rich families spend more, but the gap did not grow",
+    "Stock-rich families spend less than others",
+    "Stock-rich families spent much more after prices rose",
+    "Stock wealth has no link with spending at all"
+   ],
+   "why_mn": "Хоёр хэсэгтэй: they spend more, but little evidence that … has risen more.",
+   "s": 2
+  },
+  {
+   "id": "r-p01-q03",
+   "q": "What does \"that\" mean in \"than that of other families\"?",
+   "q_mn": "«that» юуг орлож байна вэ?",
+   "opts": [
+    "the spending",
+    "the stock market",
+    "the note",
+    "the evidence"
+   ],
+   "why_mn": "that of = өмнө гарсан нэр үгийг давтахгүйн тулд хэрэглэдэг: their spending … than the spending of other families.",
+   "s": 2
+  },
+  {
+   "id": "r-p01-q04",
+   "q": "\"Little evidence\" means …",
+   "q_mn": "«Little evidence» гэдэг нь …",
+   "opts": [
+    "almost no evidence",
+    "some useful evidence",
+    "small but strong evidence",
+    "evidence about small things"
+   ],
+   "why_mn": "little = бараг үгүй (сөрөг). a little = жаахан байгаа (эерэг). Paper уншихад энэ ялгаа чухал.",
+   "s": 2
+  },
+  {
+   "id": "r-p01-q05",
+   "q": "Why does the author use the word \"cushion\"?",
+   "q_mn": "Зохиогч яагаад «cushion» гэдэг үг хэрэглэсэн бэ?",
+   "opts": [
+    "Stock wealth protects families, but it does not push them to buy more",
+    "Rich families buy more furniture",
+    "Stock prices are always soft",
+    "Families sell their stocks to buy cushions"
+   ],
+   "why_mn": "Зүйрлэл: дэр цохилтыг зөөллөнө, түлш гал бадраана. Баялаг нь дэр шиг.",
+   "s": 4
+  }
+ ],
+ "build": [
+  1,
+  2,
+  4
+ ],
+ "type_words": [
+  0,
+  4,
+  5
+ ],
+ "summary": {
+  "ask_mn": "Энэ paper-ийг 3 өгүүлбэрээр хэл: ямар асуулт, юу олсон, юу гэсэн үг вэ?",
+  "use": [
+   "asks whether",
+   "finds that",
+   "evidence"
+  ],
+  "model": "The author asks whether families with more stock wealth spend more. The author finds that they do, but there is little evidence that their spending has grown faster. Stock wealth works more like a cushion than like fuel.",
+  "model_mn": "Зохиогч хувьцааны баялаг ихтэй өрхүүд илүү зарцуулдаг эсэхийг асууж байна. Тийм гэж олсон ч тэдний зарцуулалт илүү хурдан өссөн гэх нотолгоо бараг алга. Хувьцааны баялаг түлш гэхээсээ дэр шиг үйлчилдэг."
+ }
+}

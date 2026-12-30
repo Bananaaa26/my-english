@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.16.0';
+const APP_VERSION = '1.17.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -22,11 +22,12 @@ function route() {
     return;
   }
   document.body.classList.toggle('in-session', inSession);
-  document.body.classList.toggle('in-practice', hash.indexOf('#/speak/') === 0);   // 🎙️ lines: no header, more room
+  document.body.classList.toggle('in-practice', /^#\/(speak|reader)\//.test(hash));   // 🎙️ lines: no header, more room
   if (inSession) { if (Session.cur) return Session.render(); return go('#/'); }
   if (Session.cur) Session.cur = null;            // left a session with the back button
   Talks.only = hash.indexOf('#/talk/') === 0;
   Talks.view = null;                              // the player redraws itself on #/talks
+  Reader.leave();
   Speak.leave();                                  // stop recording / playback of 🎙️
   view.innerHTML = '';
   view.className = 'view fade-in';
@@ -35,6 +36,8 @@ function route() {
   if (!State.data.profile.name) viewProfile(view, true);       // first open: ask the name
   else if (hash === '#/profile') viewProfile(view, false);
   else if (hash === '#/rules') viewRules(view);
+  else if (hash === '#/read') viewRead(view);
+  else if ((m = hash.match(/^#\/reader\/(.+)$/))) Reader.open(view, decodeURIComponent(m[1]));
   else if (hash === '#/sounds') viewSounds(view);
   else if ((m = hash.match(/^#\/talk\/(.+)$/))) viewTalks(view, decodeURIComponent(m[1]));   // one talk = a level of its episode
   else if ((m = hash.match(/^#\/talks(?:\/(.+))?$/))) viewTalks(view, m[1] ? decodeURIComponent(m[1]) : null);
@@ -79,6 +82,7 @@ async function init() {
     if (Session.cur) {
       if (!(dir > 0 ? Session.back() : Session.forward()) && dir > 0) toast('Өмнөх асуулт алга');
     } else if (location.hash.indexOf('#/speak/') === 0 && Speak.view) Speak.goLine(Speak.i - dir);
+    else if (Reader.view) Reader.step(-dir);
     else if (/^#\/talks?\//.test(location.hash) && dir > 0) go(Talks.backTo(Talks.view && Talks.view.id));
   });
   route();
@@ -89,7 +93,9 @@ async function init() {
       if (Cloud.dirty) Cloud.push().catch(() => {});
       if (Speak.rec) Speak.cancelRec();
       Speak.closeMic();
+      Reader.hide();
     }
+    else if (Reader.view) Reader.show();
     else if (!Session.cur && !Speak.view) route();        // (the 🎙️ page stays as it is)
   });
   Rank.schedule(1500);

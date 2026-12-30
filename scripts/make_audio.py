@@ -86,6 +86,12 @@ def collect():
                 add(x.get("example"))
             for x in d.get("cards", []):
                 add(x["key"])
+        elif u["type"] == "read":
+            for x in d["words"]:
+                add(clean_speak(x["phrase"]))
+            for x in d["sents"]:
+                add(" ".join(c[0] for c in x["c"]))
+            add(d["summary"]["model"])
     return texts
 
 

@@ -1,4 +1,4 @@
-"""Rebuild data/index.json from the files in data/friends, data/gali, data/lecture.
+"""Rebuild data/index.json from the files in data/friends, data/gali, data/lecture, data/read.
 
 Usage: python scripts/build_index.py
 Keeps the "added" date of units already listed; new units get today's date.
@@ -36,6 +36,12 @@ def main():
         d = json.loads(path.read_text(encoding="utf-8"))
         units.append(({"key": "lecture/" + d["id"], "type": "lecture", "file": "data/lecture/" + path.name,
                        "label": d.get("label", "Лекц"), "title": d["title"]}, (2, d.get("order", 0), d["id"])))
+    shelves = ["news", "paper", "gali"]
+    for path in sorted((ROOT / "data" / "read").glob("*.json")):
+        d = json.loads(path.read_text(encoding="utf-8"))
+        k = shelves.index(d["shelf"])
+        units.append(({"key": "read/" + d["id"], "type": "read", "file": "data/read/" + path.name,
+                       "label": ["☀️", "📄", "📘"][k] + str(d["order"]), "title": d["title"]}, (3, k, d["order"])))
     units.sort(key=lambda x: x[1])
     out = []
     for u, _ in units:
