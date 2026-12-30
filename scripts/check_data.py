@@ -198,9 +198,9 @@ def check_lecture(path, d, seen):
 
 def check_read(path, d, book_n):
     """Reading texts (📖 Унших). Real texts (with a url) must match sources/read/<id>.txt word for word, 📘 sentences the Galí book."""
-    src = SRC / "read" / f"{d['id']}.txt"
+    src = SRC / "read" / f"{d.get('src', d['id'])}.txt"      # src = a paper that several texts share
     src_n = norm(src.read_text(encoding="utf-8")) if src.exists() else None
-    if d.get("url") and not src_n:
+    if (d.get("url") or d.get("src")) and not src_n:
         problems.append(f"{path.name}: no original text in sources/read/")
     full = [" ".join(c[0] for c in s["c"]) for s in d["sents"]]
     for i, (s, en) in enumerate(zip(d["sents"], full), 1):
@@ -208,9 +208,13 @@ def check_read(path, d, book_n):
             problems.append(f"{d['id']} sentence {i}: a translation is missing")
         if not any(len(c) > 2 for c in s["c"]):
             problems.append(f"{d['id']} sentence {i}: no core chunk")
-        text_n = src_n if d.get("url") else book_n if s.get("page") else None
+        text_n = src_n if d.get("url") else (src_n if d.get("src") else book_n) if s.get("page") else None
         if text_n and norm(en) not in text_n:
             problems.append(f"{d['id']} sentence {i}: differs from the original: {en[:70]}")
+        elif text_n and d.get("src"):
+            page = src.read_text(encoding="utf-8").split(f"<<p{s['page']}>>")[1].split("<<p")[0]
+            if norm(en) not in norm(page):
+                problems.append(f"{d['id']} sentence {i}: not on PDF page {s['page']}")
     for x in d["words"]:
         if x["in_quote"].lower() not in full[x["s"]].lower():
             problems.append(f"{x['id']}: in_quote not in sentence {x['s'] + 1}")

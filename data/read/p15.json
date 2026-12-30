@@ -1,0 +1,276 @@
+{
+ "id": "p15",
+ "type": "read",
+ "shelf": "paper",
+ "order": 5,
+ "level": 3,
+ "title": "Why the words matter: mean and mode",
+ "title_mn": "Үг яагаад хэрэгтэй вэ: дундаж ба моод",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.18–22, 49–52",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Одоо PDF-ээ нээ: дундаж ба моод х.18, Хүснэгт 2 х.20 (3-р багана), Зураг 3 х.21. Хурлын жишээ ишлэлүүд х.49–50, гарц ба инфляц х.51.",
+ "intro_mn": "Өгүүллийн хамгийн чухал аргумент. «Таамаглалд бүх мэдээлэл орсон байдаг, үг илүүц» гэсэн эсэргүүцэлд яаж хариулж байгааг ол.",
+ "sents": [
+  {
+   "c": [
+    ["John Cochrane", "Жон Кокрейн", 1],
+    ["made an important point:", "чухал санаа хэлсэн", 1],
+    ["if the forecast already contains all useful information,", "таамаглалд хэрэгтэй бүх мэдээлэл аль хэдийн орсон бол"],
+    ["we do not need the text.", "бидэнд бичвэр хэрэггүй", 1]
+   ],
+   "mn": "Жон Кокрейн чухал санаа хэлсэн: таамаглалд хэрэгтэй бүх мэдээлэл аль хэдийн орсон бол бичвэр хэрэггүй."
+  },
+  {
+   "c": [
+    ["This", "Энэ нь", 1],
+    ["is true only", "зөвхөн тэр үед үнэн", 1],
+    ["if the forecast is the mean,", "таамаглал дундаж бол"],
+    ["the average of all possible outcomes.", "боломжит бүх үр дүнгийн дундаж"]
+   ],
+   "f": "X = E[u | Ω]",
+   "mn": "Таамаглал нь дундаж, өөрөөр хэлбэл боломжит бүх үр дүнгийн дундаж байвал л энэ үнэн."
+  },
+  {
+   "c": [
+    ["But the Fed staff", "Гэтэл Fed-ийн ажилтнууд", 1],
+    ["forecast the mode,", "моодыг таамагладаг", 1],
+    ["the single most likely outcome.", "хамгийн магадлалтай ганц үр дүнг"]
+   ],
+   "f": "X = mode[u | Ω]",
+   "mn": "Гэтэл Fed-ийн ажилтнууд моодыг, өөрөөр хэлбэл хамгийн магадлалтай ганц үр дүнг таамагладаг."
+  },
+  {
+   "c": [
+    ["if there is asymmetric tail risk,", "тэгш бус сүүлний эрсдэл байвал"],
+    ["a conditional mean and conditional mode predictions", "нөхцөлт дундаж ба нөхцөлт моодын таамаглал", 1],
+    ["are not the same.", "ижил биш", 1]
+   ],
+   "page": 18,
+   "f": "E[u] ≠ mode[u]",
+   "mn": "Тэгш бус сүүлний эрсдэл байвал нөхцөлт дундаж ба нөхцөлт моодын таамаглал ижил биш."
+  },
+  {
+   "c": [
+    ["Suppose", "Төсөөлье", 1],
+    ["the most likely unemployment rate is 6%,", "хамгийн магадлалтай ажилгүйдэл 6%"],
+    ["but higher rates are more likely than lower ones.", "гэхдээ түүнээс өндөр байх нь нам байхаас илүү магадлалтай"]
+   ],
+   "p": 1,
+   "f": "mode = 6%,   E[u] > 6%",
+   "mn": "Хамгийн магадлалтай ажилгүйдэл 6%, гэхдээ түүнээс өндөр байх нь илүү магадлалтай гэж төсөөлье."
+  },
+  {
+   "c": [
+    ["The number in the report", "Тайлан дахь тоо", 1],
+    ["says 6%,", "6% гэдэг", 1],
+    ["while the words", "харин үгс нь", 1],
+    ["warn about the risk.", "эрсдэлийг анхааруулдаг", 1]
+   ],
+   "mn": "Тайлан дахь тоо 6% гэдэг, харин үгс нь эрсдэлийг анхааруулдаг."
+  },
+  {
+   "c": [
+    ["The authors", "Зохиогчид", 1],
+    ["test this idea with data.", "энэ санааг өгөгдлөөр шалгадаг", 1]
+   ],
+   "p": 1,
+   "f": "uₜ₊ₕ − ûₜ₊ₕ = a + b·sentimentₜ + e",
+   "mn": "Зохиогчид энэ санааг өгөгдлөөр шалгадаг."
+  },
+  {
+   "c": [
+    ["Their sentiment indicators", "Тэдний сэтгэл хандлагын үзүүлэлтүүд", 1],
+    ["predict the errors", "алдааг таамагладаг", 1],
+    ["in the staff's unemployment forecasts.", "ажилтнуудын ажилгүйдлийн таамаглалын"]
+   ],
+   "f": "1 жил: b = −0.445**,  R² = 0.25",
+   "mn": "Тэдний үзүүлэлтүүд ажилтнуудын ажилгүйдлийн таамаглалын алдааг таамагладаг."
+  },
+  {
+   "c": [
+    ["When the words are more positive than usual,", "Үгс ердийнхөөс эерэг үед"],
+    ["unemployment", "ажилгүйдэл", 1],
+    ["turns out lower", "доогуур гардаг", 1],
+    ["than the forecast.", "таамаглалаас"]
+   ],
+   "f": "sentiment +1 ст.хаз. ⇒ алдаа ≈ −0.45 нэгж хувь",
+   "mn": "Үгс ердийнхөөс эерэг үед ажилгүйдэл таамаглалаас доогуур гардаг."
+  },
+  {
+   "c": [
+    ["For output and inflation,", "Гарц, инфляцын хувьд"],
+    ["the evidence", "нотолгоо", 1],
+    ["is weaker,", "илүү сул", 1],
+    ["but the main message is clear:", "гэхдээ гол санаа тодорхой"],
+    ["the numbers miss something.", "тоонууд ямар нэг зүйлийг алддаг", 1]
+   ],
+   "mn": "Гарц, инфляцын хувьд нотолгоо сул, гэхдээ гол санаа тодорхой: тоонууд ямар нэг зүйлийг алддаг."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p15-w01",
+   "phrase": "contain",
+   "mn": "агуулах",
+   "en_simple": "to have something inside",
+   "in_quote": "contains",
+   "s": 0
+  },
+  {
+   "id": "r-p15-w02",
+   "phrase": "outcome",
+   "mn": "үр дүн",
+   "en_simple": "what happens in the end",
+   "in_quote": "outcomes",
+   "s": 1
+  },
+  {
+   "id": "r-p15-w03",
+   "phrase": "most likely",
+   "mn": "хамгийн магадлалтай",
+   "en_simple": "with the highest chance of happening",
+   "in_quote": "most likely",
+   "s": 2
+  },
+  {
+   "id": "r-p15-w04",
+   "phrase": "tail risk",
+   "mn": "сүүлний эрсдэл",
+   "en_simple": "a small chance of a very bad (or very good) result",
+   "in_quote": "tail risk",
+   "s": 3
+  },
+  {
+   "id": "r-p15-w05",
+   "phrase": "warn about",
+   "mn": "анхааруулах",
+   "en_simple": "to say that something bad may happen",
+   "in_quote": "warn about",
+   "s": 5
+  },
+  {
+   "id": "r-p15-w06",
+   "phrase": "error",
+   "mn": "алдаа",
+   "en_simple": "the difference between the forecast and the truth",
+   "in_quote": "errors",
+   "s": 7
+  },
+  {
+   "id": "r-p15-w07",
+   "phrase": "turn out",
+   "mn": "эцэст нь … болж гарах",
+   "en_simple": "to be something in the end",
+   "in_quote": "turns out",
+   "s": 8
+  },
+  {
+   "id": "r-p15-w08",
+   "phrase": "evidence",
+   "mn": "нотолгоо",
+   "en_simple": "facts that show something is true",
+   "in_quote": "evidence",
+   "s": 9
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p15-q01",
+   "q": "When is Cochrane's argument right?",
+   "q_mn": "Кокрейны аргумент хэзээ зөв вэ?",
+   "opts": [
+    "When the forecast is the conditional mean",
+    "When the forecast is the most likely value",
+    "When the text is very long",
+    "When unemployment is 6%"
+   ],
+   "why_mn": "Дундаж нь бүх эрсдэлийг жинлэж багтаасан байдаг. Моод багтаадаггүй.",
+   "s": 1
+  },
+  {
+   "id": "r-p15-q02",
+   "q": "What do the Fed staff forecast?",
+   "q_mn": "Fed-ийн ажилтнууд юуг таамагладаг вэ?",
+   "opts": [
+    "The single most likely outcome",
+    "The average of all outcomes",
+    "The worst possible outcome",
+    "The policy rate they want"
+   ],
+   "why_mn": "FOMC-ийн хурлын бичлэгт ажилтнууд өөрсдөө «modal forecast» гэж хэлсэн байдаг (х.18, 49–50).",
+   "s": 2
+  },
+  {
+   "id": "r-p15-q03",
+   "q": "High unemployment is more likely than low unemployment. Where is the mean?",
+   "q_mn": "Өндөр ажилгүйдлийн магадлал илүү. Дундаж хаана байх вэ?",
+   "opts": [
+    "Above the mode",
+    "Below the mode",
+    "Equal to the mode",
+    "At zero"
+   ],
+   "why_mn": "Баруун сүүл зузаан тул дундаж баруун тийш татагдана: E[u] > mode.",
+   "s": 4
+  },
+  {
+   "id": "r-p15-q04",
+   "q": "The words are very negative today. What do we expect?",
+   "q_mn": "Өнөөдөр үгс маш сөрөг байна. Юу хүлээх вэ?",
+   "opts": [
+    "Unemployment above the forecast",
+    "Unemployment below the forecast",
+    "No forecast error at all",
+    "A better forecast next year"
+   ],
+   "why_mn": "Коэффициент сөрөг: sentiment буурахад алдаа (бодит − таамаглал) эерэг болно.",
+   "s": 8
+  },
+  {
+   "id": "r-p15-q05",
+   "q": "What do the forecast errors prove?",
+   "q_mn": "Таамаглалын алдаа юуг нотолдог вэ?",
+   "opts": [
+    "The text has information the numbers miss",
+    "The staff write bad reports",
+    "The text is always positive",
+    "Forecasts are useless"
+   ],
+   "why_mn": "Сайн таамаглалын алдааг урьдчилан мэдэх боломжгүй байх ёстой. Энд боломжтой байна.",
+   "s": 9
+  }
+ ],
+ "build": [
+  2,
+  5,
+  8
+ ],
+ "type_words": [
+  1,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "«Таамаглал байхад үг яах гэж хэрэгтэй юм бэ?» гэж сонсогч асуулаа. 3 өгүүлбэрээр хариул.",
+  "use": [
+   "most likely",
+   "risks",
+   "errors"
+  ],
+  "model": "The staff forecast the most likely outcome, not the average. They describe the risks around it in words. The paper shows that these words predict the forecast errors, so the text contains useful information.",
+  "model_mn": "Ажилтнууд дунджийг биш, хамгийн магадлалтай үр дүнг таамагладаг. Түүний эргэн тойрны эрсдэлийг үгээр тайлбарладаг. Энэ үгс таамаглалын алдааг таамаглаж чаддагийг өгүүлэл харуулсан тул бичвэрт хэрэгтэй мэдээлэл бий."
+ },
+ "chain": {
+  "q": "Үгсийг яагаад оруулах ёстой вэ?",
+  "steps": [
+   "Ажилтнууд моодыг тоогоор бичдэг",
+   "Тэгш бус эрсдэлийг үгээр тайлбарладаг",
+   "Тиймээс тоо ба дундаж хооронд зөрүү үүснэ",
+   "Үгсийн өнгө аяс тэр зөрүүг таамаглаж чаддаг",
+   "Тиймээс үггүйгээр Fed-ийн хүлээлтийг бүрэн барьж чадахгүй"
+  ],
+  "key": "The number gives the mode; the words tell us about the risks.",
+  "key_mn": "Тоо моодыг өгдөг, үг эрсдэлийг хэлдэг."
+ }
+}

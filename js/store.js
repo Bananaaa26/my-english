@@ -129,6 +129,7 @@ const State = {
 // Sources switched off for now (the user asked 2026-12-29): not loaded, so they are nowhere in the app — home, reviews, ∞.
 // Their files and the user's progress stay; empty this list to bring everything back at once.
 const HIDDEN_TYPES = ['gali', 'lecture'];
+const HIDDEN_READ = /^read\/m\d/;      // 🎓 macro lecture texts: taken out on the user's request; files and progress stay
 
 const Content = {
   units: [],        // [{key, type, label, title, data, itemIds}]
@@ -140,13 +141,14 @@ const Content = {
 
   async load() {
     const idx = await fetchJSON('data/index.json');
-    const units = await Promise.all(idx.units.filter(u => HIDDEN_TYPES.indexOf(u.type) < 0).map(u =>
+    const units = await Promise.all(idx.units.filter(u => HIDDEN_TYPES.indexOf(u.type) < 0 && !HIDDEN_READ.test(u.key)).map(u =>
       fetchJSON(u.file).then(data => Object.assign({}, u, { data }), () => null)));
     this.units = units.filter(Boolean);
     this.units.forEach(u => this.register(u));
     if (HIDDEN_TYPES.indexOf('gali') < 0) this.galiToc = await fetchJSON('data/gali/toc.json').catch(() => null);
     const [sounds, say] = await Promise.all([fetchJSON('data/sounds.json').catch(() => null), fetchJSON('data/say.json').catch(() => ({}))]);
     this.sounds = sounds; this.say = say;
+    await FullText.load();
   },
 
   add(item) {

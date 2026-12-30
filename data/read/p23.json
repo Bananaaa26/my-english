@@ -1,0 +1,291 @@
+{
+ "id": "p23",
+ "type": "read",
+ "shelf": "paper",
+ "order": 13,
+ "level": 2,
+ "title": "My talk: the whole paper in two minutes",
+ "title_mn": "Миний илтгэл: бүтэн өгүүлэл хоёр минутад",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.1–39",
+ "src": "w32417",
+ "speak": 1,
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Слайдад тавих зураг, хүснэгтүүд: Хүснэгт 1 х.13, Зураг 2 х.15, Хүснэгт 2 х.20, Хүснэгт 3 х.23, Зураг 4 х.26, Зураг 5 х.32. Эх сурвалжийг нь заавал бич.",
+ "intro_mn": "Энэ бол илтгэлийн араг яс: өгүүлбэр бүр нэг слайдын эхлэл. 🔊 дарж сонсоод, араас нь чангаар давт. Дараа нь слайд бүрд 2–3 өгүүлбэр нэм.",
+ "sents": [
+  {
+   "c": [
+    ["Today", "Өнөөдөр", 1],
+    ["I will present a paper", "би нэг өгүүлэл танилцуулна", 1],
+    ["by Aruoba and Drechsel", "Аруоба, Дрексел нарын"],
+    ["about monetary policy shocks.", "мөнгөний бодлогын шокийн тухай"]
+   ],
+   "mn": "Өнөөдөр би Аруоба, Дрексел нарын мөнгөний бодлогын шокийн тухай өгүүллийг танилцуулна."
+  },
+  {
+   "c": [
+    ["The question is simple:", "Асуулт энгийн", 1],
+    ["what happens to the economy", "эдийн засагт юу болдог вэ"],
+    ["when the central bank raises its rate?", "төв банк хүүгээ өсгөхөд"]
+   ],
+   "mn": "Асуулт энгийн: төв банк хүүгээ өсгөхөд эдийн засагт юу болдог вэ?"
+  },
+  {
+   "c": [
+    ["The difficulty is", "Хүндрэл нь", 1],
+    ["that the central bank also reacts to the economy.", "төв банк бас эдийн засагт хариу үйлдэл үзүүлдэг"]
+   ],
+   "f": "sₜ = f(Ωₜ) + εₜ",
+   "mn": "Хүндрэл нь төв банк бас эдийн засагт хариу үйлдэл үзүүлдэгт байгаа юм."
+  },
+  {
+   "c": [
+    ["Romer and Romer", "Ромер, Ромер нар", 1],
+    ["removed this reaction", "энэ хариу үйлдлийг хассан", 1],
+    ["with a few staff forecasts.", "ажилтнуудын цөөн таамаглалаар"]
+   ],
+   "f": "Δiₜ = α + β·iₜ₋₁ + γ·Xₜ + εₜᴿᴿ",
+   "mn": "Ромер, Ромер нар энэ хариу үйлдлийг ажилтнуудын цөөн таамаглалаар хассан."
+  },
+  {
+   "c": [
+    ["This paper", "Энэ өгүүлэл", 1],
+    ["goes further", "цааш явдаг", 1],
+    ["and also uses the words in the reports.", "мөн тайлан дахь үгсийг ашигладаг", 1]
+   ],
+   "mn": "Энэ өгүүлэл цааш явж, тайлан дахь үгсийг ч ашигладаг."
+  },
+  {
+   "c": [
+    ["Let me explain the method", "Аргыг тайлбарлаж өгье", 1],
+    ["in three steps.", "гурван алхмаар"]
+   ],
+   "p": 1,
+   "mn": "Аргыг гурван алхмаар тайлбарлаж өгье."
+  },
+  {
+   "c": [
+    ["First,", "Нэгдүгээрт"],
+    ["they measure the sentiment", "тэд сэтгэл хандлагыг хэмждэг", 1],
+    ["around 296 economic concepts.", "эдийн засгийн 296 ойлголтын орчмын"]
+   ],
+   "mn": "Нэгдүгээрт, тэд эдийн засгийн 296 ойлголтын орчмын сэтгэл хандлагыг хэмждэг."
+  },
+  {
+   "c": [
+    ["Second,", "Хоёрдугаарт"],
+    ["they predict changes in the policy rate", "тэд бодлогын хүүгийн өөрчлөлтийг таамагладаг", 1],
+    ["with a ridge regression.", "ridge регрессээр"]
+   ],
+   "f": "Δiₜ = α + Γ(iₜ₋₁, X̃ₜ, Zₜ) + ε*ₜ",
+   "mn": "Хоёрдугаарт, тэд бодлогын хүүгийн өөрчлөлтийг ridge регрессээр таамагладаг."
+  },
+  {
+   "c": [
+    ["Third,", "Гуравдугаарт"],
+    ["the unexplained part", "тайлбарлагдаагүй хэсэг", 1],
+    ["is the shock.", "шок юм", 1]
+   ],
+   "mn": "Гуравдугаарт, тайлбарлагдаагүй хэсэг нь шок юм."
+  },
+  {
+   "c": [
+    ["This figure", "Энэ зураг", 1],
+    ["shows the main result:", "гол үр дүнг харуулна", 1],
+    ["after a rate rise,", "хүү өссөний дараа"],
+    ["output falls within about a year,", "гарц жил орчмын дотор буурч"],
+    ["and prices fall later.", "үнэ дараа нь буурдаг"]
+   ],
+   "p": 1,
+   "mn": "Энэ зураг гол үр дүнг харуулна: хүү өссөний дараа гарц жил орчмын дотор буурч, үнэ дараа нь буурдаг."
+  },
+  {
+   "c": [
+    ["One limitation is", "Нэг хязгаарлалт нь", 1],
+    ["that the detailed reports are published", "дэлгэрэнгүй тайлан хэвлэгддэг"],
+    ["only after five years.", "зөвхөн таван жилийн дараа"]
+   ],
+   "mn": "Нэг хязгаарлалт нь дэлгэрэнгүй тайлан таван жилийн дараа л хэвлэгддэг."
+  },
+  {
+   "c": [
+    ["To sum up,", "Дүгнэж хэлбэл"],
+    ["words contain information", "үгс мэдээлэл агуулдаг", 1],
+    ["that numbers miss.", "тоонуудын алддаг"]
+   ],
+   "mn": "Дүгнэж хэлбэл, үгс тоонуудын алддаг мэдээллийг агуулдаг."
+  },
+  {
+   "c": [
+    ["Thank you,", "Баярлалаа", 1],
+    ["and I am happy to take your questions.", "таны асуултад дуртай хариулъя", 1]
+   ],
+   "mn": "Баярлалаа. Асуултад тань дуртай хариулъя."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p23-w01",
+   "phrase": "present",
+   "mn": "танилцуулах, илтгэх",
+   "en_simple": "to show and explain something to a group",
+   "in_quote": "present",
+   "s": 0
+  },
+  {
+   "id": "r-p23-w02",
+   "phrase": "difficulty",
+   "mn": "хүндрэл",
+   "en_simple": "something that is hard",
+   "in_quote": "difficulty",
+   "s": 2
+  },
+  {
+   "id": "r-p23-w03",
+   "phrase": "remove",
+   "mn": "хасах, арилгах",
+   "en_simple": "to take away",
+   "in_quote": "removed",
+   "s": 3
+  },
+  {
+   "id": "r-p23-w04",
+   "phrase": "go further",
+   "mn": "цааш явах, илүүг хийх",
+   "en_simple": "to do more than before",
+   "in_quote": "goes further",
+   "s": 4
+  },
+  {
+   "id": "r-p23-w05",
+   "phrase": "let me explain",
+   "mn": "тайлбарлаж өгье",
+   "en_simple": "a polite way to begin explaining",
+   "in_quote": "Let me explain",
+   "s": 5
+  },
+  {
+   "id": "r-p23-w06",
+   "phrase": "unexplained",
+   "mn": "тайлбарлагдаагүй",
+   "en_simple": "with no reason found",
+   "in_quote": "unexplained",
+   "s": 8
+  },
+  {
+   "id": "r-p23-w07",
+   "phrase": "limitation",
+   "mn": "хязгаарлалт",
+   "en_simple": "something that a method cannot do",
+   "in_quote": "limitation",
+   "s": 10
+  },
+  {
+   "id": "r-p23-w08",
+   "phrase": "to sum up",
+   "mn": "дүгнэж хэлбэл",
+   "en_simple": "used before the last main point",
+   "in_quote": "To sum up",
+   "s": 11
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p23-q01",
+   "q": "You move to the method slide. What do you say?",
+   "q_mn": "Аргын слайд руу шилжлээ. Юу гэж хэлэх вэ?",
+   "opts": [
+    "Let me explain the method in three steps.",
+    "To sum up, the method is long.",
+    "Thank you, and I am happy to take your questions.",
+    "The method is on the slide. Please read it."
+   ],
+   "why_mn": "Слайд бүрийг нэг «зам заах» өгүүлбэрээр эхэл.",
+   "s": 5
+  },
+  {
+   "id": "r-p23-q02",
+   "q": "You show Figure 5. Which sentence comes first?",
+   "q_mn": "Зураг 5-ыг үзүүллээ. Аль өгүүлбэрээр эхлэх вэ?",
+   "opts": [
+    "This figure shows the main result.",
+    "One limitation is the sample.",
+    "The question is simple.",
+    "Let me explain the ridge."
+   ],
+   "why_mn": "Зураг дээр: юуг харуулж байна → тэнхлэг → гол санаа.",
+   "s": 9
+  },
+  {
+   "id": "r-p23-q03",
+   "q": "What is the gap that the paper fills?",
+   "q_mn": "Өгүүлэл ямар цоорхойг нөхөж байна вэ?",
+   "opts": [
+    "Earlier work used numbers but not words",
+    "Earlier work had no forecasts",
+    "Earlier work studied only prices",
+    "Earlier work ignored the central bank"
+   ],
+   "why_mn": "Илтгэлийн хамгийн чухал холбоос: X did this, but …; this paper …",
+   "s": 4
+  },
+  {
+   "id": "r-p23-q04",
+   "q": "Which sentence is about a weakness of the paper?",
+   "q_mn": "Аль өгүүлбэр өгүүллийн сул талыг хэлж байна вэ?",
+   "opts": [
+    "The detailed reports appear only after five years.",
+    "Words contain information that numbers miss.",
+    "Output falls within about a year.",
+    "They measure the sentiment around 296 concepts."
+   ],
+   "why_mn": "Сайн илтгэгч сул талыг өөрөө түрүүлж хэлдэг.",
+   "s": 10
+  },
+  {
+   "id": "r-p23-q05",
+   "q": "What should the audience remember?",
+   "q_mn": "Сонсогчид юуг санаж үлдэх ёстой вэ?",
+   "opts": [
+    "Words hold information that numbers miss",
+    "Ridge is better than LASSO",
+    "The Fed meets eight times a year",
+    "The Greenbook was renamed"
+   ],
+   "why_mn": "Нэг илтгэл = нэг санаа. To sum up-ийн дараа түүнийгээ хэл.",
+   "s": 11
+  }
+ ],
+ "build": [
+  0,
+  4,
+  9
+ ],
+ "type_words": [
+  0,
+  6,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Илтгэлийнхээ нээлтийг өөрийн үгээр бич: мэндчилгээ, өгүүлэл, асуулт, яагаад чухал. 3–4 өгүүлбэр.",
+  "use": [
+   "present",
+   "question",
+   "important"
+  ],
+  "model": "Good morning, everyone. Today I will present a paper about monetary policy shocks. The question is what happens to the economy when the central bank raises its rate. This is important because every central bank needs to know the effect of its decisions.",
+  "model_mn": "Бүгдэд нь өглөөний мэнд. Өнөөдөр би мөнгөний бодлогын шокийн тухай өгүүлэл танилцуулна. Асуулт нь төв банк хүүгээ өсгөхөд эдийн засагт юу болдог вэ гэдэг. Төв банк бүр шийдвэрийнхээ нөлөөг мэдэх хэрэгтэй тул энэ чухал."
+ },
+ "chain": {
+  "q": "Илтгэлийн дараалал ямар вэ?",
+  "steps": [
+   "Асуулт: хүү өсөхөд юу болдог вэ?",
+   "Хүндрэл: төв банк өөрөө хариу үйлдэл үзүүлдэг",
+   "Арга: үг, тоо, ridge, үлдэгдэл",
+   "Үр дүн: R² = 0.94 ба Зураг 5",
+   "Дүгнэлт: үгс тоонуудын алддаг мэдээллийг агуулдаг"
+  ],
+  "key": "One talk, one message.",
+  "key_mn": "Нэг илтгэл, нэг санаа."
+ }
+}

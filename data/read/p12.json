@@ -1,0 +1,271 @@
+{
+ "id": "p12",
+ "type": "read",
+ "shelf": "paper",
+ "order": 2,
+ "level": 1,
+ "title": "The old method: Romer and Romer (2004)",
+ "title_mn": "Хуучин арга ба түүний сул тал",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.3–5, 9–10",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Одоо PDF-ээ нээ: х.9 доод тал «The Romer-Romer approach», х.10. (2) тэгшитгэл ба хоёр таамаглалыг ол.",
+ "intro_mn": "Энэ өгүүлэл бол хуучин аргын сайжруулалт. Тиймээс хуучин аргыг ойлговол талыг нь ойлголоо. «First … Second …» гэсэн хоёр таамаглалыг хар.",
+ "sents": [
+  {
+   "c": [
+    ["Before every regular meeting,", "Ээлжит хурал бүрийн өмнө"],
+    ["Fed economists", "Fed-ийн эдийн засагчид", 1],
+    ["write a report with forecasts,", "таамаглалтай тайлан бичдэг", 1],
+    ["called the Greenbook.", "Greenbook гэж нэрлэдэг"]
+   ],
+   "mn": "Ээлжит хурал бүрийн өмнө Fed-ийн эдийн засагчид Greenbook гэдэг таамаглалтай тайлан бичдэг."
+  },
+  {
+   "c": [
+    ["In 2004,", "2004 онд"],
+    ["Romer and Romer", "Ромер, Ромер нар", 1],
+    ["had a simple idea.", "энгийн санаа гаргасан", 1]
+   ],
+   "mn": "2004 онд Ромер, Ромер нар энгийн санаа гаргасан."
+  },
+  {
+   "c": [
+    ["They", "Тэд", 1],
+    ["regressed", "регресс хийсэн", 1],
+    ["the change in the policy rate", "бодлогын хүүгийн өөрчлөлтийг", 1],
+    ["on these forecasts.", "эдгээр таамаглал дээр"]
+   ],
+   "f": "Δiₜ = α + β·iₜ₋₁ + γ·Xₜ + εₜᴿᴿ",
+   "mn": "Тэд бодлогын хүүгийн өөрчлөлтийг эдгээр таамаглал дээр регресс хийсэн."
+  },
+  {
+   "c": [
+    ["The part", "Хэсэг нь", 1],
+    ["that the forecasts cannot explain", "таамаглалууд тайлбарлаж чадахгүй"],
+    ["is their measure of the shock.", "тэдний шокийн хэмжүүр юм", 1]
+   ],
+   "f": "ε̂ₜᴿᴿ = үлдэгдэл",
+   "mn": "Таамаглалууд тайлбарлаж чадахгүй хэсэг нь тэдний шокийн хэмжүүр юм."
+  },
+  {
+   "c": [
+    ["The method", "Энэ арга", 1],
+    ["rests on two assumptions.", "хоёр таамаглалд тулгуурладаг", 1]
+   ],
+   "p": 1,
+   "mn": "Энэ арга хоёр таамаглалд тулгуурладаг."
+  },
+  {
+   "c": [
+    ["First,", "Нэгдүгээрт"],
+    ["the forecasts", "таамаглалууд", 1],
+    ["must be a good summary", "сайн хураангуй байх ёстой", 1],
+    ["of everything the Fed knows.", "Fed-ийн мэддэг бүхний"]
+   ],
+   "f": "Xₜ ≈ Ωₜ ?",
+   "mn": "Нэгдүгээрт, таамаглалууд Fed-ийн мэддэг бүхний сайн хураангуй байх ёстой."
+  },
+  {
+   "c": [
+    ["Second,", "Хоёрдугаарт"],
+    ["the Fed's reaction", "Fed-ийн хариу үйлдэл", 1],
+    ["must be linear.", "шугаман байх ёстой", 1]
+   ],
+   "f": "f(Ω) шугаман ?",
+   "mn": "Хоёрдугаарт, Fed-ийн хариу үйлдэл шугаман байх ёстой."
+  },
+  {
+   "c": [
+    ["These documents", "Эдгээр баримт", 1],
+    ["contain numerical forecasts", "тоон таамаглал агуулдаг", 1],
+    ["but also many pages of text.", "гэхдээ бас олон хуудас бичвэр"]
+   ],
+   "page": 10,
+   "p": 1,
+   "mn": "Эдгээр баримтад тоон таамаглалаас гадна олон хуудас бичвэр бий."
+  },
+  {
+   "c": [
+    ["If important information is left out,", "Чухал мэдээлэл орхигдвол"],
+    ["it ends up in the \"shock\",", "тэр нь «шок» дотор орчихдог", 1],
+    ["and the shock is no longer clean.", "тэгээд шок цэвэр биш болдог", 1]
+   ],
+   "f": "Ω-ийн орхигдсон хэсэг → ε̂",
+   "mn": "Чухал мэдээлэл орхигдвол тэр нь «шок» дотор орж, шок цэвэр биш болдог."
+  },
+  {
+   "c": [
+    ["This paper", "Энэ өгүүлэл", 1],
+    ["therefore uses both", "тиймээс хоёуланг нь ашигладаг", 1],
+    ["the numbers and the words.", "тоог ч, үгийг ч"]
+   ],
+   "mn": "Тиймээс энэ өгүүлэл тоог ч, үгийг ч ашигладаг."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p12-w01",
+   "phrase": "forecast",
+   "mn": "таамаглал, прогноз",
+   "en_simple": "a statement about what will happen",
+   "in_quote": "forecasts",
+   "s": 0
+  },
+  {
+   "id": "r-p12-w02",
+   "phrase": "regress on",
+   "mn": "регресс хийх",
+   "en_simple": "to explain one variable with others in an equation",
+   "in_quote": "regressed",
+   "s": 2
+  },
+  {
+   "id": "r-p12-w03",
+   "phrase": "explain",
+   "mn": "тайлбарлах",
+   "en_simple": "to show why something happens",
+   "in_quote": "explain",
+   "s": 3
+  },
+  {
+   "id": "r-p12-w04",
+   "phrase": "rest on",
+   "mn": "тулгуурлах",
+   "en_simple": "to depend on something",
+   "in_quote": "rests on",
+   "s": 4
+  },
+  {
+   "id": "r-p12-w05",
+   "phrase": "assumption",
+   "mn": "урьдчилсан нөхцөл",
+   "en_simple": "something you take as true without proof",
+   "in_quote": "assumptions",
+   "s": 4
+  },
+  {
+   "id": "r-p12-w06",
+   "phrase": "summary",
+   "mn": "хураангуй",
+   "en_simple": "a short form with the main points",
+   "in_quote": "summary",
+   "s": 5
+  },
+  {
+   "id": "r-p12-w07",
+   "phrase": "leave out",
+   "mn": "орхигдуулах",
+   "en_simple": "not to include something",
+   "in_quote": "left out",
+   "s": 8
+  },
+  {
+   "id": "r-p12-w08",
+   "phrase": "end up",
+   "mn": "эцэст нь очих",
+   "en_simple": "to be in a place at the end without planning it",
+   "in_quote": "ends up",
+   "s": 8
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p12-q01",
+   "q": "What did Romer and Romer use to explain rate changes?",
+   "q_mn": "Ромер нар хүүгийн өөрчлөлтийг юугаар тайлбарласан бэ?",
+   "opts": [
+    "Forecasts written by Fed staff",
+    "Newspaper articles about the Fed",
+    "Prices in the stock market",
+    "Speeches by the Fed chairman"
+   ],
+   "why_mn": "Xₜ = Greenbook-ийн гарц, инфляц, ажилгүйдлийн таамаглал.",
+   "s": 2
+  },
+  {
+   "id": "r-p12-q02",
+   "q": "What is the shock in their method?",
+   "q_mn": "Тэдний аргад шок гэж юу вэ?",
+   "opts": [
+    "The residual of the regression",
+    "The forecast of inflation",
+    "The constant α",
+    "The level of the policy rate"
+   ],
+   "why_mn": "«The part that the forecasts cannot explain» = residual (үлдэгдэл).",
+   "s": 3
+  },
+  {
+   "id": "r-p12-q03",
+   "q": "Which assumption does the text of the reports help with?",
+   "q_mn": "Тайлангийн бичвэр аль таамаглалд тусалдаг вэ?",
+   "opts": [
+    "The forecasts summarise all the Fed knows",
+    "The reaction of the Fed is linear",
+    "The economy is always in balance",
+    "Every meeting has the same result"
+   ],
+   "why_mn": "Бичвэр нь Ω-г илүү бүрэн болгоно. Шугаман бишийг квадрат гишүүнээр шийднэ.",
+   "s": 5
+  },
+  {
+   "id": "r-p12-q04",
+   "q": "What happens to information that is left out of the regression?",
+   "q_mn": "Регрессээс орхигдсон мэдээлэл хаана очдог вэ?",
+   "opts": [
+    "It becomes part of the \"shock\"",
+    "It disappears completely",
+    "It makes the forecasts better",
+    "It changes the policy rate"
+   ],
+   "why_mn": "Орхигдсон хувьсагчийн алдаа (omitted variable). Үлдэгдэл бохирдоно.",
+   "s": 8
+  },
+  {
+   "id": "r-p12-q05",
+   "q": "How is the new paper different from the old method?",
+   "q_mn": "Шинэ өгүүлэл юугаараа өөр вэ?",
+   "opts": [
+    "It adds the words of the reports",
+    "It uses fewer forecasts",
+    "It ignores the Greenbook",
+    "It studies another central bank"
+   ],
+   "why_mn": "«uses both the numbers and the words».",
+   "s": 9
+  }
+ ],
+ "build": [
+  2,
+  5,
+  8
+ ],
+ "type_words": [
+  0,
+  4,
+  5
+ ],
+ "summary": {
+  "ask_mn": "Romer–Romer аргыг мэдэхгүй хүнд 3 өгүүлбэрээр тайлбарла: юу хийсэн, шок нь юу, сул тал нь юу.",
+  "use": [
+   "forecasts",
+   "explain",
+   "leave out"
+  ],
+  "model": "Romer and Romer explain changes in the policy rate with forecasts by the Fed staff. The part that the forecasts cannot explain is the shock. However, if we leave out important information, the shock is not clean.",
+  "model_mn": "Ромер нар бодлогын хүүгийн өөрчлөлтийг Fed-ийн ажилтнуудын таамаглалаар тайлбарладаг. Таамаглалууд тайлбарлаж чадахгүй хэсэг нь шок. Гэвч чухал мэдээллийг орхивол шок цэвэр биш болно."
+ },
+ "chain": {
+  "q": "Хуучин арга яагаад алдаж магадгүй вэ?",
+  "steps": [
+   "Регресст хэдхэн тоон таамаглал ордог",
+   "Fed-ийн мэдээлэл түүнээс хамаагүй их",
+   "Орхигдсон мэдээлэл үлдэгдэлд орно",
+   "«Шок» дотор системтэй хариу үйлдэл холилдоно",
+   "Тиймээс хэмжсэн нөлөө буруу гарч болно"
+  ],
+  "key": "What you leave out ends up in the residual.",
+  "key_mn": "Орхисон зүйл чинь үлдэгдэлд очдог."
+ }
+}

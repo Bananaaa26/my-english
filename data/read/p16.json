@@ -1,0 +1,270 @@
+{
+ "id": "p16",
+ "type": "read",
+ "shelf": "paper",
+ "order": 6,
+ "level": 2,
+ "title": "Result 1: how much of policy is a shock?",
+ "title_mn": "Үр дүн 1: бодлогын хэд нь шок вэ?",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.22–25, 53",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Одоо PDF-ээ нээ: Хүснэгт 3 х.23 (мөр бүрийг дээрээс доош), тайлбар х.23–24, «Predictive power vs. interpreting coefficients» х.25.",
+ "intro_mn": "Хүснэгт 3 бол илтгэлийн гол слайдын нэг. Хүснэгтийг үгээр уншиж сур: R² мөр бүрд яаж, яагаад өсөж байна вэ?",
+ "sents": [
+  {
+   "c": [
+    ["How much of the Fed's behaviour", "Fed-ийн зан төлвийн хэр их нь", 1],
+    ["is systematic?", "системтэй вэ", 1]
+   ],
+   "f": "R² = системтэй хэсэг,   1 − R² = шок",
+   "mn": "Fed-ийн зан төлвийн хэр их нь системтэй вэ?"
+  },
+  {
+   "c": [
+    ["In the original Romer–Romer regression,", "Анхны Romer–Romer регресст"],
+    ["R² is 0.50,", "R² нь 0.50", 1],
+    ["so half of the variation in the rate", "тиймээс хүүгийн хэлбэлзлийн тал нь", 1],
+    ["looks like shocks.", "шок мэт харагддаг", 1]
+   ],
+   "mn": "Анхны Romer–Romer регресст R² нь 0.50 тул хүүгийн хэлбэлзлийн тал нь шок мэт харагддаг."
+  },
+  {
+   "c": [
+    ["This seems too much,", "Энэ хэтэрхий их санагддаг", 1],
+    ["because central banks", "учир нь төв банкууд", 1],
+    ["rarely act at random.", "санамсаргүй үйлдэл хийх нь ховор", 1]
+   ],
+   "mn": "Төв банкууд санамсаргүй үйлдэл хийх нь ховор тул энэ хэтэрхий их санагддаг."
+  },
+  {
+   "c": [
+    ["Adding more forecasts", "Илүү олон таамаглал нэмэх нь", 1],
+    ["raises R² only slightly, to 0.55.", "R²-ыг бага зэрэг, 0.55 хүртэл л өсгөдөг", 1]
+   ],
+   "f": "19 → 133 хувьсагч:  0.50 → 0.55",
+   "mn": "Илүү олон таамаглал нэмэхэд R² бага зэрэг, 0.55 хүртэл л өсдөг."
+  },
+  {
+   "c": [
+    ["Adding sentiment, squares, and lags", "Сэтгэл хандлага, квадрат, хоцрогдол нэмэх нь", 1],
+    ["raises it", "түүнийг өсгөдөг", 1],
+    ["step by step", "алхам алхмаар"],
+    ["to 0.94.", "0.94 хүртэл"]
+   ],
+   "f": "+үг 0.65 → +квадрат 0.75 → +үг, хоцрогдол 0.87 → бүгд 0.94",
+   "mn": "Сэтгэл хандлага, квадрат, хоцрогдол нэмэхэд алхам алхмаар 0.94 хүртэл өсдөг."
+  },
+  {
+   "c": [
+    ["94% of FFR variation", "FFR-ийн хэлбэлзлийн 94%", 1],
+    ["is systematic,", "системтэй", 1],
+    ["and 6%", "6% нь", 1],
+    ["are explained by shocks.", "шокоор тайлбарлагддаг", 1]
+   ],
+   "page": 24,
+   "mn": "FFR-ийн хэлбэлзлийн 94% нь системтэй, 6% нь шокоор тайлбарлагддаг."
+  },
+  {
+   "c": [
+    ["Is this high number", "Энэ өндөр тоо", 1],
+    ["only the result", "зөвхөн үр дүн үү", 1],
+    ["of using so many variables?", "ийм олон хувьсагч ашигласны"]
+   ],
+   "p": 1,
+   "mn": "Энэ өндөр тоо зөвхөн ийм олон хувьсагч ашигласны үр дүн үү?"
+  },
+  {
+   "c": [
+    ["Not entirely:", "Бүхэлдээ тийм биш", 1],
+    ["the penalty is chosen", "торгуулийг сонгодог", 1],
+    ["to predict well,", "сайн таамаглахын тулд"],
+    ["not to fit the sample as closely as possible.", "түүвэрт аль болох ойр таарахын тулд биш"]
+   ],
+   "mn": "Бүхэлдээ тийм биш: торгуулийг түүвэрт аль болох ойр таарахын тулд биш, сайн таамаглахын тулд сонгодог."
+  },
+  {
+   "c": [
+    ["The results hardly change", "Үр дүн бараг өөрчлөгддөггүй", 1],
+    ["with a five-word window", "таван үгийн цонхтой"],
+    ["or with cubic terms.", "эсвэл куб гишүүнтэй ч"]
+   ],
+   "f": "5 үг: R² = 0.95   ·   куб: үлдэгдлийн корреляц 99%",
+   "mn": "Таван үгийн цонх, эсвэл куб гишүүнтэй ч үр дүн бараг өөрчлөгддөггүй."
+  },
+  {
+   "c": [
+    ["The method has a price,", "Энэ арга өртөгтэй", 1],
+    ["though:", "гэхдээ"],
+    ["we cannot say", "бид хэлж чадахгүй", 1],
+    ["which single variable moved the rate.", "аль нэг хувьсагч хүүг хөдөлгөснийг"]
+   ],
+   "f": "ŷ сайн,  β̂ тайлбарлахгүй",
+   "mn": "Гэхдээ энэ арга өртөгтэй: аль нэг хувьсагч хүүг хөдөлгөснийг хэлж чадахгүй."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p16-w01",
+   "phrase": "behaviour",
+   "mn": "зан төлөв, үйлдэл",
+   "en_simple": "the way someone acts",
+   "in_quote": "behaviour",
+   "s": 0
+  },
+  {
+   "id": "r-p16-w02",
+   "phrase": "variation",
+   "mn": "хэлбэлзэл",
+   "en_simple": "how much something changes",
+   "in_quote": "variation",
+   "s": 1
+  },
+  {
+   "id": "r-p16-w03",
+   "phrase": "at random",
+   "mn": "санамсаргүй",
+   "en_simple": "without any plan or rule",
+   "in_quote": "at random",
+   "s": 2
+  },
+  {
+   "id": "r-p16-w04",
+   "phrase": "slightly",
+   "mn": "бага зэрэг",
+   "en_simple": "a little",
+   "in_quote": "slightly",
+   "s": 3
+  },
+  {
+   "id": "r-p16-w05",
+   "phrase": "step by step",
+   "mn": "алхам алхмаар",
+   "en_simple": "slowly, one part after another",
+   "in_quote": "step by step",
+   "s": 4
+  },
+  {
+   "id": "r-p16-w06",
+   "phrase": "entirely",
+   "mn": "бүхэлдээ, бүрэн",
+   "en_simple": "completely",
+   "in_quote": "entirely",
+   "s": 7
+  },
+  {
+   "id": "r-p16-w07",
+   "phrase": "fit",
+   "mn": "таарах",
+   "en_simple": "to match the data",
+   "in_quote": "fit",
+   "s": 7
+  },
+  {
+   "id": "r-p16-w08",
+   "phrase": "hardly",
+   "mn": "бараг … -гүй",
+   "en_simple": "almost not",
+   "in_quote": "hardly",
+   "s": 8
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p16-q01",
+   "q": "What does an R² of 0.50 mean here?",
+   "q_mn": "Энд R² = 0.50 гэдэг юу гэсэн үг вэ?",
+   "opts": [
+    "Half of the rate changes are unexplained",
+    "Half of the meetings are missing",
+    "The rate changes every second meeting",
+    "Half of the forecasts are wrong"
+   ],
+   "why_mn": "1 − R² = үлдэгдлийн эзлэх хувь = «шок».",
+   "s": 1
+  },
+  {
+   "id": "r-p16-q02",
+   "q": "Which step raises R² the least?",
+   "q_mn": "Аль алхам R²-ыг хамгийн бага өсгөдөг вэ?",
+   "opts": [
+    "Adding more forecasts",
+    "Adding sentiment",
+    "Adding squares",
+    "Adding lags"
+   ],
+   "why_mn": "0.50 → 0.55. Тоо нэмэх нь бага, үг нэмэх нь их тусалдаг.",
+   "s": 3
+  },
+  {
+   "id": "r-p16-q03",
+   "q": "\"The results hardly change.\" What does it mean?",
+   "q_mn": "Энэ өгүүлбэр ямар утгатай вэ?",
+   "opts": [
+    "They stay almost the same",
+    "They change with difficulty",
+    "They change a lot",
+    "They become worse"
+   ],
+   "why_mn": "hardly ≠ hard. hardly = almost not: бараг өөрчлөгддөггүй.",
+   "s": 8
+  },
+  {
+   "id": "r-p16-q04",
+   "q": "Why does a small shock share make sense?",
+   "q_mn": "Шокийн хувь бага байх нь яагаад утга учиртай вэ?",
+   "opts": [
+    "The Fed usually follows the economy",
+    "The Fed often decides at random",
+    "The Fed changes rates every day",
+    "The Fed does not read reports"
+   ],
+   "why_mn": "Бодлого ихэвчлэн эдийн засагт үзүүлэх хариу. Алдаа, гэнэтийн шийдвэр цөөн.",
+   "s": 2
+  },
+  {
+   "id": "r-p16-q05",
+   "q": "What can this method not tell us?",
+   "q_mn": "Энэ арга юуг хэлж чадахгүй вэ?",
+   "opts": [
+    "Which variable drove the decision",
+    "How large the shock was",
+    "When the shock happened",
+    "How well the model fits"
+   ],
+   "why_mn": "Коэффициент бүр 3226-гийн нэг, хоорондоо корреляцтай. ŷ-д итгэ, β̂-г бүү тайлбарла.",
+   "s": 9
+  }
+ ],
+ "build": [
+  1,
+  4,
+  8
+ ],
+ "type_words": [
+  1,
+  4,
+  6
+ ],
+ "summary": {
+  "ask_mn": "Хүснэгт 3-ыг сонсогчдод уншиж өг: эхний ба сүүлийн мөрийн R², дүгнэлт. 2–3 өгүүлбэр.",
+  "use": [
+   "table",
+   "R²",
+   "systematic"
+  ],
+  "model": "This table shows how well each model explains the policy rate. In the original regression, R² is 0.50, but in the full model it is 0.94. This means that almost all of policy is systematic and only 6% is a shock.",
+  "model_mn": "Энэ хүснэгт загвар бүр бодлогын хүүг хэр сайн тайлбарлаж байгааг харуулна. Анхны регресст R² нь 0.50, харин бүрэн загварт 0.94. Энэ нь бодлогын бараг бүхэлдээ системтэй, 6% нь л шок гэсэн үг."
+ },
+ "chain": {
+  "q": "R² = 0.94 юуг хэлдэг вэ?",
+  "steps": [
+   "Үг, квадрат, хоцрогдлыг загварт нэмнэ",
+   "Загвар Fed-ийн шийдвэрийг илүү сайн таамаглана",
+   "Тайлбарлагдаагүй хэсэг 50%-иас 6% болж багасна",
+   "Өмнө «шок» гэж үзсэн ихэнх нь хариу үйлдэл байжээ"
+  ],
+  "key": "Most of what looked like a shock was a reaction.",
+  "key_mn": "Шок мэт харагдсаны ихэнх нь хариу үйлдэл байв."
+ }
+}

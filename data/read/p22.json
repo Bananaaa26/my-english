@@ -1,0 +1,267 @@
+{
+ "id": "p22",
+ "type": "read",
+ "shelf": "paper",
+ "order": 12,
+ "level": 3,
+ "title": "Questions the audience may ask",
+ "title_mn": "Сонсогчдын асууж магадгүй асуултууд",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.24–25, 35, 37",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Хариултын баримтууд: хувьсагчийн тоо ба cross-validation х.16, R² х.23–24, зөвхөн таамаглалтай хувилбар х.35, 37, local projections х.37, 56, бусад улс х.7 (3-р зүүлт).",
+ "intro_mn": "Асуултууд болон «өөр төв банк»-ны хариултыг би бэлтгэсэн, өгүүлэлд ийм хэлбэрээр байхгүй. Бусад хариултын баримт өгүүллээс. Асуулт бүрд эхлээд өөрөө хариулж үз.",
+ "sents": [
+  {
+   "c": [
+    ["Does the model have", "Загварт бий юу", 1],
+    ["too many variables", "хэт олон хувьсагч"],
+    ["for only 210 meetings?", "ердөө 210 хуралд"]
+   ],
+   "f": "k = 3226,  n = 210",
+   "mn": "Ердөө 210 хуралд загвар хэт олон хувьсагчтай биш үү?"
+  },
+  {
+   "c": [
+    ["That is a fair point,", "Энэ бол үндэслэлтэй санаа", 1],
+    ["but the penalty", "гэхдээ торгууль", 1],
+    ["is chosen by testing the model", "загварыг шалгаж сонгогддог", 1],
+    ["on data it has not seen.", "түүний хараагүй өгөгдөл дээр"]
+   ],
+   "mn": "Үндэслэлтэй санаа, гэхдээ торгуулийг загварын хараагүй өгөгдөл дээр шалгаж сонгодог."
+  },
+  {
+   "c": [
+    ["Still,", "Гэсэн ч"],
+    ["0.94", "0.94", 1],
+    ["measures fit inside the sample,", "түүвэр доторх таарцыг хэмждэг", 1],
+    ["so I would read it with caution.", "тиймээс би болгоомжтой уншина", 1]
+   ],
+   "mn": "Гэсэн ч 0.94 нь түүвэр доторх таарцыг хэмждэг тул би болгоомжтой уншина."
+  },
+  {
+   "c": [
+    ["Do we really need the text,", "Бидэнд бичвэр үнэхээр хэрэгтэй юу", 1],
+    ["or are more forecasts enough?", "эсвэл илүү олон таамаглал хангалттай юу", 1]
+   ],
+   "p": 1,
+   "mn": "Бичвэр үнэхээр хэрэгтэй юу, эсвэл илүү олон таамаглал хангалттай юу?"
+  },
+  {
+   "c": [
+    ["More forecasts alone", "Зөвхөн илүү олон таамаглал", 1],
+    ["already give sensible responses,", "аль хэдийн утга учиртай хариу үйлдэл өгдөг", 1],
+    ["and the authors", "зохиогчид", 1],
+    ["say so openly.", "үүнийг ил хэлдэг", 1]
+   ],
+   "mn": "Зөвхөн илүү олон таамаглал ч утга учиртай хариу үйлдэл өгдөг, зохиогчид үүнийг ил хэлдэг."
+  },
+  {
+   "c": [
+    ["However,", "Гэвч"],
+    ["the text", "бичвэр", 1],
+    ["predicts the forecast errors,", "таамаглалын алдааг таамагладаг", 1],
+    ["which means that the forecasts miss something.", "энэ нь таамаглал ямар нэг зүйлийг алддаг гэсэн үг"]
+   ],
+   "mn": "Гэвч бичвэр таамаглалын алдааг таамагладаг, энэ нь таамаглал ямар нэг зүйлийг алддаг гэсэн үг."
+  },
+  {
+   "c": [
+    ["Do the results depend", "Үр дүн хамаардаг уу", 1],
+    ["on one particular model?", "нэг тодорхой загвараас"]
+   ],
+   "p": 1,
+   "mn": "Үр дүн нэг тодорхой загвараас хамаардаг уу?"
+  },
+  {
+   "c": [
+    ["No,", "Үгүй"],
+    ["local projections", "local projection-ууд", 1],
+    ["show a similar pattern,", "ижил төстэй хэв маяг харуулдаг", 1],
+    ["although the estimates are noisier.", "гэхдээ үнэлгээ нь илүү чимээтэй", 1]
+   ],
+   "f": "yₜ₊ₕ = aₕ + bₕ·εₜ + …",
+   "mn": "Үгүй, local projection ч ижил төстэй хэв маяг харуулдаг, гэхдээ үнэлгээ нь илүү чимээтэй."
+  },
+  {
+   "c": [
+    ["Could another central bank", "Өөр төв банк чадах уу", 1],
+    ["use this method?", "энэ аргыг ашиглаж", 1]
+   ],
+   "p": 1,
+   "mn": "Өөр төв банк энэ аргыг ашиглаж чадах уу?"
+  },
+  {
+   "c": [
+    ["In principle, yes,", "Зарчмын хувьд тийм"],
+    ["but it needs staff reports", "гэхдээ ажилтнуудын тайлан хэрэгтэй", 1],
+    ["written in a consistent style for many years.", "олон жилийн турш тогтвортой хэв маягаар бичигдсэн"]
+   ],
+   "mn": "Зарчмын хувьд тийм, гэхдээ олон жилийн турш тогтвортой хэв маягаар бичигдсэн ажилтнуудын тайлан хэрэгтэй."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p22-w01",
+   "phrase": "a fair point",
+   "mn": "үндэслэлтэй санаа",
+   "en_simple": "a comment that is right or reasonable",
+   "in_quote": "a fair point",
+   "s": 1
+  },
+  {
+   "id": "r-p22-w02",
+   "phrase": "with caution",
+   "mn": "болгоомжтой",
+   "en_simple": "carefully, not too quickly",
+   "in_quote": "with caution",
+   "s": 2
+  },
+  {
+   "id": "r-p22-w03",
+   "phrase": "sensible",
+   "mn": "утга учиртай, ухаалаг",
+   "en_simple": "reasonable",
+   "in_quote": "sensible",
+   "s": 4
+  },
+  {
+   "id": "r-p22-w04",
+   "phrase": "openly",
+   "mn": "ил, нуулгүй",
+   "en_simple": "without hiding anything",
+   "in_quote": "openly",
+   "s": 4
+  },
+  {
+   "id": "r-p22-w05",
+   "phrase": "depend on",
+   "mn": "… -аас хамаарах",
+   "en_simple": "to change when something else changes",
+   "in_quote": "depend",
+   "s": 6
+  },
+  {
+   "id": "r-p22-w06",
+   "phrase": "pattern",
+   "mn": "хэв маяг",
+   "en_simple": "the way something regularly looks",
+   "in_quote": "pattern",
+   "s": 7
+  },
+  {
+   "id": "r-p22-w07",
+   "phrase": "noisy",
+   "mn": "чимээтэй, тодорхой бус",
+   "en_simple": "with a lot of random movement",
+   "in_quote": "noisier",
+   "s": 7
+  },
+  {
+   "id": "r-p22-w08",
+   "phrase": "consistent",
+   "mn": "тогтвортой, нэг жигд",
+   "en_simple": "always the same in style or quality",
+   "in_quote": "consistent",
+   "s": 9
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p22-q01",
+   "q": "How do you begin a polite answer to criticism?",
+   "q_mn": "Шүүмжлэлд эелдэгээр яаж хариулж эхлэх вэ?",
+   "opts": [
+    "That is a fair point, but …",
+    "You are wrong, because …",
+    "I do not like this question.",
+    "This is not in my slides."
+   ],
+   "why_mn": "Эхлээд зөвшөөр, дараа нь but-аар хариул.",
+   "s": 1
+  },
+  {
+   "id": "r-p22-q02",
+   "q": "What is the best defence of the text?",
+   "q_mn": "Бичвэрийг хамгаалах хамгийн хүчтэй аргумент аль нь вэ?",
+   "opts": [
+    "It predicts the errors of the forecasts",
+    "It makes the reports longer",
+    "It is cheaper than forecasts",
+    "It is the only way to get normal responses"
+   ],
+   "why_mn": "Сүүлийн хариулт буруу: зөвхөн таамаглалтай ridge ч хэвийн IRF өгдөг.",
+   "s": 5
+  },
+  {
+   "id": "r-p22-q03",
+   "q": "Why should 0.94 be read with caution?",
+   "q_mn": "0.94-ийг яагаад болгоомжтой унших ёстой вэ?",
+   "opts": [
+    "It is measured on the same data as the estimation",
+    "It is smaller than 0.50",
+    "It comes from another paper",
+    "It changes at every meeting"
+   ],
+   "why_mn": "In-sample R². Торгуулийг cross-validation-оор сонгосон ч R² өөрөө түүвэр доторх хэмжүүр.",
+   "s": 2
+  },
+  {
+   "id": "r-p22-q04",
+   "q": "What do local projections show?",
+   "q_mn": "Local projections юуг харуулдаг вэ?",
+   "opts": [
+    "Similar results with more noise",
+    "Opposite results with less noise",
+    "No results at all",
+    "Exactly the same numbers"
+   ],
+   "why_mn": "Хавсралт G, Зураг G.3 (х.56).",
+   "s": 7
+  },
+  {
+   "id": "r-p22-q05",
+   "q": "What does another central bank need?",
+   "q_mn": "Өөр төв банканд юу хэрэгтэй вэ?",
+   "opts": [
+    "Many years of similar staff reports",
+    "A very large stock market",
+    "A policy rate near zero",
+    "A new dictionary every month"
+   ],
+   "why_mn": "Үгийн утга хугацааны турш тогтвортой байж байж оноо харьцуулагдана.",
+   "s": 9
+  }
+ ],
+ "build": [
+  1,
+  4,
+  9
+ ],
+ "type_words": [
+  0,
+  1,
+  5
+ ],
+ "summary": {
+  "ask_mn": "«3226 хувьсагч, 210 хурал: энэ чинь overfitting биш үү?» гэж асуулаа. 2–3 өгүүлбэрээр эелдэг хариул.",
+  "use": [
+   "fair point",
+   "penalty",
+   "caution"
+  ],
+  "model": "That is a fair point. The model uses a penalty, and its size is chosen by testing the model on new data. Still, I agree that we should read the high R² with caution.",
+  "model_mn": "Үндэслэлтэй санаа байна. Загвар торгууль ашигладаг бөгөөд хэмжээг нь загварыг шинэ өгөгдөл дээр шалгаж сонгодог. Гэсэн ч өндөр R²-ыг болгоомжтой унших хэрэгтэй гэдэгтэй санал нэг байна."
+ },
+ "chain": {
+  "q": "«Текст хэрэгтэй юу?» гэсэн асуултад яаж хариулах вэ?",
+  "steps": [
+   "Зөвшөөр: олон таамаглал дангаараа ч хэвийн IRF өгдөг",
+   "Гэхдээ онолтой нийцэх нь хангалттай нотолгоо биш",
+   "Бичвэр таамаглалын алдааг таамаглаж чадна",
+   "Тиймээс зөвхөн тоогоор хэмжсэн шок бүрэн цэвэр биш"
+  ],
+  "key": "First agree, then give the evidence.",
+  "key_mn": "Эхлээд зөвшөөр, дараа нь нотолгоогоо хэл."
+ }
+}

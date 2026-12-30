@@ -963,10 +963,114 @@
       "added": "2026-12-30"
     },
     {
+      "key": "read/p11",
+      "type": "read",
+      "file": "data/read/p11.json",
+      "label": "📄1",
+      "title": "The question: what is a monetary policy shock?",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p12",
+      "type": "read",
+      "file": "data/read/p12.json",
+      "label": "📄2",
+      "title": "The old method: Romer and Romer (2004)",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p13",
+      "type": "read",
+      "file": "data/read/p13.json",
+      "label": "📄3",
+      "title": "The method I: turning words into numbers",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p14",
+      "type": "read",
+      "file": "data/read/p14.json",
+      "label": "📄4",
+      "title": "The method II: too many variables, one ridge",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p15",
+      "type": "read",
+      "file": "data/read/p15.json",
+      "label": "📄5",
+      "title": "Why the words matter: mean and mode",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p16",
+      "type": "read",
+      "file": "data/read/p16.json",
+      "label": "📄6",
+      "title": "Result 1: how much of policy is a shock?",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p17",
+      "type": "read",
+      "file": "data/read/p17.json",
+      "label": "📄7",
+      "title": "Result 2: two meetings, two shocks",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p18",
+      "type": "read",
+      "file": "data/read/p18.json",
+      "label": "📄8",
+      "title": "Another way: surprises in the markets",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p19",
+      "type": "read",
+      "file": "data/read/p19.json",
+      "label": "📄9",
+      "title": "Result 3: what happens after a rate rise?",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p20",
+      "type": "read",
+      "file": "data/read/p20.json",
+      "label": "📄10",
+      "title": "Why did the old shocks go wrong?",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p21",
+      "type": "read",
+      "file": "data/read/p21.json",
+      "label": "📄11",
+      "title": "Recent years and the conclusion",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p22",
+      "type": "read",
+      "file": "data/read/p22.json",
+      "label": "📄12",
+      "title": "Questions the audience may ask",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/p23",
+      "type": "read",
+      "file": "data/read/p23.json",
+      "label": "📄13",
+      "title": "My talk: the whole paper in two minutes",
+      "added": "2026-12-30"
+    },
+    {
       "key": "read/p01",
       "type": "read",
       "file": "data/read/p01.json",
-      "label": "📄1",
+      "label": "📄21",
       "title": "Cushion, Not Spree? Stock Market Wealth and Household Spending",
       "added": "2026-12-30"
     },
@@ -974,7 +1078,7 @@
       "key": "read/p02",
       "type": "read",
       "file": "data/read/p02.json",
-      "label": "📄2",
+      "label": "📄22",
       "title": "When productivity booms, do interest rates rise?",
       "added": "2026-12-30"
     },
@@ -982,7 +1086,7 @@
       "key": "read/p03",
       "type": "read",
       "file": "data/read/p03.json",
-      "label": "📄3",
+      "label": "📄23",
       "title": "The Effect of Oil Prices on Core Inflation",
       "added": "2026-12-30"
     },

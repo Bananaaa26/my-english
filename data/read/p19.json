@@ -1,0 +1,264 @@
+{
+ "id": "p19",
+ "type": "read",
+ "shelf": "paper",
+ "order": 9,
+ "level": 2,
+ "title": "Result 3: what happens after a rate rise?",
+ "title_mn": "Үр дүн 3: хүү өссөний дараа юу болох вэ?",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.30–33",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Одоо PDF-ээ нээ: BVAR-ийн тайлбар х.30–31, Зураг 5 х.32 (илтгэлийн хамгийн чухал зураг), (b) хэсгийн тайлбар х.31, 33.",
+ "intro_mn": "Зураг 5-ыг нээгээд зэрэгцүүлж унш. Өгүүлбэр бүрийг тохирох жижиг графиктай нь холбо: fall, rise, take, react.",
+ "sents": [
+  {
+   "c": [
+    ["This", "Энэ бол", 1],
+    ["is the main question:", "гол асуулт", 1],
+    ["what happens to the economy", "эдийн засагт юу болох вэ"],
+    ["after an unexpected rate rise?", "хүү гэнэт өссөний дараа"]
+   ],
+   "mn": "Гол асуулт энэ: хүү гэнэт өссөний дараа эдийн засагт юу болох вэ?"
+  },
+  {
+   "c": [
+    ["The authors", "Зохиогчид", 1],
+    ["put the shocks into a monthly VAR", "шокуудыг сарын VAR-т оруулдаг", 1],
+    ["with six variables.", "зургаан хувьсагчтай"]
+   ],
+   "f": "1 жилийн хүү · S&P 500 · бодит ДНБ · ДНБ-ий дефлятор · ажилгүйдэл · EBP",
+   "mn": "Зохиогчид шокуудыг зургаан хувьсагчтай сарын VAR-т оруулдаг."
+  },
+  {
+   "c": [
+    ["They", "Тэд", 1],
+    ["trace each variable", "хувьсагч бүрийг мөшгидөг", 1],
+    ["for about three years after the shock.", "шокийн дараах гурав орчим жилийн турш"]
+   ],
+   "f": "IRF: ∂yₜ₊ₕ / ∂εₜ",
+   "mn": "Тэд шокийн дараах гурав орчим жилийн турш хувьсагч бүрийг мөшгидөг."
+  },
+  {
+   "c": [
+    ["The reduction in real output and the increase in unemployment", "Бодит гарцын бууралт, ажилгүйдлийн өсөлт", 1],
+    ["take about a year", "жил орчим болдог", 1],
+    ["to materialize", "илрэхэд"],
+    ["and are very persistent.", "мөн маш удаан үргэлжилдэг", 1]
+   ],
+   "page": 31,
+   "mn": "Бодит гарцын бууралт, ажилгүйдлийн өсөлт илрэхэд жил орчим болдог бөгөөд маш удаан үргэлжилдэг."
+  },
+  {
+   "c": [
+    ["Prices", "Үнэ", 1],
+    ["react even more slowly:", "бүр ч удаан хариулдаг", 1],
+    ["their fall", "түүний бууралт", 1],
+    ["becomes statistically significant", "статистикийн хувьд ач холбогдолтой болдог", 1],
+    ["only after about 30 months.", "зөвхөн 30 орчим сарын дараа"]
+   ],
+   "mn": "Үнэ бүр ч удаан хариулдаг: бууралт нь 30 орчим сарын дараа л статистикийн ач холбогдолтой болдог."
+  },
+  {
+   "c": [
+    ["Stock prices fall,", "Хувьцааны үнэ унадаг", 1],
+    ["and bond premia rise,", "бондын нэмэгдэл өсдөг", 1],
+    ["so credit becomes more expensive.", "тиймээс зээл үнэтэй болдог", 1]
+   ],
+   "f": "S&P 500 ↓   ·   EBP ↑",
+   "mn": "Хувьцааны үнэ унаж, бондын нэмэгдэл өсдөг тул зээл үнэтэй болдог."
+  },
+  {
+   "c": [
+    ["All of this", "Энэ бүхэн", 1],
+    ["agrees with standard theory.", "стандарт онолтой нийцдэг", 1]
+   ],
+   "mn": "Энэ бүхэн стандарт онолтой нийцдэг."
+  },
+  {
+   "c": [
+    ["With the old Romer–Romer shocks,", "Хуучин Romer–Romer шоктой бол"],
+    ["the picture", "зураглал", 1],
+    ["is different:", "өөр", 1],
+    ["output and unemployment", "гарц, ажилгүйдэл", 1],
+    ["do not respond.", "хариу үзүүлдэггүй", 1]
+   ],
+   "p": 1,
+   "mn": "Хуучин Romer–Romer шоктой бол зураглал өөр: гарц, ажилгүйдэл хариу үзүүлдэггүй."
+  },
+  {
+   "c": [
+    ["Stock prices", "Хувьцааны үнэ", 1],
+    ["even rise together with interest rates,", "бүр хүүтэй хамт өсдөг", 1],
+    ["which theory does not predict.", "үүнийг онол таамагладаггүй"]
+   ],
+   "f": "corr(S&P 500, i) > 0 ?",
+   "mn": "Хувьцааны үнэ бүр хүүтэй хамт өсдөг, үүнийг онол таамагладаггүй."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p19-w01",
+   "phrase": "unexpected",
+   "mn": "гэнэтийн, хүлээгээгүй",
+   "en_simple": "surprising, not planned",
+   "in_quote": "unexpected",
+   "s": 0
+  },
+  {
+   "id": "r-p19-w02",
+   "phrase": "trace",
+   "mn": "мөшгих",
+   "en_simple": "to follow something over time",
+   "in_quote": "trace",
+   "s": 2
+  },
+  {
+   "id": "r-p19-w03",
+   "phrase": "reduction",
+   "mn": "бууралт",
+   "en_simple": "when something becomes smaller",
+   "in_quote": "reduction",
+   "s": 3
+  },
+  {
+   "id": "r-p19-w04",
+   "phrase": "materialize",
+   "mn": "бодитоор илрэх",
+   "en_simple": "to begin to be seen",
+   "in_quote": "materialize",
+   "s": 3
+  },
+  {
+   "id": "r-p19-w05",
+   "phrase": "persistent",
+   "mn": "удаан үргэлжлэх",
+   "en_simple": "lasting for a long time",
+   "in_quote": "persistent",
+   "s": 3
+  },
+  {
+   "id": "r-p19-w06",
+   "phrase": "statistically significant",
+   "mn": "статистикийн хувьд ач холбогдолтой",
+   "en_simple": "too large to be only chance",
+   "in_quote": "statistically significant",
+   "s": 4
+  },
+  {
+   "id": "r-p19-w07",
+   "phrase": "premia",
+   "mn": "нэмэгдэл (premium-ийн олон тоо)",
+   "en_simple": "extra return for taking risk",
+   "in_quote": "premia",
+   "s": 5
+  },
+  {
+   "id": "r-p19-w08",
+   "phrase": "agree with",
+   "mn": "нийцэх",
+   "en_simple": "to be the same as, to match",
+   "in_quote": "agrees with",
+   "s": 6
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p19-q01",
+   "q": "What falls first, output or prices?",
+   "q_mn": "Гарц, үнэ хоёрын аль нь түрүүлж буурдаг вэ?",
+   "opts": [
+    "Output",
+    "Prices",
+    "Both at the same time",
+    "Neither falls"
+   ],
+   "why_mn": "Гарц ~12 сар, үнэ ~30 сар. Үнэ хөшүүн байдгийн шинж.",
+   "s": 4
+  },
+  {
+   "id": "r-p19-q02",
+   "q": "What happens to unemployment after a rate rise?",
+   "q_mn": "Хүү өссөний дараа ажилгүйдэл яадаг вэ?",
+   "opts": [
+    "It rises after about a year",
+    "It falls after about a year",
+    "It rises immediately and then disappears",
+    "It never changes"
+   ],
+   "why_mn": "«take about a year to materialize and are very persistent».",
+   "s": 3
+  },
+  {
+   "id": "r-p19-q03",
+   "q": "Why is the old result a problem?",
+   "q_mn": "Хуучин үр дүн яагаад асуудалтай вэ?",
+   "opts": [
+    "Policy seems to have no effect on output",
+    "Policy seems to be too strong",
+    "Policy seems to raise prices for ever",
+    "Policy seems to stop all credit"
+   ],
+   "why_mn": "Гарц, ажилгүйдэл хэвтээ байна. Шок цэвэр биш байсны шинж.",
+   "s": 7
+  },
+  {
+   "id": "r-p19-q04",
+   "q": "EBP rises after the shock. What does this mean for firms?",
+   "q_mn": "EBP өсөх нь пүүст ямар утгатай вэ?",
+   "opts": [
+    "Borrowing costs more",
+    "Borrowing costs less",
+    "They sell more goods",
+    "They get higher stock prices"
+   ],
+   "why_mn": "EBP = excess bond premium: дефолтын эрсдэлээс давсан нэмэгдэл. Санхүүгийн хурдасгагчтай холбоотой.",
+   "s": 5
+  },
+  {
+   "id": "r-p19-q05",
+   "q": "\"… which theory does not predict.\" What does \"which\" refer to?",
+   "q_mn": "«which» юуг орлож байна вэ?",
+   "opts": [
+    "Stock prices rising with interest rates",
+    "The interest rate",
+    "Standard theory",
+    "The old shocks"
+   ],
+   "why_mn": ", which … = өмнөх бүтэн санааг орлоно: хувьцаа, хүү хамт өсөх нь.",
+   "s": 8
+  }
+ ],
+ "build": [
+  3,
+  4,
+  5
+ ],
+ "type_words": [
+  1,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Зураг 5-ын (a) хэсгийг сонсогчдод тайлбарла: гарц, ажилгүйдэл, үнэ. 3 өгүүлбэр.",
+  "use": [
+   "after about a year",
+   "prices",
+   "slowly"
+  ],
+  "model": "This figure shows the economy after an unexpected rate rise. Output falls and unemployment rises after about a year. By contrast, prices react slowly, and their fall is clear only after 30 months.",
+  "model_mn": "Энэ зураг хүү гэнэт өссөний дараах эдийн засгийг харуулна. Жил орчмын дараа гарц буурч, ажилгүйдэл өсдөг. Харин үнэ удаан хариулж, бууралт нь 30 сарын дараа л тодорхой болдог."
+ },
+ "chain": {
+  "q": "Хүү өсөхөд юу дараалан болдог вэ?",
+  "steps": [
+   "Хүү гэнэт өснө",
+   "Хувьцаа унаж, бондын нэмэгдэл өснө",
+   "Нэг жил орчмын дараа гарц буурч, ажилгүйдэл өснө",
+   "Эрэлт сул байх тул үнэ аажмаар буурна",
+   "Хоёр жил хагас орчмын дараа үнийн бууралт тодорхой болно"
+  ],
+  "key": "Output moves first; prices follow slowly.",
+  "key_mn": "Гарц түрүүлж, үнэ удаан дагадаг."
+ }
+}

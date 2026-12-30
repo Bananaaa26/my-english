@@ -1,0 +1,272 @@
+{
+ "id": "p17",
+ "type": "read",
+ "shelf": "paper",
+ "order": 7,
+ "level": 2,
+ "title": "Result 2: two meetings, two shocks",
+ "title_mn": "Үр дүн 2: хоёр хурал, хоёр шок",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.25–28",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Одоо PDF-ээ нээ: Зураг 4 х.26, 1984 оны хурал х.27, 1994 оны хурал х.27–28.",
+ "intro_mn": "Илтгэлд хамгийн сонирхолтой хэсэг: бодит түүх. Хоёр түүхийг дэвтэргүйгээр ярьж чаддаг болтлоо унш.",
+ "sents": [
+  {
+   "c": [
+    ["What does a shock look like", "Шок ямар харагддаг вэ", 1],
+    ["in real life?", "бодит амьдралд"]
+   ],
+   "mn": "Бодит амьдралд шок ямар харагддаг вэ?"
+  },
+  {
+   "c": [
+    ["To find out,", "Мэдэхийн тулд"],
+    ["the authors", "зохиогчид", 1],
+    ["read the transcripts", "бичлэгийг уншдаг", 1],
+    ["of the meetings with the largest shocks.", "хамгийн том шоктой хурлуудын"]
+   ],
+   "mn": "Мэдэхийн тулд зохиогчид хамгийн том шоктой хурлуудын бичлэгийг уншдаг."
+  },
+  {
+   "c": [
+    ["In November 1984,", "1984 оны 11-р сард"],
+    ["the Fed", "Fed", 1],
+    ["cut its rate by 75 basis points,", "хүүгээ 75 суурь нэгжээр бууруулсан", 1],
+    ["but the model expected a cut of only 53.", "гэтэл загвар ердөө 53-ыг хүлээж байв", 1]
+   ],
+   "p": 1,
+   "f": "−75 − (−53) = −22",
+   "mn": "1984 оны 11-р сард Fed хүүгээ 75 суурь нэгжээр бууруулсан, гэтэл загвар ердөө 53-ыг хүлээж байв."
+  },
+  {
+   "c": [
+    ["The staff were optimistic,", "Ажилтнууд өөдрөг байсан", 1],
+    ["but several participants", "харин хэд хэдэн оролцогч", 1],
+    ["disagreed with them.", "тэдэнтэй санал нийлээгүй", 1]
+   ],
+   "mn": "Ажилтнууд өөдрөг байсан ч хэд хэдэн оролцогч тэдэнтэй санал нийлээгүй."
+  },
+  {
+   "c": [
+    ["In November 1994,", "1994 оны 11-р сард"],
+    ["the staff", "ажилтнууд", 1],
+    ["offered two options:", "хоёр хувилбар санал болгосон", 1],
+    ["no change,", "өөрчлөхгүй"],
+    ["or an increase of 50 basis points.", "эсвэл 50 суурь нэгжээр өсгөх"]
+   ],
+   "p": 1,
+   "mn": "1994 оны 11-р сард ажилтнууд хоёр хувилбар санал болгосон: өөрчлөхгүй, эсвэл 50 суурь нэгжээр өсгөх."
+  },
+  {
+   "c": [
+    ["Chairman Greenspan", "Дарга Гринспэн", 1],
+    ["proposed 75,", "75-ыг санал болгосон", 1],
+    ["because he wanted to get ahead", "учир нь тэрээр түрүүлэхийг хүссэн"],
+    ["of what the markets expected.", "зах зээлийн хүлээлтээс"]
+   ],
+   "mn": "Дарга Гринспэн зах зээлийн хүлээлтээс түрүүлэхийг хүссэн тул 75-ыг санал болгосон."
+  },
+  {
+   "c": [
+    ["a mild surprise", "бага зэргийн гэнэтийн алхам", 1],
+    ["would be of significant value", "ихээхэн үнэ цэнтэй байх болно", 1]
+   ],
+   "page": 28,
+   "mn": "Бага зэргийн гэнэтийн алхам ихээхэн үнэ цэнтэй байх болно. (Гринспэн)"
+  },
+  {
+   "c": [
+    ["The estimated shock", "Тооцсон шок", 1],
+    ["is 21 basis points,", "21 суурь нэгж", 1],
+    ["which is close to the difference", "энэ нь зөрүүтэй ойролцоо"],
+    ["between 75 and 50.", "75 ба 50-ын хоорондох"]
+   ],
+   "f": "75 − 50 = 25 ≈ 21",
+   "mn": "Тооцсон шок 21 суурь нэгж бөгөөд энэ нь 75 ба 50-ын зөрүүтэй ойролцоо."
+  },
+  {
+   "c": [
+    ["So a shock", "Тиймээс шок бол", 1],
+    ["is a decision", "шийдвэр юм", 1],
+    ["that goes beyond what the staff documents suggest.", "ажилтнуудын баримтын санал болгосноос давсан"]
+   ],
+   "p": 1,
+   "mn": "Тиймээс шок бол ажилтнуудын баримтын санал болгосноос давсан шийдвэр юм."
+  },
+  {
+   "c": [
+    ["If such disagreements happened often,", "Ийм санал зөрөлдөөн олонтаа гардаг байсан бол"],
+    ["the model", "загвар", 1],
+    ["would treat them as systematic,", "тэднийг системтэй гэж үзэх байсан", 1],
+    ["not as shocks.", "шок гэж биш"]
+   ],
+   "mn": "Ийм санал зөрөлдөөн олонтаа гардаг байсан бол загвар тэднийг шок биш, системтэй гэж үзэх байсан."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p17-w01",
+   "phrase": "transcript",
+   "mn": "хурлын дэлгэрэнгүй бичлэг",
+   "en_simple": "the written words of a meeting",
+   "in_quote": "transcripts",
+   "s": 1
+  },
+  {
+   "id": "r-p17-w02",
+   "phrase": "basis point",
+   "mn": "суурь нэгж (0.01%)",
+   "en_simple": "one hundredth of one percent",
+   "in_quote": "basis points",
+   "s": 2
+  },
+  {
+   "id": "r-p17-w03",
+   "phrase": "optimistic",
+   "mn": "өөдрөг",
+   "en_simple": "expecting good things",
+   "in_quote": "optimistic",
+   "s": 3
+  },
+  {
+   "id": "r-p17-w04",
+   "phrase": "disagree with",
+   "mn": "санал нийлэхгүй байх",
+   "en_simple": "to have a different opinion",
+   "in_quote": "disagreed with",
+   "s": 3
+  },
+  {
+   "id": "r-p17-w05",
+   "phrase": "propose",
+   "mn": "санал болгох",
+   "en_simple": "to suggest a plan",
+   "in_quote": "proposed",
+   "s": 5
+  },
+  {
+   "id": "r-p17-w06",
+   "phrase": "get ahead of",
+   "mn": "түрүүлэх",
+   "en_simple": "to act before others",
+   "in_quote": "get ahead",
+   "s": 5
+  },
+  {
+   "id": "r-p17-w07",
+   "phrase": "significant",
+   "mn": "ихээхэн, чухал",
+   "en_simple": "large or important",
+   "in_quote": "significant",
+   "s": 6
+  },
+  {
+   "id": "r-p17-w08",
+   "phrase": "treat as",
+   "mn": "… гэж үзэх",
+   "en_simple": "to think of something in a certain way",
+   "in_quote": "treat",
+   "s": 9
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p17-q01",
+   "q": "What was the shock in November 1984?",
+   "q_mn": "1984 оны 11-р сарын шок хэд байсан бэ?",
+   "opts": [
+    "An easing shock of 22 points",
+    "A tightening shock of 22 points",
+    "An easing shock of 75 points",
+    "No shock at all"
+   ],
+   "why_mn": "−75 − (−53) = −22. Сөрөг = хүлээснээс илүү зөөлөн.",
+   "s": 2
+  },
+  {
+   "id": "r-p17-q02",
+   "q": "Why did the Fed cut by more than the model expected in 1984?",
+   "q_mn": "1984 онд яагаад загварын хүлээснээс их бууруулсан бэ?",
+   "opts": [
+    "Members were less optimistic than the staff",
+    "The staff asked for a big cut",
+    "Inflation was rising quickly",
+    "The markets forced the Fed to do it"
+   ],
+   "why_mn": "Оролцогчид ажилтнуудын таамаглалыг хэт өөдрөг гэж үзсэн.",
+   "s": 3
+  },
+  {
+   "id": "r-p17-q03",
+   "q": "Why did Greenspan want 75 basis points?",
+   "q_mn": "Гринспэн яагаад 75-ыг хүссэн бэ?",
+   "opts": [
+    "To surprise the markets a little",
+    "To follow the staff's advice",
+    "To help the government borrow",
+    "To make credit cheaper"
+   ],
+   "why_mn": "Инфляцыг барих итгэлийг бататгах гэсэн: mild surprise.",
+   "s": 5
+  },
+  {
+   "id": "r-p17-q04",
+   "q": "Imagine the Fed did this at every meeting. What would happen?",
+   "q_mn": "Fed хурал бүр дээр ингэдэг байсан бол яах вэ?",
+   "opts": [
+    "The model would learn it as part of the rule",
+    "The shocks would become larger",
+    "The staff would stop writing",
+    "The model would stop working"
+   ],
+   "why_mn": "Давтагддаг зүйл таамаглагддаг болно. If + happened … would = бодит бус нөхцөл.",
+   "s": 9
+  },
+  {
+   "id": "r-p17-q05",
+   "q": "Whom does a shock surprise in this paper?",
+   "q_mn": "Энэ өгүүлэлд шок хэнийг гайхшруулдаг вэ?",
+   "opts": [
+    "The Fed staff",
+    "Only foreign investors",
+    "The chairman himself",
+    "Nobody"
+   ],
+   "why_mn": "Зохиогчид «surprises to the Fed staff» гэж тайлбарладаг. Дараагийн хэсэгт зах зээлийн гэнэтийн өөрчлөлттэй харьцуулна.",
+   "s": 8
+  }
+ ],
+ "build": [
+  2,
+  5,
+  7
+ ],
+ "type_words": [
+  1,
+  4,
+  6
+ ],
+ "summary": {
+  "ask_mn": "1994 оны 11-р сарын хурлын түүхийг 3 өгүүлбэрээр ярь.",
+  "use": [
+   "staff",
+   "proposed",
+   "shock"
+  ],
+  "model": "In November 1994, the staff suggested an increase of 50 basis points at most. Chairman Greenspan proposed 75, because he wanted to surprise the markets a little. The model finds a shock of 21 basis points, close to this difference.",
+  "model_mn": "1994 оны 11-р сард ажилтнууд хамгийн ихдээ 50 суурь нэгж өсгөхийг санал болгосон. Дарга Гринспэн зах зээлийг бага зэрэг гайхшруулахыг хүссэн тул 75-ыг санал болгосон. Загвар энэ зөрүүтэй ойролцоо буюу 21 суурь нэгжийн шок олдог."
+ },
+ "chain": {
+  "q": "1994 оны 11-р сард шок хэрхэн үүссэн бэ?",
+  "steps": [
+   "Ажилтнууд хамгийн ихдээ 50 нэгж өсгөхийг санал болгов",
+   "Гринспэн инфляцтай тэмцэх итгэлийг бататгахыг хүсэв",
+   "Хороо 75 нэгж өсгөхөөр шийдэв",
+   "Загвар зөвхөн 54 орчмыг таамаглав",
+   "Үлдсэн 21 нь чангаруулах шок болов"
+  ],
+  "key": "A shock is what the staff could not predict.",
+  "key_mn": "Шок бол ажилтнуудын таамаглаж чадаагүй зүйл."
+ }
+}

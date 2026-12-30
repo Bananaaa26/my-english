@@ -614,6 +614,10 @@ a.btn { text-decoration: none; }
 .read-sent { font-size: 23px; line-height: 1.55; font-weight: 600; }
 .read-real { font-size: 14px; font-weight: 800; color: var(--accent); }
 .read-f { margin-top: 12px; padding: 8px 12px; border-left: 4px solid var(--accent); font: 600 17px/1.5 Cambria, 'Times New Roman', serif; color: var(--muted); overflow-wrap: anywhere; }
+.read-head { font-weight: 800; font-size: 17px; color: var(--accent); margin-bottom: 12px; }
+.read-head span { display: block; font-weight: 500; font-size: 14px; color: var(--muted); }
+.read-text .read-h { font-weight: 800; }
+.read-text .read-note { font-size: .85em; color: var(--muted); }
 .read-gloss:not(:empty) { background: var(--added); border-radius: 12px; padding: 10px 12px; margin-top: 12px; font-size: 17px; }
 .read-tr { margin-top: 14px; font-size: 18px; font-weight: 600; color: var(--primary); }
 .read-chunks { margin-top: 16px; }

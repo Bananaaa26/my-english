@@ -1,0 +1,269 @@
+{
+ "id": "p11",
+ "type": "read",
+ "shelf": "paper",
+ "order": 1,
+ "level": 1,
+ "title": "The question: what is a monetary policy shock?",
+ "title_mn": "Асуулт: мөнгөний бодлогын шок гэж юу вэ?",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.3, 9",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Одоо PDF-ээ нээ: х.3-ын эхний догол мөр, х.9-ийн «Definition of monetary policy shocks». (1) тэгшитгэлийг ол.",
+ "intro_mn": "Илтгэлийн эхний слайд. Яагаад «хүү өслөө, гарц буурлаа» гэж шууд дүгнэж болохгүйг өөрийн үгээр хэлж чаддаг болтлоо унш.",
+ "sents": [
+  {
+   "c": [
+    ["Central banks", "Төв банкууд", 1],
+    ["change interest rates", "хүүгээ өөрчилдөг", 1],
+    ["because the economy changes.", "эдийн засаг өөрчлөгддөг учраас"]
+   ],
+   "mn": "Эдийн засаг өөрчлөгддөг учраас төв банкууд хүүгээ өөрчилдөг."
+  },
+  {
+   "c": [
+    ["When inflation rises,", "Инфляц өсөхөд"],
+    ["they raise rates,", "тэд хүүгээ өсгөдөг", 1],
+    ["and when the economy is weak,", "эдийн засаг сул үед"],
+    ["they cut them.", "бууруулдаг", 1]
+   ],
+   "mn": "Инфляц өсөхөд тэд хүүгээ өсгөж, эдийн засаг сул үед бууруулдаг."
+  },
+  {
+   "c": [
+    ["So if rates and output move together,", "Тиймээс хүү, гарц хамт хөдөлбөл"],
+    ["we cannot tell", "бид ялгаж чадахгүй", 1],
+    ["which one is the cause.", "аль нь шалтгаан болохыг"]
+   ],
+   "mn": "Тиймээс хүү, гарц хамт хөдөлбөл аль нь шалтгаан болохыг ялгаж чадахгүй."
+  },
+  {
+   "c": [
+    ["Economists", "Эдийн засагчид", 1],
+    ["call this", "үүнийг нэрлэдэг", 1],
+    ["the endogeneity problem.", "эндоген байдлын асуудал гэж"]
+   ],
+   "f": "хүү ⇄ эдийн засаг",
+   "mn": "Эдийн засагчид үүнийг эндоген байдлын асуудал гэдэг."
+  },
+  {
+   "c": [
+    ["To find the true effect,", "Жинхэнэ нөлөөг олохын тулд"],
+    ["we need changes in rates", "бидэнд хүүгийн өөрчлөлт хэрэгтэй", 1],
+    ["that are not a response to the economy.", "эдийн засагт үзүүлсэн хариу биш"]
+   ],
+   "mn": "Жинхэнэ нөлөөг олохын тулд эдийн засагт үзүүлсэн хариу биш хүүгийн өөрчлөлт хэрэгтэй."
+  },
+  {
+   "c": [
+    ["These changes", "Эдгээр өөрчлөлтийг", 1],
+    ["are called", "нэрлэдэг", 1],
+    ["monetary policy shocks.", "мөнгөний бодлогын шок гэж"]
+   ],
+   "mn": "Эдгээр өөрчлөлтийг мөнгөний бодлогын шок гэдэг."
+  },
+  {
+   "c": [
+    ["A policy decision", "Бодлогын шийдвэр", 1],
+    ["has two parts:", "хоёр хэсэгтэй", 1],
+    ["a systematic part", "системтэй хэсэг"],
+    ["and a shock.", "ба шок"]
+   ],
+   "p": 1,
+   "f": "sₜ = f(Ωₜ) + εₜ",
+   "mn": "Бодлогын шийдвэр хоёр хэсэгтэй: системтэй хэсэг ба шок."
+  },
+  {
+   "c": [
+    ["The systematic part", "Системтэй хэсэг нь", 1],
+    ["is the usual reaction", "ердийн хариу үйлдэл юм", 1],
+    ["to the information that the central bank has.", "төв банкинд байгаа мэдээлэлд үзүүлэх"]
+   ],
+   "f": "f(Ωₜ):  Ωₜ = төв банкны мэдээллийн олонлог",
+   "mn": "Системтэй хэсэг нь төв банкинд байгаа мэдээлэлд үзүүлэх ердийн хариу үйлдэл юм."
+  },
+  {
+   "c": [
+    ["The shock", "Шок нь", 1],
+    ["is what is left over.", "үлдсэн хэсэг юм", 1]
+   ],
+   "f": "εₜ = sₜ − f(Ωₜ)",
+   "mn": "Шок нь үлдсэн хэсэг юм."
+  },
+  {
+   "c": [
+    ["exogenous movements in interest rates", "хүүгийн экзоген хөдөлгөөн", 1],
+    ["are the difference", "ялгавар юм", 1],
+    ["between actual and systematic changes", "бодит ба системтэй өөрчлөлтийн хоорондох"],
+    ["in the central bank’s target interest rate", "төв банкны зорилтот хүүгийн"]
+   ],
+   "page": 3,
+   "mn": "Хүүгийн экзоген хөдөлгөөн бол төв банкны зорилтот хүүгийн бодит өөрчлөлт ба системтэй өөрчлөлтийн ялгавар юм."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p11-w01",
+   "phrase": "cause",
+   "mn": "шалтгаан",
+   "en_simple": "the thing that makes something happen",
+   "in_quote": "cause",
+   "s": 2
+  },
+  {
+   "id": "r-p11-w02",
+   "phrase": "endogeneity",
+   "mn": "эндоген байдал",
+   "en_simple": "when a variable reacts to other variables in the model",
+   "in_quote": "endogeneity",
+   "s": 3
+  },
+  {
+   "id": "r-p11-w03",
+   "phrase": "response",
+   "mn": "хариу үйлдэл",
+   "en_simple": "what you do because something happened",
+   "in_quote": "response",
+   "s": 4
+  },
+  {
+   "id": "r-p11-w04",
+   "phrase": "policy shock",
+   "mn": "бодлогын шок",
+   "en_simple": "a policy change that is not a reaction to the economy",
+   "in_quote": "policy shocks",
+   "s": 5
+  },
+  {
+   "id": "r-p11-w05",
+   "phrase": "systematic",
+   "mn": "системтэй, дүрмээр явдаг",
+   "en_simple": "done in the same regular way each time",
+   "in_quote": "systematic",
+   "s": 6
+  },
+  {
+   "id": "r-p11-w06",
+   "phrase": "information",
+   "mn": "мэдээлэл",
+   "en_simple": "facts that you know",
+   "in_quote": "information",
+   "s": 7
+  },
+  {
+   "id": "r-p11-w07",
+   "phrase": "left over",
+   "mn": "үлдсэн",
+   "en_simple": "still there after the rest is taken away",
+   "in_quote": "left over",
+   "s": 8
+  },
+  {
+   "id": "r-p11-w08",
+   "phrase": "exogenous",
+   "mn": "экзоген, гаднаас үүссэн",
+   "en_simple": "coming from outside, not caused by the economy",
+   "in_quote": "exogenous",
+   "s": 9
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p11-q01",
+   "q": "Why can we not simply compare interest rates and output?",
+   "q_mn": "Яагаад хүү, гарцыг зүгээр харьцуулж болохгүй вэ?",
+   "opts": [
+    "Rates also react to the economy",
+    "Output is never measured",
+    "Rates change only once a year",
+    "Output does not depend on anything"
+   ],
+   "why_mn": "Хүү эдийн засагт нөлөөлдөг, эдийн засаг ч хүүд нөлөөлдөг. Хоёр чиглэл зэрэг ажиллана.",
+   "s": 2
+  },
+  {
+   "id": "r-p11-q02",
+   "q": "Which of these is a monetary policy shock?",
+   "q_mn": "Аль нь мөнгөний бодлогын шок вэ?",
+   "opts": [
+    "A rate change that the Fed's information does not explain",
+    "A rate rise because inflation went up",
+    "Any large change in the interest rate",
+    "A sudden fall in output"
+   ],
+   "why_mn": "Том эсэх нь хамаагүй. Мэдээллээр тайлбарлагдахгүй байх нь чухал.",
+   "s": 4
+  },
+  {
+   "id": "r-p11-q03",
+   "q": "In sₜ = f(Ωₜ) + εₜ, what is Ωₜ?",
+   "q_mn": "Ωₜ юу вэ?",
+   "opts": [
+    "What the central bank knows",
+    "The interest rate itself",
+    "The policy shock",
+    "The effect on output"
+   ],
+   "why_mn": "Ω = information set, f = дүрэм, ε = шок.",
+   "s": 7
+  },
+  {
+   "id": "r-p11-q04",
+   "q": "\"… they cut them.\" What does \"them\" mean?",
+   "q_mn": "«them» юуг орлож байна вэ?",
+   "opts": [
+    "interest rates",
+    "central banks",
+    "prices",
+    "problems"
+   ],
+   "why_mn": "they = central banks, them = rates.",
+   "s": 1
+  },
+  {
+   "id": "r-p11-q05",
+   "q": "The Fed raises its rate by 50 points. Its usual rule says 40. How big is the shock?",
+   "q_mn": "Fed 50 нэгж өсгөв. Дүрмээрээ 40 байсан. Шок хэд вэ?",
+   "opts": [
+    "10 points",
+    "40 points",
+    "50 points",
+    "90 points"
+   ],
+   "why_mn": "ε = бодит − системтэй = 50 − 40 = 10.",
+   "s": 8
+  }
+ ],
+ "build": [
+  2,
+  4,
+  7
+ ],
+ "type_words": [
+  2,
+  4,
+  6
+ ],
+ "summary": {
+  "ask_mn": "Мөнгөний бодлогын нөлөөг хэмжихэд яагаад хэцүү вэ? Сонсогчдод тайлбарлаж байгаа мэт 2–3 өгүүлбэр бич.",
+  "use": [
+   "react",
+   "cause",
+   "shock"
+  ],
+  "model": "It is hard to measure the effect of monetary policy because central banks react to the economy. If rates and output move together, we do not know which one is the cause. Therefore, we need a shock, a rate change that is not a reaction.",
+  "model_mn": "Төв банкууд эдийн засагт хариу үйлдэл үзүүлдэг тул мөнгөний бодлогын нөлөөг хэмжихэд хэцүү. Хүү, гарц хамт хөдөлбөл аль нь шалтгаан болохыг мэдэхгүй. Тиймээс шок, өөрөөр хэлбэл хариу үйлдэл биш хүүгийн өөрчлөлт хэрэгтэй."
+ },
+ "chain": {
+  "q": "Яагаад шок хэрэгтэй вэ?",
+  "steps": [
+   "Төв банк эдийн засгийг хараад хүүгээ өөрчилдөг",
+   "Тиймээс хүү, гарц хоёр чиглэлд нөлөөлнө",
+   "Энгийн корреляц шалтгааныг харуулахгүй",
+   "Хариу үйлдлийн хэсгийг хасах хэрэгтэй",
+   "Үлдсэн шокоор цэвэр нөлөөг хэмжинэ"
+  ],
+  "key": "We remove the reaction and study what is left.",
+  "key_mn": "Бид хариу үйлдлийг хасаад, үлдсэнийг судалдаг."
+ }
+}

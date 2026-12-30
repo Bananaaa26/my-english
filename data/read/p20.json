@@ -1,0 +1,277 @@
+{
+ "id": "p20",
+ "type": "read",
+ "shelf": "paper",
+ "order": 10,
+ "level": 3,
+ "title": "Why did the old shocks go wrong?",
+ "title_mn": "Хуучин шок яагаад алдсан бэ?",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.33–37, 54–56",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Одоо PDF-ээ нээ: гурван тайлбар х.33–35, Зураг 6 х.34, Зураг 7 х.36, нэмэлт шалгалт х.35, 37 ба Хавсралт G х.54–56.",
+ "intro_mn": "Хамгийн хэцүү, хамгийн үнэтэй хэсэг. First, Second, Third гурвыг олж, эхнийхийг нь тоон жишээгээр өөртөө тайлбарла.",
+ "sents": [
+  {
+   "c": [
+    ["The authors", "Зохиогчид", 1],
+    ["offer three explanations", "гурван тайлбар санал болгодог", 1],
+    ["for the strange old results.", "хуучин хачин үр дүнгийн"]
+   ],
+   "mn": "Зохиогчид хуучин хачин үр дүнгийн гурван тайлбар санал болгодог."
+  },
+  {
+   "c": [
+    ["First,", "Нэгдүгээрт"],
+    ["the staff's unemployment forecast", "ажилтнуудын ажилгүйдлийн таамаглал", 1],
+    ["is sometimes too optimistic.", "заримдаа хэт өөдрөг байдаг", 1]
+   ],
+   "f": "E(uₜ₊₁) > mode(uₜ₊₁)",
+   "mn": "Нэгдүгээрт, ажилтнуудын ажилгүйдлийн таамаглал заримдаа хэт өөдрөг байдаг."
+  },
+  {
+   "c": [
+    ["The Fed,", "Fed", 1],
+    ["which also knows the risks,", "эрсдэлийг ч мэддэг"],
+    ["then cuts its rate more", "тэгээд хүүгээ илүү бууруулдаг", 1],
+    ["than the forecast suggests.", "таамаглалын санал болгосноос"]
+   ],
+   "mn": "Эрсдэлийг ч мэддэг Fed хүүгээ таамаглалын санал болгосноос илүү бууруулдаг."
+  },
+  {
+   "c": [
+    ["The old method", "Хуучин арга", 1],
+    ["mistakes this extra cut for a shock,", "энэ илүү бууралтыг шок гэж андуурдаг", 1],
+    ["and then unemployment rises.", "дараа нь ажилгүйдэл өсдөг", 1]
+   ],
+   "f": "ε̂ᴿᴿ < 0  ба  u ↑",
+   "mn": "Хуучин арга энэ илүү бууралтыг шок гэж андуурдаг, дараа нь ажилгүйдэл өсдөг."
+  },
+  {
+   "c": [
+    ["So it looks as if", "Тиймээс … мэт харагддаг", 1],
+    ["lower rates raised unemployment,", "хүү буурсан нь ажилгүйдлийг өсгөсөн"],
+    ["but in fact", "гэтэл үнэндээ"],
+    ["the risk was behind both.", "хоёулангийнх нь цаана эрсдэл байсан", 1]
+   ],
+   "f": "эрсдэл → i ↓,   эрсдэл → u ↑",
+   "mn": "Тиймээс хүү буурсан нь ажилгүйдлийг өсгөсөн мэт харагддаг, гэтэл үнэндээ хоёулангийнх нь цаана эрсдэл байсан."
+  },
+  {
+   "c": [
+    ["Second,", "Хоёрдугаарт"],
+    ["the Fed", "Fed", 1],
+    ["tends to cut rates", "хүүгээ бууруулах хандлагатай", 1],
+    ["when stock prices fall.", "хувьцааны үнэ унахад"]
+   ],
+   "mn": "Хоёрдугаарт, хувьцааны үнэ унахад Fed хүүгээ бууруулах хандлагатай."
+  },
+  {
+   "c": [
+    ["Third,", "Гуравдугаарт"],
+    ["it", "энэ нь", 1],
+    ["also monitors credit spreads,", "зээлийн спредийг ч ажигладаг", 1],
+    ["and the few old forecasts", "хуучин цөөн таамаглал", 1],
+    ["do not capture them.", "тэднийг барьдаггүй", 1]
+   ],
+   "mn": "Гуравдугаарт, Fed зээлийн спредийг ч ажигладаг, харин хуучин цөөн таамаглал тэднийг барьдаггүй."
+  },
+  {
+   "c": [
+    ["some systematic policy variation", "системтэй бодлогын зарим хэлбэлзэл", 1],
+    ["is still present", "байсаар байна", 1],
+    ["in the shock measure", "шокийн хэмжүүрт"],
+    ["only based on controlling for numerical forecasts", "зөвхөн тоон таамаглалыг хянасанд суурилсан"]
+   ],
+   "page": 33,
+   "mn": "Зөвхөн тоон таамаглалыг хянасан шокийн хэмжүүрт системтэй бодлогын зарим хэлбэлзэл байсаар байна."
+  },
+  {
+   "c": [
+    ["The paper", "Өгүүлэл", 1],
+    ["also reports an inconvenient fact:", "эвгүй баримтыг ч мэдээлдэг", 1],
+    ["with many more forecasts but no text,", "хамаагүй олон таамаглалтай, бичвэргүй ч"],
+    ["the responses", "хариу үйлдлүүд", 1],
+    ["already agree with theory.", "аль хэдийн онолтой нийцдэг", 1]
+   ],
+   "p": 1,
+   "f": "ridge, зөвхөн таамаглал: R² = 0.55, IRF зөв",
+   "mn": "Өгүүлэл эвгүй баримтыг ч мэдээлдэг: хамаагүй олон таамаглалтай бол бичвэргүй ч хариу үйлдлүүд аль хэдийн онолтой нийцдэг."
+  },
+  {
+   "c": [
+    ["The authors", "Зохиогчид", 1],
+    ["reply", "хариулдаг", 1],
+    ["that sensible responses are necessary but not sufficient", "утга учиртай хариу үйлдэл нь зайлшгүй боловч хангалттай биш"],
+    ["for a good shock measure.", "сайн шокийн хэмжүүрт"]
+   ],
+   "f": "цэвэр шок ⇒ онолтой нийцнэ   ·   эсрэгээр нь заавал биш",
+   "mn": "Зохиогчид утга учиртай хариу үйлдэл нь сайн шокийн хэмжүүрт зайлшгүй боловч хангалттай биш гэж хариулдаг."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p20-w01",
+   "phrase": "strange",
+   "mn": "хачин",
+   "en_simple": "unusual and hard to understand",
+   "in_quote": "strange",
+   "s": 0
+  },
+  {
+   "id": "r-p20-w02",
+   "phrase": "extra",
+   "mn": "нэмэлт, илүү",
+   "en_simple": "more than usual",
+   "in_quote": "extra",
+   "s": 3
+  },
+  {
+   "id": "r-p20-w03",
+   "phrase": "mistake for",
+   "mn": "… гэж андуурах",
+   "en_simple": "to think that one thing is another",
+   "in_quote": "mistakes",
+   "s": 3
+  },
+  {
+   "id": "r-p20-w04",
+   "phrase": "it looks as if",
+   "mn": "… мэт харагдах",
+   "en_simple": "it seems that",
+   "in_quote": "it looks as if",
+   "s": 4
+  },
+  {
+   "id": "r-p20-w05",
+   "phrase": "tend to",
+   "mn": "… хандлагатай байх",
+   "en_simple": "to usually do something",
+   "in_quote": "tends to",
+   "s": 5
+  },
+  {
+   "id": "r-p20-w06",
+   "phrase": "monitor",
+   "mn": "байнга ажиглах",
+   "en_simple": "to watch something regularly",
+   "in_quote": "monitors",
+   "s": 6
+  },
+  {
+   "id": "r-p20-w07",
+   "phrase": "capture",
+   "mn": "барьж авах, тусгах",
+   "en_simple": "to include and show",
+   "in_quote": "capture",
+   "s": 6
+  },
+  {
+   "id": "r-p20-w08",
+   "phrase": "sufficient",
+   "mn": "хангалттай",
+   "en_simple": "enough",
+   "in_quote": "sufficient",
+   "s": 9
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p20-q01",
+   "q": "In the first explanation, why does the Fed cut its rate?",
+   "q_mn": "Эхний тайлбарт Fed яагаад хүүгээ бууруулдаг вэ?",
+   "opts": [
+    "It sees a risk of higher unemployment",
+    "It wants to surprise the markets",
+    "It expects higher inflation",
+    "It makes a mistake"
+   ],
+   "why_mn": "Fed моод биш, E(u)-г хардаг. E(u) > mode тул илүү бууруулна.",
+   "s": 2
+  },
+  {
+   "id": "r-p20-q02",
+   "q": "What is behind both the rate cut and the higher unemployment?",
+   "q_mn": "Хүү буурсан, ажилгүйдэл өссөн хоёрын цаана юу байсан бэ?",
+   "opts": [
+    "The risk described in the text",
+    "The policy shock",
+    "The stock market boom",
+    "The old regression"
+   ],
+   "why_mn": "Гурав дахь хувьсагч (confounder). Хуурамч корреляц ингэж үүсдэг.",
+   "s": 4
+  },
+  {
+   "id": "r-p20-q03",
+   "q": "Why did stock prices and rates rise together in the old results?",
+   "q_mn": "Хуучин үр дүнд хувьцаа, хүү яагаад хамт өссөн бэ?",
+   "opts": [
+    "The Fed reacts to the stock market",
+    "Investors like high rates",
+    "Stock prices are not measured well",
+    "The Fed buys stocks"
+   ],
+   "why_mn": "Хувьцаа ↓ → хүү ↓ гэсэн хариу үйлдлийг хасаагүй бол corr > 0 болно.",
+   "s": 5
+  },
+  {
+   "id": "r-p20-q04",
+   "q": "What is the inconvenient fact?",
+   "q_mn": "Эвгүй баримт юу вэ?",
+   "opts": [
+    "More forecasts alone already fix the responses",
+    "The text makes the results worse",
+    "The new shocks disagree with theory",
+    "The old method has a higher R²"
+   ],
+   "why_mn": "Маш чухал! Сонсогч «тэгвэл текст хэрэгтэй юу?» гэж асууж магадгүй. Дараагийн 12-р хэсэгт бэлд.",
+   "s": 8
+  },
+  {
+   "id": "r-p20-q05",
+   "q": "What does \"necessary but not sufficient\" mean here?",
+   "q_mn": "Энд энэ хэллэг юу гэсэн үг вэ?",
+   "opts": [
+    "A good measure must pass this test, but passing is not proof",
+    "A good measure does not need this test",
+    "Passing this test proves that the measure is good",
+    "This test is impossible to pass"
+   ],
+   "why_mn": "Нөгөө нотолгоо: таамаглалын алдааг таамаглаж чадна, R² = 0.55 ба 0.94.",
+   "s": 9
+  }
+ ],
+ "build": [
+  3,
+  5,
+  7
+ ],
+ "type_words": [
+  1,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Хуучин аргын нэг дэх алдааг (хэт өөдрөг таамаглал) 3 өгүүлбэрээр тайлбарла.",
+  "use": [
+   "optimistic",
+   "risk",
+   "as if"
+  ],
+  "model": "Sometimes the staff forecast is too optimistic, but the Fed knows the risk and cuts its rate more. The old method thinks that this extra cut is a shock. Later unemployment rises, so it looks as if the cut caused it.",
+  "model_mn": "Заримдаа ажилтнуудын таамаглал хэт өөдрөг байдаг ч Fed эрсдэлийг мэдэж, хүүгээ илүү бууруулдаг. Хуучин арга энэ илүү бууралтыг шок гэж үздэг. Дараа нь ажилгүйдэл өсдөг тул бууралт үүнийг үүсгэсэн мэт харагддаг."
+ },
+ "chain": {
+  "q": "Хуучин арга яагаад «хүү бууруулахад ажилгүйдэл өснө» гэж харуулдаг вэ?",
+  "steps": [
+   "Ажилтнуудын тоон таамаглал хэт өөдрөг байна",
+   "Fed эрсдэлийг мэдээд хүүгээ илүү бууруулна",
+   "Хуучин арга энэ илүү бууралтыг «шок» гэж үзнэ",
+   "Дараа нь эрсдэл биелж, ажилгүйдэл өснө",
+   "Хуурамч холбоо үүсэж, IRF буруу гарна"
+  ],
+  "key": "A hidden risk can look like a policy effect.",
+  "key_mn": "Нуугдмал эрсдэл бодлогын нөлөө мэт харагдаж болно."
+ }
+}

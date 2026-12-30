@@ -196,6 +196,17 @@ newspaper articles or journal papers. Galí = own easy sentences + 2–3 short q
 the lecture's argument. Extra fields: `f` on a sentence = its formula in plain Unicode (the user understands through formulas; use the PDF's notation), and
 `"chain":{"q","steps":[3–5 causal steps],"key","key_mn"}` = the last task of level 3 (Q.order). `book` = PDF pages to read next. No teacher's name, no Drive path.
 Sticky = «хөшүүн» here too. Add deeper texts per lecture with new ids (m15 …), one topic of the PDF each.
+📄 shelf `paper` since v1.19.0: only Aruoba & Drechsel, NBER w32417 (p11–p23), because the user must present it: 11 parts = the whole paper in its own order,
+p22 = questions the audience may ask, p23 = the talk (`"speak":1` → 🎙️ card, one line per sentence; no `say.json` entry: Lemme/ta is wrong for a formal talk).
+The paper is copyrighted: own easy sentences + one short real sentence per part at most. Fields: `src` = name of the original in `sources/read/` shared by the
+parts, `link` = its page, `page` = PDF page (check_data: the quote must stand on that page), `book` = PDF pages to read next, `chain` too.
+p01–p03 are off the shelf (`READ_OFF` in read.js); their files and progress stay.
+**Full text, word for word (v1.20.0, user's rule: the paper itself must be read, not only an easy version).** The repo and site are public, so a copyrighted text
+NEVER goes into the repo: it is a private file `<id>-friends-fun.json` (gitignored) that the user opens once per device in the app (`#/full`, file picker);
+it is kept in IndexedDB `fge_private` (`FullText` in read.js) and never sent anywhere. State holds only positions (`reads['w32417-NN']`), no text.
+Format: `{"app":"friends-fun-text","v":1,"id","title","by","link","parts":[{"id","title","title_mn","units":["p14"],"sents":[{"en","mn","page","p","h","k"}]}],"gloss":{}}`
+(`h` = section heading before the sentence, `k` = "fn" / "note", `units` = the easy parts that go with it). Never rename part ids (progress).
+🎓 lectures are hidden since v1.20.0 (`HIDDEN_READ` in store.js + no shelf in read.js), at the user's request; files and progress stay. 📖 Унших is the last section on home.
 **"Унших нэм: [сэдэв / линк]"** → text → JSON → check_data → build_index → make_audio → commit & push.
 
 ## Content commands (the user says these in Mongolian)
@@ -268,6 +279,8 @@ progress survives reload, iPhone viewport (390×844), dark mode.
       Only S05E01–E18 still has 12 items and no talks; S03E01–E15 and S02, S04 are not made
 - [x] v1.17.0 (2026-12-30): 📖 Унших, first version: 3 news, 3 paper, 3 Galí texts; reading + writing in one path of 4 levels
 - [x] v1.18.0 (2026-12-30): 🎓 lecture shelf in 📖 Унших: 7 texts (one per Macro I/II lecture) with formulas and a logic-chain task
+- [x] v1.19.0 (2026-12-30): 📄 shelf = one whole paper (NBER w32417) in 13 parts with logic chains, audience questions and a spoken talk
+- [x] v1.20.0 (2026-12-31): the same paper word for word from a private file (26 parts, 693 sentences + translation), lectures hidden, 📖 last on home
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

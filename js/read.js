@@ -6,11 +6,11 @@
 
 const READ_SHELVES = [
   { id: 'news', name: '☀️ Мэдээ', note: 'Төв банкны жинхэнэ мэдэгдэл, тойм' },
-  { id: 'paper', name: '📄 Paper', note: 'Судалгааны өгүүллийн жинхэнэ эхлэл' },
-  { id: 'gali', name: '📘 Galí', note: 'Хялбар дүгнэлт + номын жинхэнэ өгүүлбэр' },
-  { id: 'lecture', name: '🎓 Лекц', note: 'Macro I, II: лекц бүрийн гол логик, томьёотой нь' }
+  { id: 'paper', name: '📄 Paper', note: 'Aruoba & Drechsel (2024): бүтэн өгүүлэл 13 хэсгээр, илтгэлд бэлтгэнэ' },
+  { id: 'gali', name: '📘 Galí', note: 'Хялбар дүгнэлт + номын жинхэнэ өгүүлбэр' }
 ];
 const READ_LEVEL = ['', 'Хялбар', 'Дунд', 'Хүнд'];
+const READ_OFF = ['p01', 'p02', 'p03'];      // off the shelf (the user wants one paper there); files, progress and learned words stay
 const NATIVE_WPM = 240;      // average silent reading speed of native readers (words a minute)
 
 function readRec(u) { const R = State.data.reads; return R[u.data.id] || (R[u.data.id] = { pos: 0, runs: [], text: '', day: '' }); }
@@ -27,9 +27,13 @@ function viewRead(view) {
   if (due.length) view.append(h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: startReadReview },
     '🔁 Уншлагын үг давтах · ' + Math.min(due.length, SESSION_MAX)));
   READ_SHELVES.forEach(S => {
-    const units = Content.units.filter(u => u.type === 'read' && u.data.shelf === S.id);
+    const units = Content.units.filter(u => u.type === 'read' && u.data.shelf === S.id && READ_OFF.indexOf(u.data.id) < 0);
     if (!units.length) return;
     view.append(h('h2.sec', S.name), h('div.sec-note', S.note));
+    if (S.id === 'paper') view.append(h('button.card.talk-home', { type: 'button', onclick: () => go('#/full') },
+      h('span.tile-ico', '📜'),
+      h('span', h('b', 'Бүтэн эх бичвэр'), h('br'), h('span.muted.small', FullText.doc ? 'Үгчлэн, өгүүлбэр бүр орчуулгатай · ' + FullText.doneN() + '/' + FullText.units.length + ' хэсэг' : 'Үгчлэн, өгүүлбэр бүр орчуулгатай: файлаа нэг удаа оруул')),
+      h('span.chev', '›')));
     units.forEach(u => view.append(unitCard(u)));
   });
 }
@@ -44,7 +48,7 @@ function startReadReview() {
 // the sentence with its studied words underlined; onWord(item) when one is tapped
 function readSentence(u, i, onWord) {
   const s = u.data.full[i], box = h('span');
-  const marks = u.itemIds.map(id => Content.get(id)).filter(w => w.s === i)
+  const marks = (u.gloss ? u.gloss(i) : u.itemIds.map(id => Content.get(id)).filter(w => w.s === i))
     .map(w => ({ w, at: s.toLowerCase().indexOf(w.in_quote.toLowerCase()) })).sort((a, b) => a.at - b.at);
   let p = 0;
   marks.forEach(({ w, at }) => {
@@ -61,7 +65,8 @@ function readFullText(u) {
   const box = h('div.read-text');
   let par = null;
   u.data.sents.forEach((s, i) => {
-    if (!par || s.p) box.append(par = h('p'));
+    (s.h || []).forEach(x => box.append(h('p.read-h', x[0])));
+    if (!par || s.p) box.append(par = h(s.k ? 'p.read-note' : 'p'));
     par.append(u.data.full[i] + ' ');
   });
   return box;
@@ -71,6 +76,107 @@ function showReadText(u) {
   askSheet({ title: u.data.title, extra: readFullText(u), buttons: [{ label: 'Хаах', cls: 'primary', value: 'ok' }] });
 }
 
+/* ---------- 📜 the whole paper, word for word ----------
+   A paper under copyright must not be on this public site. Its text comes from a private file that the user opens once
+   (made from the user's own PDF); it stays in this device's IndexedDB and is never sent anywhere. Progress = reads[<part id>]. */
+const FullText = {
+  doc: null, units: [], byWord: null,
+
+  db(mode, fn) {
+    return new Promise((ok, no) => {
+      const o = indexedDB.open('fge_private', 1);
+      o.onupgradeneeded = () => o.result.createObjectStore('docs');
+      o.onerror = () => no(o.error);
+      o.onsuccess = () => {
+        const tx = o.result.transaction('docs', mode), rq = fn(tx.objectStore('docs'));
+        tx.oncomplete = () => { o.result.close(); ok(rq.result); };
+        tx.onerror = tx.onabort = () => { o.result.close(); no(tx.error); };
+      };
+    });
+  },
+  async load() {
+    try { const d = await this.db('readonly', s => s.get('paper')); if (d) this.use(d); } catch (e) { /* private window: no storage */ }
+  },
+  // a wrong file must not replace a good one
+  async open(file) {
+    const d = JSON.parse(await file.text());
+    if (!d || d.app !== 'friends-fun-text' || !Array.isArray(d.parts) || !d.parts.length ||
+      !d.parts.every(p => p.id && p.title && p.sents.length && p.sents.every(s => s.en && s.mn))) throw new Error('format');
+    await this.db('readwrite', s => s.put(d, 'paper'));
+    this.use(d);
+  },
+  use(d) {
+    this.doc = d; this.byWord = null;
+    this.units = d.parts.map((p, i) => {
+      const u = { key: 'full/' + p.id, type: 'full', label: String(i + 1), title: p.title, itemIds: [], gloss: n => this.gloss(u, n),
+        data: { id: p.id, src: d.id, title: p.title, title_mn: p.title_mn, units: p.units || [], full: p.sents.map(s => s.en),
+          sents: p.sents.map(s => Object.assign({}, s, { c: [[s.en, s.mn, 1]] })) } };
+      return u;
+    });
+  },
+  unit(id) { return this.units.find(u => u.data.id === id); },
+  after(u) { return u.type === 'full' ? this.units[this.units.indexOf(u) + 1] || null : null; },
+  partsOf(id) { return this.units.filter(u => u.data.units.indexOf(id) >= 0); },
+  doneN() { return this.units.filter(u => readRec(u).runs.length).length; },
+
+  // words with a known meaning in sentence n: longest first, each one once
+  gloss(u, n) {
+    if (!this.byWord) {
+      const G = Object.entries(this.doc.gloss || {}).map(([w, mn]) => ({ en: w, mn }));
+      Content.units.filter(x => x.type === 'read' && x.data.src === this.doc.id).forEach(x => x.itemIds.forEach(id => {
+        const w = Content.get(id);
+        if (!G.some(g => g.en === w.in_quote.toLowerCase())) G.push({ en: w.in_quote.toLowerCase(), mn: w.mn, en_simple: w.en_simple });
+      }));
+      this.byWord = G.sort((a, b) => b.en.length - a.en.length);
+    }
+    const s = u.data.full[n].toLowerCase(), used = [], out = [], letter = c => /[a-z-]/.test(c || '');
+    this.byWord.forEach(g => {
+      const at = s.indexOf(g.en), end = at + g.en.length;
+      if (at < 0 || letter(s[at - 1]) || letter(s[end]) || used.some(([a, b]) => at < b && end > a)) return;
+      used.push([at, end]);
+      out.push({ en: g.en, mn: g.mn, en_simple: g.en_simple, in_quote: g.en });
+    });
+    return out;
+  }
+};
+function readBack(u) { return u.type === 'full' ? '#/full' : '#/u/' + u.key; }
+
+function fullCard(u) {
+  const r = State.data.reads[u.data.id] || { pos: 0, runs: [] }, n = u.data.sents.length, S = u.data.sents, a = S[0].page, b = S[n - 1].page;
+  return h('button.card.unit-card', { type: 'button', onclick: () => go('#/reader/' + u.data.id) },
+    h('div.unit-label', '📜' + u.label),
+    h('div.unit-body',
+      h('div.unit-title', u.title),
+      h('div.unit-meta', h('span.muted.small', u.data.title_mn + ' · PDF х.' + a + (b > a ? '–' + b : '')),
+        h('span.unit-count', r.pos ? Math.min(r.pos, n) + '/' + n : r.runs.length ? '✓ ' + n : '0/' + n))),
+    h('div.chev', '›'));
+}
+
+function viewFull(view) {
+  const d = FullText.doc;
+  pickHead(view, 'Paper · эх бичвэр', '📜 Бүтэн эх бичвэр', '#/read');
+  const inp = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: () => {
+    const f = inp.files[0];
+    if (!f) return;
+    FullText.open(f).then(() => { toast('📜 Бүтэн эх бичвэр орлоо'); route(); },
+      e => toast(e && e.message === 'format' || e instanceof SyntaxError ? 'Энэ файл биш байна. w32417-friends-fun.json-ийг сонгоорой' : 'Утсанд хадгалж чадсангүй. Дахин оролдоорой', 4000));
+    inp.value = '';
+  } });
+  const pick = (label, cls) => h('button.btn.btn-block' + cls, { type: 'button', onclick: () => inp.click() }, label);
+  view.append(inp);
+  if (!d) {
+    view.append(h('div.card.read-intro',
+      h('p', 'Өгүүлэл зохиогчийн эрхтэй тул эх бичвэр нь нийтийн сайт дээр биш, зөвхөн энэ утсанд хадгалагдана. Нэг л удаа оруулна.'),
+      h('p', '1. Доорх товчийг дар'), h('p', '2. Google Drive → 00_Inbox'), h('p', '3. ', h('b', 'w32417-friends-fun.json'), '-ийг сонго')),
+      pick('📥 Файлаа сонгох', '.btn-primary'));
+    return;
+  }
+  view.append(h('div.card.read-intro', h('b', d.title), h('div.small.muted', d.by)));
+  FullText.units.forEach(u => view.append(fullCard(u)));
+  if (d.link) view.append(h('a.btn.btn-ghost.btn-block', { href: d.link, target: '_blank', rel: 'noopener' }, '🌐 NBER дээр нээх'));
+  view.append(pick('📥 Файлаа шинэчлэх', '.btn-ghost'));
+}
+
 /* ---------- level 2: the reader ---------- */
 const Reader = {
   u: null, view: null, i: 0, t0: 0, hidAt: 0,
@@ -78,9 +184,9 @@ const Reader = {
   leave() { this.view = null; this.t0 = 0; this.hidAt = 0; },
 
   open(view, id) {
-    const u = Content.unit('read/' + id);
+    const u = Content.unit('read/' + id) || FullText.unit(id);
     if (!u) return go('#/read');
-    State.data.opened[u.key] = Date.now();
+    if (u.type === 'read') State.data.opened[u.key] = Date.now();
     this.u = u; this.view = view;
     const pos = readRec(u).pos || 0;
     this.i = pos <= u.data.sents.length ? pos : 0;
@@ -106,7 +212,7 @@ const Reader = {
     this.view.innerHTML = '';
     const card = h('div.card.read-card' + (d < 0 ? '.slide-back' : d > 0 ? '.slide-fwd' : '')), foot = h('div.s-foot.read-foot');
     this.view.append(h('div.s-top',
-      h('button.btn-icon', { type: 'button', 'aria-label': 'Гарах', onclick: () => go('#/u/' + u.key) }, '✕'),
+      h('button.btn-icon', { type: 'button', 'aria-label': 'Гарах', onclick: () => go(readBack(u)) }, '✕'),
       h('div.progress', h('div.progress-bar', { style: 'width:' + Math.round(this.i / n * 100) + '%' })),
       h('div.combo', this.i < n ? (this.i + 1) + '/' + n : '⏱')), card, foot);
     window.scrollTo(0, 0);
@@ -119,12 +225,14 @@ const Reader = {
     const s = u.data.sents[i], full = u.data.full[i], { card, foot } = this.frame(d);
     const gloss = h('div.read-gloss'), help = h('div');
     const onWord = w => {
-      gloss.replaceChildren(h('b', w.en), ' — ' + w.mn, h('div.info-simple', '= ' + w.en_simple));
+      gloss.replaceChildren(h('b', w.en), ' — ' + w.mn, w.en_simple ? h('div.info-simple', '= ' + w.en_simple) : '');
       Speech.say(cleanSpeak(w.en), 1);
     };
+    (s.h || []).forEach(([en, mn]) => card.append(h('div.read-head', en, h('span', mn))));
+    if (s.k) card.append(h('div.q-label', s.k === 'fn' ? 'Зүүлт тайлбар' : 'Зураг, хүснэгтийн тайлбар'));
     if (i > 0) card.append(h('div.read-prev', u.data.full[i - 1]));      // the sentence before: this, that, it … point to it
-    card.append(h('div.read-sent', s.page ? h('span.read-real', '📘 p.' + s.page + ' ') : null, readSentence(u, i, onWord)),
-      s.f ? h('div.read-f', s.f) : null, gloss, help);
+    card.append(h('div.read-sent', s.page ? h('span.read-real', (u.data.src ? '📄 PDF х.' : '📘 p.') + s.page + ' ') : null, readSentence(u, i, onWord)),
+      s.f ? h('div.read-f', s.f) : '', gloss, help);          // '' and not null: append() would print the word null
 
     const trBtn = h('button.chip', { type: 'button', onclick: () => {
       if (trBtn.classList.toggle('on')) help.append(h('div.read-tr', s.mn)); else help.querySelector('.read-tr').remove();
@@ -133,7 +241,7 @@ const Reader = {
       if (cutBtn.classList.toggle('on')) help.prepend(this.chunks(s)); else help.querySelector('.read-chunks').remove();
     } }, '🔍 Задлах');
     foot.append(
-      h('div.read-tools', cutBtn, trBtn, h('button.chip', { type: 'button', 'aria-label': 'Сонсох', onclick: () => Speech.say(full, 1) }, '🔊')),
+      h('div.read-tools', s.c.length > 1 ? cutBtn : '', trBtn, h('button.chip', { type: 'button', 'aria-label': 'Сонсох', onclick: () => Speech.say(full, 1) }, '🔊')),
       h('div.read-nav',
         h('button.btn.btn-ghost', { type: 'button', 'aria-label': 'Өмнөх', disabled: i === 0, onclick: () => this.step(-1) }, '‹'),
         h('button.btn.btn-primary', { type: 'button', onclick: () => this.step(1) }, i < n - 1 ? 'Ойлголоо ▶' : 'Бүтнээр нь унших ▶')));
@@ -176,8 +284,7 @@ const Reader = {
     const rate = r => {
       const rec = readRec(u), first = rec.runs[0], t = today();
       rec.runs.push([t, wpm, r]); rec.pos = 0;
-      const key = u.key + ':2';
-      State.data.lessons[key] = { best: 100, done: true, date: t, n: rec.runs.length };
+      if (u.type === 'read') State.data.lessons[u.key + ':2'] = { best: 100, done: true, date: t, n: rec.runs.length };
       let gain = 0;
       if (rec.day !== t) { rec.day = t; gain = 10; Game.addXP(gain); Game.skill('choice'); }
       State.save(); updateHeaderStats(); Sfx.play('ok');
@@ -185,10 +292,10 @@ const Reader = {
         first ? h('p', 'Анхны уншилт: ' + first[1] + ' үг/мин' + (wpm > first[1] ? ' → ' + Math.round((wpm / first[1] - 1) * 100) + '% хурдан 🎉' : '')) : null,
         gain ? h('p.muted', '+' + gain + ' XP') : null,
         r === 'no' ? h('p', 'Зүгээр. Асуултын дараа өгүүлбэрүүдээ дахин нэг задлаад үзээрэй.') : null].filter(Boolean));
-      const nx = nextLevel(u, 2);
-      foot.replaceChildren(nx ? nextLevelButton(u, nx, card) : '',
+      const nx = nextLevel(u, 2), np = FullText.after(u);
+      foot.replaceChildren(nx ? nextLevelButton(u, nx, card) : np ? h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => go('#/reader/' + np.data.id) }, 'Дараагийн хэсэг ▶') : '',
         h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { this.i = 0; this.render(); } }, '🔁 Дахин унших'),
-        h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/u/' + u.key) }, '← Буцах'));
+        h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go(readBack(u)) }, '← Буцах'));
     };
     foot.replaceChildren(h('div.talk-rate', [['ok', '😀 Ойлгосон'], ['half', '🙂 Гол санааг'], ['no', '😕 Хэцүү']].map(([v, t]) =>
       h('button', { type: 'button', onclick: () => rate(v) }, t))));

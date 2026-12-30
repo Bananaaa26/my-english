@@ -15,3 +15,6 @@ desktop.ini
 
 # per-sentence TTS cache of make_talks.py
 audio/talks/cache/
+
+# private full texts (copyright): only on the user's own devices
+*friends-fun.json

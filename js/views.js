@@ -78,13 +78,6 @@ function viewHome(view) {
     if (recent.length) view.append(h('div.sec-note', 'Сүүлд нээсэн'));
     recent.forEach(u => view.append(unitCard(u)));
   });
-  if (Content.units.some(u => u.type === 'read')) {
-    view.append(h('h2.sec', '📖 Унших'), h('button.card.talk-home', { type: 'button', onclick: () => go('#/read') },
-      h('span.tile-ico', '📖'),
-      h('span', h('b', 'Мэдээ · paper · Galí · лекц'), h('br'), h('span.muted.small', 'Унш → ойлго → өөрийн үгээр бич')),
-      h('span.chev', '›')));
-    recentUnits('read', 1).filter(u => State.data.opened[u.key]).forEach(u => view.append(unitCard(u)));
-  }
   view.append(extras);
   const lectures = Content.units.filter(u => u.type === 'lecture');
   if (lectures.length) {
@@ -103,6 +96,15 @@ function viewHome(view) {
       h('span.tile-ico', '📡'),
       h('span', h('b', 'Явц серверт хадгалагдаагүй байна'), h('br'),
         h('span.muted.small', (since === Infinity ? '' : 'Сүүлд ' + since + ' хоногийн өмнө. ') + 'Интернэтээ шалгаад энд дарна уу'))));
+  }
+
+  // 📖 last on the page (the user's order)
+  if (Content.units.some(u => u.type === 'read')) {
+    view.append(h('h2.sec', '📖 Унших'), h('button.card.talk-home', { type: 'button', onclick: () => go('#/read') },
+      h('span.tile-ico', '📖'),
+      h('span', h('b', 'Мэдээ · paper · Galí'), h('br'), h('span.muted.small', 'Унш → ойлго → өөрийн үгээр бич')),
+      h('span.chev', '›')));
+    recentUnits('read', 1).filter(u => State.data.opened[u.key] && READ_OFF.indexOf(u.data.id) < 0).forEach(u => view.append(unitCard(u)));
   }
 
   const learned = SRS.learned().length;
@@ -245,8 +247,8 @@ const FRIENDS_DONE = [1, 3];   // level keys (shown as Lv1, Lv2) that make an ep
 const FRIENDS_SEASONS = [24, 24, 25, 24, 24, 25, 24, 24, 24, 18];   // 236 episodes
 const pad2 = n => (n < 10 ? '0' : '') + n;
 
-function pickHead(view, kicker, title) {
-  view.append(h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/') }, '‹'),
+function pickHead(view, kicker, title, back) {
+  view.append(h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go(back || '#/') }, '‹'),
     h('div', h('div.page-kicker', kicker), h('h1.page-title', title))));
 }
 
@@ -380,8 +382,13 @@ function viewUnit(view, key) {
   const practice = unitPractice(u);
   if (practice.length) view.append(h('h2.sec', '💪 Өөрөө хэлж, бичиж үзэх'), ...practice.map(levelCard));
   if (u.type === 'read') {
-    if (d.url) view.append(h('a.btn.btn-ghost.btn-block', { href: d.url, target: '_blank', rel: 'noopener' }, '🌐 Эх бичвэрийг нээх'));
-    if (d.book) view.append(h('div.card.read-intro', '📘 ' + d.book));
+    FullText.partsOf(d.id).forEach(x => view.append(fullCard(x)));      // the same pages, word for word
+    if (d.speak) view.append(h('button.card.level-card', { type: 'button', onclick: () => { Speak.unlock(); Speak.back = '#/u/' + key; go('#/speak/' + encodeURIComponent('u:' + key)); } },
+      h('div.level-ico', '🎙️'),
+      h('div.level-body', h('div.level-name', 'Илтгэлээ чангаар хэлэх'), h('div.level-desc', 'Өгүүлбэр бүрийг сонсоод дагаж хэлэх')),
+      h('div.level-state', '▶')));
+    if (d.url || d.link) view.append(h('a.btn.btn-ghost.btn-block', { href: d.url || d.link, target: '_blank', rel: 'noopener' }, '🌐 Эх бичвэрийг нээх'));
+    if (d.book) view.append(h('div.card.read-intro', (d.src ? '📄 ' : '📘 ') + d.book));
   } else if (u.type !== 'friends') {
     view.append(h('button.card.level-card', { type: 'button', onclick: () => { Speak.unlock(); Speak.back = '#/u/' + key; go('#/speak/' + encodeURIComponent('u:' + key)); } },
       h('div.level-ico', '🎙️'),

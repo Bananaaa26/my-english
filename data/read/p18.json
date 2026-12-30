@@ -1,0 +1,268 @@
+{
+ "id": "p18",
+ "type": "read",
+ "shelf": "paper",
+ "order": 8,
+ "level": 2,
+ "title": "Another way: surprises in the markets",
+ "title_mn": "Өөр арга: зах зээлийн гэнэтийн өөрчлөлт",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.7–8, 28–30",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Одоо PDF-ээ нээ: 4.3 хэсэг х.28–30, Хүснэгт 4 х.29. Бусад судалгааны тойм х.7–8 (гүйлгэж унш).",
+ "intro_mn": "Хоёр аргын харьцуулалт. On the other hand, also, only зэрэг харьцуулах үгсийг тэмдэглэ. Сонсогчид энэ талаар заавал асууна.",
+ "sents": [
+  {
+   "c": [
+    ["There is another way", "Өөр нэг арга бий", 1],
+    ["to find shocks:", "шок олох"],
+    ["look at the markets.", "зах зээлийг харах", 1]
+   ],
+   "mn": "Шок олох өөр нэг арга бий: зах зээлийг харах."
+  },
+  {
+   "c": [
+    ["Just before and after a Fed announcement,", "Fed-ийн мэдэгдлийн яг өмнө ба дараа"],
+    ["economists", "эдийн засагчид", 1],
+    ["measure", "хэмждэг", 1],
+    ["how much interest rate futures move.", "хүүгийн фьючерс хэр их хөдлөхийг"]
+   ],
+   "mn": "Fed-ийн мэдэгдлийн яг өмнө ба дараа хүүгийн фьючерс хэр их хөдлөхийг эдийн засагчид хэмждэг."
+  },
+  {
+   "c": [
+    ["If prices jump,", "Үнэ огцом хөдөлвөл"],
+    ["the decision", "шийдвэр", 1],
+    ["was a surprise to investors.", "хөрөнгө оруулагчдад гэнэтийн байсан", 1]
+   ],
+   "mn": "Үнэ огцом хөдөлвөл шийдвэр хөрөнгө оруулагчдад гэнэтийн байсан."
+  },
+  {
+   "c": [
+    ["The new shocks", "Шинэ шокууд", 1],
+    ["have a correlation of 0.49", "0.49 корреляцтай", 1],
+    ["with these surprises,", "эдгээр гэнэтийн өөрчлөлттэй"],
+    ["compared with 0.36 for the old shocks.", "хуучин шокийн 0.36-тай харьцуулахад"]
+   ],
+   "f": "шинэ 0.49   ·   Romer–Romer 0.36",
+   "mn": "Шинэ шокууд эдгээр гэнэтийн өөрчлөлттэй 0.49 корреляцтай, хуучин шок 0.36."
+  },
+  {
+   "c": [
+    ["For the ten largest shocks,", "Хамгийн том арван шокийн хувьд"],
+    ["the correlation", "корреляц", 1],
+    ["is even higher, at 0.77.", "бүр өндөр, 0.77", 1]
+   ],
+   "f": "0.77   ·   Romer–Romer 0.61",
+   "mn": "Хамгийн том арван шокийн хувьд корреляц бүр өндөр, 0.77."
+  },
+  {
+   "c": [
+    ["it is reassuring", "энэ нь тайвшруулж байна", 1],
+    ["that they deliver correlated time series", "тэд корреляцтай хугацааны цуваа өгч байгаа нь"]
+   ],
+   "page": 30,
+   "mn": "Тэд корреляцтай хугацааны цуваа өгч байгаа нь тайвшруулж байна."
+  },
+  {
+   "c": [
+    ["Each method", "Арга бүр", 1],
+    ["has its own advantages.", "өөрийн давуу талтай", 1]
+   ],
+   "p": 1,
+   "mn": "Арга бүр өөрийн давуу талтай."
+  },
+  {
+   "c": [
+    ["The text method", "Бичвэрийн арга", 1],
+    ["covers a longer period,", "илүү урт хугацааг хамардаг", 1],
+    ["because futures data begin only around 1990.", "фьючерсийн өгөгдөл 1990 оны орчмоос л эхэлдэг учраас"]
+   ],
+   "mn": "Фьючерсийн өгөгдөл 1990 оны орчмоос л эхэлдэг тул бичвэрийн арга илүү урт хугацааг хамардаг."
+  },
+  {
+   "c": [
+    ["The market method,", "Зах зээлийн арга", 1],
+    ["on the other hand,", "нөгөө талаар"],
+    ["also works for unscheduled meetings,", "ээлжит бус хуралд ч ажилладаг", 1],
+    ["when no staff report is written.", "ажилтнуудын тайлан бичигддэггүй үед"]
+   ],
+   "mn": "Нөгөө талаар зах зээлийн арга ажилтнуудын тайлан бичигддэггүй ээлжит бус хуралд ч ажилладаг."
+  },
+  {
+   "c": [
+    ["But markets", "Гэхдээ зах зээл", 1],
+    ["may also react", "бас хариулж магадгүй", 1],
+    ["to what the Fed reveals about the economy,", "Fed-ийн эдийн засгийн талаар илчилсэнд"],
+    ["not only to the shock itself.", "зөвхөн шокт өөрт нь биш"]
+   ],
+   "f": "Fed information effect",
+   "mn": "Гэхдээ зах зээл зөвхөн шокт биш, Fed-ийн эдийн засгийн талаар илчилсэн зүйлд ч хариулж магадгүй."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p18-w01",
+   "phrase": "announcement",
+   "mn": "мэдэгдэл",
+   "en_simple": "when something is told to the public",
+   "in_quote": "announcement",
+   "s": 1
+  },
+  {
+   "id": "r-p18-w02",
+   "phrase": "investor",
+   "mn": "хөрөнгө оруулагч",
+   "en_simple": "a person who puts money in assets",
+   "in_quote": "investors",
+   "s": 2
+  },
+  {
+   "id": "r-p18-w03",
+   "phrase": "compared with",
+   "mn": "… -тай харьцуулахад",
+   "en_simple": "looking at the difference between two things",
+   "in_quote": "compared with",
+   "s": 3
+  },
+  {
+   "id": "r-p18-w04",
+   "phrase": "reassuring",
+   "mn": "санаа амраахуйц",
+   "en_simple": "making you feel less worried",
+   "in_quote": "reassuring",
+   "s": 5
+  },
+  {
+   "id": "r-p18-w05",
+   "phrase": "advantage",
+   "mn": "давуу тал",
+   "en_simple": "something that makes it better",
+   "in_quote": "advantages",
+   "s": 6
+  },
+  {
+   "id": "r-p18-w06",
+   "phrase": "cover",
+   "mn": "хамрах",
+   "en_simple": "to include",
+   "in_quote": "covers",
+   "s": 7
+  },
+  {
+   "id": "r-p18-w07",
+   "phrase": "on the other hand",
+   "mn": "нөгөө талаар",
+   "en_simple": "used to give the opposite side",
+   "in_quote": "on the other hand",
+   "s": 8
+  },
+  {
+   "id": "r-p18-w08",
+   "phrase": "reveal",
+   "mn": "илчлэх, ил болгох",
+   "en_simple": "to show something that was hidden",
+   "in_quote": "reveals",
+   "s": 9
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p18-q01",
+   "q": "What does the market method measure?",
+   "q_mn": "Зах зээлийн арга юуг хэмждэг вэ?",
+   "opts": [
+    "Price moves around an announcement",
+    "Forecasts made by the staff",
+    "The number of words in a report",
+    "Output one year later"
+   ],
+   "why_mn": "Богино цонхон дахь фьючерсийн өөрчлөлт = high-frequency surprise.",
+   "s": 1
+  },
+  {
+   "id": "r-p18-q02",
+   "q": "Which shocks are closer to the market surprises?",
+   "q_mn": "Аль шок зах зээлийн гэнэтийн өөрчлөлтөд илүү ойр вэ?",
+   "opts": [
+    "The new ones",
+    "The old Romer–Romer ones",
+    "Both are equally close",
+    "Neither is related at all"
+   ],
+   "why_mn": "0.49 > 0.36. Мэдээллийг сайн хянахад хоёр арга ойртоно.",
+   "s": 3
+  },
+  {
+   "id": "r-p18-q03",
+   "q": "When can only the market method be used?",
+   "q_mn": "Хэзээ зөвхөн зах зээлийн аргыг ашиглаж болох вэ?",
+   "opts": [
+    "For unscheduled meetings",
+    "For meetings in the 1980s",
+    "For very long meetings",
+    "For meetings with no decision"
+   ],
+   "why_mn": "Ээлжит бус хуралд Greenbook бичигддэггүй.",
+   "s": 8
+  },
+  {
+   "id": "r-p18-q04",
+   "q": "Is a correlation of 0.49 a problem for the authors?",
+   "q_mn": "0.49 корреляц зохиогчдод асуудал уу?",
+   "opts": [
+    "No, the two methods need not find the same thing",
+    "Yes, it must be close to 1",
+    "Yes, it proves both methods are wrong",
+    "No, the correlation is not important to anyone"
+   ],
+   "why_mn": "Хоёр өөр багаж (instrument) хоёул хүчинтэй атлаа хоорондоо төгс корреляцгүй байж болно (х.30).",
+   "s": 5
+  },
+  {
+   "id": "r-p18-q05",
+   "q": "Why may a market surprise not be a clean shock?",
+   "q_mn": "Зах зээлийн гэнэтийн өөрчлөлт яагаад цэвэр шок биш байж болох вэ?",
+   "opts": [
+    "The Fed may give news about the economy",
+    "Investors never read announcements",
+    "Futures prices never move",
+    "The Fed sells futures"
+   ],
+   "why_mn": "Хүү өсгөх нь «эдийн засаг хүчтэй» гэсэн дохио ч болно = Fed information effect.",
+   "s": 9
+  }
+ ],
+ "build": [
+  3,
+  7,
+  8
+ ],
+ "type_words": [
+  4,
+  6,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Бичвэрийн арга ба зах зээлийн аргыг харьцуул: тус бүрийн нэг давуу тал. 2–3 өгүүлбэр.",
+  "use": [
+   "advantage",
+   "longer",
+   "on the other hand"
+  ],
+  "model": "Both methods look for surprise changes in policy. One advantage of the text method is that it covers a longer period. On the other hand, the market method also works for unscheduled meetings.",
+  "model_mn": "Хоёр арга хоёул бодлогын гэнэтийн өөрчлөлтийг хайдаг. Бичвэрийн аргын нэг давуу тал нь илүү урт хугацааг хамардаг. Нөгөө талаар зах зээлийн арга ээлжит бус хуралд ч ажилладаг."
+ },
+ "chain": {
+  "q": "Хоёр арга яагаад ойртсон бэ?",
+  "steps": [
+   "Хуучин шок дотор системтэй хариу үйлдэл холилдсон байсан",
+   "Зах зээл тэр хариу үйлдлийг аль хэдийн хүлээж байсан",
+   "Шинэ арга бичвэрээр түүнийг хасна",
+   "Үлдсэн шок зах зээлийг ч гайхшруулах нь илүү болно",
+   "Тиймээс корреляц 0.36-аас 0.49 болж өснө"
+  ],
+  "key": "Better control for information brings the two methods closer.",
+  "key_mn": "Мэдээллийг илүү сайн хянахад хоёр арга ойртдог."
+ }
+}

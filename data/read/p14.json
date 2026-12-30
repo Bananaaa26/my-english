@@ -1,0 +1,274 @@
+{
+ "id": "p14",
+ "type": "read",
+ "shelf": "paper",
+ "order": 4,
+ "level": 3,
+ "title": "The method II: too many variables, one ridge",
+ "title_mn": "Арга II: хэт олон хувьсагч ба ridge регресс",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.14–17",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Одоо PDF-ээ нээ: (3) тэгшитгэл х.14, хувьсагчийн тоо ба ridge х.16, LASSO-той харьцуулалт х.17.",
+ "intro_mn": "Математик нь чамд амархан: OLS + торгууль. Анхаарлаа too many, instead, whereas зэрэг харьцуулах үгсэд өг.",
+ "sents": [
+  {
+   "c": [
+    ["Our sample", "Манай түүвэр", 1],
+    ["from October 1982 to October 2008", "1982 оны 10-р сараас 2008 оны 10-р сар хүртэлх"],
+    ["captures 210 FOMC meetings.", "FOMC-ийн 210 хурлыг хамардаг", 1]
+   ],
+   "page": 16,
+   "mn": "Манай 1982 оны 10-р сараас 2008 оны 10-р сар хүртэлх түүвэр FOMC-ийн 210 хурлыг хамардаг."
+  },
+  {
+   "c": [
+    ["It stops in 2008,", "2008 онд зогсдог", 1],
+    ["because the policy rate then stayed near zero.", "учир нь дараа нь бодлогын хүү тэгийн орчимд байсан", 1]
+   ],
+   "f": "Δiₜ = 0 (олон хурал дараалан)",
+   "mn": "Дараа нь бодлогын хүү тэгийн орчимд байсан тул түүвэр 2008 онд зогсдог."
+  },
+  {
+   "c": [
+    ["The model,", "Загвар", 1],
+    ["however,", "гэхдээ"],
+    ["has 3,226 variables:", "3226 хувьсагчтай", 1],
+    ["forecasts, sentiment indicators, their lags, and squares.", "таамаглал, сэтгэл хандлагын үзүүлэлт, тэдгээрийн хоцрогдол, квадрат"]
+   ],
+   "f": "(132 + 296 × 5 + 1) × 2 = 3226",
+   "mn": "Гэхдээ загвар таамаглал, сэтгэл хандлагын үзүүлэлт, хоцрогдол, квадратыг оруулаад 3226 хувьсагчтай."
+  },
+  {
+   "c": [
+    ["With more variables than observations,", "Ажиглалтаасаа олон хувьсагчтай үед"],
+    ["ordinary regression", "энгийн регресс", 1],
+    ["does not work.", "ажилладаггүй", 1]
+   ],
+   "f": "k = 3226 > n = 210  ⇒  OLS ✗",
+   "mn": "Хувьсагч ажиглалтаасаа олон үед энгийн регресс ажилладаггүй."
+  },
+  {
+   "c": [
+    ["The authors", "Зохиогчид", 1],
+    ["use a ridge regression instead.", "оронд нь ridge регресс ашигладаг", 1]
+   ],
+   "p": 1,
+   "f": "min  Σ εᵢ² + λ·Σ γⱼ²",
+   "mn": "Зохиогчид оронд нь ridge регресс ашигладаг."
+  },
+  {
+   "c": [
+    ["It", "Энэ нь", 1],
+    ["adds a penalty for large coefficients,", "том коэффициентэд торгууль нэмдэг", 1],
+    ["so every coefficient", "тиймээс коэффициент бүр", 1],
+    ["is pulled towards zero.", "тэг рүү татагддаг", 1]
+   ],
+   "f": "λ ↑  ⇒  |γⱼ| ↓",
+   "mn": "Энэ нь том коэффициентэд торгууль нэмдэг тул коэффициент бүр тэг рүү татагддаг."
+  },
+  {
+   "c": [
+    ["To choose the size of the penalty,", "Торгуулийн хэмжээг сонгохын тулд"],
+    ["they", "тэд", 1],
+    ["split the sample into ten parts", "түүврээ арван хэсэгт хувааж", 1],
+    ["and test the model", "загвараа шалгадаг", 1],
+    ["on the part it has not seen.", "хараагүй хэсэг дээр нь"]
+   ],
+   "f": "10-fold cross-validation → λ*",
+   "mn": "Торгуулийн хэмжээг сонгохын тулд түүврээ арван хэсэгт хувааж, загвараа хараагүй хэсэг дээр нь шалгадаг."
+  },
+  {
+   "c": [
+    ["Another method, LASSO,", "Өөр нэг арга болох LASSO", 1],
+    ["keeps only some variables,", "зөвхөн зарим хувьсагчийг үлдээдэг", 1],
+    ["whereas ridge keeps them all.", "харин ridge бүгдийг үлдээдэг", 1]
+   ],
+   "p": 1,
+   "f": "LASSO: λ·Σ|γⱼ|   ·   ridge: λ·Σγⱼ²",
+   "mn": "LASSO зөвхөн зарим хувьсагчийг үлдээдэг бол ridge бүгдийг үлдээдэг."
+  },
+  {
+   "c": [
+    ["Ridge", "Ridge", 1],
+    ["is the better choice here,", "энд илүү сайн сонголт", 1],
+    ["because the forecasts and the sentiment indicators", "учир нь таамаглал, сэтгэл хандлагын үзүүлэлтүүд", 1],
+    ["are highly correlated.", "хоорондоо хүчтэй корреляцтай", 1]
+   ],
+   "mn": "Таамаглал, сэтгэл хандлагын үзүүлэлтүүд хоорондоо хүчтэй корреляцтай тул энд ridge илүү сайн сонголт."
+  },
+  {
+   "c": [
+    ["What the model cannot predict", "Загварын таамаглаж чадахгүй зүйл"],
+    ["is the new shock.", "шинэ шок юм", 1]
+   ],
+   "f": "ε*ₜ = Δiₜ − [α + Γ(iₜ₋₁, X̃ₜ, Zₜ)]",
+   "mn": "Загварын таамаглаж чадахгүй зүйл бол шинэ шок юм."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p14-w01",
+   "phrase": "sample",
+   "mn": "түүвэр",
+   "en_simple": "the data that you study",
+   "in_quote": "sample",
+   "s": 0
+  },
+  {
+   "id": "r-p14-w02",
+   "phrase": "lag",
+   "mn": "хоцрогдол",
+   "en_simple": "an earlier value of a variable",
+   "in_quote": "lags",
+   "s": 2
+  },
+  {
+   "id": "r-p14-w03",
+   "phrase": "observation",
+   "mn": "ажиглалт",
+   "en_simple": "one data point",
+   "in_quote": "observations",
+   "s": 3
+  },
+  {
+   "id": "r-p14-w04",
+   "phrase": "instead",
+   "mn": "оронд нь",
+   "en_simple": "in place of something else",
+   "in_quote": "instead",
+   "s": 4
+  },
+  {
+   "id": "r-p14-w05",
+   "phrase": "penalty",
+   "mn": "торгууль",
+   "en_simple": "a cost for doing something",
+   "in_quote": "penalty",
+   "s": 5
+  },
+  {
+   "id": "r-p14-w06",
+   "phrase": "coefficient",
+   "mn": "коэффициент",
+   "en_simple": "the number in front of a variable",
+   "in_quote": "coefficient",
+   "s": 5
+  },
+  {
+   "id": "r-p14-w07",
+   "phrase": "whereas",
+   "mn": "харин, … бол",
+   "en_simple": "used to compare two different facts",
+   "in_quote": "whereas",
+   "s": 7
+  },
+  {
+   "id": "r-p14-w08",
+   "phrase": "highly correlated",
+   "mn": "хүчтэй корреляцтай",
+   "en_simple": "moving together very closely",
+   "in_quote": "highly correlated",
+   "s": 8
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p14-q01",
+   "q": "Why can the authors not use ordinary regression?",
+   "q_mn": "Яагаад энгийн регресс хэрэглэж болохгүй вэ?",
+   "opts": [
+    "There are more variables than meetings",
+    "There are more meetings than variables",
+    "The policy rate never changes",
+    "The text cannot be read"
+   ],
+   "why_mn": "k = 3226, n = 210 тул X′X урвуугүй.",
+   "s": 3
+  },
+  {
+   "id": "r-p14-q02",
+   "q": "What does the penalty do?",
+   "q_mn": "Торгууль юу хийдэг вэ?",
+   "opts": [
+    "It makes the coefficients smaller",
+    "It removes most of the meetings",
+    "It adds new variables",
+    "It makes the sample longer"
+   ],
+   "why_mn": "λΣγ² том коэффициентийг «үнэтэй» болгоно = shrinkage.",
+   "s": 5
+  },
+  {
+   "id": "r-p14-q03",
+   "q": "How do the authors choose the size of the penalty?",
+   "q_mn": "Торгуулийн хэмжээг яаж сонгодог вэ?",
+   "opts": [
+    "By testing the model on unseen data",
+    "By asking the Fed staff",
+    "By making the fit as good as possible",
+    "By using the same value as in 2004"
+   ],
+   "why_mn": "Cross-validation: 9 хэсгээр сургаж, 10 дахиар шалгана.",
+   "s": 6
+  },
+  {
+   "id": "r-p14-q04",
+   "q": "What is the difference between LASSO and ridge?",
+   "q_mn": "LASSO, ridge хоёрын ялгаа юу вэ?",
+   "opts": [
+    "LASSO drops some variables; ridge drops none",
+    "LASSO uses text; ridge uses numbers",
+    "LASSO keeps everything; ridge keeps a few",
+    "LASSO has no penalty; ridge has one"
+   ],
+   "why_mn": "whereas хоёр эсрэг баримтыг холбож байна: sparse ба dense загвар.",
+   "s": 7
+  },
+  {
+   "id": "r-p14-q05",
+   "q": "Why does the sample end in 2008?",
+   "q_mn": "Түүвэр яагаад 2008 онд дуусдаг вэ?",
+   "opts": [
+    "After that, the rate hardly moved",
+    "After that, there were no meetings",
+    "After that, no text was written",
+    "After that, the Fed closed its website"
+   ],
+   "why_mn": "Тэг доод хязгаар: зүүн талд Δi = 0 дараалаад байвал сурах зүйлгүй.",
+   "s": 1
+  }
+ ],
+ "build": [
+  3,
+  5,
+  7
+ ],
+ "type_words": [
+  2,
+  4,
+  6
+ ],
+ "summary": {
+  "ask_mn": "Яагаад OLS биш ridge ашигласныг эконометрик мэддэг боловч machine learning мэдэхгүй хүнд 2–3 өгүүлбэрээр хэл.",
+  "use": [
+   "variables",
+   "penalty",
+   "instead"
+  ],
+  "model": "The model has many more variables than observations, so OLS does not work. The authors use a ridge regression instead. It adds a penalty for large coefficients and keeps all the variables.",
+  "model_mn": "Загварт ажиглалтаас хамаагүй олон хувьсагч байгаа тул OLS ажиллахгүй. Зохиогчид оронд нь ridge регресс ашигладаг. Энэ нь том коэффициентэд торгууль нэмж, бүх хувьсагчийг үлдээдэг."
+ },
+ "chain": {
+  "q": "Яагаад ridge вэ?",
+  "steps": [
+   "Үг, тоо, хоцрогдол, квадратыг бүгдийг оруулна",
+   "Хувьсагч нь хурлын тооноос хамаагүй олон болно",
+   "OLS тооцох боломжгүй болно",
+   "Том коэффициентэд торгууль нэмж ridge ашиглана",
+   "Таамаглагдаагүй үлдсэн хэсэг нь шинэ шок"
+  ],
+  "key": "Ridge lets us use all the information with little data.",
+  "key_mn": "Ridge нь бага өгөгдөлтэй ч бүх мэдээллийг ашиглах боломж олгодог."
+ }
+}

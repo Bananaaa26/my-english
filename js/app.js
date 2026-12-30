@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.18.0';
+const APP_VERSION = '1.20.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -37,6 +37,7 @@ function route() {
   else if (hash === '#/profile') viewProfile(view, false);
   else if (hash === '#/rules') viewRules(view);
   else if (hash === '#/read') viewRead(view);
+  else if (hash === '#/full') viewFull(view);
   else if ((m = hash.match(/^#\/reader\/(.+)$/))) Reader.open(view, decodeURIComponent(m[1]));
   else if (hash === '#/sounds') viewSounds(view);
   else if ((m = hash.match(/^#\/talk\/(.+)$/))) viewTalks(view, decodeURIComponent(m[1]));   // one talk = a level of its episode

@@ -1,0 +1,273 @@
+{
+ "id": "p21",
+ "type": "read",
+ "shelf": "paper",
+ "order": 11,
+ "level": 2,
+ "title": "Recent years and the conclusion",
+ "title_mn": "Сүүлийн жилүүд ба дүгнэлт",
+ "source": "Aruoba & Drechsel (2024), NBER w32417, © зохиогчид · PDF х.37–39",
+ "src": "w32417",
+ "link": "https://www.nber.org/papers/w32417",
+ "book": "Одоо PDF-ээ нээ: 6-р хэсэг х.37–39, Зураг 8 х.38, дүгнэлт х.39. Дараа нь х.2-ын хураангуйг дахин унш: одоо бүгд ойлгогдоно.",
+ "intro_mn": "2022 оны хүүгийн огцом өсөлт шок байсан уу? Хариултыг нь таамаглаад дараа нь унш.",
+ "sents": [
+  {
+   "c": [
+    ["The detailed staff reports", "Ажилтнуудын дэлгэрэнгүй тайлан", 1],
+    ["become public", "олон нийтэд нээлттэй болдог", 1],
+    ["only after five years.", "зөвхөн таван жилийн дараа"]
+   ],
+   "mn": "Ажилтнуудын дэлгэрэнгүй тайлан зөвхөн таван жилийн дараа нээлттэй болдог."
+  },
+  {
+   "c": [
+    ["So the full method", "Тиймээс бүрэн арга", 1],
+    ["cannot be used", "ашиглагдах боломжгүй", 1],
+    ["for the most recent decisions.", "хамгийн сүүлийн шийдвэрүүдэд"]
+   ],
+   "mn": "Тиймээс бүрэн аргыг хамгийн сүүлийн шийдвэрүүдэд ашиглах боломжгүй."
+  },
+  {
+   "c": [
+    ["The Beige Book,", "Beige Book", 1],
+    ["in contrast,", "харин"],
+    ["is published before every meeting,", "хурал бүрийн өмнө хэвлэгддэг", 1],
+    ["but it has no numerical forecasts.", "гэхдээ тоон таамаглалгүй", 1]
+   ],
+   "mn": "Харин Beige Book хурал бүрийн өмнө хэвлэгддэг, гэхдээ тоон таамаглалгүй."
+  },
+  {
+   "c": [
+    ["The authors", "Зохиогчид", 1],
+    ["therefore measure sentiment", "тиймээс сэтгэл хандлагыг хэмждэг", 1],
+    ["from the Beige Book alone.", "зөвхөн Beige Book-оос"]
+   ],
+   "mn": "Тиймээс зохиогчид сэтгэл хандлагыг зөвхөн Beige Book-оос хэмждэг."
+  },
+  {
+   "c": [
+    ["For the main sample,", "Гол түүврийн хувьд"],
+    ["this simple version", "энэ хялбар хувилбар", 1],
+    ["works well:", "сайн ажилладаг", 1],
+    ["its shocks", "түүний шокууд", 1],
+    ["have a correlation of 0.92 with the main ones.", "гол шокуудтай 0.92 корреляцтай", 1]
+   ],
+   "f": "corr = 0.92   ·   R²: 0.68 ба 0.94",
+   "mn": "Гол түүврийн хувьд энэ хялбар хувилбар сайн ажилладаг: шокууд нь гол шокуудтай 0.92 корреляцтай."
+  },
+  {
+   "c": [
+    ["In late 2021,", "2021 оны сүүлээр"],
+    ["the sentiment around inflation", "инфляцын орчмын сэтгэл хандлага", 1],
+    ["dropped sharply.", "огцом унасан", 1]
+   ],
+   "p": 1,
+   "f": "6-аас олон стандарт хазайлт",
+   "mn": "2021 оны сүүлээр инфляцын орчмын сэтгэл хандлага огцом унасан."
+  },
+  {
+   "c": [
+    ["Between March 2022 and October 2023,", "2022 оны 3-р сараас 2023 оны 10-р сар хүртэл"],
+    ["the Fed", "Fed", 1],
+    ["raised its rate by 525 basis points,", "хүүгээ 525 суурь нэгжээр өсгөсөн", 1],
+    ["but only about 21 of them", "гэхдээ үүний ердөө 21 орчим нь", 1],
+    ["were shocks.", "шок байсан", 1]
+   ],
+   "f": "21 / 525 = 4%",
+   "mn": "2022 оны 3-р сараас 2023 оны 10-р сар хүртэл Fed хүүгээ 525 суурь нэгжээр өсгөсөн, гэхдээ үүний 21 орчим нь л шок байсан."
+  },
+  {
+   "c": [
+    ["In other words,", "Өөрөөр хэлбэл"],
+    ["the Fed", "Fed", 1],
+    ["was mostly reacting to the economy.", "ихэнхдээ эдийн засагт хариу үйлдэл үзүүлж байсан", 1]
+   ],
+   "mn": "Өөрөөр хэлбэл Fed ихэнхдээ эдийн засагт хариу үйлдэл үзүүлж байсан."
+  },
+  {
+   "c": [
+    ["We", "Бид", 1],
+    ["find that economic activity and prices decline,", "эдийн засгийн идэвх, үнэ буурдгийг олж тогтоосон", 1],
+    ["bond premia rise,", "бондын нэмэгдэл өсөж"],
+    ["and stock prices fall", "хувьцааны үнэ унадгийг"],
+    ["after a monetary policy tightening", "мөнгөний бодлого чангарсны дараа"]
+   ],
+   "page": 39,
+   "p": 1,
+   "mn": "Мөнгөний бодлого чангарсны дараа эдийн засгийн идэвх, үнэ буурч, бондын нэмэгдэл өсөж, хувьцааны үнэ унадгийг бид тогтоосон."
+  },
+  {
+   "c": [
+    ["The broader lesson", "Илүү өргөн сургамж нь", 1],
+    ["is that words can be data, too.", "үг ч бас өгөгдөл байж болно гэдэг", 1]
+   ],
+   "mn": "Илүү өргөн сургамж нь үг ч бас өгөгдөл байж болно гэдэг юм."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-p21-w01",
+   "phrase": "detailed",
+   "mn": "дэлгэрэнгүй",
+   "en_simple": "with a lot of information",
+   "in_quote": "detailed",
+   "s": 0
+  },
+  {
+   "id": "r-p21-w02",
+   "phrase": "recent",
+   "mn": "саяхны, сүүлийн үеийн",
+   "en_simple": "from a short time ago",
+   "in_quote": "recent",
+   "s": 1
+  },
+  {
+   "id": "r-p21-w03",
+   "phrase": "publish",
+   "mn": "хэвлэх, нийтлэх",
+   "en_simple": "to make something public in print",
+   "in_quote": "published",
+   "s": 2
+  },
+  {
+   "id": "r-p21-w04",
+   "phrase": "alone",
+   "mn": "зөвхөн, дангаар",
+   "en_simple": "only, with nothing else",
+   "in_quote": "alone",
+   "s": 3
+  },
+  {
+   "id": "r-p21-w05",
+   "phrase": "version",
+   "mn": "хувилбар",
+   "en_simple": "one form of something",
+   "in_quote": "version",
+   "s": 4
+  },
+  {
+   "id": "r-p21-w06",
+   "phrase": "drop",
+   "mn": "огцом унах",
+   "en_simple": "to fall suddenly",
+   "in_quote": "dropped",
+   "s": 5
+  },
+  {
+   "id": "r-p21-w07",
+   "phrase": "tightening",
+   "mn": "бодлогын чангаралт",
+   "en_simple": "when a central bank raises interest rates",
+   "in_quote": "tightening",
+   "s": 8
+  },
+  {
+   "id": "r-p21-w08",
+   "phrase": "lesson",
+   "mn": "сургамж",
+   "en_simple": "something that you learn",
+   "in_quote": "lesson",
+   "s": 9
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-p21-q01",
+   "q": "Why do the authors use the Beige Book here?",
+   "q_mn": "Яагаад энд Beige Book ашигладаг вэ?",
+   "opts": [
+    "It is public before every meeting",
+    "It has the best forecasts",
+    "It is longer than other reports",
+    "It covers other countries"
+   ],
+   "why_mn": "Дэлгэрэнгүй тайлан (Tealbook) 5 жилийн дараа л нээгддэг.",
+   "s": 2
+  },
+  {
+   "id": "r-p21-q02",
+   "q": "Why could Romer and Romer's method not use the Beige Book?",
+   "q_mn": "Ромер нарын арга яагаад Beige Book ашиглаж чадахгүй вэ?",
+   "opts": [
+    "It contains no numerical forecasts",
+    "It is a secret report",
+    "It appears once a year",
+    "It was not written in English"
+   ],
+   "why_mn": "Тэдний регресст Xₜ = тоо хэрэгтэй. Энд үг л байгаа.",
+   "s": 2
+  },
+  {
+   "id": "r-p21-q03",
+   "q": "How much of the 2022–2023 tightening was a shock?",
+   "q_mn": "2022–2023 оны чангаруулалтын хэд нь шок байсан бэ?",
+   "opts": [
+    "About 4 percent",
+    "About 21 percent",
+    "About half",
+    "Almost all of it"
+   ],
+   "why_mn": "21 / 525 = 4%. Том өөрчлөлт ≠ том шок.",
+   "s": 6
+  },
+  {
+   "id": "r-p21-q04",
+   "q": "A journalist says: \"The Fed shocked the economy in 2022.\" What would the authors say?",
+   "q_mn": "Сэтгүүлч «Fed 2022 онд шок өглөө» гэв. Зохиогчид юу гэх вэ?",
+   "opts": [
+    "It was mostly a normal reaction to inflation",
+    "It was the largest shock in history",
+    "It was a mistake by the staff",
+    "It was a surprise to everyone"
+   ],
+   "why_mn": "Өдөр тутмын «shock» ба эдийн засгийн «shock» өөр.",
+   "s": 7
+  },
+  {
+   "id": "r-p21-q05",
+   "q": "What is the price of using only the Beige Book?",
+   "q_mn": "Зөвхөн Beige Book ашиглахын өртөг юу вэ?",
+   "opts": [
+    "The model explains less in the main sample",
+    "The model has no variables",
+    "The results change completely",
+    "The shocks cannot be measured"
+   ],
+   "why_mn": "R² 0.94 → 0.68, гэхдээ шокууд 0.92 корреляцтай. Зохиогчид боломжтой бол гол хувилбарыг зөвлөдөг.",
+   "s": 4
+  }
+ ],
+ "build": [
+  2,
+  4,
+  6
+ ],
+ "type_words": [
+  1,
+  2,
+  6
+ ],
+ "summary": {
+  "ask_mn": "2022–2023 оны хүүгийн өсөлтийн тухай зохиогчид юу олсон бэ? 2–3 өгүүлбэр.",
+  "use": [
+   "raised",
+   "basis points",
+   "reaction"
+  ],
+  "model": "Between 2022 and 2023, the Fed raised its rate by 525 basis points. According to the paper, only about 21 of them were shocks. The rest was a normal reaction to the economy.",
+  "model_mn": "2022–2023 онд Fed хүүгээ 525 суурь нэгжээр өсгөсөн. Өгүүллээр бол үүний ердөө 21 орчим нь шок байсан. Үлдсэн нь эдийн засагт үзүүлсэн ердийн хариу үйлдэл байв."
+ },
+ "chain": {
+  "q": "2022 оны том өсөлт яагаад том шок биш вэ?",
+  "steps": [
+   "2021 оны сүүлээр инфляцын тухай үгс маш сөрөг болов",
+   "Загвар энэ мэдээллийг уншина",
+   "Дүрмийн дагуу хүү огцом өсөх ёстой гэж таамаглана",
+   "Fed бараг яг тэгж өсгөв",
+   "Тиймээс үлдэгдэл буюу шок ердөө 21 нэгж"
+  ],
+  "key": "A large change is not always a large shock.",
+  "key_mn": "Том өөрчлөлт үргэлж том шок биш."
+ }
+}

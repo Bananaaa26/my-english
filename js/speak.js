@@ -228,6 +228,8 @@ function speakUnitLines(u) {
   } else if (u.type === 'lecture') {
     (d.cards || []).forEach(x => L.push({ key: x.id, en: x.key, mn: x.key_mn, src: 'Гол санаа', clip: x.key }));
     (d.items || []).forEach(x => { if (x.example) L.push({ key: x.id, en: x.example, mn: x.term + ' — ' + x.mn, src: 'Жишээ · ' + x.term, clip: x.example }); });
+  } else if (u.type === 'read' && d.speak) {      // the user's own talk (📖 p23)
+    d.sents.forEach((s, i) => L.push({ key: 'r-' + d.id + '-s' + i, en: d.full[i], mn: s.mn, src: 'Илтгэл', clip: d.full[i] }));
   }
   return L.filter(l => l.en && Speech.clips[l.en.trim()]);
 }
@@ -253,7 +255,7 @@ function speakSet(key) {
   if ((m = key.match(/^u:(.+)$/))) {
     const u = Content.unit(m[1]);
     if (!u) return null;
-    const kicker = u.type === 'friends' ? 'Friends · ' + u.label : u.type === 'gali' ? 'Galí · ' + u.label : '🎓 ' + u.label;
+    const kicker = u.type === 'friends' ? 'Friends · ' + u.label : u.type === 'gali' ? 'Galí · ' + u.label : u.type === 'read' ? u.label : '🎓 ' + u.label;
     return { key, title: u.data.title, kicker, back: '#/u/' + u.key, lines: speakUnitLines(u) };
   }
   if ((m = key.match(/^t:(.+)$/))) {
