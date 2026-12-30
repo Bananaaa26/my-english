@@ -1,494 +1,3203 @@
 {
  "season": 1,
- "about_mn": "Таны үзсэн ангийн хэллэгүүдээр зохиосон богино яриа. Дүрүүд нь Friends-ийнх биш, өөрсдийн гэсэн түүхтэй дөрвөн найз.",
+ "about_mn": "Дөрвөн найз хэрхэн танилцсан тухай эхний түүх: ичимхий Tom шинэ хөрш Mia-д сэтгэлтэй, Sara түүнд тусалдаг, Ben хамтлагаараа алдартай болохыг мөрөөддөг. Яриа бүрт тухайн ангийн 27 үг, хэллэг бүгд орсон.",
  "cast": {
-  "Tom": {"voice": "en-US-AndrewNeural", "mn": "ичимхий, сайхан сэтгэлтэй залуу; Mia-д дуртай"},
-  "Sara": {"voice": "en-US-EmmaNeural", "mn": "Tom-ын бага насны найз, хурц хэлтэй"},
-  "Mia": {"voice": "en-US-JennyNeural", "mn": "шинэ хөрш, сувилагч, Чикагогоос нүүж ирсэн"},
-  "Ben": {"voice": "en-US-BrianNeural", "mn": "гитарчин, дугуйн дэлгүүрт ажилладаг"},
-  "Man": {"voice": "en-US-RogerNeural", "mn": "бусад эрэгтэй"},
-  "Woman": {"voice": "en-US-MichelleNeural", "mn": "бусад эмэгтэй"}
+  "Tom": {
+   "voice": "en-US-AndrewNeural",
+   "mn": "ичимхий, сайхан сэтгэлтэй залуу; Mia-д дуртай"
+  },
+  "Sara": {
+   "voice": "en-US-EmmaNeural",
+   "mn": "Tom-ын бага насны найз, хурц хэлтэй"
+  },
+  "Mia": {
+   "voice": "en-US-JennyNeural",
+   "mn": "шинэ хөрш, сувилагч, Чикагогоос нүүж ирсэн"
+  },
+  "Ben": {
+   "voice": "en-US-BrianNeural",
+   "mn": "гитарчин, дугуйн дэлгүүрт ажилладаг"
+  },
+  "Man": {
+   "voice": "en-US-RogerNeural",
+   "mn": "бусад эрэгтэй"
+  },
+  "Woman": {
+   "voice": "en-US-MichelleNeural",
+   "mn": "бусад эмэгтэй"
+  }
  },
  "narrator": "en-US-AvaNeural",
  "talks": [
-  {"id": "t-s01e01", "unit": "friends/s01e01", "title": "Tom wants to ask her out", "title_mn": "Tom түүнийг болзоонд урихыг хүсэж байна",
+  {
+   "id": "t-s01e01",
+   "unit": "friends/s01e01",
+   "title": "Tom wants to ask her out",
+   "title_mn": "Tom түүнийг болзоонд урихыг хүсэж байна",
    "lines": [
-    ["Tom", "Hey Sara! Lemme get you some coffee. Did you hear? Mia's gonna *move her stuff out* of her boyfriend's place tonight.", "Сайн уу, Sara! Чамд кофе авчраад өгье. Сонссон уу? Mia өнөө орой найз залуугийнхаасаа юмаа зөөж гарах гэж байна."],
-    ["Sara", "*Are you kidding?* Why?", "Тоглож байна уу? Яагаад?"],
-    ["Tom", "She says *there's nothing to tell*. But I think he was *going out with* someone else.", "Ярих юм алга гэнэ. Гэхдээ тэр залуу өөр хүнтэй үерхэж байсан байх гэж бодож байна."],
-    ["Sara", "*Sounds like* he's a jerk *or something*.", "Тэр залуу муу хүн юм уу юу юм шиг сонсогдож байна."],
-    ["Tom", "Yeah. And... lemme tell you something. I wanna *ask her out*.", "Тийм. Тэгээд... нэг юм хэлье. Би түүнийг болзоонд урьмаар байна."],
-    ["Sara", "You? *I doubt it.* You never *say* anything *out loud*.", "Чи үү? Эргэлзэж байна. Чи хэзээ ч юм чангаар хэлдэггүй."],
-    ["Tom", "I did once! At your party.", "Нэг удаа хэлсэн шүү! Чиний үдэшлэг дээр."],
-    ["Sara", "That wasn't asking her out. You were just *hitting on* her. Badly.", "Тэр чинь урьсан биш. Чи зүгээр л түүнтэй сээтэгнэх гээд оролдсон. Тэгээд муу."],
-    ["Tom", "Okay, okay. So what do I do?", "За, за. Тэгээд би яах вэ?"],
-    ["Sara", "*Welcome to the real world*, Tom. You tell her today, or someone else will.", "Жинхэнэ амьдралд тавтай морил, Tom. Өнөөдөр хэл, эс бөгөөс өөр хүн хэлнэ."],
-    ["Tom", "Today? I can't. *I gotta get to work.*", "Өнөөдөр үү? Чадахгүй. Би ажилдаа явах хэрэгтэй."],
-    ["Sara", "Of course you do.", "Мэдээж шүү дээ."]
+    [
+     "Tom",
+     "Hey, Sara! Lemme get you some coffee. You look tired.",
+     "Хөөе, Sara! Кофе аваад өгье. Чи ядарсан харагдаж байна."
+    ],
+    [
+     "Sara",
+     "It's been *a long day*. I *put together* a bed. It was *on sale*, and now I know why.",
+     "Өнөөдөр урт өдөр байлаа. Би ор угсарлаа. Хямдарсан байсан, яагаад гэдгийг нь одоо ойлголоо."
+    ],
+    [
+     "Tom",
+     "Did you hear about the new girl on my floor? Mia? She's gonna *move her stuff out* of her boyfriend's place tonight.",
+     "Манай давхрын шинэ охины тухай сонссон уу? Mia? Тэр өнөө орой найз залуугийнхаа байрнаас юмаа зөөж гарах гэж байна."
+    ],
+    [
+     "Sara",
+     "*Are you kidding?* Why?",
+     "Тоглож байна уу? Яагаад?"
+    ],
+    [
+     "Tom",
+     "She says *there's nothing to tell*. They just *drifted apart*. But I think he was *going out with* someone else.",
+     "Ярих юм алга гэнэ. Зүгээр л хөндийрсөн гэнэ. Гэхдээ тэр залуу өөр хүнтэй үерхэж байсан байх гэж би бодож байна."
+    ],
+    [
+     "Sara",
+     "*Sounds like* he's a jerk *or something*. Where will she sleep?",
+     "Бүдүүлэг амьтан юм шиг байна, ямар ч байсан. Тэр хаана унтах юм бэ?"
+    ],
+    [
+     "Tom",
+     "She can *crash on my couch*! I mean, if she wants.",
+     "Тэр миний буйдан дээр хонож болно! Хүсвэл шүү дээ."
+    ],
+    [
+     "Sara",
+     "Uh-huh. And how is she?",
+     "Аан. Тэгээд тэр ямар байна?"
+    ],
+    [
+     "Tom",
+     "That's the strange thing. She's so *upbeat*! I'd be *a mess*. She said, \"I'm *taking control of* my life.\"",
+     "Сонин нь тэр. Тэр ямар өөдрөг гээч! Би бол үймэрчихсэн байх байсан. Тэр «Би амьдралаа өөрийн гарт авч байна» гэсэн."
+    ],
+    [
+     "Sara",
+     "I like her already.",
+     "Би түүнд аль хэдийн дуртай боллоо."
+    ],
+    [
+     "Tom",
+     "She cut up his credit card, too. She said it was *a symbolic gesture*. She doesn't want to *live off* anybody.",
+     "Бас тэр залуугийн картыг хайчилсан. Бэлгэдлийн үйлдэл гэсэн. Тэр хэний ч мөнгөөр амьдрахыг хүсдэггүй."
+    ],
+    [
+     "Sara",
+     "Tom, why is your face red?",
+     "Tom, яагаад нүүр чинь улайчихсан юм бэ?"
+    ],
+    [
+     "Tom",
+     "Okay. Lemme tell you something. *For the first time* in my life, I really wanna *ask* a girl *out*.",
+     "За. Чамд нэг юм хэлье. Би амьдралдаа анх удаа нэг охиныг үнэхээр болзоонд урихыг хүсэж байна."
+    ],
+    [
+     "Sara",
+     "You? *I doubt it.* You never *say* anything *out loud*.",
+     "Чи юү? Эргэлзэж байна. Чи хэзээ ч юмаа чангаар хэлдэггүй."
+    ],
+    [
+     "Tom",
+     "I did once! At your party.",
+     "Нэг удаа хэлсэн! Чиний үдэшлэг дээр."
+    ],
+    [
+     "Sara",
+     "That wasn't asking her out. You were just *hitting on* my cousin. Badly. She said, \"Sorry, I didn't *catch your name*.\"",
+     "Тэр болзоонд урьсан хэрэг биш. Чи зүгээр л миний үеэлтэй сээтэгнэж байсан. Муухай. Тэр «Уучлаарай, нэрийг чинь сонссонгүй» гэсэн."
+    ],
+    [
+     "Tom",
+     "And I said, \"Table.\" I know. I felt like a broken chair. That's *a metaphor*.",
+     "Тэгээд би «Ширээ» гэсэн. Мэднэ ээ. Би эвдэрсэн сандал шиг л санагдсан. Энэ бол зүйрлэл."
+    ],
+    [
+     "Sara",
+     "You're *on a roll* today, Tom. So go and talk to her!",
+     "Өнөөдөр чиний хэл ам гүйлгэж байна, Tom. Тэгвэл очоод түүнтэй ярь!"
+    ],
+    [
+     "Tom",
+     "What do I say?",
+     "Би юу гэх вэ?"
+    ],
+    [
+     "Sara",
+     "Ben is having a party on Friday. Tell her she's *invited to* it. And tell her today, or someone else will. *Welcome to the real world*.",
+     "Баасан гарагт Ben үдэшлэг хийнэ. Түүнд уригдсан гэж хэл. Өнөөдөр хэл, эс бөгөөс өөр хүн хэлчихнэ. Бодит ертөнцөд тавтай морил."
+    ],
+    [
+     "Tom",
+     "Today? I can't. *I gotta get to work.*",
+     "Өнөөдөр үү? Чадахгүй. Би ажилдаа явах хэрэгтэй."
+    ],
+    [
+     "Sara",
+     "It's Sunday, Tom.",
+     "Өнөөдөр ням гараг, Tom."
+    ]
    ],
    "questions": [
-    ["Who is moving her stuff out tonight?", "Mia is.", "Өнөө орой хэн юмаа зөөж гарах вэ? — Mia."],
-    ["What does Tom want to do?", "He wants to ask Mia out.", "Tom юу хиймээр байна? — Mia-г болзоонд урихыг."]
-   ]},
-
-  {"id": "t-s01e02", "unit": "friends/s01e02", "title": "Ben's big night", "title_mn": "Ben-ий том үдэш",
+    [
+     "Why is Mia moving out?",
+     "She and her boyfriend drifted apart.",
+     "Mia яагаад нүүж байна вэ? — Найз залуутайгаа хөндийрсөн."
+    ],
+    [
+     "What does Tom want to do?",
+     "He wants to ask Mia out.",
+     "Tom юу хиймээр байна вэ? — Mia-г болзоонд уримаар байна."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e02",
+   "unit": "friends/s01e02",
+   "title": "Ben's big night",
+   "title_mn": "Ben-ий том үдэш",
    "lines": [
-    ["Ben", "Guys, guess what? My band is the *opening act* at the Blue Room on Friday!", "Залуус аа, тааж үз! Миний хамтлаг баасан гаригт Blue Room-д нээлтийн тоглолт хийнэ!"],
-    ["Sara", "Ben, that's amazing! So what are you gonna play?", "Ben, гайхалтай! Тэгээд юу тоглох гэж байгаа юм бэ?"],
-    ["Ben", "*I have no idea.* We only know four songs.", "Огт мэдэхгүй. Бид ердөө дөрвөн дуу мэднэ."],
-    ["Sara", "Well, *at least* you know four.", "Ядаж дөрвийг мэдэж байна шүү дээ."],
-    ["Ben", "*Speaking of* songs, Tom, *what's going on with you*? You look terrible.", "Дуу гэснээс, Tom, чамд юу болоод байна? Чи муухай харагдаж байна."],
-    ["Tom", "I tried to talk to Mia today. I said 'Hi' and then I walked into a door.", "Өнөөдөр Mia-тай ярих гэлээ. «Сайн уу» гэчихээд хаалга мөргөчихсөн."],
-    ["Ben", "Oh, man. *Sorry about that.*", "Өө, хөөрхий. Харамсалтай байна."],
-    ["Sara", "*Wait a minute.* Did she laugh?", "Хүлээ. Тэр инээсэн үү?"],
-    ["Tom", "Yeah. A lot.", "Тийм. Их инээсэн."],
-    ["Sara", "That's good! You're *supposed to* make her laugh.", "Сайн хэрэг! Чи түүнийг инээлгэх ёстой юм чинь."],
-    ["Tom", "*No matter what* I do, I look stupid.", "Юу ч хийсэн би тэнэг харагддаг."],
-    ["Ben", "Come to my show on Friday. Bring Mia. *You never know.*", "Баасан гаригт тоглолтод минь ир. Mia-г дагуулаад. Юу болохыг хэн мэдэх вэ."]
+    [
+     "Ben",
+     "Guys, guess what? My band is the *opening act* at the Blue Room on Friday!",
+     "Залуус аа, юу болсныг таагаарай? Манай хамтлаг баасан гарагт Blue Room-д нээлтийн тоглолт хийнэ!"
+    ],
+    [
+     "Sara",
+     "Ben, that's amazing! So what are you gonna play?",
+     "Ben, гайхалтай юм! Тэгээд юу тоглох юм бэ?"
+    ],
+    [
+     "Ben",
+     "*I have no idea.* We only know four songs.",
+     "Огт мэдэхгүй. Бид ердөө дөрвөн дуу мэднэ."
+    ],
+    [
+     "Sara",
+     "Well, *at least* you know four. And you want to *shoot for the stars*, right?",
+     "За, ядаж дөрвийг мэддэг юм байна. Чи өндөрт тэмүүлмээр байгаа биз дээ?"
+    ],
+    [
+     "Ben",
+     "*Speaking of* stars, Tom, *what's going on with you*? You look terrible.",
+     "Од гэснээс, Tom, чамд юу болоод байна? Чи аймаар харагдаж байна."
+    ],
+    [
+     "Tom",
+     "I *fought traffic* for an hour. And I tried to talk to Mia today. I said \"Hi\" and then I walked into a door.",
+     "Би цаг түгжрэлтэй ноцолдлоо. Тэгээд өнөөдөр Mia-тай ярих гэж оролдсон. «Сайн уу» гэчихээд хаалга мөргөчихсөн."
+    ],
+    [
+     "Ben",
+     "Oh, man. *Sorry about that.*",
+     "Өө, найз минь. Харамсалтай юм."
+    ],
+    [
+     "Sara",
+     "*Wait a minute.* Did she laugh?",
+     "Хүлээгээрэй. Тэр инээсэн үү?"
+    ],
+    [
+     "Tom",
+     "Yeah. A lot. Now I *dread* the elevator.",
+     "Тийм. Их. Одоо би лифтнээс айдаг болчихсон."
+    ],
+    [
+     "Sara",
+     "That's good! You're *supposed to* make her laugh.",
+     "Сайн байна! Чи түүнийг инээлгэх ёстой шүү дээ."
+    ],
+    [
+     "Tom",
+     "*No matter what* I do, I look stupid. She *was* just *dumped*. She doesn't need me.",
+     "Би юу ч хийсэн тэнэг харагддаг. Түүнийг саяхан хаясан. Түүнд би хэрэггүй."
+    ],
+    [
+     "Sara",
+     "Let's *put this in perspective*. It was a door. Nobody died.",
+     "Үүнийг жинхэнэ хэмжээгээр нь харъя. Зүгээр л хаалга байсан. Хэн ч үхээгүй."
+    ],
+    [
+     "Ben",
+     "Here's *a word of advice*: *roll with the punches*.",
+     "Нэг зөвлөгөө өгье: хүндрэлийг тайван даваад яв."
+    ],
+    [
+     "Tom",
+     "What does that mean?",
+     "Тэр юу гэсэн үг вэ?"
+    ],
+    [
+     "Ben",
+     "I don't know. It's just *an expression*. My dad says it.",
+     "Мэдэхгүй. Зүгээр л хэллэг. Манай аав хэлдэг юм."
+    ],
+    [
+     "Tom",
+     "You two don't understand. I'm *an only child*. I'm not *comfortable with* people.",
+     "Та хоёр ойлгохгүй. Би айлын ганц хүүхэд. Хүмүүстэй байхад надад эвгүй байдаг."
+    ],
+    [
+     "Sara",
+     "Tom, you're a nice guy. You *graduated* first in your class! She's *independent* and smart. *As far as I'm concerned*, you're perfect together.",
+     "Tom, чи сайхан залуу. Чи ангиа тэргүүлж төгссөн! Тэр бие даасан, ухаантай. Миний бодлоор та хоёр яг таарна."
+    ],
+    [
+     "Tom",
+     "Really? But what if I *fall in love* and she doesn't?",
+     "Үнэн үү? Гэхдээ би дурлачихаад, тэр дурлахгүй бол яана?"
+    ],
+    [
+     "Sara",
+     "Then you'll cry, and I'll buy ice cream. But *it's up to you*.",
+     "Тэгвэл чи уйлна, би зайрмаг авч өгнө. Гэхдээ энэ чиний шийдэх хэрэг."
+    ],
+    [
+     "Ben",
+     "I'll *take the heat off* you. Come to my show on Friday, and bring Mia. When I sing, nobody will look at you.",
+     "Би чамаас анхаарлыг нь холдуулна. Баасан гарагт тоглолтод минь ир, Mia-г дагуулаарай. Намайг дуулахад хэн ч чам руу харахгүй."
+    ],
+    [
+     "Tom",
+     "And what if she says no?",
+     "Тэгээд тэр үгүй гэвэл яана?"
+    ],
+    [
+     "Ben",
+     "*You never know.* My band isn't good. But are we *satisfied with* four songs? Yes, we are!",
+     "Хэн мэдлээ. Манай хамтлаг сайн биш. Гэхдээ бид дөрвөн дуундаа сэтгэл хангалуун уу? Тийм ээ!"
+    ]
    ],
    "questions": [
-    ["What is Ben's band doing on Friday?", "They're the opening act at the Blue Room.", "Ben-ий хамтлаг баасан гаригт юу хийх вэ? — Blue Room-д нээлтийн тоглолт хийнэ."],
-    ["What happened when Tom said hi to Mia?", "He walked into a door.", "Tom Mia-д сайн уу гэхэд юу болсон бэ? — Хаалга мөргөсөн."]
-   ]},
-
-  {"id": "t-s01e03", "unit": "friends/s01e03", "title": "A rough day", "title_mn": "Хэцүү өдөр",
+    [
+     "What happened when Tom talked to Mia?",
+     "He said \"Hi\" and walked into a door.",
+     "Tom Mia-тай ярихад юу болсон бэ? — «Сайн уу» гээд хаалга мөргөсөн."
+    ],
+    [
+     "What is Ben doing on Friday?",
+     "His band is the opening act at the Blue Room.",
+     "Ben баасан гарагт юу хийх вэ? — Хамтлаг нь Blue Room-д нээлтийн тоглолт хийнэ."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e03",
+   "unit": "friends/s01e03",
+   "title": "A rough day",
+   "title_mn": "Хэцүү өдөр",
    "lines": [
-    ["Mia", "Hi, Tom. Sorry, I'm a mess. I had *a rough day* at the hospital.", "Сайн уу, Tom. Уучлаарай, би их замбараагүй байна. Эмнэлэгт хэцүү өдөр байлаа."],
-    ["Tom", "Oh no. Do you wanna talk about it?", "Өө, яасан бэ. Ярилцмаар байна уу?"],
-    ["Mia", "My boss yelled at me in front of everyone. *I can't believe this* job.", "Дарга маань бүгдийн өмнө над руу орилсон. Энэ ажилд итгэж чадахгүй нь."],
-    ["Tom", "You shouldn't have to *deal with* that.", "Чи тийм зүйлтэй нүүр тулах ёсгүй."],
-    ["Mia", "And now I have to *go through* all his notes again tonight.", "Тэгээд одоо өнөө орой түүний бүх тэмдэглэлийг дахин нэг бүрчлэн үзэх ёстой."],
-    ["Tom", "*Let it go*, just for tonight. Here, I made soup.", "Ядаж өнөө орой мартчих. Энэ, би шөл хийсэн."],
-    ["Mia", "You made soup? For me?", "Чи шөл хийсэн юм уу? Надад зориулж?"],
-    ["Tom", "Well... for me. But I have too much.", "Ер нь... өөртөө. Гэхдээ хэтэрхий их болчихсон."],
-    ["Mia", "Mmm. This is really good. I *feel better* already.", "Ммм. Үнэхээр амттай. Аль хэдийн дээрдчихлээ."],
-    ["Tom", "So, um... I was thinking... maybe you could *give me a chance*? Like, dinner?", "Тэгээд, өө... би бодож байсан юм... магадгүй надад нэг боломж өгөх үү? Жишээ нь, оройн хоол?"],
-    ["Mia", "Tom, I just left my boyfriend. I need some time.", "Tom, би сая л найз залуугаасаа салсан. Надад бага зэрэг цаг хэрэгтэй."],
-    ["Tom", "Sure. Of course. *I don't care* how long. *Let's keep going* with the soup.", "Тэгэлгүй яах вэ. Хэр удахаас үл хамаарна. Шөлөө үргэлжлүүлье."]
+    [
+     "Mia",
+     "Hi, Tom. Sorry, I'm a mess. I had *a rough day* at the hospital.",
+     "Сайн уу, Tom. Уучлаарай, би аймаар байна. Эмнэлэгт хэцүү өдөр өнгөрөөлөө."
+    ],
+    [
+     "Tom",
+     "Oh no. Do you wanna talk about it?",
+     "Өө, үгүй ээ. Энэ тухай ярих уу?"
+    ],
+    [
+     "Mia",
+     "My boss yelled at me in front of everyone. *I can't believe this* job. He was *all over me* for an hour!",
+     "Дарга маань бүх хүний өмнө над руу хашхирлаа. Ийм ажил гэж байх уу даа. Бүтэн цаг намайг дайрсан!"
+    ],
+    [
+     "Tom",
+     "You shouldn't have to *deal with* that. He should *have some respect for* you.",
+     "Чи тийм юмтай ноцолдох ёсгүй. Тэр чамайг хүндэтгэх ёстой."
+    ],
+    [
+     "Mia",
+     "I know. I've had *my fair share* of bad bosses. But I can't *live without* the money.",
+     "Мэднэ. Би муу дарга хангалттай үзсэн. Гэхдээ мөнгөгүйгээр амьдарч чадахгүй."
+    ],
+    [
+     "Tom",
+     "Nobody can. What did he say?",
+     "Хэн ч чадахгүй. Тэр юу гэсэн юм бэ?"
+    ],
+    [
+     "Mia",
+     "He said my work has *flaws*. My bed sheets were *crooked*!",
+     "Миний ажлыг дутагдалтай гэсэн. Орны даавуу минь муруй байсан гэнэ!"
+    ],
+    [
+     "Tom",
+     "Crooked? That's it? I *can't stand* people like that!",
+     "Муруй юу? Тэгээд л болоо юу? Би тийм хүмүүсийг тэвчдэггүй!"
+    ],
+    [
+     "Mia",
+     "And now I have to *go through* all his notes again tonight.",
+     "Одоо би өнөө орой бүх тэмдэглэлийг нь дахин нэг бүрчлэн үзэх ёстой."
+    ],
+    [
+     "Tom",
+     "*Let it go*, just for tonight. You *earned* a rest. Here, I made soup. As *a reward*.",
+     "Зүгээр л өнөө орой март. Чи амралтаа хөдөлмөрлөж олсон. Май, би шөл хийсэн. Шагнал болгож."
+    ],
+    [
+     "Mia",
+     "You made soup? For me?",
+     "Чи шөл хийсэн үү? Надад зориулж уу?"
+    ],
+    [
+     "Tom",
+     "Well... for me. But I have too much.",
+     "За... өөртөө. Гэхдээ хэт их болчихсон."
+    ],
+    [
+     "Mia",
+     "Mmm. This is really good. I *feel better* already. When did you *get so good at* cooking?",
+     "Ммм. Үнэхээр амттай. Би аль хэдийн дээрдлээ. Чи хэзээ хоолонд ийм сайн болчихсон юм бэ?"
+    ],
+    [
+     "Tom",
+     "Yesterday.",
+     "Өчигдөр."
+    ],
+    [
+     "Mia",
+     "Ha! Here, let me pay you. I don't want to be *an inconvenience*.",
+     "Ха! Май, мөнгийг нь өгье. Би төвөг болохыг хүсэхгүй байна."
+    ],
+    [
+     "Tom",
+     "No, no. You gave me sugar last week. *We're even.*",
+     "Үгүй, үгүй. Чи өнгөрсөн долоо хоногт надад элсэн чихэр өгсөн. Бид тэнцсэн."
+    ],
+    [
+     "Mia",
+     "You're sweet. My old boyfriend took all the money from our *account*. I still can't *let my guard down*.",
+     "Чи сайхан сэтгэлтэй юм. Хуучин найз залуу минь дансны бүх мөнгийг аваад явсан. Би одоо ч болгоомжлолоо сулруулж чадахгүй байна."
+    ],
+    [
+     "Tom",
+     "So, um... I was thinking... maybe you could *give me a chance*? Like, dinner?",
+     "Тэгэхээр, аа... би бодож байсан юм... магадгүй надад боломж өгч болох уу? Оройн хоол ч гэх юм уу?"
+    ],
+    [
+     "Mia",
+     "Tom, let me *cushion the blow*. You're great. But I just left somebody. I need some time. And I have to *get back to work* on these notes.",
+     "Tom, зөөлхөн хэлье. Чи гоё залуу. Гэхдээ би саяхан л хүнээс салсан. Надад хугацаа хэрэгтэй. Тэгээд ч би энэ тэмдэглэл рүүгээ буцаж ажиллах ёстой."
+    ],
+    [
+     "Tom",
+     "Sure. Of course. *I don't care* how long.",
+     "Тэг тэг. Мэдээж. Хэр удах нь надад хамаагүй."
+    ],
+    [
+     "Mia",
+     "Really? You're not angry?",
+     "Үнэн үү? Чи уурлаагүй юу?"
+    ],
+    [
+     "Tom",
+     "I'm *a big boy*. So, what are *the odds* that you want more soup? *Let's keep going* with the soup.",
+     "Би том хүн шүү дээ. Тэгээд, дахиад шөл уух магадлал чинь хэд вэ? Шөлөө үргэлжлүүлье."
+    ]
    ],
    "questions": [
-    ["Why did Mia have a rough day?", "Her boss yelled at her in front of everyone.", "Mia яагаад хэцүү өдөр өнгөрөөсөн бэ? — Дарга нь бүгдийн өмнө түүн рүү орилсон."],
-    ["What does Mia say about dinner?", "She needs some time.", "Mia оройн хоолны талаар юу гэсэн бэ? — Түүнд цаг хэрэгтэй."]
-   ]},
-
-  {"id": "t-s01e04", "unit": "friends/s01e04", "title": "The party question", "title_mn": "Үдэшлэгийн асуулт",
+    [
+     "Why did Mia have a rough day?",
+     "Her boss yelled at her in front of everyone.",
+     "Mia яагаад хэцүү өдөр өнгөрөөсөн бэ? — Дарга нь бүх хүний өмнө хашхирсан."
+    ],
+    [
+     "What did Tom make?",
+     "Soup.",
+     "Tom юу хийсэн бэ? — Шөл."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e04",
+   "unit": "friends/s01e04",
+   "title": "The party question",
+   "title_mn": "Үдэшлэгийн асуулт",
    "lines": [
-    ["Ben", "Sara, *by the way*, I'm having a party on Saturday. Tell Tom.", "Sara, дашрамд хэлэхэд, бямба гаригт үдэшлэг хийнэ. Tom-д хэлээрэй."],
-    ["Sara", "I'll *pass on* the message. Is Mia coming?", "Мэдээг дамжуулчихъя. Mia ирэх үү?"],
-    ["Ben", "I invited her. *What if* she says no?", "Урьсан. Хэрэв тэр үгүй гэвэл яах вэ?"],
-    ["Sara", "*What's the big deal?* It's just a party.", "Тэгвэл яадаг юм? Зүгээр л үдэшлэг шүү дээ."],
-    ["Ben", "It's a big deal for Tom. He looks at her like she's a pizza.", "Tom-д бол том асуудал. Тэр түүнийг пицца юм шиг хардаг."],
-    ["Sara", "Ha! *I swear*, that boy is hopeless.", "Ха! Тангараглая, тэр хүү найдваргүй."],
-    ["Ben", "*I feel like* we should help him. Look, they just wanna see if he's okay.", "Бид түүнд туслах ёстой юм шиг санагдаж байна. Тэд зүгээр л түүнийг зүгээр эсэхийг мэдмээр байгаа юм."],
-    ["Sara", "No. That's *a big mistake*. When we help, we *make trouble*.", "Үгүй. Тэр бол том алдаа. Бид туслах болгондоо асуудал үүсгэдэг."],
-    ["Ben", "Hmm. *What's wrong with* a little trouble?", "Хм. Жаахан асуудалд юу нь буруу юм бэ?"],
-    ["Sara", "*Never mind.* Oh, my phone. It's my mom. I'll *call* her *back*.", "Зүгээр, мартчих. Өө, утас минь. Ээж байна. Дараа нь эргүүлээд залгая."],
-    ["Ben", "So, you're helping?", "Тэгэхээр туслах нь уу?"],
-    ["Sara", "*All things considered*... yes. But you're buying the pizza.", "Бүх зүйлийг бодоход... тийм. Гэхдээ пиццаг чи авна."]
+    [
+     "Ben",
+     "Sara, *by the way*, I'm having a party on Saturday. I got my first *paycheck*! Tell Tom.",
+     "Sara, ашгүй санагдлаа, би бямба гарагт үдэшлэг хийнэ. Анхны цалингаа авлаа! Tom-д хэлээрэй."
+    ],
+    [
+     "Sara",
+     "I'll *pass on* the message. Is Mia coming?",
+     "Дамжуулна аа. Mia ирэх үү?"
+    ],
+    [
+     "Ben",
+     "I invited her. She'll *either* come *or* she won't. *What if* she says no?",
+     "Би түүнийг урьсан. Эсвэл ирнэ, эсвэл ирэхгүй. Үгүй гэвэл яана?"
+    ],
+    [
+     "Sara",
+     "*What's the big deal?* It's just a party.",
+     "Юу нь тийм сүртэй юм? Зүгээр л үдэшлэг шүү дээ."
+    ],
+    [
+     "Ben",
+     "It's a big deal for Tom. He looks at her like she's a pizza.",
+     "Tom-д бол сүртэй. Тэр түүн рүү пицца харж байгаа юм шиг хардаг."
+    ],
+    [
+     "Sara",
+     "Ha! *I swear*, that boy *is in* real *pain*.",
+     "Ха! Тангараглая, тэр хүү үнэхээр өвдөж байгаа."
+    ],
+    [
+     "Ben",
+     "He's so *insecure*! *Half the time* he hides behind a plant.",
+     "Тэр өөртөө ямар итгэлгүй гээч! Ихэнхдээ ургамлын ард нуугддаг."
+    ],
+    [
+     "Sara",
+     "I know. Yesterday I tried to *take his mind off* her. We saw a very *peaceful* movie. He *nodded off*, and then he said her name!",
+     "Мэднэ. Өчигдөр би түүний санааг сарниулах гэж оролдсон. Бид их амгалан кино үзсэн. Тэр зүүрмэглээд, дараа нь түүний нэрийг хэлсэн!"
+    ],
+    [
+     "Ben",
+     "*I feel like* we should help him.",
+     "Би бидэнд туслах хэрэгтэй юм шиг санагдаж байна."
+    ],
+    [
+     "Sara",
+     "No. That's *a big mistake*. When we help, we *make trouble*.",
+     "Үгүй. Тэр том алдаа. Бид туслахаараа асуудал үүсгэдэг."
+    ],
+    [
+     "Ben",
+     "Hmm. *What's wrong with* a little trouble? Look, there she is! By the mailbox!",
+     "Хмм. Жаахан асуудал юугаараа буруу юм бэ? Хараач, тэр тэнд байна! Шуудангийн хайрцгийн дэргэд!"
+    ],
+    [
+     "Sara",
+     "Ben, are you *spying on* her?",
+     "Ben, чи түүнийг тагнаж байгаа юм уу?"
+    ],
+    [
+     "Ben",
+     "No! I'm looking at the weather. Oh, that's *unusual*. She's writing something. She's coming here!",
+     "Үгүй! Би цаг агаар харж байна. Өө, ер бусын юм. Тэр нэг юм бичиж байна. Наашаа ирж байна!"
+    ],
+    [
+     "Mia",
+     "Hi, guys! I have *an extra ticket* for a concert on Saturday. Does anybody want it?",
+     "Сайн уу, залуус аа! Надад бямба гарагийн концертын илүү тасалбар байна. Хэн нэгэн авах уу?"
+    ],
+    [
+     "Ben",
+     "Me! Wait. Saturday is my party!",
+     "Би! Хүлээ. Бямба гарагт миний үдэшлэг байгаа шүү дээ!"
+    ],
+    [
+     "Mia",
+     "Oh! I forgot. Then I'll come to the party. My sister can *take my place* at the concert.",
+     "Өө! Би мартчихаж. Тэгвэл би үдэшлэгт ирье. Концертод миний оронд эгч минь явж болно."
+    ],
+    [
+     "Sara",
+     "Is Tom... um, never mind. Ben, *wait your turn*, I'm talking. Mia, do you like pizza?",
+     "Tom... аа, зүгээр. Ben, ээлжээ хүлээ, би ярьж байна. Mia, чи пиццанд дуртай юу?"
+    ],
+    [
+     "Mia",
+     "I love pizza. And please tell Tom not to worry about the door. Somebody should *reassure* him.",
+     "Би пиццанд их дуртай. Tom-д хаалганы талаар санаа зоволтгүй гэж хэлээрэй. Хэн нэгэн түүнийг тайвшруулах хэрэгтэй."
+    ],
+    [
+     "Ben",
+     "Did you hear that? It's all *coming together*! So, you're helping?",
+     "Сонсов уу? Бүх юм бүтэж байна! Тэгэхээр чи туслах уу?"
+    ],
+    [
+     "Sara",
+     "*Never mind.* Oh, my phone. It's my mom. I'll *call* her *back*. *All things considered*... yes, I'll help. But you're buying the pizza.",
+     "Яах вэ дээ. Өө, утас минь. Ээж байна. Би эргээд залгана. Бүгдийг бодоод үзвэл... за. Гэхдээ пиццаг чи авна."
+    ]
    ],
    "questions": [
-    ["When is Ben's party?", "On Saturday.", "Ben-ий үдэшлэг хэзээ вэ? — Бямба гаригт."],
-    ["What does Sara want Ben to buy?", "The pizza.", "Sara Ben-ээр юу авахуулах вэ? — Пицца."]
-   ]},
-
-  {"id": "t-s01e05", "unit": "friends/s01e05", "title": "Laundry night", "title_mn": "Угаалгын орой",
+    [
+     "What does Mia have?",
+     "An extra ticket for a concert.",
+     "Mia юутай байсан бэ? — Концертын илүү тасалбартай."
+    ],
+    [
+     "Is Mia coming to the party?",
+     "Yes. Her sister will go to the concert.",
+     "Mia үдэшлэгт ирэх үү? — Тийм. Концертод эгч нь явна."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e05",
+   "unit": "friends/s01e05",
+   "title": "Laundry night",
+   "title_mn": "Угаалгын орой",
    "lines": [
-    ["Mia", "Tom? Don't you have a laundry room in your building?", "Tom? Чиний байранд угаалгын өрөө байхгүй юм уу?"],
-    ["Tom", "It's broken. *What's the matter?* You look confused.", "Эвдэрчихсэн. Юу болов? Чи эргэлзсэн харагдаж байна."],
-    ["Mia", "This machine just ate my money.", "Энэ машин миний мөнгийг идчихлээ."],
-    ["Tom", "*Here's the thing*: you hit it right here. See?", "Гол нь ийм: яг энд нь цохино. Харав уу?"],
-    ["Mia", "Wow! You just *blew my mind*.", "Хөөх! Чи намайг үнэхээр гайхашрууллаа."],
-    ["Tom", "So, where did you *grow up*? Chicago, right?", "Тэгээд чи хаана өссөн бэ? Чикаго, тийм үү?"],
-    ["Mia", "Yeah. My brothers used to *gang up on* me all the time.", "Тийм. Ах нар маань байнга нийлээд намайг дарамталдаг байсан."],
-    ["Tom", "*That's so sweet.* I mean, not sweet. That's terrible.", "Ямар хөөрхөн. Өө, хөөрхөн биш. Аймаар юм."],
-    ["Mia", "Ha! Wait, *I'll be right back*. I have to *pick up* my phone from the car.", "Ха! Хүлээ, одоохон ирье. Машинаасаа утсаа авах хэрэгтэй."],
-    ["Tom", "Sure. I'll watch your socks.", "Тэгэлгүй. Би оймсыг чинь харж байя."],
-    ["Mia", "Tom... you're really nice. But maybe... *let's just be friends* for now?", "Tom... чи үнэхээр сайхан хүн. Гэхдээ магадгүй... одоохондоо зүгээр найзууд байя?"],
-    ["Tom", "Oh. Yeah. *Forget it.* Friends is great. Friends is... great.", "Өө. Тийм. Мартчих. Найз байх гайхалтай. Найз байх... гайхалтай."]
+    [
+     "Mia",
+     "Tom? Don't you have a laundry room in your building?",
+     "Tom? Танай байранд угаалгын өрөө байдаггүй юм уу?"
+    ],
+    [
+     "Tom",
+     "It's broken. What *a coincidence*! You *do your laundry* here too?",
+     "Эвдэрсэн. Ямар санамсаргүй таарав аа! Чи ч бас энд хувцсаа угаадаг юм уу?"
+    ],
+    [
+     "Mia",
+     "Yes. Every Thursday.",
+     "Тийм. Пүрэв гараг бүр."
+    ],
+    [
+     "Tom",
+     "Really? I never *noticed*. *What's the matter?* You look confused.",
+     "Үнэн үү? Би нэг ч анзаараагүй. Юу болоо вэ? Чи самуурсан харагдаж байна."
+    ],
+    [
+     "Mia",
+     "This machine just ate my money. It's so *mean* to me!",
+     "Энэ машин сая миний мөнгийг залгичихлаа. Надад ямар муухай ханддаг юм бэ!"
+    ],
+    [
+     "Tom",
+     "*Here's the thing*: you hit it right here. Be *gentle*. See?",
+     "Учир нь ийм юм: яг энд нь цохино. Зөөлхөн. Харав уу?"
+    ],
+    [
+     "Mia",
+     "Wow! *Terrific*! You just *blew my mind*. Do I *separate* the red socks?",
+     "Хөөх! Гайхалтай! Чи намайг үнэхээр гайхшруулчихлаа. Улаан оймсоо ялгах уу?"
+    ],
+    [
+     "Tom",
+     "That's *a judgment call*. I like to *mix and match*. That's why all my shirts are pink.",
+     "Үүнийг өөрөө үзэж шийднэ. Би янз бүрээр хослуулах дуртай. Тийм болохоор бүх цамц маань ягаан."
+    ],
+    [
+     "Mia",
+     "Ha! At least they *match*.",
+     "Ха! Ядаж хоорондоо таарч байна."
+    ],
+    [
+     "Tom",
+     "So, where did you *grow up*? Chicago, right?",
+     "Тэгээд, чи хаана өссөн бэ? Чикагод, тийм үү?"
+    ],
+    [
+     "Mia",
+     "Yeah. I have three brothers. They used to *gang up on* me all the time. They said I'd never *make it on my own* in a big city.",
+     "Тийм. Би гурван ахтай. Тэд үргэлж нийлээд намайг дээрэлхдэг байсан. Намайг том хотод ганцаараа болгож чадахгүй гэдэг байсан."
+    ],
+    [
+     "Tom",
+     "*That's so sweet.* I mean, not sweet. That's terrible.",
+     "Ямар хөөрхөн юм бэ. Үгүй ээ, хөөрхөн биш. Аймшигтай юм."
+    ],
+    [
+     "Mia",
+     "Ha! Wait, *I'll be right back*. I have to *pick up* my phone from the car.",
+     "Ха! Хүлээгээрэй, би одоохон ирье. Машинаасаа утсаа авах хэрэгтэй."
+    ],
+    [
+     "Tom",
+     "Sure. I'll watch your socks. ... Hello, Sara? She's here! I'm *getting up the courage*!",
+     "Тэг тэг. Би оймсыг чинь сахиж байя. ... Байна уу, Sara? Тэр энд байна! Би зориг гаргаж байна!"
+    ],
+    [
+     "Sara",
+     "Okay, Tom, let's *put our heads together*. Don't be too *eager*. And don't talk about socks!",
+     "За, Tom, хоёулаа толгойгоо нийлүүлье. Хэт яарсан байдал бүү гарга. Оймсны тухай битгий ярь!"
+    ],
+    [
+     "Tom",
+     "Too late. She's back. Bye!",
+     "Оройтсон. Тэр ирлээ. Баяртай!"
+    ],
+    [
+     "Mia",
+     "You know what? Chicago has great pizza. Nothing here even *comes close*.",
+     "Мэдэж байна уу? Чикаго гайхалтай пиццатай. Эндхийнх түүнд ойртох ч үгүй."
+    ],
+    [
+     "Tom",
+     "I know a place! It *agrees with* everybody. Maybe you and I could...",
+     "Би нэг газар мэднэ! Бүх хүнд таардаг. Магадгүй чи бид хоёр..."
+    ],
+    [
+     "Mia",
+     "Tom... you're really nice. But maybe... *let's just be friends* for now?",
+     "Tom... чи үнэхээр сайхан хүн. Гэхдээ... одоохондоо зүгээр найзууд байвал яасан юм бэ?"
+    ],
+    [
+     "Tom",
+     "Oh. Yeah. *Forget it.* Friends is great. Friends is... great.",
+     "Өө. Тийм ээ. Зүгээр, март. Найзууд байх сайхан. Найзууд бол... сайхан."
+    ],
+    [
+     "Mia",
+     "I'm sorry.",
+     "Уучлаарай."
+    ],
+    [
+     "Tom",
+     "No, no. *I'm not proud of this*, but I put my shoe in your machine.",
+     "Үгүй, үгүй. Би үүгээрээ бахархахгүй байна, гэхдээ чиний машинд гутлаа хийчихсэн."
+    ]
    ],
    "questions": [
-    ["What happened to Mia's money?", "The machine ate it.", "Mia-гийн мөнгөнд юу болсон бэ? — Машин идчихсэн."],
-    ["What does Mia say at the end?", "Let's just be friends for now.", "Эцэст нь Mia юу гэсэн бэ? — Одоохондоо зүгээр найзууд байя."]
-   ]},
-
-  {"id": "t-s01e06", "unit": "friends/s01e06", "title": "Out of my league", "title_mn": "Надаас хэт дээгүүр",
+    [
+     "Why was Tom at the laundry?",
+     "The machine in his building is broken.",
+     "Tom яагаад угаалгын газарт байсан бэ? — Байрных нь машин эвдэрсэн."
+    ],
+    [
+     "What does Mia say to Tom?",
+     "Let's just be friends for now.",
+     "Mia Tom-д юу гэж хэлсэн бэ? — Одоохондоо зүгээр найзууд байя."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e06",
+   "unit": "friends/s01e06",
+   "title": "Out of my league",
+   "title_mn": "Надаас хэт дээгүүр",
    "lines": [
-    ["Sara", "Tom, you've been sad *for a while* now. Talk to me.", "Tom, чи нэлээн хэдэн өдөр гунигтай байна. Надтай ярь."],
-    ["Tom", "Mia wants to be friends. Could she be more *out of my league*?", "Mia найз байя гэсэн. Тэр надаас үүнээс илүү дээгүүр байж болох уу?"],
-    ["Sara", "*Look at it this way*: she didn't say no forever.", "Ингэж хар л даа: тэр үүрд үгүй гэж хэлээгүй."],
-    ["Tom", "*I can't believe I'm* talking about this again.", "Энэ тухай дахиад ярьж байгаадаа итгэхгүй нь."],
-    ["Ben", "Guys! *All of a sudden*, a big club wants my band!", "Залуус аа! Гэнэт нэг том клуб миний хамтлагийг хүсч байна!"],
-    ["Sara", "*Good for you*, Ben!", "Сайн байна, Ben!"],
-    ["Ben", "Maybe they wanna sign me! But it's in Boston. I have to go *right away*.", "Магадгүй тэд надтай гэрээ хийх гэж байгаа байх! Гэхдээ Бостонд. Би даруй явах ёстой."],
-    ["Tom", "Don't *blow it*, man.", "Битгий бүтэлгүйтүүлээрэй, найз минь."],
-    ["Ben", "I won't. Even if they don't pay much, *it's worth it*.", "Үгүй ээ. Бага цалинтай байсан ч үнэ цэнэтэй."],
-    ["Sara", "Just don't *get involved with* any crazy Boston girls.", "Бостоны галзуу охидтой л битгий холбогдоорой."],
-    ["Ben", "Hey! *I'm not that bad.*", "Хөөе! Би тийм ч муу биш шүү."],
-    ["Sara", "Ben, you dated three girls last month. *Just for fun*, you said.", "Ben, чи өнгөрсөн сард гурван охинтой болзсон. Зүгээр зугаа гэж чи хэлсэн."]
+    [
+     "Sara",
+     "Tom, you've been sad *for a while* now. Talk to me.",
+     "Tom, чи нэлээд удаан гунигтай байна. Надтай ярь."
+    ],
+    [
+     "Tom",
+     "Mia wants to be friends. Could she be more *out of my league*?",
+     "Mia найзууд байхыг хүсэж байна. Тэр надаас үүнээс илүү дээгүүр байж болох уу?"
+    ],
+    [
+     "Sara",
+     "*Look at it this way*: she didn't say no forever.",
+     "Ингэж хар: тэр үүрд үгүй гэж хэлээгүй."
+    ],
+    [
+     "Tom",
+     "*Part of me* knows that. But I put my shoe in her machine, Sara. *I can't believe I'm* talking about this again.",
+     "Миний нэг тал үүнийг мэдэж байгаа. Гэхдээ би машинд нь гутлаа хийчихсэн, Sara. Би дахиад л энэ тухай ярьж байгаадаа итгэхгүй байна."
+    ],
+    [
+     "Ben",
+     "Guys! *All of a sudden*, a big club wants my band! *An agency* called me!",
+     "Залуус аа! Гэнэт нэг том клуб манай хамтлагийг авъя гэнэ! Агентлаг над руу залгасан!"
+    ],
+    [
+     "Sara",
+     "*Good for you*, Ben!",
+     "Сайн байна, Ben!"
+    ],
+    [
+     "Ben",
+     "They heard our song! We played it *in one take*, *more or less*.",
+     "Тэд манай дууг сонссон! Бид нэг удаагийн бичлэгээр тоглосон, ерөнхийдөө."
+    ],
+    [
+     "Tom",
+     "How did they hear it?",
+     "Яаж сонссон юм бэ?"
+    ],
+    [
+     "Ben",
+     "Their secretary was in the Blue Room. She *spotted* me in the dark! This is my *fantasy*!",
+     "Нарийн бичиг нь Blue Room-д байсан гэнэ. Харанхуйд намайг олж харсан! Энэ чинь миний мөрөөдөл!"
+    ],
+    [
+     "Sara",
+     "So when do you go?",
+     "Тэгээд чи хэзээ явах вэ?"
+    ],
+    [
+     "Ben",
+     "It's in Boston. I have to go *right away*. But I'll probably *get fired* from the bike shop.",
+     "Бостонд. Би яг одоо явах хэрэгтэй. Гэхдээ дугуйн дэлгүүрээсээ халагдах байх."
+    ],
+    [
+     "Tom",
+     "Did you ask your boss?",
+     "Даргаасаа асуусан уу?"
+    ],
+    [
+     "Ben",
+     "He said, \"Ben, you're not *responsible*.\" I sensed some *resentment*.",
+     "Тэр «Ben, чи хариуцлагагүй» гэсэн. Жаахан дургүйцэл мэдрэгдсэн."
+    ],
+    [
+     "Sara",
+     "You *barely* work there! You come in to use the phone.",
+     "Чи тэнд бараг ажилладаггүй шүү дээ! Утас хэрэглэх гэж л очдог."
+    ],
+    [
+     "Tom",
+     "Don't *blow it*, man. How much do they pay?",
+     "Боломжоо бүү алдаарай, найз минь. Хэдийг төлдөг юм бэ?"
+    ],
+    [
+     "Ben",
+     "Sixty dollars. I didn't *expect* a lot. Even so, *it's worth it*.",
+     "Жаран доллар. Би ихийг хүлээгээгүй. Гэсэн ч үнэ цэнтэй."
+    ],
+    [
+     "Sara",
+     "Just don't *get involved with* any crazy Boston girls.",
+     "Харин Бостоны галзуу охидтой л бүү орооцолдоорой."
+    ],
+    [
+     "Ben",
+     "Hey! *I'm not that bad.*",
+     "Хөөе! Би тийм ч муу хүн биш."
+    ],
+    [
+     "Sara",
+     "Ben, you dated three girls last month. *Just for fun*, you said.",
+     "Ben, чи өнгөрсөн сард гурван охинтой болзсон. Зүгээр л зугаагаа гаргаж гэсэн."
+    ],
+    [
+     "Ben",
+     "Okay, but don't *compare* me with Tom. *Consider* it, Tom! Come with me! Sing!",
+     "За, гэхдээ намайг Tom-той битгий харьцуул. Бодоод үз, Tom! Хамт явъя! Дуул!"
+    ],
+    [
+     "Tom",
+     "I can't sing.",
+     "Би дуулж чаддаггүй."
+    ],
+    [
+     "Ben",
+     "Neither can I. Nobody *is able to tell*! Girls love singers. That's *the reason* I started.",
+     "Би ч бас. Хэн ч ялгаж чаддаггүй! Охид дуучдад дуртай. Би тийм шалтгаанаар эхэлсэн юм."
+    ]
    ],
    "questions": [
-    ["Why is Tom sad?", "Mia only wants to be friends.", "Tom яагаад гунигтай байна вэ? — Mia зөвхөн найз байхыг хүссэн."],
-    ["Where does Ben have to go?", "To Boston.", "Ben хаашаа явах ёстой вэ? — Бостон руу."]
-   ]},
-
-  {"id": "t-s01e07", "unit": "friends/s01e07", "title": "Stuck at the office", "title_mn": "Оффист гацсан",
+    [
+     "Where does the club want Ben to play?",
+     "In Boston.",
+     "Клуб Ben-ийг хаана тоглохыг хүсэж байна вэ? — Бостонд."
+    ],
+    [
+     "Why is Tom sad?",
+     "Mia only wants to be friends.",
+     "Tom яагаад гунигтай байна вэ? — Mia зөвхөн найзууд байхыг хүсэж байгаа."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e07",
+   "unit": "friends/s01e07",
+   "title": "Stuck at the office",
+   "title_mn": "Оффист гацсан",
    "lines": [
-    ["Sara", "Tom? It's ten o'clock. Where are you?", "Tom? Арван цаг болжээ. Хаана байна?"],
-    ["Tom", "Still at the office. The elevator broke. I'm stuck on the twelfth floor.", "Одоо ч оффист байна. Цахилгаан шат эвдэрчихлээ. Арван хоёрдугаар давхарт гацчихлаа."],
-    ["Sara", "*Good luck* with the stairs. Hey, Mia called. She wanted to *check on* you.", "Шатаар буухад чинь амжилт. Хөөе, Mia залгасан. Чамайг яаж байгааг мэдэх гэсэн."],
-    ["Tom", "She did? *I'm telling you*, she only thinks of me as a friend.", "Тийм үү? Би чамд хэлж байна, тэр намайг зөвхөн найз гэж боддог."],
-    ["Sara", "*That's not the point.* She called *you*.", "Гол нь тэр биш. Тэр чам руу залгасан шүү дээ."],
-    ["Tom", "Sara, I'm in *the friend zone*. Forever.", "Sara, би «найзын бүс»-д орчихсон. Үүрд."],
-    ["Sara", "*You'd better* stop saying that. You know what? *I've been wanting to* tell you something.", "Ингэж хэлэхээ больсон нь дээр. Мэдэх үү? Чамд нэг юм хэлмээр байсан юм."],
-    ["Tom", "What?", "Юу?"],
-    ["Sara", "Mia was *looking for* you at lunch. She had a sandwich for you.", "Mia өдрийн хоолны үеэр чамайг хайж байсан. Чамд зориулж сэндвич авсан байсан."],
-    ["Tom", "Really? Wow. I *owe* her a coffee.", "Үнэхээр үү? Хөөх. Би түүнд нэг кофе өртэй."],
-    ["Sara", "You owe her a dinner. ...*On second thought*, call her now.", "Чи түүнд оройн хоол өртэй. ...Дахин бодоход, одоо түүн рүү залга."],
-    ["Tom", "From the stairs? Okay. Let's *talk about this later*.", "Шатан дээрээс үү? За. Энэ тухай дараа ярья."]
+    [
+     "Sara",
+     "Tom? It's ten o'clock. The *entire* street is dark! Where are you?",
+     "Tom? Арван цаг болж байна. Бүх гудамж харанхуй! Чи хаана байна?"
+    ],
+    [
+     "Tom",
+     "Still at the office. It's *a blackout*! The elevator *broke down*. I'm *trapped* on the twelfth floor.",
+     "Оффист л байна. Цахилгаан тасарсан! Лифт эвдэрчихсэн. Би арван хоёрдугаар давхарт гацчихлаа."
+    ],
+    [
+     "Sara",
+     "*Good luck* with the stairs. Are you scared?",
+     "Шатаар явахад чинь амжилт хүсье. Чи айж байна уу?"
+    ],
+    [
+     "Tom",
+     "*To death*! There's a noise in the kitchen.",
+     "Үхтлээ! Гал тогоонд нэг чимээ гарч байна."
+    ],
+    [
+     "Sara",
+     "It's the fridge, Tom. Hey, Mia called. She wanted to *check on* you.",
+     "Хөргөгч байна, Tom. Хөөе, Mia залгасан. Чамайг зүгээр байгаа эсэхийг мэдэх гэсэн."
+    ],
+    [
+     "Tom",
+     "She did? *I'm telling you*, she only thinks of me as a friend.",
+     "Тийм үү? Чамд хэлье, тэр намайг зөвхөн найз гэж л боддог."
+    ],
+    [
+     "Sara",
+     "*That's not the point.* She called *you*.",
+     "Гол нь тэр биш. Тэр чам руу л залгасан."
+    ],
+    [
+     "Tom",
+     "Sara, I'm in *the friend zone*. Forever.",
+     "Sara, би «найзын бүс»-д байна. Үүрд."
+    ],
+    [
+     "Sara",
+     "This is so *typical*! *You'd better* stop saying that, or you'll *miss out on* her.",
+     "Яг л чи байна! Тэгж хэлэхээ боль, эс бөгөөс чи түүнийг алдана."
+    ],
+    [
+     "Tom",
+     "I'm *laying the groundwork*, Sara. I'm waiting for *the right moment*.",
+     "Би суурийг нь тавьж байна, Sara. Тохиромжтой мөчийг хүлээж байна."
+    ],
+    [
+     "Sara",
+     "For how long? A candle *burns out*, Tom! And *passion* is important!",
+     "Хэр удаан? Лаа шатаад дуусдаг юм, Tom! Хүсэл тэмүүлэл чухал!"
+    ],
+    [
+     "Tom",
+     "Passion is *overrated*. I'd like somebody to eat soup with.",
+     "Хүсэл тэмүүллийг хэт үнэлдэг. Надад хамт шөл уух хүн л хэрэгтэй."
+    ],
+    [
+     "Sara",
+     "You know what? *I've been wanting to* tell you something.",
+     "Мэдэж байна уу? Би чамд нэг юм хэлэх гээд байсан юм."
+    ],
+    [
+     "Tom",
+     "What? Wait. There's something under my desk! It's moving!",
+     "Юу? Хүлээ. Ширээн доор минь нэг юм байна! Хөдөлж байна!"
+    ],
+    [
+     "Sara",
+     "Is it a mouse?",
+     "Хулгана уу?"
+    ],
+    [
+     "Tom",
+     "No! It's a cat! Hi, little guy. I have to find his *owner*.",
+     "Үгүй! Муур байна! Сайн уу, бяцхан минь. Би эзнийг нь олох хэрэгтэй."
+    ],
+    [
+     "Sara",
+     "Tom, listen to me. Mia was *looking for* you at lunch. She had a sandwich for you. And *a bunch of* cookies!",
+     "Tom, намайг сонс. Mia өдрийн хоолоор чамайг хайж байсан. Чамд зориулсан сэндвичтэй байсан. Бас бөөн жигнэмэгтэй!"
+    ],
+    [
+     "Tom",
+     "Really? Wow. I *owe* her a coffee.",
+     "Үнэн үү? Хөөх. Би түүнд кофе өгөх өртэй боллоо."
+    ],
+    [
+     "Sara",
+     "You owe her a dinner. And when she gives you the cookies, *act surprised*.",
+     "Чи түүнд оройн хоол өртэй. Жигнэмэгээ өгөхөд нь гайхсан дүр үзүүлээрэй."
+    ],
+    [
+     "Tom",
+     "Is it *superficial* that I'm thinking about the cookies?",
+     "Би жигнэмэгийн тухай бодоод байгаа минь өнгөц хэрэг үү?"
+    ],
+    [
+     "Sara",
+     "Yes. *On second thought*, call her now.",
+     "Тийм. Нээрээ, одоо түүн рүү залга."
+    ],
+    [
+     "Tom",
+     "From the stairs? With a cat? Okay. Let's *talk about this later*.",
+     "Шатан дээрээс үү? Мууртай юу? За. Дараа ярья."
+    ]
    ],
    "questions": [
-    ["Where is Tom stuck?", "On the twelfth floor of his office.", "Tom хаана гацсан бэ? — Оффисынхоо арван хоёрдугаар давхарт."],
-    ["What did Mia have for Tom at lunch?", "A sandwich.", "Mia өдрийн хоолны үеэр Tom-д юу авсан байсан бэ? — Сэндвич."]
-   ]},
-
-  {"id": "t-s01e08", "unit": "friends/s01e08", "title": "Sara's interview", "title_mn": "Sara-гийн ярилцлага",
+    [
+     "Where is Tom?",
+     "At the office, on the twelfth floor.",
+     "Tom хаана байна вэ? — Оффист, арван хоёрдугаар давхарт."
+    ],
+    [
+     "What did Mia have for Tom?",
+     "A sandwich and a bunch of cookies.",
+     "Mia Tom-д юу авчирсан бэ? — Сэндвич, бөөн жигнэмэг."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e08",
+   "unit": "friends/s01e08",
+   "title": "Sara's interview",
+   "title_mn": "Sara-гийн ярилцлага",
    "lines": [
-    ["Ben", "*Look who's up!* Hey, Sara. *How's it going?*", "Хэн боссоныг хар даа! Сайн уу, Sara. Юу байна?"],
-    ["Sara", "Bad. I had a job interview this morning.", "Муу. Өнөө өглөө ажлын ярилцлагатай байсан."],
-    ["Ben", "*What's up?* Didn't they like you?", "Юу болов? Чамд дургүй байсан уу?"],
-    ["Sara", "The man said I'm 'very confident.'", "Тэр хүн намайг «маш өөртөө итгэлтэй» гэсэн."],
-    ["Ben", "And? *What are you getting at?*", "Тэгээд? Чи юу хэлэх гээд байна?"],
-    ["Sara", "*You don't get it.* 'Very confident' means 'too loud.' He was *critical of* everything.", "Чи ойлгохгүй байна. «Маш итгэлтэй» гэдэг нь «хэтэрхий чанга» гэсэн үг. Тэр бүх зүйлийг шүүмжилсэн."],
-    ["Ben", "*That sucks.* But *don't worry about it*. There are other jobs.", "Муу юм аа. Гэхдээ санаа зоволтгүй. Өөр ажил байгаа."],
-    ["Sara", "I know. Two companies called back. I have to *go with* one.", "Мэднэ. Хоёр компани буцаж залгасан. Нэгийг нь сонгох хэрэгтэй."],
-    ["Ben", "*Tell me something.* Which one has free lunch?", "Нэг юм хэлээч. Аль нь үнэгүй өдрийн хоолтой вэ?"],
-    ["Sara", "Ben! Some things are *better left unsaid*.", "Ben! Зарим зүйлийг хэлэхгүй байсан нь дээр."],
-    ["Ben", "Okay, okay. I just gotta go to work. *Make it quick*: which one?", "За, за. Би ажилдаа явах л хэрэгтэй байна. Хурдан хэл: аль нь?"],
-    ["Sara", "The one with free lunch.", "Үнэгүй өдрийн хоолтой нь."]
+    [
+     "Ben",
+     "*Look who's up!* It's noon! Hey, Sara. *How's it going?*",
+     "Хэн босож ирснийг хараач! Үд болчихлоо! Хөөе, Sara. Ямархуу байна?"
+    ],
+    [
+     "Sara",
+     "Bad. I had a job interview this morning. It was like *a funeral*.",
+     "Муу. Өглөө ажлын ярилцлагатай байсан. Яг оршуулга шиг."
+    ],
+    [
+     "Ben",
+     "*What's up?* Didn't they like you?",
+     "Юу болсон бэ? Тэдэнд таалагдаагүй юм уу?"
+    ],
+    [
+     "Sara",
+     "The man said I'm \"very confident.\"",
+     "Тэр хүн намайг «их итгэлтэй» гэсэн."
+    ],
+    [
+     "Ben",
+     "And? *What are you getting at?* That sounds *positive*.",
+     "Тэгээд? Чи юу гэх гээд байгаа юм бэ? Эерэг сонсогдож байна шүү дээ."
+    ],
+    [
+     "Sara",
+     "*You don't get it.* \"Very confident\" means \"too loud.\" He was *critical of* everything.",
+     "Чи ойлгохгүй байна. «Их итгэлтэй» гэдэг нь «хэт чанга» гэсэн үг. Тэр бүх юмыг шүүмжилсэн."
+    ],
+    [
+     "Ben",
+     "*That sucks.* But *don't worry about it*.",
+     "Муу юм болжээ. Гэхдээ санаа бүү зов."
+    ],
+    [
+     "Sara",
+     "Then *my worst fear* came true. I called him Dad!",
+     "Тэгээд хамгийн их айдаг зүйл минь болсон. Би түүнийг аав гэж дуудчихсан!"
+    ],
+    [
+     "Ben",
+     "No!",
+     "Үгүй байлгүй!"
+    ],
+    [
+     "Sara",
+     "He *looks just like* my father! I wanted to *be struck by lightning*. I wanted to *bury* myself in the garden.",
+     "Тэр яг манай аав шиг харагддаг! Би аянгад цохиулахыг хүссэн. Цэцэрлэгт өөрийгөө булахыг хүссэн."
+    ],
+    [
+     "Ben",
+     "*It's a shame*. Did you eat the free candy at least?",
+     "Харамсалтай юм. Ядаж үнэгүй чихрийг нь идсэн үү?"
+    ],
+    [
+     "Sara",
+     "Ben! People don't *steal* candy at an interview!",
+     "Ben! Ярилцлага дээр хүн чихэр хулгайлдаггүй юм!"
+    ],
+    [
+     "Ben",
+     "I do, *every now and then*.",
+     "Би хааяа нэг хулгайлдаг."
+    ],
+    [
+     "Sara",
+     "That's *gross*. They were from last Christmas. Anyway, two other companies called back. I have to *go with* one.",
+     "Жигшүүртэй юм. Өнгөрсөн Зул сарынх байсан. Ямар ч байсан, өөр хоёр компани эргэж залгасан. Би нэгийг нь сонгох ёстой."
+    ],
+    [
+     "Ben",
+     "So *what's the score*? Two to one for Sara!",
+     "Тэгэхээр оноо хэд байна? Хоёр нэгээр Sara тэргүүлж байна!"
+    ],
+    [
+     "Sara",
+     "I guess. One has good money. The other has nice people.",
+     "Тийм байх. Нэг нь сайн цалинтай. Нөгөө нь сайхан хүмүүстэй."
+    ],
+    [
+     "Ben",
+     "*Tell me something.* Which one has free lunch?",
+     "Нэг юм хэлээч. Аль нь үнэгүй хоолтой вэ?"
+    ],
+    [
+     "Sara",
+     "Ben! You're so *predictable*! Some things are *better left unsaid*.",
+     "Ben! Чи ямар таамаглаж болмоор юм бэ! Зарим зүйлийг хэлэхгүй байсан нь дээр."
+    ],
+    [
+     "Ben",
+     "Okay, okay. I'll *look into* it myself.",
+     "За, за. Би өөрөө шалгаад үзье."
+    ],
+    [
+     "Sara",
+     "You know what? Let's go out and *make a day of it*. I need to think.",
+     "Мэдэж байна уу? Гадуур гараад өдөржин зугаалъя. Надад бодох хэрэг байна."
+    ],
+    [
+     "Ben",
+     "I can't. I have to work. *Make it quick*: which one? Use your brain. It's *your best feature*.",
+     "Чадахгүй. Би ажиллах ёстой. Түргэн хэл: аль нь вэ? Тархиа ажиллуул. Чиний хамгийн гоё хэсэг шүү дээ."
+    ],
+    [
+     "Sara",
+     "The one with free lunch.",
+     "Үнэгүй хоолтойг нь."
+    ]
    ],
    "questions": [
-    ["What did the man say about Sara?", "That she's very confident.", "Тэр хүн Sara-гийн талаар юу гэсэн бэ? — Маш өөртөө итгэлтэй гэж."],
-    ["Which job does Sara choose?", "The one with free lunch.", "Sara аль ажлыг сонгосон бэ? — Үнэгүй өдрийн хоолтойг нь."]
-   ]},
-
-  {"id": "t-s01e09", "unit": "friends/s01e09", "title": "Dinner plans", "title_mn": "Оройн хоолны төлөвлөгөө",
+    [
+     "What did Sara call the man at the interview?",
+     "Dad.",
+     "Sara ярилцлага дээр тэр хүнийг юу гэж дуудсан бэ? — Аав гэж."
+    ],
+    [
+     "Which job does Sara choose?",
+     "The one with free lunch.",
+     "Sara аль ажлыг сонгосон бэ? — Үнэгүй хоолтойг нь."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e09",
+   "unit": "friends/s01e09",
+   "title": "Dinner plans",
+   "title_mn": "Оройн хоолны төлөвлөгөө",
    "lines": [
-    ["Mia", "Tom, what are you doing for the holiday *coming up*?", "Tom, удахгүй болох баяраар юу хийх вэ?"],
-    ["Tom", "Nothing. My parents are on a cruise. They *have better plans*.", "Юу ч үгүй. Аав ээж маань усан онгоцоор аялж байгаа. Тэдэнд илүү сайн төлөвлөгөө бий."],
-    ["Mia", "Then *why don't we* cook together? You can *come by* my place.", "Тэгвэл хамт хоол хийвэл яасан юм бэ? Манайд ирж болно."],
-    ["Tom", "Really? I *used to* make a great turkey.", "Үнэхээр үү? Би урьд нь гайхалтай цацагт хяруул хийдэг байсан."],
-    ["Mia", "Perfect. We can *split* the shopping *with* Sara and Ben.", "Гайхалтай. Худалдан авалтыг Sara, Ben хоёртой хувааж болно."],
-    ["Tom", "*This feels like* a real family dinner.", "Энэ жинхэнэ гэр бүлийн оройн хоол шиг санагдаж байна."],
-    ["Mia", "Oh, and I have a test at work next week. A big one.", "Өө, тэгээд ирэх долоо хоногт ажил дээрээ шалгалттай. Том шалгалт."],
-    ["Tom", "*I hope you get it.* I mean, I hope you pass.", "Чамайг авна гэж найдаж байна. Өө, тэнцэнэ гэж найдаж байна гэсэн юм."],
-    ["Mia", "Ha. Thanks. Okay, *I'm off to* the store.", "Ха. Баярлалаа. За, би дэлгүүр явлаа."],
-    ["Tom", "*Look out!* There's a bike!", "Болгоомжил! Дугуй ирж байна!"],
-    ["Ben", "Sorry! *Get out of my way!* I'm late!", "Уучлаарай! Замаас зайл! Би хоцорчихлоо!"],
-    ["Mia", "*Isn't it enough that* he works at a bike shop? Now he rides like a crazy man.", "Дугуйн дэлгүүрт ажилладаг нь хангалттай биш гэж үү? Одоо бас галзуу хүн шиг унадаг болжээ."]
+    [
+     "Mia",
+     "Tom, what are you doing for the holiday *coming up*?",
+     "Tom, удахгүй болох баяраар чи юу хийх вэ?"
+    ],
+    [
+     "Tom",
+     "Nothing. *Normally* I go home. But my parents are on a cruise. They *have better plans*.",
+     "Юу ч хийхгүй. Ихэвчлэн гэртээ харьдаг. Гэхдээ аав ээж минь далайн аялалд яваа. Тэд илүү сайхан төлөвлөгөөтэй."
+    ],
+    [
+     "Mia",
+     "Then *why don't we* cook together? You can *come by* my place.",
+     "Тэгвэл хамтдаа хоол хийвэл яасан юм бэ? Чи манайхаар хүрээд ир."
+    ],
+    [
+     "Tom",
+     "Really? I *used to* make a great turkey. *Crispy* on the outside! And *mashed potatoes*!",
+     "Үнэн үү? Би урьд нь гоё цацагт хяруул хийдэг байсан. Гаднаа шаржигнасан! Бас нухсан төмс!"
+    ],
+    [
+     "Mia",
+     "Perfect. We can *split* the shopping *with* Sara and Ben.",
+     "Төгс. Худалдан авалтаа Sara, Ben хоёртой хуваая."
+    ],
+    [
+     "Tom",
+     "Ben? He has no money. He asked his boss for *an advance*, and the boss laughed.",
+     "Ben уу? Түүнд мөнгө байхгүй. Даргаасаа урьдчилгаа гуйсан чинь дарга нь инээсэн."
+    ],
+    [
+     "Mia",
+     "Then he can *set* the *places*. ... Hey, Ben! Do you want to come?",
+     "Тэгвэл тэр ширээ засаж болно. ... Хөөе, Ben! Чи ирэх үү?"
+    ],
+    [
+     "Ben",
+     "No, thanks. I'm *boycotting* turkey this year. *I'm off to* band practice.",
+     "Үгүй ээ, баярлалаа. Би энэ жил цацагт хяруулыг бойкотолж байгаа. Би хамтлагийн бэлтгэл рүүгээ явлаа."
+    ],
+    [
+     "Tom",
+     "Ben! *Look out!* There's a bike!",
+     "Ben! Болгоомжтой! Дугуй байна!"
+    ],
+    [
+     "Ben",
+     "*Get out of my way!* I'm late!",
+     "Замаас зайл! Би хоцорлоо!"
+    ],
+    [
+     "Mia",
+     "Wow. Let's keep *a safe distance* from him.",
+     "Хөөх. Түүнээс аюулгүй зай барья."
+    ],
+    [
+     "Tom",
+     "*Isn't it enough that* he eats all my food? He almost hit me! ... Why are you laughing?",
+     "Миний бүх хоолыг иддэг нь багадаад байгаа юм уу? Намайг мөргөх шахлаа! ... Чи юунд инээгээд байгаа юм бэ?"
+    ],
+    [
+     "Mia",
+     "Because you're laughing! It's *infectious*.",
+     "Чи инээгээд байгаа болохоор! Халдварладаг юм."
+    ],
+    [
+     "Sara",
+     "So, it's Thursday, and we're *officially* cooking. Guys... what's that smell?",
+     "За, пүрэв гараг боллоо, бид албан ёсоор хоол хийж байна. Залуус аа... энэ ямар үнэр вэ?"
+    ],
+    [
+     "Tom",
+     "Oh no. The turkey! It's *burnt*!",
+     "Ээ бурхан минь. Цацагт хяруул! Түлэгдчихэж!"
+    ],
+    [
+     "Mia",
+     "Tom, how long was it in there?",
+     "Tom, хэр удаан байсан бэ?"
+    ],
+    [
+     "Tom",
+     "It was *an experiment*! Two hours at two hundred, or one hour at four hundred. *You do the math*!",
+     "Энэ туршилт байсан юм! Хоёр зуун градуст хоёр цаг, эсвэл дөрвөн зуунд нэг цаг. Өөрөө бодоод үз дээ!"
+    ],
+    [
+     "Sara",
+     "It's okay. I remember my mom's first turkey *vividly*. We ate pizza.",
+     "Зүгээр. Би ээжийнхээ анхны цацагт хяруулыг тод санадаг. Бид пицца идсэн."
+    ],
+    [
+     "Mia",
+     "Then pizza it is! You know, *this feels like* a real family dinner.",
+     "Тэгвэл пицца болъё! Мэдэж байна уу, энэ жинхэнэ гэр бүлийн оройн хоол шиг санагдаж байна."
+    ],
+    [
+     "Tom",
+     "Yeah. I'm *thankful* for you guys.",
+     "Тийм ээ. Та нартаа би талархаж байна."
+    ],
+    [
+     "Sara",
+     "Aw! Quick, everybody, *make a wish*!",
+     "Өө! Хурдан, бүгдээрээ хүслээ шивнээрэй!"
+    ],
+    [
+     "Tom",
+     "Okay. I wish for... no, I can't say it.",
+     "За. Миний хүсэл бол... үгүй ээ, би хэлж чадахгүй."
+    ],
+    [
+     "Mia",
+     "Well, whatever it is, *I hope you get it*.",
+     "За, юу ч байсан, биелээсэй гэж хүсье."
+    ]
    ],
    "questions": [
-    ["Where are Tom's parents?", "On a cruise.", "Tom-ын аав ээж хаана байна вэ? — Усан онгоцоор аялж байна."],
-    ["What did Tom use to make?", "A great turkey.", "Tom урьд нь юу хийдэг байсан бэ? — Гайхалтай цацагт хяруул."]
-   ]},
-
-  {"id": "t-s01e10", "unit": "friends/s01e10", "title": "A new roommate", "title_mn": "Шинэ өрөөний хамтрагч",
+    [
+     "What happened to the turkey?",
+     "It burned.",
+     "Цацагт хяруул яасан бэ? — Түлэгдсэн."
+    ],
+    [
+     "What do they eat in the end?",
+     "Pizza.",
+     "Тэд эцэст нь юу идсэн бэ? — Пицца."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e10",
+   "unit": "friends/s01e10",
+   "title": "A new roommate",
+   "title_mn": "Шинэ өрөөний хамтрагч",
    "lines": [
-    ["Mia", "Sara, I don't know what I'm gonna do. My rent is too high.", "Sara, би яахаа мэдэхгүй байна. Түрээс маань хэтэрхий өндөр."],
-    ["Sara", "Why don't you just *get a roommate*?", "Зүгээр л өрөөний хамтрагчтай болвол яасан юм бэ?"],
-    ["Mia", "I *figured* you'd say that. Do you know anyone?", "Чамайг ингэж хэлнэ гэж бодсон. Хэн нэгнийг мэдэх үү?"],
-    ["Sara", "Me! My roommate just *packed her bags* and left.", "Би! Миний хамтрагч саяхан цүнхээ баглаад яваад өгсөн."],
-    ["Mia", "Really? We could live together?", "Үнэхээр үү? Бид хамт амьдарч болох уу?"],
-    ["Sara", "Sure. But I sing in the shower *all the time*.", "Тэгэлгүй. Гэхдээ би шүршүүрт байнга дуулдаг."],
-    ["Mia", "I don't mind. I work nights, so I'm never home.", "Надад хамаагүй. Би шөнө ажилладаг болохоор гэртээ бараг байдаггүй."],
-    ["Sara", "One more thing. Tom will *look in on* us every day.", "Бас нэг юм. Tom бидэн дээр өдөр бүр орж ирнэ."],
-    ["Mia", "Ha. That's fine. I like Tom.", "Ха. Зүгээр. Би Tom-д дуртай."],
-    ["Sara", "You *like* like Tom?", "Чи Tom-д «дуртай», тэр утгаараа юу?"],
-    ["Mia", "I don't *feel like* talking about that. Let's just act *like nothing happened*.", "Тэр тухай ярих хүсэлгүй байна. Юу ч болоогүй юм шиг байя."],
-    ["Sara", "Oh, I'm gonna love living with you.", "Өө, чамтай хамт амьдрах надад их таалагдана."]
+    [
+     "Mia",
+     "Sara, I don't know what I'm gonna do. My rent is too high. I have to *work late* every night!",
+     "Sara, би яахаа мэдэхгүй байна. Түрээс маань хэтэрхий өндөр. Би орой бүр хожуу болтол ажиллах хэрэгтэй болж байна!"
+    ],
+    [
+     "Sara",
+     "Why don't you just *get a roommate*?",
+     "Чи зүгээр л өрөөний хамтрагч олж болдоггүй юм уу?"
+    ],
+    [
+     "Mia",
+     "I *figured* you'd say that. Do you know anyone?",
+     "Чи тэгж хэлнэ гэж бодсон юм. Таних хүн байна уу?"
+    ],
+    [
+     "Sara",
+     "Me! My roommate just *packed her bags* and left. She won a trip. Hawaii, *all expenses paid*!",
+     "Би! Манай өрөөний хамтрагч сая ачаагаа баглаад явчихсан. Тэр аялал хожсон. Хавай, бүх зардал нь даагдсан!"
+    ],
+    [
+     "Mia",
+     "Wow! And she just left you? That's *cruel*.",
+     "Хөөх! Тэгээд чамайг зүгээр л орхичихсон юм уу? Ямар хэрцгий юм бэ."
+    ],
+    [
+     "Sara",
+     "I know. It was *a slap in the face*. She said, \"The plane leaves at six.\" I hope she *missed her flight*.",
+     "Тийм ээ. Нүүр рүү алгадсан мэт байсан. «Онгоц зургаад ниснэ» л гэсэн. Нислэгээсээ хоцорсон байгаасай."
+    ],
+    [
+     "Mia",
+     "So we could live together?",
+     "Тэгвэл бид хамт амьдарч болох уу?"
+    ],
+    [
+     "Sara",
+     "Yes! But I sing in the shower *all the time*.",
+     "Тийм! Гэхдээ би шүршүүрт байнга дуулдаг шүү."
+    ],
+    [
+     "Mia",
+     "Sorry, what? *Speak up*, the bus is loud.",
+     "Уучлаарай, юу? Чанга яриач, автобус чимээтэй байна."
+    ],
+    [
+     "Sara",
+     "I SING! In the shower!",
+     "Би ДУУЛДАГ! Шүршүүрт!"
+    ],
+    [
+     "Mia",
+     "Oh! I don't mind. I work nights.",
+     "Өө! Зүгээр ээ. Би шөнө ажилладаг."
+    ],
+    [
+     "Sara",
+     "One more thing. I have a goldfish. His name is Sushi. *Keep* Ben *away from* him.",
+     "Бас нэг юм. Би алтан загастай. Нэр нь Суши. Ben-ийг түүнээс хол байлгаарай."
+    ],
+    [
+     "Mia",
+     "Aw, *precious*! And does Tom *show up* a lot?",
+     "Өө, хөөрхөн! Tom их ирдэг үү?"
+    ],
+    [
+     "Sara",
+     "He'll *look in on* us every day. He *checks in* before breakfast.",
+     "Тэр өдөр бүр бидний байдлыг харж ирнэ. Өглөөний цайнаас өмнө ирээд л мэдэгддэг."
+    ],
+    [
+     "Mia",
+     "Ha. That's fine. I like Tom.",
+     "Ха. Зүгээр ээ. Надад Tom таалагддаг."
+    ],
+    [
+     "Sara",
+     "You *like* like Tom?",
+     "Чамд Tom «тэгж» таалагддаг уу?"
+    ],
+    [
+     "Mia",
+     "I don't *feel like* talking about that.",
+     "Би энэ тухай ярих хүсэл алга."
+    ],
+    [
+     "Sara",
+     "Don't *shut me out*, Mia! Did you two *make out*?",
+     "Надаас битгий нуугаад бай, Mia! Та хоёр үнсэлцсэн үү?"
+    ],
+    [
+     "Mia",
+     "No! *Kill me now*. We were at a party. He tried to *mingle*, then he fell into the cake.",
+     "Үгүй! Намайг алчихаач. Бид үдэшлэг дээр байсан юм. Тэр хүмүүстэй ярилцах гэж оролдоод, бялуу руу уначихсан."
+    ],
+    [
+     "Sara",
+     "He can't *handle the pressure*. Poor guy! They'll *tear* him *apart* at work.",
+     "Тэр дарамт дааж чаддаггүй юм. Хөөрхий! Ажил дээр нь түүнийг тамлах байх даа."
+    ],
+    [
+     "Mia",
+     "I just had to *accept the fact* that he's sweet. Then we acted *like nothing happened*.",
+     "Би түүнийг хөөрхөн хүн гэдгийг л хүлээн зөвшөөрөх хэрэгтэй болсон. Тэгээд бид юу ч болоогүй юм шиг байсан."
+    ],
+    [
+     "Sara",
+     "Okay, let's *make a decision*. Roommates?",
+     "За, шийдвэрээ гаргая. Өрөөний хамтрагчид уу?"
+    ],
+    [
+     "Mia",
+     "Roommates!",
+     "Өрөөний хамтрагчид!"
+    ],
+    [
+     "Sara",
+     "A little more *enthusiasm*, please! Ladies and gentlemen, *back by popular demand*... Sara and her shower songs!",
+     "Жаахан илүү урам зоригтой! Ноёд хатагтай нар аа, олны хүсэлтээр дахин... Sara шүршүүрийн дуунуудтайгаа!"
+    ]
    ],
    "questions": [
-    ["Why does Mia need a roommate?", "Her rent is too high.", "Mia-д яагаад хамтрагч хэрэгтэй вэ? — Түрээс нь хэтэрхий өндөр."],
-    ["What does Sara do all the time?", "She sings in the shower.", "Sara байнга юу хийдэг вэ? — Шүршүүрт дуулдаг."]
-   ]},
-
-  {"id": "t-s01e11", "unit": "friends/s01e11", "title": "Tom's mom", "title_mn": "Tom-ын ээж",
+    [
+     "Why does Mia need a roommate?",
+     "Her rent is too high.",
+     "Mia-д яагаад өрөөний хамтрагч хэрэгтэй вэ? — Түрээс нь хэтэрхий өндөр."
+    ],
+    [
+     "What does Sara do in the shower?",
+     "She sings.",
+     "Sara шүршүүрт юу хийдэг вэ? — Дуулдаг."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e11",
+   "unit": "friends/s01e11",
+   "title": "Tom's mom",
+   "title_mn": "Tom-ын ээж",
    "lines": [
-    ["Woman", "Tommy! Surprise! I'm here for the weekend.", "Томми! Гэнэтийн бэлэг! Би амралтын өдрүүдээр ирлээ."],
-    ["Tom", "Mom? *No way!* Why didn't you call?", "Ээж ээ? Байж боломгүй! Яагаад залгаагүй юм бэ?"],
-    ["Woman", "I wanted to meet your friends. *I bet* that's the girl. Mia, right?", "Найзуудтай чинь танилцмаар байсан. Тэр охин мөн гэж мөрийцье. Mia, тийм үү?"],
-    ["Mia", "Hi! *My pleasure* to meet you.", "Сайн байна уу! Танилцсандаа таатай байна."],
-    ["Woman", "Tommy talks about you all the time.", "Томми чиний тухай байнга ярьдаг."],
-    ["Tom", "Mom! I don't wanna hear it.", "Ээж ээ! Сонсмоор алга."],
-    ["Woman", "*Trust me*, dear. He needs to *come out of his shell*.", "Итгээрэй, хонгор минь. Тэр бүрхүүлээсээ гарах хэрэгтэй."],
-    ["Mia", "*Just because* he's quiet *doesn't mean* he's shy. He's funny.", "Чимээгүй байна гээд ичимхий гэсэн үг биш. Тэр хөгжилтэй."],
-    ["Woman", "Ooh, she likes you!", "Өө, тэр чамд дуртай байна!"],
-    ["Tom", "Mom, *it's not like* that. Can I *drop* you *off* at your hotel?", "Ээж ээ, тийм биш шүү. Таныг зочид буудалд тань хүргэж өгөх үү?"],
-    ["Woman", "Fine. *See you around*, Mia!", "За. Дараа уулзъя, Mia!"],
-    ["Mia", "Bye! ...Tom, your mom is great. Don't *tell* her *off*.", "Баяртай! ...Tom, ээж чинь гайхалтай. Түүнийг битгий загнаарай."]
+    [
+     "Woman",
+     "Tommy! Surprise! I'm here for the weekend. I'm *famished*!",
+     "Томми! Гэнэтийн бэлэг! Би амралтын өдрүүдээр ирлээ. Би үхтлээ өлсөж байна!"
+    ],
+    [
+     "Tom",
+     "Mom? *No way!* Why didn't you call?",
+     "Ээж? Байж болохгүй! Яагаад залгаагүй юм бэ?"
+    ],
+    [
+     "Woman",
+     "I *overslept* and almost missed the train. *I bet* that's the girl! Mia, right?",
+     "Би унтаад хоцроод галт тэрэгнээсээ хоцрох шахлаа. Тэр охин нь байх нь! Mia, тийм үү?"
+    ],
+    [
+     "Mia",
+     "Hi! I've heard so much about you.",
+     "Сайн байна уу! Таны тухай их сонссон."
+    ],
+    [
+     "Woman",
+     "*My pleasure*, dear. I have *a craving* for soup. And Tommy never eats.",
+     "Танилцсандаа баяртай байна, хонгор минь. Надад шөл уух хүсэл төрөөд байна. Томми хэзээ ч хооллодоггүй."
+    ],
+    [
+     "Mia",
+     "Don't worry. We all *take care of* him.",
+     "Санаа бүү зов. Бид бүгд түүнийг харж ханддаг."
+    ],
+    [
+     "Woman",
+     "Good. When he was five, he took off his clothes in a bank. We were almost *arrested*!",
+     "Сайн байна. Таван настайдаа тэр банкинд хувцсаа тайлчихсан. Бид баривчлагдах шахсан!"
+    ],
+    [
+     "Tom",
+     "Mom! That's *too much information*! This is so *embarrassing*.",
+     "Ээж! Энэ дэндүү их мэдээлэл! Ямар ичмээр юм бэ."
+    ],
+    [
+     "Woman",
+     "*Trust me*, Mia. He has great *potential*. He just needs to *come out of his shell*.",
+     "Надад итгээрэй, Mia. Түүнд их ирээдүй бий. Зүгээр л хүмүүст нээлттэй болох хэрэгтэй."
+    ],
+    [
+     "Mia",
+     "*Just because* he's quiet *doesn't mean* he's shy. He's funny.",
+     "Дуугүй байна гэдэг нь ичимхий гэсэн үг биш. Тэр хөгжилтэй."
+    ],
+    [
+     "Woman",
+     "Ooh, she likes you! Should I *spell it out*, Tommy?",
+     "Өө, тэр чамд сайн юм байна! Би үг бүрчлэн хэлэх үү, Томми?"
+    ],
+    [
+     "Tom",
+     "*It's not like* that. And let's not *go down that road*.",
+     "Тийм юм биш ээ. Энэ тухай ярихаа больё."
+    ],
+    [
+     "Woman",
+     "Mia, tell me. Your *honest opinion*. Is my son handsome?",
+     "Mia, надад хэлээч. Үнэнч саналаа. Манай хүү царайлаг уу?"
+    ],
+    [
+     "Mia",
+     "Is that *a trick question*?",
+     "Энэ урхитай асуулт уу?"
+    ],
+    [
+     "Woman",
+     "Ha! I like her. You know, I'm writing a book *on the side*. A love story.",
+     "Ха! Надад тэр таалагдаж байна. Би хажуугаар нь ном бичиж байгаа юм. Хайрын түүх."
+    ],
+    [
+     "Mia",
+     "Really? What's it about?",
+     "Үнэн үү? Юуны тухай вэ?"
+    ],
+    [
+     "Woman",
+     "In the first *chapter*, a boy meets a girl. He tries to *whistle* at her... and he can't.",
+     "Эхний бүлэгт хүү охинтой уулзана. Түүн рүү исгэрэх гэж оролдоод... чаддаггүй."
+    ],
+    [
+     "Tom",
+     "Mom, did you *have too much* coffee? Can I *drop* you *off* at your hotel?",
+     "Ээж, та кофе хэтрүүлчихсэн үү? Таныг зочид буудалд чинь хүргэж өгөх үү?"
+    ],
+    [
+     "Woman",
+     "Fine. *See you around*, Mia! And Tommy, don't *slam the door*!",
+     "За яах вэ. Дараа уулзъя, Mia! Томми, хаалга битгий сав!"
+    ],
+    [
+     "Mia",
+     "Bye! ... Tom, your mom is great. Don't *tell* her *off*.",
+     "Баяртай! ... Tom, ээж чинь гайхалтай хүн. Түүнийг битгий загнаарай."
+    ],
+    [
+     "Tom",
+     "She told you about the bank, Mia. The bank!",
+     "Тэр чамд банкны тухай ярьчихлаа, Mia. Банкны тухай!"
+    ],
+    [
+     "Mia",
+     "Yeah. I want a copy of that book.",
+     "Тийм ээ. Би тэр номноос нэгийг авмаар байна."
+    ]
    ],
    "questions": [
-    ["Who surprised Tom?", "His mom.", "Хэн Tom-ыг гайхшруулсан бэ? — Ээж нь."],
-    ["What does Mia say about Tom?", "He isn't shy, he's funny.", "Mia Tom-ын талаар юу гэсэн бэ? — Ичимхий биш, хөгжилтэй."]
-   ]},
-
-  {"id": "t-s01e12", "unit": "friends/s01e12", "title": "Ben's fling", "title_mn": "Ben-ий түр зуурын хайр",
+    [
+     "Who came for the weekend?",
+     "Tom's mom.",
+     "Амралтын өдрүүдээр хэн ирсэн бэ? — Tom-ын ээж."
+    ],
+    [
+     "What is she writing?",
+     "A love story.",
+     "Тэр юу бичиж байгаа вэ? — Хайрын түүх."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e12",
+   "unit": "friends/s01e12",
+   "title": "Ben's fling",
+   "title_mn": "Ben-ий түр зуурын хайр",
    "lines": [
-    ["Sara", "Ben, *how come* you're home on a Friday night?", "Ben, яагаад баасан гарагийн орой гэртээ байгаа юм?"],
-    ["Ben", "Jessica and I broke up. It was just *a fling*.", "Жессика бид хоёр салсан. Зүгээр л түр зуурын харилцаа байсан."],
-    ["Sara", "What happened?", "Юу болсон бэ?"],
-    ["Ben", "She wanted *a big commitment*. She wanted me to *move out* of my place and live with her.", "Тэр том амлалт хүссэн. Намайг байрнаасаа нүүгээд түүнтэй хамт амьдраасай гэж хүссэн."],
-    ["Sara", "After two weeks? *Who cares* what she wants. You did the right thing.", "Хоёр долоо хоногийн дараа юу? Түүний юу хүсэх нь хамаагүй. Чи зөв хийсэн."],
-    ["Ben", "And then she *ran off* with my guitar teacher.", "Тэгээд тэр миний гитарын багштай зугтаад явчихсан."],
-    ["Sara", "No!", "Үгүй ээ!"],
-    ["Ben", "He *made a move on* her at my show. He just *swooped in*.", "Тэр миний тоглолт дээр түүнд ойртох гэж оролдсон. Зүгээр л шунгаад орж ирсэн."],
-    ["Sara", "Oh, Ben. You can *be by yourself* for a while. It's okay.", "Өө, Ben. Хэсэг хугацаанд ганцаараа байж болно. Зүгээр дээ."],
-    ["Ben", "I know. I'll *pick up the pieces*. *I'm so embarrassed*, though.", "Мэднэ. Би бүгдийг хэвэнд нь оруулна. Гэхдээ их ичиж байна."],
-    ["Sara", "Here. Mia made lasagna.", "Энэ. Mia лазанья хийсэн."],
-    ["Ben", "Mmm. This is *the best* lasagna *I've ever had*. Okay, I feel better.", "Ммм. Энэ бол миний идэж байсан хамгийн сайхан лазанья. За, дээрдлээ."]
+    [
+     "Sara",
+     "Ben, *how come* you're home on a Friday night? You look *out of sorts*.",
+     "Ben, баасан гарагийн орой яагаад гэртээ байгаа юм бэ? Чи нэг л биш харагдаж байна."
+    ],
+    [
+     "Ben",
+     "Jessica and I broke up. I'm *nauseous*, Sara.",
+     "Жессика бид хоёр салчихлаа. Миний дотор муухайраад байна, Sara."
+    ],
+    [
+     "Sara",
+     "Oh, no. I thought it was just *a fling*.",
+     "Ээ, хөөрхий. Зүгээр л түр зуурын юм гэж бодсон юмсан."
+    ],
+    [
+     "Ben",
+     "Me too! But she wanted *a big commitment*. She wanted me to *move out* and live with her.",
+     "Би ч бас! Гэтэл тэр ноцтой харилцаа хүссэн. Намайг нүүж гараад хамт амьдраасай гэсэн."
+    ],
+    [
+     "Sara",
+     "After two weeks? *Who cares* what she wants? You have no *obligation*.",
+     "Хоёр долоо хоногийн дараа юу? Тэр юу хүсэх нь хэнд хамаатай юм бэ? Чамд ямар ч үүрэг байхгүй."
+    ],
+    [
+     "Ben",
+     "I said no, and things *got ugly*. She started to *yell*.",
+     "Би үгүй гэсэн чинь байдал муудсан. Тэр хашхирч эхэлсэн."
+    ],
+    [
+     "Sara",
+     "What did you do?",
+     "Чи яасан бэ?"
+    ],
+    [
+     "Ben",
+     "I hid in the bathroom. Then she threw my *suitcase* off the *balcony*.",
+     "Би угаалгын өрөөнд нуугдсан. Тэгээд тэр чемоданыг минь тагтнаас шидчихсэн."
+    ],
+    [
+     "Sara",
+     "No!",
+     "Үгүй байлгүй!"
+    ],
+    [
+     "Ben",
+     "And then she *ran off* with my guitar teacher!",
+     "Тэгээд миний гитарын багштай зугтчихсан!"
+    ],
+    [
+     "Sara",
+     "The *gorgeous* one?",
+     "Нөгөө царайлаг нь уу?"
+    ],
+    [
+     "Ben",
+     "Yes! He *made a move on* her at my show. He just *swooped in*.",
+     "Тийм! Тэр миний тоглолт дээр түүнд сээтэгнэсэн. Зүгээр л шүүрээд авчихсан."
+    ],
+    [
+     "Sara",
+     "Well, you *took it well*. You only broke one plate.",
+     "За, чи тайван хүлээж авсан байна. Ердөө нэг л таваг хагалсан байна."
+    ],
+    [
+     "Ben",
+     "I'm *distraught*, Sara! I ate *a dozen* donuts!",
+     "Би үнэхээр гутарч байна, Sara! Би арван хоёр боов идсэн!"
+    ],
+    [
+     "Sara",
+     "*The results* are on your shirt.",
+     "Үр дүн нь цамцан дээр чинь байна."
+    ],
+    [
+     "Ben",
+     "*I'm so embarrassed.* That's it. I'm *swearing off* women.",
+     "Би их ичиж байна. Болоо. Би эмэгтэйчүүдээс татгалзлаа."
+    ],
+    [
+     "Sara",
+     "You can *be by yourself* for a while. It's okay.",
+     "Чи хэсэг ганцаараа байж болно. Зүгээр ээ."
+    ],
+    [
+     "Ben",
+     "I know. I'll *pick up the pieces*.",
+     "Мэдэж байна. Би аажмаар сэхэнэ ээ."
+    ],
+    [
+     "Sara",
+     "Here. Mia made lasagna. It's *vegetarian*.",
+     "Май. Mia лазанья хийсэн. Махгүй."
+    ],
+    [
+     "Ben",
+     "Mmm. This is *the best* lasagna *I've ever had*! Is she *a caterer* or something?",
+     "Ммм. Миний идэж байсан хамгийн гоё лазанья байна! Тэр захиалгын тогооч юм уу?"
+    ],
+    [
+     "Sara",
+     "No. She's a nurse.",
+     "Үгүй ээ. Тэр сувилагч."
+    ],
+    [
+     "Ben",
+     "Okay. I feel better. Is Jessica's sister single?",
+     "За. Би дээрдлээ. Жессикагийн эгч ганц бие юү?"
+    ],
+    [
+     "Sara",
+     "Ben! Stop!",
+     "Ben! Боль доо!"
+    ]
    ],
    "questions": [
-    ["What did Jessica want after two weeks?", "She wanted Ben to move in with her.", "Хоёр долоо хоногийн дараа Жессика юу хүссэн бэ? — Ben түүнтэй хамт амьдраасай гэж."],
-    ["Who did Jessica run off with?", "Ben's guitar teacher.", "Жессика хэнтэй зугтсан бэ? — Ben-ий гитарын багштай."]
-   ]},
-
-  {"id": "t-s01e13", "unit": "friends/s01e13", "title": "Ben's double life", "title_mn": "Ben-ий давхар амьдрал",
+    [
+     "Who did Jessica run off with?",
+     "Ben's guitar teacher.",
+     "Жессика хэнтэй зугтсан бэ? — Ben-ий гитарын багштай."
+    ],
+    [
+     "Who made the lasagna?",
+     "Mia.",
+     "Лазаньяг хэн хийсэн бэ? — Mia."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e13",
+   "unit": "friends/s01e13",
+   "title": "Ben's double life",
+   "title_mn": "Ben-ий давхар амьдрал",
    "lines": [
-    ["Sara", "Ben, *back up*. You have two girlfriends?", "Ben, хүлээ, буцаад хэлээч. Чи хоёр найз охинтой юм уу?"],
-    ["Ben", "Not girlfriends. Friends. Who are girls. Who I kiss.", "Найз охин биш. Найзууд. Охид. Миний үнсдэг."],
-    ["Sara", "Ben, you're *leading a double life*! You're in trouble *big time*.", "Ben, чи давхар амьдралаар амьдарч байна! Чи маш том асуудалд орлоо."],
-    ["Ben", "I know, I know. Starting tomorrow, I gotta make a change.", "Мэднэ, мэднэ. Маргаашаас эхлээд би өөрчлөгдөх ёстой."],
-    ["Sara", "Then you gotta *come clean with* both of them.", "Тэгвэл чи хоёуланд нь үнэнээ хэлэх ёстой."],
-    ["Ben", "Or I could *break it off with* one and never say anything.", "Эсвэл нэгтэй нь салаад юу ч хэлэхгүй байж болно."],
-    ["Sara", "*I don't mean to be rude, but* that's a terrible idea.", "Бүдүүлэг байх гэсэнгүй, гэхдээ энэ бол аймшигтай санаа."],
-    ["Ben", "*You're one to talk!* You dated two guys in college!", "Чи л ингэж хэлэх хүн! Чи коллежид хоёр залуутай болзож байсан!"],
-    ["Sara", "And I learned. Let people *make their own mistakes*... but don't make mine.", "Тэгээд би сурсан. Хүмүүс өөрсдийн алдаагаа хийг... гэхдээ миний алдааг битгий давт."],
-    ["Ben", "Okay. I'll *cave*. I'll tell them tonight.", "За. Би бууж өгье. Өнөө орой тэдэнд хэлнэ."],
-    ["Sara", "Good. Now *get going*.", "Сайн. Одоо яв."],
-    ["Ben", "If I don't come back, my guitar is yours.", "Хэрэв би буцаж ирэхгүй бол гитар минь чинийх."]
+    [
+     "Sara",
+     "Ben, *back up*. You have two girlfriends?",
+     "Ben, хүлээ хүлээ. Чи хоёр найз охинтой юу?"
+    ],
+    [
+     "Ben",
+     "It was *an accident*!",
+     "Санаандгүй болсон юм!"
+    ],
+    [
+     "Sara",
+     "An accident? Ben, you're *leading a double life*! You're in trouble *big time*.",
+     "Санаандгүй ээ? Ben, чи давхар амьдралтай байна! Чи том асуудалд орлоо."
+    ],
+    [
+     "Ben",
+     "Wait, there's more. Last night, Lisa *barged in* and saw Kate's shoes.",
+     "Хүлээ, цааш нь сонс. Өчигдөр орой Лиса шууд ороод ирээд Кейтийн гутлыг харчихсан."
+    ],
+    [
+     "Sara",
+     "What did you say?",
+     "Чи юу гэсэн бэ?"
+    ],
+    [
+     "Ben",
+     "I said they were mine. Then she asked me to walk in them. It's not a good *memory*.",
+     "Минийх гэсэн. Тэгсэн чинь тэр өмсөөд алхаадах гэсэн. Сайхан дурсамж биш."
+    ],
+    [
+     "Sara",
+     "Oh, Ben. You *have issues*.",
+     "Ээ, Ben. Чамд асуудал байна."
+    ],
+    [
+     "Ben",
+     "Kate says that too! She says I *keep people at a distance*. She says I have *low self-esteem*.",
+     "Кейт ч бас тэгж хэлдэг! Намайг хүмүүсээс зай барьдаг гэдэг. Өөртөө итгэх итгэл багатай гэдэг."
+    ],
+    [
+     "Sara",
+     "Wow. She's *perceptive*.",
+     "Хөөх. Тэр мэдрэмжтэй юм байна."
+    ],
+    [
+     "Ben",
+     "She's a doctor. I feel like a *patient*! It's *creepy*.",
+     "Тэр эмч шүү дээ. Би өвчтөн юм шиг санагддаг! Нэг л хачин."
+    ],
+    [
+     "Sara",
+     "*I don't mean to be rude, but* she can do better.",
+     "Бүдүүлэг санагдвал уучлаарай, гэхдээ тэр чамаас дээр хүн олж чадна."
+    ],
+    [
+     "Ben",
+     "*You're one to talk!* You dated two guys in college! Don't be so *strict*!",
+     "Чи ч надад хэлэх юм уу! Чи их сургуульд хоёр залуутай болзож байсан! Битгий тийм хатуу бай!"
+    ],
+    [
+     "Sara",
+     "Yes, and I'm *ashamed of* it. *This has gone on long enough*, Ben.",
+     "Тийм, би үүнээсээ ичдэг. Энэ хангалттай удаан үргэлжиллээ, Ben."
+    ],
+    [
+     "Ben",
+     "*Whose side are you on*?",
+     "Чи хэний талд байгаа юм бэ?"
+    ],
+    [
+     "Sara",
+     "Theirs! They're both *better off* without you!",
+     "Тэдний талд! Тэр хоёр чамгүйгээр дээр!"
+    ],
+    [
+     "Ben",
+     "Okay, okay. I'll *cave*. Maybe I'll just *break it off with* Lisa and never say anything.",
+     "За, за. Би бууж өглөө. Магадгүй би Лисатай л харилцаагаа таслаад юу ч хэлэхгүй."
+    ],
+    [
+     "Sara",
+     "No! You have to *come clean with* both of them.",
+     "Үгүй! Чи хоёуланд нь үнэнээ хэлэх ёстой."
+    ],
+    [
+     "Ben",
+     "I'm *turning into* my uncle Bob. He's *a failure* and he lives in a boat!",
+     "Би Боб ахтайгаа адилхан болж байна. Тэр бүтэлгүй хүн, завин дотор амьдардаг!"
+    ],
+    [
+     "Sara",
+     "Let people *make their own mistakes*, my mom says. But don't make his.",
+     "Ээж маань «хүн өөрийн алдаагаа өөрөө хийг» гэдэг. Гэхдээ чи түүний алдааг бүү давт."
+    ],
+    [
+     "Ben",
+     "Hey... my phone. It's Lisa. \"Ben, I have another boyfriend. Sorry.\"",
+     "Хөөе... миний утас. Лиса байна. «Ben, би өөр найз залуутай. Уучлаарай.»"
+    ],
+    [
+     "Sara",
+     "Ha! *Tit for tat*!",
+     "Ха! Өгсөндөө авлаа!"
+    ],
+    [
+     "Ben",
+     "She was cheating on me? That's terrible!",
+     "Тэр намайг хуурч байсан гэж үү? Ямар аймшигтай юм бэ!"
+    ],
+    [
+     "Sara",
+     "Now *get going*. Kate is waiting.",
+     "Одоо хөдөл. Кейт хүлээж байна."
+    ]
    ],
    "questions": [
-    ["What is Ben's problem?", "He is dating two girls.", "Ben-ий асуудал юу вэ? — Хоёр охинтой зэрэг болзож байна."],
-    ["What will Ben do tonight?", "He'll tell them the truth.", "Ben өнөө орой юу хийх вэ? — Тэдэнд үнэнээ хэлнэ."]
-   ]},
-
-  {"id": "t-s01e14", "unit": "friends/s01e14", "title": "Valentine's Day", "title_mn": "Гэгээн Валентины өдөр",
+    [
+     "How many girlfriends does Ben have?",
+     "Two.",
+     "Ben хэдэн найз охинтой вэ? — Хоёр."
+    ],
+    [
+     "What does Lisa's message say?",
+     "She has another boyfriend.",
+     "Лисагийн мессежид юу гэж бичсэн байв? — Тэр өөр найз залуутай."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e14",
+   "unit": "friends/s01e14",
+   "title": "Valentine's Day",
+   "title_mn": "Гэгээн Валентины өдөр",
    "lines": [
-    ["Mia", "Tom, *can I talk to you for a second*?", "Tom, чамтай нэг секунд ярьж болох уу?"],
-    ["Tom", "Sure. Is everything okay?", "Тэгэлгүй. Бүх юм зүгээр үү?"],
-    ["Mia", "*There's no easy way to tell you this*... I don't want to be just friends anymore.", "Үүнийг хэлэх амар арга алга... Би зүгээр найз байхыг дахиж хүсэхгүй байна."],
-    ["Tom", "Wait. What?", "Хүлээ. Юу?"],
-    ["Mia", "I think I'm ready to *get back in the game*. *What do you say we* go to dinner tonight?", "Би дахин хайр дурлалд орох бэлэн болсон гэж бодож байна. Өнөө орой хоол идэхээр явбал ямар вэ?"],
-    ["Tom", "Tonight? Valentine's Day? Yes! Yes!", "Өнөө орой юу? Гэгээн Валентины өдөр? Тийм! Тийм!"],
-    ["Mia", "But don't *bail on* me like Ben bails on his dates.", "Гэхдээ Ben болзооноосоо зугтдаг шиг намайг битгий орхиорой."],
-    ["Tom", "Never. You can *depend on* me.", "Хэзээ ч үгүй. Чи надад найдаж болно."],
-    ["Mia", "Good. And let's not *put a label on it* yet, okay?", "Сайн. Тэгээд одоохондоо үүнд нэр өгөхгүй байя, за юу?"],
-    ["Tom", "Okay. We'll *stick a pin in* the labels.", "За. Нэр өгөхийг хойш тавья."],
-    ["Mia", "See you at eight.", "Найман цагт уулзъя."],
-    ["Tom", "Eight. Great. *I miss you already*. ...Was that too *needy*?", "Найман. Гоё. Чамайг аль хэдийн санаж байна. ...Хэтэрхий наалдсан хүн шиг сонсогдов уу?"]
+    [
+     "Mia",
+     "Tom, *can I talk to you for a second*?",
+     "Tom, чамтай түр ярьж болох уу?"
+    ],
+    [
+     "Tom",
+     "Sure. Is everything okay? You're *making me nervous*.",
+     "Тэгэлгүй яах вэ. Бүх юм зүгээр үү? Чи намайг сандаргаж байна."
+    ],
+    [
+     "Mia",
+     "*There's no easy way to tell you this*.",
+     "Чамд үүнийг хэлэх амархан арга алга."
+    ],
+    [
+     "Tom",
+     "Oh no. Are you *pregnant*?",
+     "Ээ бурхан минь. Чи жирэмсэн үү?"
+    ],
+    [
+     "Mia",
+     "What? No! Tom, that's *insane*. Let me *explain*.",
+     "Юу? Үгүй! Tom, галзуу юм аа. Би тайлбарлая."
+    ],
+    [
+     "Tom",
+     "Okay. Sorry.",
+     "За. Уучлаарай."
+    ],
+    [
+     "Mia",
+     "After my last boyfriend, I was *vulnerable*. He *bailed on* me on Valentine's Day.",
+     "Өмнөх найз залуугийнхаа дараа би эмзэг байсан. Тэр намайг Валентины өдөр хаяж явсан."
+    ],
+    [
+     "Tom",
+     "That's awful.",
+     "Аймшигтай юм."
+    ],
+    [
+     "Mia",
+     "So every year I have *a ritual*. I burn his old *receipts* and eat a whole cake.",
+     "Тэгээд би жил бүр нэг зан үйл хийдэг. Хуучин баримтуудыг нь шатаагаад бүхэл бүтэн бялуу иддэг."
+    ],
+    [
+     "Tom",
+     "That's a little *frightening*.",
+     "Энэ жаахан аймаар юм."
+    ],
+    [
+     "Mia",
+     "I know. But this year I want to *break the cycle*. I want to *get on with my life*.",
+     "Мэдэж байна. Гэхдээ энэ жил би давталтыг таслахыг хүсэж байна. Амьдралаа үргэлжлүүлэхийг хүсэж байна."
+    ],
+    [
+     "Tom",
+     "Good!",
+     "Сайн байна!"
+    ],
+    [
+     "Mia",
+     "I think I'm ready to *get back in the game*. *What do you say we* go to dinner tonight?",
+     "Би дахиад болзоход бэлэн болсон юм шиг байна. Өнөө орой хоолонд орвол ямар вэ?"
+    ],
+    [
+     "Tom",
+     "You and me? Wait. Did Sara do this? Is she our *matchmaker*?",
+     "Чи бид хоёр уу? Хүлээ. Үүнийг Sara зохион байгуулсан уу? Тэр бидний зууч уу?"
+    ],
+    [
+     "Mia",
+     "I can't *deny* it. She helped. So, is it a yes? Or are you gonna *make a break for it*?",
+     "Үгүйсгэж чадахгүй нь. Тэр тусалсан. Тэгээд, тийм үү? Эсвэл чи зугтах гэж байна уу?"
+    ],
+    [
+     "Tom",
+     "No! I mean, yes! You can *depend on* me! I'll bring my *credit card*.",
+     "Үгүй! Би тийм гэсэн юм! Чи надад найдаж болно! Би картаа авч явна."
+    ],
+    [
+     "Mia",
+     "Nothing *overpriced*, please. Soup is fine. And let's not *put a label on it* yet.",
+     "Хэт үнэтэй газар хэрэггүй шүү. Шөл байхад болно. Тэгээд одоохондоо нэр хаяг өгөхгүй байя."
+    ],
+    [
+     "Tom",
+     "Okay. We'll *stick a pin in it*.",
+     "За. Үүнийг түр хойш тавья."
+    ],
+    [
+     "Mia",
+     "Great. See you at eight. I need to sleep first. I still have *jet lag* from Chicago.",
+     "Гоё. Найман цагт уулзъя. Би эхлээд унтах хэрэгтэй. Чикагогоос ирснээс хойш цагийн зөрүүнд ядарсаар байна."
+    ],
+    [
+     "Tom",
+     "Chicago is one hour away, Mia.",
+     "Чикаго нэг л цагийн зөрүүтэй шүү дээ, Mia."
+    ],
+    [
+     "Mia",
+     "It was a family *reunion*. I didn't sleep for three days. Bye, Tom!",
+     "Гэр бүлийн уулзалт байсан юм. Би гурав хоног унтаагүй. Баяртай, Tom!"
+    ],
+    [
+     "Tom",
+     "Bye! *I miss you already!* ... Oh, no. Was that too *needy*?",
+     "Баяртай! Би чамайг аль хэдийн санаад байна! ... Ээ, хэтэрхий наалдамхай сонсогдов уу?"
+    ],
+    [
+     "Mia",
+     "A little. I liked it.",
+     "Жаахан. Надад таалагдлаа."
+    ]
    ],
    "questions": [
-    ["What does Mia ask Tom?", "She asks him to dinner tonight.", "Mia Tom-оос юу асуусан бэ? — Өнөө орой хоол идэхээр явах эсэхийг."],
-    ["What time is the date?", "At eight.", "Болзоо хэдэн цагт вэ? — Найман цагт."]
-   ]},
-
-  {"id": "t-s01e15", "unit": "friends/s01e15", "title": "Sara's temp job", "title_mn": "Sara-гийн түр ажил",
+    [
+     "What day is it?",
+     "Valentine's Day.",
+     "Ямар өдөр вэ? — Валентины өдөр."
+    ],
+    [
+     "Who helped Mia?",
+     "Sara.",
+     "Mia-д хэн тусалсан бэ? — Sara."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e15",
+   "unit": "friends/s01e15",
+   "title": "Sara's temp job",
+   "title_mn": "Sara-гийн түр ажил",
    "lines": [
-    ["Tom", "Sara! *How did it go?* Your first day!", "Sara! Яаж өнгөрөв? Чиний анхны өдөр!"],
-    ["Sara", "It's just *a temp job*. Three months. *It doesn't matter.*", "Зүгээр л түр ажил. Гурван сар. Хамаагүй."],
-    ["Tom", "Come on. *Have a seat.* Tell me.", "Болиоч. Суу. Надад ярь."],
-    ["Sara", "My boss wants me to work Saturdays. *I wish I could, but* I can't.", "Дарга маань бямба гаригт ажиллуулахыг хүсч байна. Чадвал ч сайн байсан, гэхдээ чадахгүй."],
-    ["Tom", "*That's too bad.* Why not?", "Харамсалтай. Яагаад?"],
-    ["Sara", "Because Saturday is our movie night! *We had a deal!*", "Учир нь бямба бол бидний киноны орой! Бид тохиролцсон шүү дээ!"],
-    ["Tom", "Sara, the movie night *has nothing to do with* your job.", "Sara, киноны орой чиний ажилтай ямар ч хамаагүй."],
-    ["Sara", "I know. I just... I don't know what I want to do.", "Мэднэ. Би зүгээр л... юу хиймээр байгаагаа мэдэхгүй байна."],
-    ["Tom", "Hey. I'll *be there for* you. Whatever you choose.", "Хөөе. Би чиний дэргэд байна. Юуг ч сонгосон."],
-    ["Sara", "You know, this job *puts a roof over my head*. I should be happy.", "Мэдэж байна уу, энэ ажил намайг орон гэртэй байлгаж байна. Би баярлах ёстой."],
-    ["Tom", "*Here you go.* Coffee. And a cookie.", "Энэ байна. Кофе. Тэгээд жигнэмэг."],
-    ["Sara", "You're such a good friend. Now go be *a chick magnet* for Mia.", "Чи ямар сайн найз вэ. Одоо яваад Mia-гийн хувьд охидын соронз болоорой."]
+    [
+     "Tom",
+     "Sara! *How did it go?* Your first day!",
+     "Sara! Ямар болов? Чиний анхны өдөр!"
+    ],
+    [
+     "Sara",
+     "It's just *a temp job*. *It doesn't matter.* I'm *exhausted*.",
+     "Зүгээр л түр ажил шүү дээ. Хамаагүй ээ. Би туйлдаж байна."
+    ],
+    [
+     "Tom",
+     "Come on. *Have a seat.* Tell me.",
+     "Алив ээ. Суу. Надад ярь."
+    ],
+    [
+     "Sara",
+     "Well, the office is *incredible*. It has *a view* of the river.",
+     "За, оффис нь гайхалтай. Гол руу харсан цонхтой."
+    ],
+    [
+     "Tom",
+     "That's great! And your boss?",
+     "Гоё юм! Дарга чинь ямар вэ?"
+    ],
+    [
+     "Sara",
+     "He's *polite*. But he *took me by surprise*. He asked, \"What are your *goals*?\"",
+     "Эелдэг хүн. Гэхдээ намайг гэнэдүүлсэн. «Таны зорилго юу вэ?» гэж асуусан."
+    ],
+    [
+     "Tom",
+     "And what did you say?",
+     "Тэгээд чи юу гэсэн бэ?"
+    ],
+    [
+     "Sara",
+     "I *panicked*! I said, \"Lunch.\"",
+     "Би сандарчихсан! «Өдрийн хоол» гэсэн."
+    ],
+    [
+     "Tom",
+     "Ha! Well, that's a goal.",
+     "Ха! За, энэ ч бас зорилго шүү дээ."
+    ],
+    [
+     "Sara",
+     "Then he said, \"You're *suited for* this job. If you work Saturdays, you can get *a promotion*.\"",
+     "Тэгсэн тэр «Та энэ ажилд тохирч байна. Бямба гарагт ажиллавал албан тушаал дэвших боломжтой» гэсэн."
+    ],
+    [
+     "Tom",
+     "Wow! On the first day?",
+     "Хөөх! Эхний өдөр үү?"
+    ],
+    [
+     "Sara",
+     "I said, \"*I wish I could, but* I can't.\"",
+     "Би «Чаддаг ч болоосой, гэхдээ чадахгүй нь» гэсэн."
+    ],
+    [
+     "Tom",
+     "*That's too bad.* Why not?",
+     "Харамсалтай юм. Яагаад?"
+    ],
+    [
+     "Sara",
+     "Because Saturday is our movie night! *We had a deal!*",
+     "Учир нь бямба гараг бол бидний кино үзэх орой! Бид тохирсон шүү дээ!"
+    ],
+    [
+     "Tom",
+     "Sara, the movie night *has nothing to do with* your job.",
+     "Sara, кино үзэх орой чиний ажилд ямар ч хамаагүй."
+    ],
+    [
+     "Sara",
+     "I know. I just can't *picture myself* there in ten years. But the job *puts a roof over my head*.",
+     "Мэдэж байна. Би зүгээр л арван жилийн дараа өөрийгөө тэнд төсөөлж чадахгүй байна. Гэхдээ энэ ажил намайг амьдрах байртай болгож байна."
+    ],
+    [
+     "Tom",
+     "Hey. *You'll get there.* I'll *be there for* you, whatever you choose. And I'm *rooting for* you.",
+     "Хөөе. Чи зорилгодоо хүрнэ ээ. Юуг ч сонгосон би чиний хажууд байна. Би чамайг дэмжиж байна."
+    ],
+    [
+     "Sara",
+     "Then let's *seal the deal* with a cookie.",
+     "Тэгвэл жигнэмэгээр батлая."
+    ],
+    [
+     "Tom",
+     "Dinner's in ten minutes! You'll *spoil your appetite*.",
+     "Арван минутын дараа оройн хоол! Хоолны дуршлаа гаргачихна."
+    ],
+    [
+     "Sara",
+     "Two cookies.",
+     "Хоёр жигнэмэг."
+    ],
+    [
+     "Tom",
+     "This is not *a negotiation*, Sara! ... Fine. *Here you go.*",
+     "Энэ чинь хэлэлцээр биш, Sara! ... За яах вэ. Май."
+    ],
+    [
+     "Sara",
+     "You're such a good friend. Now put on a clean shirt and go be *a chick magnet* for Mia.",
+     "Чи ямар сайн найз вэ. Одоо цэвэрхэн цамц өмсөөд Mia-гийн сэтгэлийг татаарай."
+    ]
    ],
    "questions": [
-    ["How long is Sara's temp job?", "Three months.", "Sara-гийн түр ажил хэр удаан бэ? — Гурван сар."],
-    ["Why doesn't Sara want to work Saturdays?", "Saturday is their movie night.", "Sara яагаад бямба гаригт ажиллахыг хүсэхгүй байна вэ? — Бямба бол тэдний киноны орой."]
-   ]},
-
-  {"id": "t-s01e16", "unit": "friends/s01e16", "title": "Trouble at the office", "title_mn": "Оффист гарсан асуудал",
+    [
+     "What does Sara's boss want?",
+     "He wants her to work Saturdays.",
+     "Sara-гийн дарга юу хүсэж байна вэ? — Бямба гарагт ажиллаасай гэж."
+    ],
+    [
+     "What does Tom give her?",
+     "Cookies.",
+     "Tom түүнд юу өгсөн бэ? — Жигнэмэг."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e16",
+   "unit": "friends/s01e16",
+   "title": "Trouble at the office",
+   "title_mn": "Оффист гарсан асуудал",
    "lines": [
-    ["Sara", "Tom, *do me a favor*. *Keep it down*. I'm on the phone with my boss.", "Tom, надад нэг тус хийгээч. Чимээгүй байгаач. Даргатайгаа утсаар ярьж байна."],
-    ["Tom", "Sorry. What's happening?", "Уучлаарай. Юу болоод байна?"],
-    ["Sara", "He wants me to *let* Gary *go*. Gary's my friend!", "Тэр намайг Гэриг ажлаас гаргаасай гэж хүсч байна. Гэри миний найз шүү дээ!"],
-    ["Tom", "That's *out of control*. Why you?", "Энэ хэтэрч байна. Яагаад чи?"],
-    ["Sara", "Because I *put through* his papers last week. So now it's my job.", "Учир нь өнгөрсөн долоо хоногт би түүний бичиг баримтыг шийдвэрлүүлсэн. Тиймээс одоо миний ажил болчихлоо."],
-    ["Tom", "Let me put it this way: that's *a thin argument*.", "Ингэж хэлье: энэ сул үндэслэл байна."],
-    ["Sara", "I know! And Gary always *takes the news badly*. He'll *act out*.", "Мэднэ! Тэгээд Гэри муу мэдээг үргэлж хэцүү хүлээж авдаг. Тэр уурлаж дайрна."],
-    ["Tom", "*Make sure* you tell him kindly.", "Түүнд эелдгээр хэлэхээ мартуузай."],
-    ["Sara", "Can you *turn off* the TV? I need to think.", "Зурагтаа унтраах уу? Би бодох хэрэгтэй байна."],
-    ["Tom", "Sure. So... are you gonna do it?", "Тэгэлгүй. Тэгээд... чи хийх юм уу?"],
-    ["Sara", "*Not that it's any of your business, but*... no. I'm gonna talk to the big boss.", "Чамд хамаатай юм биш л дээ, гэхдээ... үгүй. Би том даргатай ярина."],
-    ["Tom", "Go *take* that guy *down*.", "Яв, тэр залууг унага."]
+    [
+     "Sara",
+     "Tom, *do me a favor*. *Keep it down* and give me *the remote*. I need to *turn off* the TV and think.",
+     "Tom, надад тус болооч. Чимээгүй байгаад удирдлагаа өгөөч. Би зурагтаа унтраагаад бодох хэрэгтэй."
+    ],
+    [
+     "Tom",
+     "Sorry. What's happening?",
+     "Уучлаарай. Юу болоод байна?"
+    ],
+    [
+     "Sara",
+     "My boss wants me to *let* Gary *go*.",
+     "Дарга намайг Gary-г ажлаас нь хал гээд байна."
+    ],
+    [
+     "Tom",
+     "Your friend Gary? This is *unbelievable*! Why?",
+     "Чиний найз Gary юу? Итгэхийн аргагүй юм! Яагаад?"
+    ],
+    [
+     "Sara",
+     "One person from every *department* has to go.",
+     "Хэлтэс бүрээс нэг хүн явах ёстой гэнэ."
+    ],
+    [
+     "Tom",
+     "But why you? You're a temp!",
+     "Гэхдээ яагаад чи? Чи түр ажилтан шүү дээ!"
+    ],
+    [
+     "Sara",
+     "Because I *put through* his papers last week.",
+     "Учир нь би өнгөрсөн долоо хоногт түүний бичиг баримтыг явуулсан юм."
+    ],
+    [
+     "Tom",
+     "*Let me put it this way*: that's *a thin argument*.",
+     "Ингэж хэлье дээ: энэ бол сул үндэслэл."
+    ],
+    [
+     "Sara",
+     "I know! They're *out of control*. And they want me to *sit around* and wait for the big boss.",
+     "Тийм ээ! Тэд хяналтаас гарчихсан. Намайг зүгээр суугаад том даргыг хүлээ гэнэ."
+    ],
+    [
+     "Tom",
+     "Just tell Gary. *How bad could it be?*",
+     "Gary-д зүгээр л хэл. Тийм муу байх гэж юу байх вэ дээ?"
+    ],
+    [
+     "Sara",
+     "Last month he got a *similar* letter by mistake. He *took the news badly*. He *acted out*!",
+     "Өнгөрсөн сард тэр андуураар төстэй захидал авсан. Тэр хүндээр хүлээж авсан. Галзуурчихсан!"
+    ],
+    [
+     "Tom",
+     "What did he do?",
+     "Яасан бэ?"
+    ],
+    [
+     "Sara",
+     "He took *scissors* and cut all the ties in the office.",
+     "Хайч аваад оффисын бүх зангиаг хайчилчихсан."
+    ],
+    [
+     "Tom",
+     "That sounds like *a threat*!",
+     "Энэ чинь заналхийлэл шиг сонсогдож байна!"
+    ],
+    [
+     "Sara",
+     "No, he's sweet. He babysits his sister's *twins*, Tom! He needs *a raise*, not a letter!",
+     "Үгүй ээ, тэр сайхан хүн. Тэр эгчийнхээ ихрүүдийг хардаг юм, Tom! Түүнд захидал биш, цалингийн нэмэгдэл хэрэгтэй!"
+    ],
+    [
+     "Tom",
+     "Wait. Is he married?",
+     "Хүлээ. Тэр гэрлэсэн үү?"
+    ],
+    [
+     "Sara",
+     "*Not that it's any of your business, but* no. He and his girlfriend *grew apart*.",
+     "Чамд хамаагүй л дээ, гэхдээ үгүй. Найз охинтойгоо хөндийрсөн."
+    ],
+    [
+     "Tom",
+     "Uh-huh. And did it *occur to* you that you like him?",
+     "Аан. Тэгээд түүнд дуртайгаа чи анзаарсан уу?"
+    ],
+    [
+     "Sara",
+     "I don't! Stop smiling at *the ceiling*!",
+     "Үгүй! Тааз руу хараад инээхээ боль!"
+    ],
+    [
+     "Tom",
+     "Okay, *make sure* you do the right thing. Want to *flip a coin for it*?",
+     "За, зөв зүйлээ хийгээрэй. Зоос шидэж шийдэх үү?"
+    ],
+    [
+     "Sara",
+     "No. I'm going to the big boss. Gary stays!",
+     "Үгүй. Би том дарга руу явна. Gary үлдэнэ!"
+    ],
+    [
+     "Tom",
+     "Yes! Go *take* them *down*, Sara!",
+     "Тийм! Яваад тэднийг дарж өг, Sara!"
+    ]
    ],
    "questions": [
-    ["What does Sara's boss want her to do?", "To let Gary go.", "Sara-гийн дарга түүнийг юу хийгээсэй гэж хүсч байна вэ? — Гэриг ажлаас гаргахыг."],
-    ["What will Sara do?", "She'll talk to the big boss.", "Sara юу хийх вэ? — Том даргатай ярина."]
-   ]},
-
-  {"id": "t-s01e17", "unit": "friends/s01e17", "title": "The broken van", "title_mn": "Эвдэрсэн фургон",
+    [
+     "Who has to go?",
+     "Gary.",
+     "Хэн ажлаасаа гарах ёстой гэж байна вэ? — Gary."
+    ],
+    [
+     "What did Gary cut?",
+     "All the ties in the office.",
+     "Gary юуг хайчилсан бэ? — Оффисын бүх зангиаг."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e17",
+   "unit": "friends/s01e17",
+   "title": "The broken van",
+   "title_mn": "Эвдэрсэн фургон",
    "lines": [
-    ["Ben", "Tom, *in case of emergency*, you're the guy I call. This is an emergency.", "Tom, онцгой байдлын үед би чам руу л залгадаг. Энэ бол онцгой байдал."],
-    ["Tom", "*What's the deal with* your voice? Are you crying?", "Хоолой чинь яагаад ийм байгаа юм? Уйлж байна уу?"],
-    ["Ben", "My van broke down. The show starts in one hour!", "Фургон маань эвдэрчихлээ. Тоглолт нэг цагийн дараа эхэлнэ!"],
-    ["Tom", "Okay. Let me *take a look at* it.", "За. Би нэг хараад өгье."],
-    ["Ben", "If I'm late, I'll *get in trouble*. They'll never call me again.", "Хоцорвол асуудалд орно. Тэд дахиж надад хэзээ ч залгахгүй."],
-    ["Tom", "*Why don't you try* calling a taxi?", "Такси дуудаад үзвэл яасан юм бэ?"],
-    ["Ben", "With a drum set? Tom, you're *not that bright*.", "Бөмбөрийн иж бүрдэлтэй юу? Tom, чи тийм ч ухаалаг биш юм аа."],
-    ["Tom", "Hey! I left Mia at the restaurant for you. I *stood her up*!", "Хөөе! Би чамаас болж Mia-г ресторанд хүлээлгэж орхисон. Түүнийг хүлээлгээд очоогүй!"],
-    ["Ben", "Oh no. She's gonna leave you at the altar one day.", "Өө үгүй. Тэр нэг өдөр чамайг гэрлэх ёслол дээр орхиод явна."],
-    ["Tom", "We *might as well* call her. She has a car.", "Бид түүн рүү залгасан нь дээр байх. Тэр машинтай."],
-    ["Mia", "...I'm here, I'm here! Get in! Don't worry about paying for gas.", "...Би ирлээ, ирлээ! Суу! Бензиний мөнгө төлөхөөс санаа зоволтгүй."],
-    ["Ben", "Mia, you *came through*! You're a hero!", "Mia, чи тусаллаа! Чи баатар!"]
+    [
+     "Ben",
+     "Tom, *in case of emergency*, you're the guy I call. This is an emergency.",
+     "Tom, яаралтай үед би чам руу л залгадаг. Одоо яаралтай байна."
+    ],
+    [
+     "Tom",
+     "*What's the deal with* your voice? Are you *choking*?",
+     "Хоолой чинь яасан юм бэ? Хахаад байгаа юм уу?"
+    ],
+    [
+     "Ben",
+     "I'm crying! My van broke down. The show starts in one hour!",
+     "Би уйлж байна! Фургон маань эвдэрчихлээ. Тоглолт нэг цагийн дараа эхэлнэ!"
+    ],
+    [
+     "Tom",
+     "Okay. Give me *the address*. I'll come and *take a look at* it.",
+     "За. Хаягаа хэл. Би очоод үзье."
+    ],
+    [
+     "Ben",
+     "You? You can't fix a van. Last time you touched it, the door fell off.",
+     "Чи юу? Чи фургон засаж чадахгүй. Өмнө нь чамайг гар хүрэхэд хаалга нь уначихсан."
+    ],
+    [
+     "Tom",
+     "Do you have *insurance*?",
+     "Чи даатгалтай юу?"
+    ],
+    [
+     "Ben",
+     "I put my cat's name on the form.",
+     "Би маягт дээр муурныхаа нэрийг бичсэн."
+    ],
+    [
+     "Tom",
+     "Ben, that's *fraud*! And you don't have a cat!",
+     "Ben, энэ чинь залилан! Тэгээд ч чамд муур байхгүй!"
+    ],
+    [
+     "Ben",
+     "I know! I'll *get in trouble*! They needed *a signature*, and I *squeezed* it in at the bottom.",
+     "Мэдэж байна! Би асуудалд орно! Гарын үсэг хэрэгтэй гэхээр нь доор нь шахаад зурчихсан."
+    ],
+    [
+     "Tom",
+     "You're *an idiot*. *Why don't you try* calling a taxi?",
+     "Чи тэнэг юм аа. Такси дуудаад үзвэл яасан юм бэ?"
+    ],
+    [
+     "Ben",
+     "With a drum set? Tom, you're *not that bright*. Come on, just *grab* your keys!",
+     "Бөмбөрийн иж бүрдэлтэй юу? Tom, чи тийм ч ухаантай биш юм. Алив, түлхүүрээ шүүрээд гараад ир!"
+    ],
+    [
+     "Tom",
+     "Hey! Don't *boss me around*. I'm on a date with Mia.",
+     "Хөөе! Намайг битгий зар. Би Mia-тай болзож байна."
+    ],
+    [
+     "Ben",
+     "Oh, that's nice. Where is she?",
+     "Өө, сайхан байна. Тэр хаана байна?"
+    ],
+    [
+     "Tom",
+     "At the restaurant. I'm outside with you. I just *stood her up*!",
+     "Ресторанд байна. Би гадаа чамтай байна. Би сая түүнийг хаячихлаа!"
+    ],
+    [
+     "Ben",
+     "Oh no. She's gonna *leave you at the altar* one day.",
+     "Ээ хөөрхий. Тэр нэг өдөр чамайг хуримын өдөр хаяад явна даа."
+    ],
+    [
+     "Tom",
+     "We *might as well* call her. She has a car. *Hopefully* she's not angry.",
+     "Түүн рүү залгасан ч яах вэ. Тэр машинтай. Уурлаагүй байгаасай."
+    ],
+    [
+     "Ben",
+     "And the *worst case scenario*?",
+     "Тэгээд хамгийн муудаа юу болох вэ?"
+    ],
+    [
+     "Tom",
+     "She eats my soup.",
+     "Миний шөлийг уучихна."
+    ],
+    [
+     "Mia",
+     "... I'm here, I'm here! Is this *the scene of the crime*? Ben, what happened to your hand?",
+     "... Би ирлээ, ирлээ! Гэмт хэргийн газар нь энэ үү? Ben, гарыг чинь яав?"
+    ],
+    [
+     "Ben",
+     "It's just *a sprain*. I kicked the van. With my hand.",
+     "Зүгээр л булгарчихсан. Би фургоныг өшиглөсөн юм. Гараараа."
+    ],
+    [
+     "Tom",
+     "You *left* that *out*!",
+     "Чи үүнийг хэлээгүй шүү дээ!"
+    ],
+    [
+     "Mia",
+     "Get in! And don't worry about the gas. You can *pay* me *with a check*.",
+     "Суу! Бензиний тухай санаа бүү зов. Надад чекээр төлж болно."
+    ],
+    [
+     "Ben",
+     "Mia, you *came through*! You're so *caring*! You could *put* taxis *out of business*!",
+     "Mia, чи аварлаа! Чи ямар халамжтай юм бэ! Чи таксинуудыг дампууруулж чадна!"
+    ]
    ],
    "questions": [
-    ["What broke down?", "Ben's van.", "Юу эвдэрсэн бэ? — Ben-ий фургон."],
-    ["Who helped Ben in the end?", "Mia, with her car.", "Эцэст нь Ben-д хэн тусалсан бэ? — Mia машинаараа."]
-   ]},
-
-  {"id": "t-s01e18", "unit": "friends/s01e18", "title": "Poker night", "title_mn": "Покерын орой",
+    [
+     "Why is Ben calling Tom?",
+     "His van broke down.",
+     "Ben яагаад Tom руу залгасан бэ? — Фургон нь эвдэрсэн."
+    ],
+    [
+     "Who helps them in the end?",
+     "Mia.",
+     "Эцэст нь тэдэнд хэн тусалсан бэ? — Mia."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e18",
+   "unit": "friends/s01e18",
+   "title": "Poker night",
+   "title_mn": "Покерын орой",
    "lines": [
-    ["Ben", "Okay, everybody, cards! Tonight we play poker.", "За, бүгдээрээ, хөзөр! Өнөө орой покер тоглоно."],
-    ["Mia", "*That's fine with me.* But I've never played.", "Надад зүгээр. Гэхдээ би хэзээ ч тоглож байгаагүй."],
-    ["Sara", "*First of all*, never trust Ben. He cheats.", "Юуны өмнө, Ben-д хэзээ ч бүү итгэ. Тэр луйвардадаг."],
-    ["Ben", "*For real?* I never cheat!", "Үнэхээр үү? Би хэзээ ч луйвардаггүй!"],
-    ["Tom", "*Can you believe* this guy? Last week he had five aces.", "Энэ залууд итгэж байна уу? Өнгөрсөн долоо хоногт тавхан тамга барьсан."],
-    ["Mia", "Okay... I *fold*. Is that right?", "За... Би хөзрөө хаялаа. Зөв үү?"],
-    ["Sara", "You fold when your cards are bad. Your cards are great!", "Хөзөр чинь муу үед л хаядаг юм. Чиний хөзөр гайхалтай!"],
-    ["Mia", "Oops. *Forget about* it. Next game.", "Өө. Мартчих. Дараагийн тоглолт."],
-    ["Ben", "Guys, *guess what!* I won again.", "Залуус аа, тааж үз! Би дахиад хожлоо."],
-    ["Sara", "Ben, *I'm gonna pay for that* tonight. I lost all my money.", "Ben, би өнөө орой үүнийхээ төлөөсийг төлнө. Бүх мөнгөө алдчихлаа."],
-    ["Tom", "*Let's not talk about* money. *Sorry to break up this party*, but I have work tomorrow.", "Мөнгөний тухай ярихаа больё. Үдэшлэгийг тасалсанд уучлаарай, гэхдээ маргааш ажилтай."],
-    ["Mia", "Wait! One more game. This time, I know what I'm doing.", "Хүлээ! Нэг тоглолт л. Энэ удаа юу хийж байгаагаа мэдэж байна."]
+    [
+     "Ben",
+     "Okay, everybody, cards! We're *running low on* chips, so don't eat them all.",
+     "За, бүгдээрээ, хөзрөө! Чипс дуусах дөхөж байна, бүгдийг нь идчихэв ээ."
+    ],
+    [
+     "Mia",
+     "*That's fine with me.* This sandwich will *hold me over*. But I've never played.",
+     "Надад болж байна. Энэ сэндвич намайг болгоно. Гэхдээ би хэзээ ч тоглож үзээгүй."
+    ],
+    [
+     "Sara",
+     "*First of all*, never trust Ben. He *bluffs*.",
+     "Нэгдүгээрт, Ben-д хэзээ ч бүү итгэ. Тэр хуурдаг."
+    ],
+    [
+     "Ben",
+     "*For real?* I never bluff!",
+     "Нээрээ юу? Би хэзээ ч хуурдаггүй!"
+    ],
+    [
+     "Tom",
+     "*Can you believe* this guy? Last week he had five aces.",
+     "Энэ хүнийг хар даа! Өнгөрсөн долоо хоногт тэр таван тамтай байсан."
+    ],
+    [
+     "Ben",
+     "That was *an incident*!",
+     "Тэр нэг удаагийн явдал байсан!"
+    ],
+    [
+     "Sara",
+     "He gets very *competitive*. Okay, Tom, *deal*.",
+     "Тэр их өрсөлдөмтгий болчихдог. За, Tom, хөзрөө тараа."
+    ],
+    [
+     "Mia",
+     "Oh, before we start: *guess what!* I have *an interview* at the big hospital on Monday!",
+     "Өө, эхлэхийн өмнө: таагаад үз! Би даваа гарагт том эмнэлэгт ярилцлагатай!"
+    ],
+    [
+     "Tom",
+     "Mia! They sent *a response*! That's great!",
+     "Mia! Тэд хариу өгсөн үү! Гоё юм!"
+    ],
+    [
+     "Mia",
+     "Yes! They were *impressed with* my letter. Thank you for *proofreading* it, Sara.",
+     "Тийм! Тэд миний захидлыг биширсэн. Алдааг нь шалгаж өгсөнд баярлалаа, Sara."
+    ],
+    [
+     "Sara",
+     "You wrote \"I love sick people.\" I had to.",
+     "Чи «Би өвчтэй хүмүүст хайртай» гэж бичсэн байсан. Би засахаас аргагүй байсан."
+    ],
+    [
+     "Mia",
+     "Okay... I *fold*. Is that right?",
+     "За... би хаялаа. Зөв үү?"
+    ],
+    [
+     "Tom",
+     "You fold when your cards are bad. Your cards are great! They're *hard to beat*!",
+     "Хөзөр муу үед л хаядаг юм. Чиний хөзөр гайхалтай! Ялахад хэцүү!"
+    ],
+    [
+     "Mia",
+     "Oops. I was *way off*. *Forget about* it. Next game.",
+     "Өө. Би шал буруу ойлгож. Март даа. Дараагийн тоглолт."
+    ],
+    [
+     "Ben",
+     "Hey, everybody! I won again!",
+     "Хөөе, бүгдээрээ! Би дахиад хожлоо!"
+    ],
+    [
+     "Sara",
+     "These cards are *cursed*! Ben, I lost all my money. *I'm gonna pay for that* tomorrow.",
+     "Энэ хөзөр хараагдсан байна! Ben, би бүх мөнгөө алдчихлаа. Маргааш би үүнийхээ гайг үзнэ дээ."
+    ],
+    [
+     "Tom",
+     "*Let's not talk about* money. *Sorry to break up this party*, but I have work tomorrow.",
+     "Мөнгөний тухай ярихаа больё. Баярыг чинь тасалж байгаад уучлаарай, гэхдээ би маргааш ажилтай."
+    ],
+    [
+     "Ben",
+     "Then *hand over* the money. Sara owes me nine dollars. Do we have to *go through the formality of* counting?",
+     "Тэгвэл мөнгөө өгцгөө. Sara надад есөн доллар өртэй. Тоолох ёслол хийх шаардлагатай юу?"
+    ],
+    [
+     "Mia",
+     "Wait! I want *a rematch*. One more game.",
+     "Хүлээ! Би дахин тоглохыг хүсэж байна. Дахиад нэг."
+    ],
+    [
+     "Ben",
+     "Ha! Okay. I put in everything. My chips, my watch and my left shoe.",
+     "Ха! За. Би бүгдийг тавьлаа. Чипс, цаг, зүүн гутлаа."
+    ],
+    [
+     "Mia",
+     "Four queens.",
+     "Дөрвөн хатан."
+    ],
+    [
+     "Tom",
+     "Mia! You *had the last laugh*!",
+     "Mia! Эцэст нь чи инээлээ!"
+    ],
+    [
+     "Mia",
+     "My grandma taught me poker when I was five. Goodnight, Ben. Nice shoe.",
+     "Эмээ маань намайг таван настай байхад покер зааж өгсөн. Сайхан амраарай, Ben. Гоё гутал байна."
+    ]
    ],
    "questions": [
-    ["What does Sara say about Ben?", "He cheats.", "Sara Ben-ий талаар юу гэсэн бэ? — Тэр луйвардадаг."],
-    ["Why did Mia fold?", "She didn't know her cards were great.", "Mia яагаад хөзрөө хаясан бэ? — Хөзөр нь гайхалтай гэдгийг мэдээгүй."]
-   ]},
-
-  {"id": "t-s01e19", "unit": "friends/s01e19", "title": "The lost bike", "title_mn": "Алга болсон дугуй",
+    [
+     "Where does Mia have an interview?",
+     "At the big hospital.",
+     "Mia хаана ярилцлагатай вэ? — Том эмнэлэгт."
+    ],
+    [
+     "Who wins the last game?",
+     "Mia.",
+     "Сүүлийн тоглолтод хэн хожсон бэ? — Mia."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e19",
+   "unit": "friends/s01e19",
+   "title": "The lost bike",
+   "title_mn": "Алга болсон дугуй",
    "lines": [
-    ["Ben", "Tom! *Hang on*, are you *in the middle of something*?", "Tom! Хүлээгээрэй, чи ямар нэг юм хийж байгаа юм уу?"],
-    ["Tom", "I'm eating. What happened?", "Хоол идэж байна. Юу болов?"],
-    ["Ben", "I borrowed Mia's bike, and now it's gone. *She's gonna kill me.*", "Би Mia-гийн дугуйг зээлсэн, одоо алга болчихлоо. Тэр намайг ална."],
-    ["Tom", "*How could you* lose a bike? You work in a bike shop!", "Чи яаж дугуй гээж чадав аа? Дугуйн дэлгүүрт ажилладаг шүү дээ!"],
-    ["Ben", "I know! I'll *do everything I can* to find it.", "Мэднэ! Олохын тулд чадах бүхнээ хийнэ."],
-    ["Tom", "Hey, y'know what you should do? Tell her now.", "Хөөе, юу хийх ёстойг чинь мэдэх үү? Түүнд одоо хэл."],
-    ["Ben", "No way. Can't we just buy a new one?", "Болохгүй. Шинийг худалдаж авч болохгүй юу?"],
-    ["Tom", "She loves that bike, Ben. Her dad gave it to her.", "Тэр тэр дугуйд хайртай, Ben. Аав нь өгсөн юм."],
-    ["Mia", "Hi, guys! Ben, where's my bike? I need it in ten minutes.", "Сайн уу, залуус! Ben, миний дугуй хаана байна? Арван минутын дараа хэрэгтэй байна."],
-    ["Ben", "Mia... I lost it. I'm so sorry.", "Mia... Би гээчихсэн. Маш их уучлаарай."],
-    ["Mia", "Oh, Ben. It's okay. A bike is just a bike. I'm not gonna *give up* on you.", "Өө, Ben. Зүгээр. Дугуй бол зүгээр л дугуй. Би чамаас нүүр буруулахгүй."],
-    ["Tom", "See? She's amazing. I'm *still in love with* her. I mean... I like her. A normal amount.", "Харав уу? Тэр гайхалтай. Би түүнд одоо ч дурласаар байна. Өө... түүнд таалагдсан. Ердийн хэмжээгээр."]
+    [
+     "Ben",
+     "Tom! *Hang on*, are you *in the middle of something*?",
+     "Tom! Хүлээгээрэй, чи юм хийж байна уу?"
+    ],
+    [
+     "Tom",
+     "I'm eating a free cake *sample*. What happened?",
+     "Би үнэгүй бялууны дээж идэж байна. Юу болсон бэ?"
+    ],
+    [
+     "Ben",
+     "I borrowed Mia's bike, and somebody *took* it *away from* me. *She's gonna kill me.*",
+     "Би Mia-гийн дугуйг зээлсэн, гэтэл нэг хүн түүнийг надаас аваад явчихлаа. Тэр намайг ална даа."
+    ],
+    [
+     "Tom",
+     "*How could you* lose a bike? You work in a bike shop!",
+     "Чи яаж дугуй алдаж чаддаг юм бэ? Чи дугуйн дэлгүүрт ажилладаг биз дээ!"
+    ],
+    [
+     "Ben",
+     "I was singing. I was *oblivious to* everything.",
+     "Би дуулж явсан. Би юу ч анзаараагүй."
+    ],
+    [
+     "Tom",
+     "Did you *lock* it?",
+     "Чи түгжсэн үү?"
+    ],
+    [
+     "Ben",
+     "Well... it was *loose*. So it's *partially my fault*.",
+     "Яах вэ дээ... сул байсан. Тэгэхээр зарим талаараа миний буруу."
+    ],
+    [
+     "Tom",
+     "Partially?",
+     "Зарим талаараа юу?"
+    ],
+    [
+     "Ben",
+     "I know! I'm *doing everything I can*! I looked all over *the neighborhood*. I went to every *floor* of our building.",
+     "Мэдэж байна! Би чадах бүхнээ хийж байна! Хорооллоор нэг хайсан. Манай байрны давхар бүрээр орсон."
+    ],
+    [
+     "Tom",
+     "And the police?",
+     "Цагдаа руу юу?"
+    ],
+    [
+     "Ben",
+     "They *ignored* me.",
+     "Тэд намайг үл тоосон."
+    ],
+    [
+     "Tom",
+     "Let's sit down and have *a discussion*. You have to tell her.",
+     "Суугаад ярилцъя. Чи түүнд хэлэх ёстой."
+    ],
+    [
+     "Ben",
+     "Do I *get a say in* this? Can't you tell her? *For old times' sake*?",
+     "Би үгээ хэлж болох уу? Чи түүнд хэлж болохгүй юу? Хуучин цагийн хүндэтгэлээр?"
+    ],
+    [
+     "Tom",
+     "No way!",
+     "Яасан ч үгүй!"
+    ],
+    [
+     "Ben",
+     "She'll *punish* me! She loves that bike. It's red. It *goes with everything*!",
+     "Тэр намайг шийтгэнэ! Тэр дугуйдаа хайртай. Улаан өнгөтэй. Бүх юмтай зохицдог!"
+    ],
+    [
+     "Tom",
+     "Ben, Mia doesn't like *violence*. She's a nurse. But if...",
+     "Ben, Mia хүчирхийлэлд дургүй. Тэр сувилагч шүү дээ. Гэхдээ хэрэв..."
+    ],
+    [
+     "Mia",
+     "Hi, guys! Sorry, did you *get interrupted*? Ben, where's my bike?",
+     "Сайн уу, залуус! Уучлаарай, яриаг чинь таслав уу? Ben, миний дугуй хаана байна?"
+    ],
+    [
+     "Ben",
+     "Mia, in this country it's *illegal* to kill a friend. I lost your bike. I'm so sorry.",
+     "Mia, энэ улсад найзыгаа алах хууль бус шүү. Би дугуйг чинь алдчихсан. Үнэхээр уучлаарай."
+    ],
+    [
+     "Mia",
+     "Oh, you didn't lose it. I have it. I saw it outside the shop, so I took it home.",
+     "Өө, чи алдаагүй. Надад байгаа. Дэлгүүрийн гадаа харсан чинь байхаар нь гэртээ авч явсан."
+    ],
+    [
+     "Ben",
+     "YOU took it?",
+     "ЧИ авсан юм уу?"
+    ],
+    [
+     "Mia",
+     "You need to *master* the lock, Ben. But I'm not gonna *give you up*.",
+     "Чи цоожоо сайн эзэмших хэрэгтэй, Ben. Гэхдээ би чамаас татгалзахгүй ээ."
+    ],
+    [
+     "Tom",
+     "See? She's amazing. I'm *still in love with* her. I mean... I like her. A normal amount.",
+     "Харав уу? Тэр гайхалтай. Би түүнд хайртай хэвээр. Би... түүнд дуртай гэсэн юм. Хэвийн хэмжээгээр."
+    ],
+    [
+     "Ben",
+     "I'm *happy for* you, Tom. You were always *looking for a relationship*. I'm looking for a sandwich.",
+     "Би чиний өмнөөс баяртай байна, Tom. Чи үргэлж харилцаа хайдаг байсан. Би бол сэндвич хайж байна."
+    ]
    ],
    "questions": [
-    ["What did Ben lose?", "Mia's bike.", "Ben юуг гээсэн бэ? — Mia-гийн дугуйг."],
-    ["Is Mia angry at Ben?", "No. She says a bike is just a bike.", "Mia Ben-д уурласан уу? — Үгүй. Дугуй бол зүгээр л дугуй гэсэн."]
-   ]},
-
-  {"id": "t-s01e20", "unit": "friends/s01e20", "title": "A weekend away", "title_mn": "Амралтын өдрүүдээр аялах",
+    [
+     "What did Ben lose?",
+     "Mia's bike.",
+     "Ben юу алдсан бэ? — Mia-гийн дугуйг."
+    ],
+    [
+     "Who took the bike home?",
+     "Mia.",
+     "Дугуйг хэн гэртээ авч явсан бэ? — Mia өөрөө."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e20",
+   "unit": "friends/s01e20",
+   "title": "A weekend away",
+   "title_mn": "Амралтын өдрүүдээр аялах",
    "lines": [
-    ["Tom", "Mia, I was thinking we could *go away for the weekend*. Just us.", "Mia, амралтын өдрүүдээр хоёулаа хаа нэг газар явж болох юм гэж бодож байсан."],
-    ["Mia", "*Hold up.* This weekend? I work Saturday.", "Хүлээ. Энэ амралтаар уу? Би бямба гаригт ажиллана."],
-    ["Tom", "*The point is*, you need a rest. *I thought I'd just* ask.", "Гол нь чамд амралт хэрэгтэй. Зүгээр асууя гэж бодсон юм."],
-    ["Mia", "Okay. I'll ask my boss. I'll *leave a message* for him.", "За. Даргаасаа асууя. Түүнд мессеж үлдээнэ."],
-    ["Tom", "Great. Give me a call *when you get a chance*.", "Гоё. Боломж гарахаар над руу залгаарай."],
-    ["Sara", "Tom, why do you *look upset*?", "Tom, чи яагаад сэтгэл тавгүй харагдаж байна?"],
-    ["Tom", "I'm not upset. I'm nervous. A weekend with Mia!", "Би сэтгэл тавгүй биш. Сандарч байна. Mia-тай хамт амралт!"],
-    ["Sara", "You're taking her camping? *What are you, insane?* She hates bugs.", "Чи түүнийг майханд хоноглуулах гэж байгаа юм уу? Чи галзуурсан юм уу? Тэр шавжинд дургүй."],
-    ["Tom", "*What are you looking at me for?* It was a good idea!", "Яагаад над руу ингэж харж байгаа юм бэ? Сайн санаа байсан шүү дээ!"],
-    ["Sara", "Take her to a hotel by the sea. *Think of* her, not you.", "Түүнийг далайн эргийн зочид буудалд аваач. Өөрийгөө биш, түүнийг бод."],
-    ["Tom", "...Okay. Hotel. Like a *honeymoon*. No! Not like a honeymoon!", "...За. Зочид буудал. Бал сар шиг. Үгүй! Бал сар шиг биш!"],
-    ["Sara", "Relax. You'll be fine. Last time *we had fun*, right?", "Тайвшир. Зүгээр байх болно. Өнгөрсөн удаа бид хөгжилтэй байсан, тийм үү?"]
+    [
+     "Tom",
+     "Mia, I was thinking we could *go away for the weekend*. Just us.",
+     "Mia, бид амралтын өдрүүдээр хаа нэгтээ явж болох юм гэж бодсон юм. Зөвхөн хоёулаа."
+    ],
+    [
+     "Mia",
+     "*Hold up.* This weekend? I have *a packed schedule*.",
+     "Хүлээ хүлээ. Энэ амралтын өдрүүдээр үү? Миний хуваарь шахуу байна."
+    ],
+    [
+     "Tom",
+     "*The point is*, you need a rest. *I thought I'd just* ask.",
+     "Гол нь чамд амралт хэрэгтэй. Би зүгээр л асууя гэж бодсон юм."
+    ],
+    [
+     "Mia",
+     "Okay. I'll *leave a message* for my boss.",
+     "За. Би даргадаа мессеж үлдээе."
+    ],
+    [
+     "Tom",
+     "Great! Call me *when you get a chance*!",
+     "Гоё! Завтай болохоороо надад залгаарай!"
+    ],
+    [
+     "Sara",
+     "Tom, why do you *look upset*? You're *sweating*.",
+     "Tom, чи яагаад сэтгэл санаа тавгүй харагдаад байгаа юм бэ? Чи хөлөрч байна."
+    ],
+    [
+     "Tom",
+     "I'm not upset. I'm nervous. A weekend with Mia! I'm packing for camping.",
+     "Би гутраагүй. Сандарч байна. Mia-тай амралтын өдрүүд! Би зугаалганд бэлдэж байна."
+    ],
+    [
+     "Sara",
+     "Camping? *What are you, insane?* She hates bugs.",
+     "Майхантай юу? Чи галзуурсан уу? Тэр шавжинд дургүй."
+    ],
+    [
+     "Tom",
+     "*What are you looking at me for?* It was Ben's idea! He gave me *a telescope*!",
+     "Над руу юу гэж хараад байгаа юм бэ? Энэ Ben-ий санаа байсан! Тэр надад дуран өгсөн!"
+    ],
+    [
+     "Sara",
+     "What do you two want to do? Camping or a hotel? I want *a straight answer*.",
+     "Та хоёр юу хийхийг хүсэж байна? Майхан уу, зочид буудал уу? Надад шулуухан хариул."
+    ],
+    [
+     "Tom",
+     "They're *apples and oranges*, Sara!",
+     "Тэр хоёрыг харьцуулах аргагүй, Sara!"
+    ],
+    [
+     "Sara",
+     "*Think of* her, not you. Take her to a hotel by the sea.",
+     "Өөрийгөө биш, түүнийг бод. Түүнийг далайн эргийн зочид буудалд аваач."
+    ],
+    [
+     "Tom",
+     "Okay. Hotel. Like a *honeymoon*. No! Not like a honeymoon!",
+     "За. Зочид буудал. Бал сар шиг. Үгүй! Бал сар шиг биш!"
+    ],
+    [
+     "Sara",
+     "Relax. You *made the right choice*.",
+     "Тайвшир. Чи зөв сонголт хийлээ."
+    ],
+    [
+     "Tom",
+     "... So, Mia. *We had fun*, right?",
+     "... За, Mia. Бид гоё цагийг өнгөрөөлөө, тийм үү?"
+    ],
+    [
+     "Mia",
+     "Yes! The sea, the soup... and you locked us out.",
+     "Тийм! Далай, шөл... тэгээд чи биднийг өрөөнийхөө гадаа түгжчихсэн."
+    ],
+    [
+     "Tom",
+     "*Accidentally*! I was *desperate*. I tried to open the door with *dental floss*!",
+     "Санаандгүй! Би цөхөрсөн. Хаалгыг шүдний утсаар онгойлгох гэж оролдсон!"
+    ],
+    [
+     "Mia",
+     "*For future reference*, we can ask at the desk.",
+     "Цаашид мэдэж явахад, ресепшнээс асууж болно."
+    ],
+    [
+     "Tom",
+     "I have my *pride*, Mia!",
+     "Надад нэр төр гэж бий, Mia!"
+    ],
+    [
+     "Mia",
+     "Then I *couldn't help myself*. I laughed for an hour.",
+     "Тэгээд би өөрийгөө барьж чадаагүй. Нэг цаг инээсэн."
+    ],
+    [
+     "Tom",
+     "And the coffee was *bitter*.",
+     "Кофе нь ч гашуун байсан."
+    ],
+    [
+     "Mia",
+     "Tom, let's *put an end to it*. No more \"sorry.\" It was nice. Being with you feels... *familiar*.",
+     "Tom, үүнийг больё. Дахиж «уучлаарай» хэрэггүй. Сайхан байсан. Чамтай хамт байх... танил дотно санагддаг."
+    ]
    ],
    "questions": [
-    ["Why can't Mia go this weekend?", "She works on Saturday.", "Mia яагаад энэ амралтаар явж чадахгүй вэ? — Бямба гаригт ажиллана."],
-    ["Where does Sara tell Tom to take Mia?", "To a hotel by the sea.", "Sara Tom-д Mia-г хаашаа аваач гэсэн бэ? — Далайн эргийн зочид буудалд."]
-   ]},
-
-  {"id": "t-s01e21", "unit": "friends/s01e21", "title": "Ben's big audition", "title_mn": "Ben-ий том шалгаруулалт",
+    [
+     "Where did they go?",
+     "To a hotel by the sea.",
+     "Тэд хаашаа явсан бэ? — Далайн эргийн зочид буудалд."
+    ],
+    [
+     "What did Tom use to open the door?",
+     "Dental floss.",
+     "Tom хаалгыг юугаар онгойлгох гэсэн бэ? — Шүдний утсаар."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e21",
+   "unit": "friends/s01e21",
+   "title": "Ben's big audition",
+   "title_mn": "Ben-ий том шалгаруулалт",
    "lines": [
-    ["Ben", "Guys, does the name 'Max Hill' *ring a bell*?", "Залуус аа, «Макс Хилл» гэдэг нэр танил санагдаж байна уу?"],
-    ["Sara", "The music producer? Of course!", "Хөгжмийн продюсер үү? Мэдээж!"],
-    ["Ben", "I *got a hold of* his number. I'm gonna *audition for* his new band!", "Би түүний дугаарыг олж авлаа. Түүний шинэ хамтлагт шалгаруулалтад орно!"],
-    ["Tom", "That's huge! You're gonna *live the dream*!", "Энэ том юм! Чи мөрөөдлөөрөө амьдрах нь!"],
-    ["Ben", "Or it's just *a pipe dream*. Only one guitar player will *get into* the band.", "Эсвэл зүгээр л хоосон мөрөөдөл. Хамтлагт ганцхан гитарчин л орно."],
-    ["Sara", "Ben, stop. You're good. You just need to *do something about* your nerves.", "Ben, боль. Чи сайн. Зүгээр л сандралдаа ямар нэг юм хийх хэрэгтэй."],
-    ["Ben", "Last time I *lost it* and dropped my guitar on stage.", "Өнгөрсөн удаа би өөрийгөө барьж чадалгүй тайзан дээр гитараа унагасан."],
-    ["Tom", "So you practice. Every day. And if you fail, you start *all over again*.", "Тэгэхээр дасгал хий. Өдөр бүр. Хэрэв бүтэлгүйтвэл дахин эхнээс нь эхэлнэ."],
-    ["Ben", "But if I get it, I'll move to L.A. *What am I gonna do without you* guys?", "Гэхдээ хэрэв тэнцвэл Лос Анжелес руу нүүнэ. Та наргүйгээр би яах вэ?"],
-    ["Sara", "Call us every day. That's what.", "Бидэн рүү өдөр бүр залга. Тэр л."],
-    ["Tom", "Music is your *obsession*, Ben. Go for it.", "Хөгжим бол чиний донтолт, Ben. Зүрхлээд яв."],
-    ["Ben", "You're right. I wanna *be just like* the guys on my posters.", "Чи зөв. Би ханан дээрх зурагт хуудсан дээрх залуус шиг болмоор байна."]
+    [
+     "Ben",
+     "Guys, does the name \"Max Hill\" *ring a bell*?",
+     "Залуус аа, «Макс Хилл» гэдэг нэр танил санагдаж байна уу?"
+    ],
+    [
+     "Sara",
+     "The music producer? Of course!",
+     "Хөгжмийн продюсер уу? Мэдээж!"
+    ],
+    [
+     "Ben",
+     "I *got a hold of* his number. I'm gonna *audition for* his new band!",
+     "Би дугаарыг нь олж авсан. Би түүний шинэ хамтлагийн шалгаруулалтад орно!"
+    ],
+    [
+     "Tom",
+     "That's huge! How did you get his number?",
+     "Гайхалтай юм! Чи дугаарыг нь яаж олсон юм бэ?"
+    ],
+    [
+     "Ben",
+     "I *crashed his party*.",
+     "Би түүний үдэшлэгт урилгагүй орсон."
+    ],
+    [
+     "Sara",
+     "Ben! That's *reckless*! Did they *throw you out*?",
+     "Ben! Ямар болгоомжгүй юм бэ! Чамайг хөөсөн үү?"
+    ],
+    [
+     "Ben",
+     "Twice. Sometimes you have to *throw caution to the wind*.",
+     "Хоёр удаа. Заримдаа болгоомжлолоо хаях хэрэгтэй."
+    ],
+    [
+     "Tom",
+     "I'm glad nobody *turned you in*. So, are you gonna *live the dream*?",
+     "Хэн ч чамайг цагдаад өгөөгүйд баяртай байна. Тэгээд чи мөрөөдлөөрөө амьдрах нь үү?"
+    ],
+    [
+     "Ben",
+     "Or it's just *a pipe dream*. A hundred people are coming, and only one will *get into* the band. It's so *unfair*!",
+     "Эсвэл зүгээр л хоосон мөрөөдөл. Зуун хүн ирж байгаа, ганц нь л хамтлагт орно. Ямар шударга бус юм бэ!"
+    ],
+    [
+     "Sara",
+     "You just need to *do something about* your nerves.",
+     "Чи зүгээр л сандралаа яаж ийгээд дарах хэрэгтэй."
+    ],
+    [
+     "Ben",
+     "I can't. The other guys are big and *aggressive*. I'm *intimidated by* them. Last time I *lost it* and dropped my guitar.",
+     "Чадахгүй. Нөгөө залуус том биетэй, түрэмгий. Би тэднээс халширдаг. Өмнө нь би сандраад гитараа унагачихсан."
+    ],
+    [
+     "Tom",
+     "So be *brave*! You need *a partner* to practice with.",
+     "Тэгвэл зоригтой бай! Чамд хамт бэлдэх хамтрагч хэрэгтэй."
+    ],
+    [
+     "Ben",
+     "You?",
+     "Чи юу?"
+    ],
+    [
+     "Tom",
+     "No. Sara. I'll just sit and *observe*.",
+     "Үгүй. Sara. Би зүгээр суугаад ажиглая."
+    ],
+    [
+     "Sara",
+     "Okay. I'm Max Hill. \"Next! What's your *stage name*?\"",
+     "За. Би Макс Хилл. «Дараагийнх! Уран бүтээлийн нэр чинь хэн бэ?»"
+    ],
+    [
+     "Ben",
+     "Uh... Ben.",
+     "Өө... Ben."
+    ],
+    [
+     "Sara",
+     "\"Boring! Start *all over again*!\"",
+     "«Уйтгартай! Дахиад эхнээс нь эхэл!»"
+    ],
+    [
+     "Ben",
+     "This is *madness*. I'll *lose my job* if I practice all day!",
+     "Энэ чинь солиорол. Өдөржин бэлдвэл би ажлаа алдана!"
+    ],
+    [
+     "Tom",
+     "Music is your *obsession*, Ben. You wanna *be just like* the guys on your posters. Go!",
+     "Хөгжим бол чиний донтолт, Ben. Чи зурагт хуудас дээрх залуус шигээ болохыг хүсдэг. Яв!"
+    ],
+    [
+     "Ben",
+     "But if I get it, I'll travel all the time. *What am I gonna do without you* guys?",
+     "Гэхдээ тэнцвэл би байнга аялна. Би та наргүйгээр яана аа?"
+    ],
+    [
+     "Sara",
+     "Call us every day. That's what.",
+     "Өдөр бүр бидэн рүү залгаарай. Тэгээд л боллоо."
+    ],
+    [
+     "Ben",
+     "You're right. I'm going to the park to practice. *Don't wait up!*",
+     "Зөв байна. Би цэцэрлэгт хүрээлэн рүү бэлтгэл хийхээр явлаа. Намайг хүлээх хэрэггүй!"
+    ]
    ],
    "questions": [
-    ["Who is Max Hill?", "A music producer.", "Макс Хилл хэн бэ? — Хөгжмийн продюсер."],
-    ["What happened at Ben's last show?", "He dropped his guitar on stage.", "Ben-ий өнгөрсөн тоглолтод юу болсон бэ? — Тайзан дээр гитараа унагасан."]
-   ]},
-
-  {"id": "t-s01e22", "unit": "friends/s01e22", "title": "Sara gets promoted", "title_mn": "Sara албан тушаал ахилаа",
+    [
+     "Who is Max Hill?",
+     "A music producer.",
+     "Макс Хилл гэж хэн бэ? — Хөгжмийн продюсер."
+    ],
+    [
+     "What did Ben drop last time?",
+     "His guitar.",
+     "Ben өмнө нь юугаа унагасан бэ? — Гитараа."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e22",
+   "unit": "friends/s01e22",
+   "title": "Sara gets promoted",
+   "title_mn": "Sara албан тушаал ахилаа",
    "lines": [
-    ["Sara", "Tom! Pick up the phone! ...Tom! *Pick up the phone!*", "Tom! Утсаа ав! ...Tom! Утсаа ав!"],
-    ["Tom", "Sorry, I *was in a meeting*. What is it?", "Уучлаарай, хуралтай байсан юм. Юу болов?"],
-    ["Sara", "I *got promoted*! I'm not a temp anymore!", "Би албан тушаал ахилаа! Би дахиж түр ажилтан биш!"],
-    ["Tom", "Sara! That's amazing! See? *It pays to* work hard.", "Sara! Гайхалтай! Харав уу? Шаргуу ажиллах нь үр дүнгээ өгдөг."],
-    ["Sara", "But my new boss is Gary. The guy I saved.", "Гэхдээ шинэ дарга маань Гэри. Миний аварсан тэр залуу."],
-    ["Tom", "*What are you talking about?* Gary is your boss now?", "Чи юу яриад байна? Гэри одоо чиний дарга юм уу?"],
-    ["Sara", "*This isn't easy for me either*. But I *have no problem with* it. He's nice.", "Энэ надад ч амаргүй байна. Гэхдээ надад асуудал алга. Тэр сайхан хүн."],
-    ["Tom", "And you two *make each other laugh*.", "Тэгээд та хоёр бие биенээ инээлгэдэг."],
-    ["Sara", "Yes, but it was *a one-time thing*! We had one dinner!", "Тийм, гэхдээ ганц л удаа болсон! Бид ганц л удаа хамт оройн хоол идсэн!"],
-    ["Tom", "Uh-huh. I *get the message*.", "Аан. Би ойлголоо."],
-    ["Sara", "Can I *stay over* at your place tonight? Mia has friends at ours.", "Өнөө орой танайд хонож болох уу? Манайд Mia-гийн найзууд байна."],
-    ["Tom", "Sure. Unless you wanna stay at Gary's?", "Тэгэлгүй. Хэрэв Гэрийнд хонохыг хүсэхгүй бол л."]
+    [
+     "Sara",
+     "Tom! *Pick up the phone!* ... Tom!",
+     "Tom! Утсаа ав! ... Tom!"
+    ],
+    [
+     "Tom",
+     "Sorry, I *was in a meeting*. What is this *in reference to*?",
+     "Уучлаарай, би хуралтай байсан. Юуны тухай билээ?"
+    ],
+    [
+     "Sara",
+     "Don't talk like *a secretary*! I *got promoted*! I'm not a temp anymore!",
+     "Нарийн бичгийн дарга шиг битгий ярь! Би албан тушаал дэвшлээ! Би түр ажилтан биш боллоо!"
+    ],
+    [
+     "Tom",
+     "Sara! That's amazing! See? *It pays to* work hard.",
+     "Sara! Гайхалтай! Харав уу? Шаргуу ажиллах нь үр өгөөжтэй."
+    ],
+    [
+     "Sara",
+     "They were *handing out* cake, and then the big boss said my name!",
+     "Тэд бялуу тарааж байгаад, дараа нь том дарга миний нэрийг хэлсэн!"
+    ],
+    [
+     "Tom",
+     "So why don't you sound happy? *Be honest*.",
+     "Тэгвэл яагаад баяртай сонсогдохгүй байгаа юм бэ? Үнэнээ хэл."
+    ],
+    [
+     "Sara",
+     "My new boss is Gary.",
+     "Миний шинэ дарга Gary."
+    ],
+    [
+     "Tom",
+     "*What are you talking about?* The guy you saved?",
+     "Чи юу яриад байгаа юм бэ? Чиний аварсан тэр хүн үү?"
+    ],
+    [
+     "Sara",
+     "Yes! Yesterday I saved him, and today he's my boss!",
+     "Тийм! Өчигдөр би түүнийг аварсан, өнөөдөр тэр миний дарга!"
+    ],
+    [
+     "Tom",
+     "Is that *an issue*? You *have no problem with* him.",
+     "Энэ асуудал уу? Чамд түүнтэй ямар ч асуудал байхгүй биз дээ."
+    ],
+    [
+     "Sara",
+     "No, he's *normal*. He's nice. He was *amusing* at lunch.",
+     "Үгүй ээ, тэр хэвийн хүн. Сайхан хүн. Өдрийн хоолон дээр хөгжилтэй байсан."
+    ],
+    [
+     "Tom",
+     "You two *make each other laugh*. Are you *secretly* in love?",
+     "Та хоёр бие биеэ инээлгэдэг. Чи нууцаар дурлачихсан уу?"
+    ],
+    [
+     "Sara",
+     "Tom! It was *a one-time thing*! We had one dinner! *This isn't easy for me either*.",
+     "Tom! Тэр ганц удаагийн хэрэг байсан! Бид ганц удаа оройн хоол идсэн! Надад ч бас амаргүй байна."
+    ],
+    [
+     "Tom",
+     "Okay, okay. I *get the message*.",
+     "За, за. Ойлголоо."
+    ],
+    [
+     "Sara",
+     "He brought his *nephew* to work. He's *a senior* in high school. He said, \"Are you my uncle's girlfriend?\"",
+     "Тэр зээ хүүгээ ажилдаа авчирсан. Ахлах сургуулийн төгсөх ангийнх. «Та манай ахын найз охин уу?» гэсэн."
+    ],
+    [
+     "Tom",
+     "Ha! Kids. What did you say?",
+     "Ха! Хүүхдүүд ч дээ. Чи юу гэсэн бэ?"
+    ],
+    [
+     "Sara",
+     "I said, \"How old do you think I am?\" He said, \"Forty.\"",
+     "Би «Намайг хэдтэй гэж бодож байна?» гэсэн. Тэр «Дөч» гэсэн."
+    ],
+    [
+     "Tom",
+     "*Don't feel bad.* You could *pass for* thirty-nine.",
+     "Битгий гомдоорой. Чи гучин ес ч мэт харагдана."
+    ],
+    [
+     "Sara",
+     "You're a *disappointment*, Tom.",
+     "Чи миний урмыг хугалж байна, Tom."
+    ],
+    [
+     "Tom",
+     "Sorry! Let's celebrate! Dinner at my place?",
+     "Уучлаарай! Тэмдэглэе! Манайд оройн хоол идэх үү?"
+    ],
+    [
+     "Sara",
+     "Yes. Can I *stay over*? Mia's friend *went into labor*, so all her sisters are sleeping at our place.",
+     "Тэгье. Би танайд хонож болох уу? Mia-гийн найзын төрөлт эхэлсэн, тэгээд эгч дүүс нь бүгд манайд унтаж байна."
+    ],
+    [
+     "Tom",
+     "Sure. *Otherwise*, there's always Gary's place.",
+     "Тэгэлгүй яах вэ. Эс бөгөөс Gary-гийнх байна шүү дээ."
+    ],
+    [
+     "Sara",
+     "I'll make you eat that cake *at gunpoint*, Tom.",
+     "Би чамд буу тулгаад тэр бялууг идүүлнэ шүү, Tom."
+    ]
    ],
    "questions": [
-    ["What is Sara's good news?", "She got promoted.", "Sara-гийн сайн мэдээ юу вэ? — Албан тушаал ахисан."],
-    ["Who is Sara's new boss?", "Gary.", "Sara-гийн шинэ дарга хэн бэ? — Гэри."]
-   ]},
-
-  {"id": "t-s01e23", "unit": "friends/s01e23", "title": "Meeting Mia's parents", "title_mn": "Mia-гийн аав ээжтэй танилцах нь",
+    [
+     "Who is Sara's new boss?",
+     "Gary.",
+     "Sara-гийн шинэ дарга хэн бэ? — Gary."
+    ],
+    [
+     "How old did the nephew think Sara was?",
+     "Forty.",
+     "Зээ хүү нь Sara-г хэдэн настай гэж бодсон бэ? — Дөч."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e23",
+   "unit": "friends/s01e23",
+   "title": "Meeting Mia's parents",
+   "title_mn": "Mia-гийн аав ээжтэй танилцах нь",
    "lines": [
-    ["Tom", "Sara, Mia's parents are here tonight. I'm so nervous.", "Sara, өнөө орой Mia-гийн аав ээж ирнэ. Би их сандарч байна."],
-    ["Sara", "*You know what your problem is?* You think too much. *Focus on* them, not you.", "Чиний асуудал юу болохыг мэдэх үү? Чи хэтэрхий их боддог. Өөрт биш, тэдэнд анхаар."],
-    ["Tom", "That doesn't *make it any easier*.", "Энэ нь амар болгохгүй байна."],
-    ["Sara", "*You can do it.* Now go.", "Чи чадна. Одоо яв."],
-    ["Man", "So you're Tom. *Nice to meet you.*", "Тэгэхээр чи Tom байх нь. Танилцсандаа таатай байна."],
-    ["Tom", "It is nice to meet you, sir. Mia talks about you a lot.", "Тантай танилцсандаа баяртай байна. Mia таны тухай их ярьдаг."],
-    ["Man", "*What do you mean?* What does she say?", "Юу гэсэн үг вэ? Тэр юу гэж ярьдаг юм?"],
-    ["Tom", "Uh... *The funny thing is*... I forgot. *Long story.*", "Өө... Хамгийн хөгжилтэй нь... Би мартчихлаа. Урт түүх."],
-    ["Mia", "Dad! Be nice. Tom, *come along*, dinner's ready.", "Аав аа! Эелдэг байгаач. Tom, нааш ир, хоол бэлэн боллоо."],
-    ["Man", "Ha! I'm joking, son. Mia says this is *the greatest* year *of her life*.", "Ха! Тоглож байна, хүү минь. Mia энэ бол амьдралынх нь хамгийн сайхан жил гэдэг."],
-    ["Tom", "Really? Mine too, sir.", "Үнэхээр үү? Минийх ч бас, эрхэм ээ."],
-    ["Man", "Good. *Take care* of her.", "Сайн. Түүнийг сайн хараарай."]
+    [
+     "Tom",
+     "Sara, Mia's parents are here tonight. I'm so nervous. I went to *the gift shop* and bought a bear.",
+     "Sara, Mia-гийн аав ээж өнөө орой ирнэ. Би их сандарч байна. Би бэлэг дурсгалын дэлгүүрээс баавгай авсан."
+    ],
+    [
+     "Sara",
+     "A bear? For her father? *You know what your problem is?* You think too much. *Focus on* them, not you.",
+     "Баавгай аа? Аавд нь уу? Чиний асуудал юу болохыг мэдэх үү? Чи хэт их боддог. Өөртөө биш, тэдэнд төвлөр."
+    ],
+    [
+     "Tom",
+     "That doesn't *make it any easier*. What if he asks about my *personal life*?",
+     "Энэ намайг амар болгохгүй байна. Хувийн амьдралын минь тухай асуувал яах вэ?"
+    ],
+    [
+     "Sara",
+     "*Hypothetically*, what would he ask?",
+     "Таамгаар ярихад, тэр юу асуух юм бэ?"
+    ],
+    [
+     "Tom",
+     "*For instance*, \"Did you ever *go to jail*?\"",
+     "Жишээ нь, «Чи шоронд орж байсан уу?»"
+    ],
+    [
+     "Sara",
+     "Did you?",
+     "Тэгээд чи орсон юм уу?"
+    ],
+    [
+     "Tom",
+     "No!",
+     "Үгүй!"
+    ],
+    [
+     "Sara",
+     "Then *you can do it*. Now go.",
+     "Тэгвэл чи чадна. Одоо яв."
+    ],
+    [
+     "Man",
+     "So you're Tom. *Nice to meet you.*",
+     "Чи Tom байх нь. Танилцсандаа баяртай байна."
+    ],
+    [
+     "Tom",
+     "It is nice to meet you, sir. I'm not in jail *at the moment*.",
+     "Танилцсандаа баяртай байна. Би яг одоо шоронд байхгүй."
+    ],
+    [
+     "Man",
+     "*What do you mean?*",
+     "Чи юу гэсэн үг вэ?"
+    ],
+    [
+     "Tom",
+     "Uh... *It's a long story*. I have a bear.",
+     "Өө... Урт түүх. Би баавгайтай."
+    ],
+    [
+     "Mia",
+     "Dad! *Stand back* and let him come in. Tom, *come along*, dinner's ready.",
+     "Аав аа! Зайгаа тавиад түүнийг оруулаач. Tom, ороод ир, оройн хоол бэлэн."
+    ],
+    [
+     "Woman",
+     "Tom, Mia *was born* in the middle of a football game. Did she tell you?",
+     "Tom, Mia хөлбөмбөгийн тоглолтын дундуур төрсөн юм. Тэр чамд хэлсэн үү?"
+    ],
+    [
+     "Tom",
+     "No! You *gave birth* at a game?",
+     "Үгүй! Та тоглолт дээр төрсөн юм уу?"
+    ],
+    [
+     "Woman",
+     "We *made arrangements* with the hospital. But he wanted to see the end.",
+     "Бид эмнэлэгтэй тохирчихсон байсан. Гэтэл энэ хүн төгсгөлийг нь үзэхийг хүссэн."
+    ],
+    [
+     "Man",
+     "*The funny thing is*, we won. It was *the greatest day of my life*.",
+     "Инээдтэй нь бид хожсон. Миний амьдралын хамгийн агуу өдөр байсан."
+    ],
+    [
+     "Mia",
+     "*No fair*, Dad! Because of me or the game?",
+     "Шударга бус байна, аав аа! Надаас болж уу, тоглолтоос болж уу?"
+    ],
+    [
+     "Man",
+     "Ha! So, Tom. Mia was *single* for a long time. Are you *interested in* football?",
+     "Ха! За, Tom. Mia удаан хугацаанд ганц бие байсан. Чи хөлбөмбөг сонирхдог уу?"
+    ],
+    [
+     "Tom",
+     "I... I *cooked up* a good answer for this, sir, but I forgot it. No.",
+     "Би... би үүнд сайн хариулт бэлдсэн байсан юм, гэхдээ мартчихлаа. Үгүй."
+    ],
+    [
+     "Mia",
+     "Mia *to the rescue*! He makes great soup, Dad.",
+     "Mia аврахаар ирлээ! Тэр гайхалтай шөл хийдэг, аав аа."
+    ],
+    [
+     "Man",
+     "Soup? Son, you're *lucky*. I love soup. *Take care* of her.",
+     "Шөл үү? Хүү минь, чи азтай юм. Би шөлөнд дуртай. Түүнийг минь сайн халамжлаарай."
+    ]
    ],
    "questions": [
-    ["Who is Tom meeting tonight?", "Mia's parents.", "Tom өнөө орой хэнтэй уулзах вэ? — Mia-гийн аав ээжтэй."],
-    ["What does Mia's dad tell Tom at the end?", "Take care of her.", "Эцэст нь Mia-гийн аав Tom-д юу гэсэн бэ? — Түүнийг сайн хараарай."]
-   ]},
-
-  {"id": "t-s01e24", "unit": "friends/s01e24", "title": "At the airport", "title_mn": "Нисэх буудал дээр",
+    [
+     "What did Tom buy for Mia's father?",
+     "A bear.",
+     "Tom Mia-гийн аавд юу авсан бэ? — Баавгай."
+    ],
+    [
+     "Where was Mia born?",
+     "At a football game.",
+     "Mia хаана төрсөн бэ? — Хөлбөмбөгийн тоглолт дээр."
+    ]
+   ]
+  },
+  {
+   "id": "t-s01e24",
+   "unit": "friends/s01e24",
+   "title": "At the airport",
+   "title_mn": "Нисэх буудал дээр",
    "lines": [
-    ["Mia", "Tom, my *flight gets in* at nine on Sunday. Can you *pick me up at the airport*?", "Tom, миний онгоц ням гаригт есөн цагт буна. Намайг нисэх буудлаас тосож авах уу?"],
-    ["Tom", "Of course. How long is the trip again?", "Мэдээж. Аялал чинь хэр удаан билээ?"],
-    ["Mia", "Two weeks. My grandma's sick. These are *tough times* for my family.", "Хоёр долоо хоног. Эмээ маань өвчтэй. Энэ манай гэр бүлд хэцүү үе."],
-    ["Tom", "I'm sorry. I'll call you *every other day*.", "Харамсалтай. Би чам руу өдөр алгасч залгана."],
-    ["Mia", "I'd *rather* you call every day. ...*I'll see you later*, okay?", "Өдөр бүр залгасан нь дээр байна. ...Дараа уулзъя, за юу?"],
-    ["Sara", "...So, Tom. *How are things going with* Mia?", "...Тэгээд, Tom. Mia-тай чинь юу байна?"],
-    ["Tom", "Great. I miss her already. I wish I could *turn back time* and say 'I love you.'", "Гайхалтай. Аль хэдийн санаж байна. Цагийг ухрааж «Би чамд хайртай» гэж хэлэх юмсан."],
-    ["Sara", "Then say it on Sunday. *Go for it!*", "Тэгвэл ням гаригт хэл. Зүрхлээд хэл!"],
-    ["Ben", "Guys! *Good news!* I got the band!", "Залуус аа! Сайн мэдээ! Би хамтлагт тэнцлээ!"],
-    ["Sara", "Ben! You did it! Now you can *pay* me *back* the money from poker.", "Ben! Чи чадлаа! Одоо надад покерын мөнгийг буцааж төлж чадна."],
-    ["Ben", "Ha. Let's say I'll be busy... *if you know what I mean*.", "Ха. Би завгүй байх болно гэж хэлье... ойлгож байгаа биз дээ."],
-    ["Tom", "We want you to be happy, Ben. Just don't forget us.", "Бид чамайг аз жаргалтай байгаасай гэж хүсч байна, Ben. Зүгээр л биднийг бүү мартаарай."]
+    [
+     "Mia",
+     "Tom, here's my *itinerary*. My *flight gets in* at nine on Sunday. Can you *pick me up at the airport*?",
+     "Tom, энэ миний аяллын хөтөлбөр. Миний онгоц ням гарагт есөн цагт бууна. Чи намайг буудлаас тосож авах уу?"
+    ],
+    [
+     "Tom",
+     "Of course. Do you have your *boarding pass*?",
+     "Мэдээж. Суух тасалбараа авсан уу?"
+    ],
+    [
+     "Mia",
+     "Yes. Two weeks, Tom. My grandma's sick. These are *tough times* for my family.",
+     "Авсан. Хоёр долоо хоног шүү, Tom. Эмээ маань өвчтэй байна. Манай гэр бүлд хэцүү үе байна."
+    ],
+    [
+     "Tom",
+     "I'm sorry. I'll call you *every other day*.",
+     "Харамсаж байна. Би чам руу өдөр өнжөөд залгана."
+    ],
+    [
+     "Mia",
+     "I'd *rather* you called every day. And don't forget *the time difference*.",
+     "Өдөр бүр залгавал дээр байна. Цагийн зөрүүг бүү мартаарай."
+    ],
+    [
+     "Tom",
+     "It's one hour, Mia.",
+     "Нэг л цаг шүү дээ, Mia."
+    ],
+    [
+     "Mia",
+     "I know. *I'll see you later*, okay?",
+     "Мэдэж байна. Дараа уулзъя, за юу?"
+    ],
+    [
+     "Sara",
+     "... So, Tom. *How are things going with* Mia?",
+     "... За, Tom. Mia-тай хэр байна даа?"
+    ],
+    [
+     "Tom",
+     "I miss her already. We're *committed* now. I have a drawer at her place!",
+     "Би түүнийг аль хэдийн санаад байна. Бид одоо тууштай болсон. Би түүнийд нэг шургуулгатай болсон!"
+    ],
+    [
+     "Sara",
+     "You two are *perfect for each other*.",
+     "Та хоёр бие биедээ төгс тохирдог."
+    ],
+    [
+     "Tom",
+     "I wish I could *turn back time* and say \"I love you.\" I bought her a present, but I gave her the *wrapping paper* and kept the present!",
+     "Цагийг буцаагаад «Би чамд хайртай» гэж хэлэхсэн. Би түүнд бэлэг авсан, гэтэл боодлын цаасыг нь өгөөд бэлгийг нь өөртөө үлдээчихсэн!"
+    ],
+    [
+     "Sara",
+     "Oh, Tom. Then say it on Sunday. *Go for it!*",
+     "Ээ, Tom. Тэгвэл ням гарагт хэл. Зоригтой хий!"
+    ],
+    [
+     "Tom",
+     "What if she says nothing?",
+     "Тэр юу ч хэлэхгүй бол яах вэ?"
+    ],
+    [
+     "Sara",
+     "I have *a gut feeling*. She'll say it first.",
+     "Надад нэг зөн байна. Тэр түрүүлж хэлнэ."
+    ],
+    [
+     "Ben",
+     "Guys! *Good news!* I got the band!",
+     "Залуус аа! Сайн мэдээ! Би хамтлагт тэнцлээ!"
+    ],
+    [
+     "Sara",
+     "Ben! You did it! Did you have to *persuade* them?",
+     "Ben! Чи чадлаа! Чи тэднийг ятгах хэрэг гарсан уу?"
+    ],
+    [
+     "Ben",
+     "No! Max Hill *showed interest in* my *haircut*! We start in *a museum* next week.",
+     "Үгүй! Макс Хилл миний үсний засалтыг сонирхсон! Бид ирэх долоо хоногт музейд эхэлнэ."
+    ],
+    [
+     "Tom",
+     "A museum?",
+     "Музейд ээ?"
+    ],
+    [
+     "Ben",
+     "*The best part is*, I'll *make money hand over fist*!",
+     "Хамгийн гоё нь би мөнгө хамах болно!"
+    ],
+    [
+     "Sara",
+     "Great! Now you can *pay me back* the money from poker.",
+     "Гоё! Одоо чи надад покерын мөнгийг минь буцааж төлж болно."
+    ],
+    [
+     "Ben",
+     "Ha. Let's say I'll be busy... *if you know what I mean*.",
+     "Ха. Би завгүй байх болно гэж хэлье дээ... ойлгож байгаа биз дээ."
+    ],
+    [
+     "Sara",
+     "I heard you *exchanged* my birthday present for a pizza. *Behind my back!*",
+     "Чи миний төрсөн өдрийн бэлгийг пиццагаар сольсон гэж сонссон. Миний араар!"
+    ],
+    [
+     "Ben",
+     "It was a good pizza, Sara.",
+     "Гоё пицца байсан юм, Sara."
+    ],
+    [
+     "Tom",
+     "We want you to be happy, Ben. Just don't forget us.",
+     "Бид чамайг жаргалтай байгаасай гэж хүсэж байна, Ben. Зөвхөн биднийг бүү мартаарай."
+    ]
    ],
    "questions": [
-    ["When does Mia's flight get in?", "At nine on Sunday.", "Mia-гийн онгоц хэзээ буух вэ? — Ням гаригт есөн цагт."],
-    ["What is Ben's good news?", "He got the band.", "Ben-ий сайн мэдээ юу вэ? — Хамтлагт тэнцсэн."]
-   ]}
+    [
+     "How long is Mia's trip?",
+     "Two weeks.",
+     "Mia хэр удаан явах вэ? — Хоёр долоо хоног."
+    ],
+    [
+     "What good news does Ben have?",
+     "He got the band.",
+     "Ben ямар сайн мэдээтэй вэ? — Хамтлагт тэнцсэн."
+    ]
+   ]
+  }
  ]
 }

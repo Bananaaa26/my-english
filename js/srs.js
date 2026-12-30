@@ -7,8 +7,8 @@ const SESSION_MAX = 15;                     // questions per daily-review round 
 /* The daily review asks only about these episodes for now (the user's request, 2026-12-30). Everything else keeps its
    dates and waits; widen the range to bring it back. ∞ still uses everything learned. */
 const REVIEW_SCOPE = {
-  label: 'S03E16–E25, S05E21–E24',
-  parts: [{ season: 3, from: 16, to: 25 }, { season: 5, from: 21, to: 24 }]
+  label: 'S01, S03E16–E25, S05E21–S06',
+  parts: [{ season: 1, from: 1, to: 24 }, { season: 3, from: 16, to: 25 }, { season: 5, from: 21, to: 24 }, { season: 6, from: 1, to: 25 }]
 };
 
 const MODES = {

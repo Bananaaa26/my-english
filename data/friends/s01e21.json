@@ -161,6 +161,201 @@
       "speaker": "Monica",
       "gender": "f",
       "time": "≈06:56"
+    },
+    {
+      "id": "f-s01e21-13",
+      "phrase": "reckless",
+      "mn": "болгоомжгүй, бодлогогүй",
+      "en_simple": "not careful about danger or money",
+      "tip_mn": "reckless driving = болгоомжгүй жолоодлого.",
+      "quote": "It's just such reckless spending.",
+      "quote_mn": "Ямар бодлогогүй үрэлгэн юм бэ.",
+      "in_quote": "reckless",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈00:34"
+    },
+    {
+      "id": "f-s01e21-14",
+      "phrase": "throw caution to the wind",
+      "mn": "болгоомжлолоо хаях, эрсдэлд орох",
+      "en_simple": "to stop being careful and take a risk",
+      "tip_mn": "Үгчилбэл: болгоомжийг салхинд хийсгэх.",
+      "quote": "they've kind of already thrown caution to the wind.",
+      "quote_mn": "тэд аль хэдийн болгоомжлолоо хаячихсан байдаг.",
+      "in_quote": "thrown caution to the wind",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈00:41"
+    },
+    {
+      "id": "f-s01e21-15",
+      "phrase": "be intimidated by",
+      "mn": "(-аас) халшрах, айх",
+      "en_simple": "to feel small or afraid near someone",
+      "tip_mn": "intimidating = сүрдүүлэм.",
+      "quote": "I'm intimidated by the sales people.",
+      "quote_mn": "Би худалдагчаас нь халширдаг.",
+      "in_quote": "intimidated by",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈02:12"
+    },
+    {
+      "id": "f-s01e21-16",
+      "phrase": "unfair",
+      "mn": "шударга бус",
+      "en_simple": "not right, not equal",
+      "tip_mn": "That's not fair! = Шударга бус байна!",
+      "quote": "This is so unfair!",
+      "quote_mn": "Энэ үнэхээр шударга бус байна!",
+      "in_quote": "unfair",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈02:49"
+    },
+    {
+      "id": "f-s01e21-17",
+      "phrase": "madness",
+      "mn": "галзуурал, солиорол",
+      "en_simple": "something crazy",
+      "tip_mn": "mad + ness. Нэр үг.",
+      "quote": "This is madness.",
+      "quote_mn": "Энэ чинь солиорол.",
+      "in_quote": "madness",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈04:58"
+    },
+    {
+      "id": "f-s01e21-18",
+      "phrase": "observe",
+      "mn": "ажиглах",
+      "en_simple": "to watch carefully",
+      "tip_mn": "watch-аас албан ёсны үг.",
+      "quote": "we're just here to observe.",
+      "quote_mn": "бид зүгээр ажиглах гэж ирсэн юм.",
+      "in_quote": "observe",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈05:25"
+    },
+    {
+      "id": "f-s01e21-19",
+      "phrase": "a partner",
+      "mn": "хамтрагч, хос",
+      "en_simple": "someone you do something with",
+      "tip_mn": "a dance partner = бүжгийн хос.",
+      "quote": "She's your partner.",
+      "quote_mn": "Тэр чиний хос.",
+      "in_quote": "partner",
+      "speaker": "Teacher",
+      "gender": "f",
+      "time": "≈07:31"
+    },
+    {
+      "id": "f-s01e21-20",
+      "phrase": "aggressive",
+      "mn": "түрэмгий, догшин",
+      "en_simple": "ready to fight",
+      "tip_mn": "Амьтан, хүн, жолоодлогод ч хэлнэ.",
+      "quote": "he's gonna start getting aggressive and violent.",
+      "quote_mn": "тэр түрэмгий, догшин болж эхэлнэ.",
+      "in_quote": "aggressive",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈08:25"
+    },
+    {
+      "id": "f-s01e21-21",
+      "phrase": "brave",
+      "mn": "зоригтой",
+      "en_simple": "not afraid of danger",
+      "tip_mn": "Be brave! = Зоригтой бай!",
+      "quote": "Monana was very brave.",
+      "quote_mn": "Монана их зоригтой байсан.",
+      "in_quote": "brave",
+      "speaker": "Fake Monica",
+      "gender": "f",
+      "time": "≈10:57"
+    },
+    {
+      "id": "f-s01e21-22",
+      "phrase": "throw (someone) out",
+      "mn": "хөөж гаргах",
+      "en_simple": "to make someone leave a place",
+      "tip_mn": "get thrown out = хөөгдөх.",
+      "quote": "They threw us out!",
+      "quote_mn": "Тэд биднийг хөөгөөд гаргачихсан!",
+      "in_quote": "threw us out",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈11:20"
+    },
+    {
+      "id": "f-s01e21-23",
+      "phrase": "Don't wait up",
+      "mn": "Намайг хүлээж сууж байх хэрэггүй",
+      "en_simple": "go to bed, I'll be home late",
+      "tip_mn": "Орой гарахдаа гэрийнхэндээ хэлдэг.",
+      "quote": "Don't wait up.",
+      "quote_mn": "Намайг хүлээгээд сууж байх хэрэггүй.",
+      "in_quote": "Don't wait up",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈11:34"
+    },
+    {
+      "id": "f-s01e21-24",
+      "phrase": "a stage name",
+      "mn": "уран бүтээлийн нэр",
+      "en_simple": "a name an actor or singer uses",
+      "tip_mn": "stage = тайз.",
+      "quote": "Whaddyou think a good stage name for me would be?",
+      "quote_mn": "Надад ямар уран бүтээлийн нэр тохирно гэж бодож байна?",
+      "in_quote": "stage name",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈14:06"
+    },
+    {
+      "id": "f-s01e21-25",
+      "phrase": "crash a party",
+      "mn": "урилгагүй үдэшлэгт орох",
+      "en_simple": "to go to a party without an invitation",
+      "tip_mn": "party crasher = урилгагүй зочин.",
+      "quote": "Monica and I just crashed an embassy party.",
+      "quote_mn": "Моника бид хоёр сая элчин сайдын яамны үдэшлэгт урилгагүй орлоо.",
+      "in_quote": "crashed an embassy party",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈16:09"
+    },
+    {
+      "id": "f-s01e21-26",
+      "phrase": "turn (someone) in",
+      "mn": "(цагдаад) мэдүүлэх, өгөх",
+      "en_simple": "to tell the police about someone",
+      "tip_mn": "turn in (homework) = даалгавраа тушаах.",
+      "quote": "it wasn't me who turned you in.",
+      "quote_mn": "чамайг мэдүүлсэн хүн нь би биш.",
+      "in_quote": "turned you in",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈17:57"
+    },
+    {
+      "id": "f-s01e21-27",
+      "phrase": "lose (one's) job",
+      "mn": "ажлаа алдах",
+      "en_simple": "to not have your job anymore",
+      "tip_mn": "get fired-тай ойролцоо.",
+      "quote": "You're gonna lose your job!",
+      "quote_mn": "Чи ажлаа алдах нь!",
+      "in_quote": "lose your job",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈16:51"
     }
   ],
   "listening": [
@@ -222,7 +417,7 @@
         "lots",
         "apply"
       ],
-      "time": "≈09:29"
+      "time": "≈09:30"
     },
     {
       "id": "f-s01e21-h05",
@@ -252,7 +447,7 @@
         "throw",
         "hostel"
       ],
-      "time": "≈11:21"
+      "time": "≈11:22"
     },
     {
       "id": "f-s01e21-h07",

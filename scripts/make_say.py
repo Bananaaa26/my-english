@@ -76,6 +76,9 @@ WORD = {   # word → Mongolian letters (names, slang, words the dictionary does
     "2030": "туэнти сөрти",
     "865": "эйт сиксти файв", "800": "эйт хандрэд", "49": "фординайн", "b.f.f": "бий эф эф", "hoshi": "хоши", "versachi": "вэрсачи", "info-mercial": "инфомөршл", "jeopardising": "жэпэрдайзин", "peephole": "пийпхоул",
     "practising": "прэктисин", "yoghurt": "ёугөрт",
+    "aah": "аа", "buffay": "бүфэй", "goodacre": "гүдэйкэр", "monana": "манана", "syl": "сил", "tooty": "түүди", "whaddyou": "уадэ ю", "whaddya": "уадэя",
+    "thanksgivings": "сэнксгивингз", "compuper": "кэмпюүпэр", "creeped": "крийпт", "lasagnas": "лазанияз", "merriment": "мэримэнт", "mooch": "мүүч",
+    "organised": "оргэнайзд", "22": "туэнти ту",
     "with": "уиз", "putting": "пүдин", "without": "уизаут",
     "wasn't": "уазнт", "haven't": "хэвнт", "hasn't": "хэзнт", "hadn't": "хэднт",
 }

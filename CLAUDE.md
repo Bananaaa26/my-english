@@ -101,13 +101,14 @@ Data files under `data/` are network-first, so new content appears without a cac
 ## Data schemas
 **Talks (🎧 Замын яриа)** `data/talks/s01.json` — the user asked (2026-12-15) for meaningful dialogues to listen to on the go,
 made from what they studied. One talk per Friends episode, written by Claude (own story, own characters Tom/Sara/Mia/Ben — never
-the Friends characters or plots), 12 lines, uses most of the episode's 12 phrases marked `*like this*` (shown highlighted, not spoken)
-plus a few connected-speech lines of its listening level. `s05.json` (S05E19–E23, 2026-12-29) goes on two years later: 22–25 lines
+the Friends characters or plots), 20–25 lines, uses all 27 phrases of the episode marked `*like this*` (shown highlighted, not spoken), ≈ 7–9 min.
+`s01.json` was rewritten this way on 2026-12-30 (it had 12 lines / 12 phrases); it ends with Ben getting into Max Hill's band. `s06.json` (2026-12-30) = after
+Tom and Mia's engagement: Ben moves into Sara's room, wedding in E24, where Gary proposes to Sara. `s05.json` (S05E19–E23, 2026-12-29) goes on two years later: 22–25 lines
 per talk, all 27 phrases of the episode, ≈ 7–9 min; do the same for other 27-item episodes. `s03.json` (S03E16–E25, 2026-12-30) is one
 year after S1: Tom + Mia a couple, Sara starts dating her boss Gary, Ben's cat Burrito (E21) ends up with Gary, Ben leaves for L.A. at the end of E25 (so S5 fits); keep new talks in this order. `{season, about_mn, cast:{Name:{voice, mn}}, narrator,
 talks:[{id:"t-s01e01", unit:"friends/s01e01", title, title_mn, lines:[[who, en, mn]], questions:[[q, short answer, mn]]}]}`.
 MP3 = intro → whole talk → "Did you understand?" 2 questions (4 s to answer) → line by line with a pause to repeat → whole talk
-again (≈ 3–4 min). Add talks: write `data/talks/s06.json` (or append to a book), run `python scripts/make_talks.py`, commit the MP3s + index.
+again. Add talks: append to a book `data/talks/sNN.json`, run `python scripts/make_talks.py`, commit the MP3s + index.
 
 
 **data/index.json** — `{version, units:[{key:"friends/s01e02", type:"friends", file:"data/friends/s01e02.json", label:"S01E02", title, added:"YYYY-MM-DD"}]}`. Order = display order.
@@ -128,11 +129,11 @@ make_audio voices it. Traps that occur in the line are useless — leave them ou
 That hand-written form is Season 1 only. S03, S05–S06 lists (v1.12.0) come from make_say.py: `{"id","from":"<item id>","line","mn","speaker",
 "gender","traps","time"}`, no sounds/rule/tip_mn (the app takes them from data/say.json); ids are fixed once written.
 12 items per episode, or an extended set of 25–30 (check_data accepts both). On 2026-12-29 the user said 12 is not enough to follow
-an episode, so S05E19–S06E24 have 27: items 01–12 are the original phrases, 13–27 are words that help to follow the plot (useful
+an episode, so S01, S03E16–E25 and S05E19–S06E24 have 27: items 01–12 are the original phrases, 13–27 are words that help to follow the plot (useful
 single words are welcome, not only idioms). Use 27 for new episodes too. All 27 are ONE lesson (the user did not want parts 1/2,
 v1.10.0). Lesson key `<unit>:<lv>`, `n` = items asked; old `:p2` keys and 12-item scores are still read by `levelRec` in views.js.
 Friends levels (v1.14.0): 1 meaning · 2 context · 3 listening (word tiles) · 4 🚶 talk; an episode without a written talk has three
-(S05E01–E18, S06). Below them, under «💪 Өөрөө хэлж, бичиж үзэх» and in their own colours, NOT levels: 🎙️ Хэлэх (lv 6) and ✍️ Бичих (lv 7:
+(S05E01–E18). Below them, under «💪 Өөрөө хэлж, бичиж үзэх» and in their own colours, NOT levels: 🎙️ Хэлэх (lv 6) and ✍️ Бичих (lv 7:
 since v1.15.0 Mongolian translation → type the WHOLE sentence, Q.sentence: right from 80 % of the words incl. the phrase, else the user decides; the review and ∞ still use Q.write = only the phrase) = `practice: true` in LEVELS, `unitPractice`, `practiceButtons`.
 They never open by themselves. 📺 watch mode was removed from the page (the user may ask for it later). The number shown is the position among the levels it really has (`unitLevels`).
 The key in `lessons` (`lv` in LEVELS: 1, 3, 4, 5, 6, 7; 2 = removed "hear → choose") is fixed: never renumber it, progress hangs on it.
@@ -206,7 +207,7 @@ Progress is per origin: if the GitHub username (URL) changes, the user must rest
 
 ## Daily review and goal (v1.14.0)
 Home once said 132 (every due item of every episode + 15 new, no limit) and the user did not understand it. Now: at most
-`settings.reviewMax` (30) words a day in rounds of 15, only from `REVIEW_SCOPE` in srs.js (S03E16–E25 + S05E21–E24 since v1.15.1, the user's request), in random
+`settings.reviewMax` (30) words a day in rounds of 15, only from `REVIEW_SCOPE` in srs.js (all of S01, S03E16–E25, S05E21–E24 and all of S06 since v1.16.0, the user's request), in random
 order: due words first, new ones if there is room (`newPerDay`). `days[..].rev` = words done today; the home button shows done/total.
 Items outside the scope keep their dates. Goal = `settings.goalXp` (default 100, set in Settings; `Game.goalXp()`)
 XP a day = streak +1. The goal card is the first card on home, title on one line, no explanation text (user's request, v1.15.0); #/rules explains it.
@@ -222,7 +223,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] Friends Lv4 listening (connected speech, 10 sound rules) for Season 1 — the user asked for Friends only, S1 first
 - [x] 🎧 Замын яриа (v1.7.0): 24 dialogue MP3s for Season 1, player with lock-screen controls — trial, the user may ask for changes
 - [x] 🎙️ Дуудлага (v1.8.0): record & compare with the original, rhythm/intonation picture, optional speech recognition — line keys = item id or `<talk id>#<i>`
-- [x] Extended vocabulary (v1.9.0): 27 items per episode for S05E19–S06E24 + two-part lessons; S01 and S05E01–E18 still have 12
+- [x] Extended vocabulary (v1.9.0): 27 items per episode for S05E19–S06E24 + two-part lessons (S01 followed in v1.16.0)
 - [x] v1.10.0 (user's list of 2026-12-29): answers low / explanation on top, swipe back, no Lv2, no parts, talks = Lv5, speaking = Lv6,
       simpler 🎙️, home without "Өнөөдрийн бичих" (daily goal = 50 XP only), Galí + lectures hidden, 5 talks for S05E19–E23
 - [x] v1.11.0 (2026-12-29): levels numbered without gaps, next level opens by itself, word fixed right above the answers, 🎙️ colours +
@@ -239,6 +240,8 @@ progress survives reload, iPhone viewport (390×844), dark mode.
       ✍️ Бичих under their own title, watch mode removed, daily review = 30 a day from S03E16–E25, goal/streak explained
 - [x] v1.15.0 (2026-12-30): daily goal adjustable (default 100 XP) and first on home, ✍️ Бичих = the whole sentence
 - [x] v1.15.1 (2026-12-30): daily review also from S05E21–E24
+- [x] v1.16.0 (2026-12-30): S01 (27 items, long talks) and S06 (talks) brought to the full set of S03E16–E25; both in the daily review.
+      Only S05E01–E18 still has 12 items and no talks; S03E01–E15 and S02, S04 are not made
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file
