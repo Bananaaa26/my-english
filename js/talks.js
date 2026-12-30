@@ -40,6 +40,14 @@ const Talks = {
     if (!u || !this.audioIdx[t.id]) return false;
     return !!State.data.opened[t.unit] || u.itemIds.some(id => State.data.items[id]);
   },
+  // remember where a talk was left (seconds)
+  keepPos(force) {
+    const id = this.cur, a = this.audio;
+    if (!id || !a || a.readyState < 1 || this.seekTo != null) return;
+    const r = State.data.talks[id] || (State.data.talks[id] = { n: 0 }), t = Math.floor(a.currentTime);
+    if (a.ended || (!force && Math.abs(t - (r.pos || 0)) < 5) || t === r.pos) return;
+    r.pos = t; State.save(!force);
+  },
   onPage() { return /^#\/talks?(\/|$)/.test(location.hash); },
   // where ‹ leads
   backTo(id) { const t = this.only && this.get(id); return t ? '#/u/' + t.unit : '#/'; },
@@ -49,9 +57,13 @@ const Talks = {
     if (this.audio) return this.audio;
     const a = this.audio = new Audio();
     a.preload = 'auto';
-    a.addEventListener('timeupdate', () => this.tick());
+    a.addEventListener('loadedmetadata', () => {   // some browsers forget a start position set before the file was open
+      const t = this.seekTo; this.seekTo = null;
+      if (t != null && Math.abs(a.currentTime - t) > 1) a.currentTime = t;
+    });
+    a.addEventListener('timeupdate', () => { this.keepPos(); this.tick(); });
     a.addEventListener('play', () => { this.paint(); this.setState('playing'); });
-    a.addEventListener('pause', () => { this.paint(); this.setState('paused'); });
+    a.addEventListener('pause', () => { this.keepPos(true); this.paint(); this.setState('paused'); });
     a.addEventListener('ended', () => this.ended());
     a.addEventListener('error', () => { if (a.src) toast('📡 Дууг ачаалж чадсангүй — интернэтээ шалгана уу'); this.paint(); });
     if ('mediaSession' in navigator) {
@@ -67,7 +79,7 @@ const Talks = {
   },
   setState(s) { if ('mediaSession' in navigator) try { navigator.mediaSession.playbackState = s; } catch (e) {} },
 
-  // start a talk (must be called from a tap the first time, for iOS)
+  // start a talk (must be called from a tap the first time, for iOS); no `at` = where it was left
   play(id, at) {
     const t = this.get(id), A = this.audioIdx[id];
     if (!t || !A) return;
@@ -76,7 +88,9 @@ const Talks = {
     if (Speech.audio) Speech.audio.pause();
     if ('speechSynthesis' in window) speechSynthesis.cancel();
     if (this.cur !== id || !a.src) {
-      this.cur = id;
+      if (this.cur) this.keepPos(true);
+      if (at == null) at = (this.rec(id) || {}).pos || 0;
+      this.cur = id; this.seekTo = at;
       State.data.talkLast = id; State.save(true);
       a.src = A.file;
       a.playbackRate = a.defaultPlaybackRate = State.data.settings.talkRate || 1;
@@ -87,7 +101,7 @@ const Talks = {
         });
       }
     }
-    if (at != null) a.currentTime = at;
+    if (at != null) { a.currentTime = at; if (a.readyState < 1) this.seekTo = at; }
     a.play().catch(err => { if (err && err.name !== 'AbortError') toast('▶ дахин дарна уу'); });
     // on the talks page: show the talk that is playing now (the next one starts by itself)
     if (location.hash.indexOf('#/talks') === 0 && (!this.view || this.view.id !== id)) {
@@ -109,7 +123,7 @@ const Talks = {
   },
   ended() {
     const id = this.cur, r = State.data.talks[id] || (State.data.talks[id] = { n: 0 });
-    r.n++;
+    r.n++; r.pos = 0;
     const d = today();
     if (r.xpDay !== d) {
       r.xpDay = d;
@@ -232,8 +246,10 @@ function talkPlayer(t) {
   const isCur = Talks.cur === t.id;
   const s = State.data.settings;
   const bar = h('div.tp-bar-fill'), time = h('span.tp-time', '0:00 / ' + mmss(A.dur));
-  const playBtn = h('button.tp-play', { type: 'button', 'aria-label': 'Тоглуулах', onclick: () => isCurNow() ? Talks.toggle() : Talks.play(t.id, 0) }, '▶');
+  const playBtn = h('button.tp-play', { type: 'button', 'aria-label': 'Тоглуулах', onclick: () => isCurNow() ? Talks.toggle() : Talks.play(t.id) }, '▶');
   const isCurNow = () => Talks.cur === t.id && a.src;
+  const left = !(isCur && a.src) && (Talks.rec(t.id) || {}).pos;       // left half-way: ▶ goes on from there
+  if (left) { bar.style.width = (100 * left / A.dur).toFixed(1) + '%'; time.textContent = mmss(left) + ' / ' + mmss(A.dur); }
   const track = h('div.tp-bar', {
     onclick: (e) => {
       const r = track.getBoundingClientRect(), x = (e.clientX - r.left) / r.width;
@@ -307,6 +323,6 @@ function talkPlayer(t) {
 
   Talks.view = { id: t.id, bar, time, playBtn, parts, lines, box, lineNow: null, done: showNext };
   setTimeout(() => Talks.paint(), 0);
-  const speakBtn2 = h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { Speak.back = location.hash; go('#/speak/' + encodeURIComponent('t:' + t.id)); } }, '🎙️ Энэ яриаг мөр мөрөөр дуудаж давтах');
+  const speakBtn2 = h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { Speak.unlock(); Speak.back = location.hash; go('#/speak/' + encodeURIComponent('t:' + t.id)); } }, '🎙️ Энэ яриаг мөр мөрөөр дуудаж давтах');
   return h('div', card, nextBox, speakBtn2, showBtn, box);
 }

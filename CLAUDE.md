@@ -29,6 +29,10 @@ js/session.js  Session engine + question types Q.meaning/reverse/listen/cloze/wr
                `cur.pages` keeps the card of every question shown: swipe right = previous question, left = forward (onSwipe in util.js;
                app.js wires it, also for 🎙️ lines and the talk page); the phone's back gesture inside a session also goes one question
                back, ✕ leaves.
+               Lessons left half-way (v1.13.0): `saveRun` after every answer → State.data.runs[lessonKey]; startLesson continues there
+               (`levelRun`; ↺ Start over in the leave sheet). Talks keep `pos`, 🎙️ sets `speakPos`. `levelProgress`/`progressRow` in
+               views.js = the two numbers of a level: «N% хийсэн · N% зөв» (the user wants exactly these two, kept clean).
+               Listening tiles: tap the gap between words = the next words go in there, drag = move, tap = take out.
 js/views.js    screens: home, unit, list, settings; startLesson()
                + viewProfile (#/profile; shown first while State.data.profile.name is empty).
                Profile = name + emoji avatar only; each person uses the app on their OWN phone (progress local + server backup, see cloud.js).
@@ -47,12 +51,16 @@ js/speak.js    🎙️ "Дуудлага" = the last level of a Friends episode,
                Sets: u:<unit key> (Friends: listening lines + quotes; Galí: layered, pattern examples, term quotes; lecture: card keys,
                examples; only lines with a clip) and t:<talk id> (lines cut from the talk MP3 by its 'a' marks → WAV blobs).
                Per line: text coloured by stress (stressNodes), «Ингэж хэлнэ» = sayTricks: which words change and how to read them in Mongolian letters, ▶ original (0.75×/1×), 🎙️ MediaRecorder (mic freed after each take; mp4 first on Apple), ▶ own
-               recording (nothing plays by itself), optional 🗣 speech recognition (Web Speech API, diff with compareText),
+               recording, 🗣 speech recognition right under it (Web Speech API; result = only the English words, green/red),
                self-rating 😀/🙂/😕 → +2 XP once per line per day, sk.speak++. Recordings stay in memory only.
-               Picture (analyzeSound, drawCompare, compareTips): loudness hills + pitch dots of the original and the own recording.
+               v1.13.0 (user's request): opening a line plays the original, stopping a recording plays it; no Mongolian explanations on the
+               card (they are on #/speak); ‹ › always at the bottom of the screen, app header hidden (`in-practice`).
+               Microphone: iPhone home-screen apps forget the permission; openMic() keeps the stream open (muted) for the visit when the
+               phone had to ask, otherwise frees it after each take. Permanent fix = iPhone Settings → Apps → Safari → Microphone → Allow.
+               Picture (analyzeSound, drawCompare): loudness hills + pitch dots of the original and the own recording.
                The colours and the picture were removed in v1.10.0 (the user did not understand them) and asked back in v1.11.0 WITH
                explanations. In v1.12.0 the user asked for pronunciation tricks (come and help → come 'n help «камэн хэлп») INSTEAD of the colour
-               legend: do not bring the legend back into the line card; the colours are explained on #/speak only. No ⇄ button / automatic original → mine (the user prefers to start each one).
+               legend: do not bring the legend back into the line card; the colours are explained on #/speak only.
 js/app.js      init, theme, hash router (#/, #/u/<key>, #/list/<key>, #/settings, #/session, #/profile, #/rank, #/rules, #/sounds, #/talks, #/talk/<id>, #/speak)
                #/rules (viewRules in views.js) explains XP/levels/goal/rank; opened by tapping the header level bar.
 data/index.json, data/friends/*.json, data/gali/*.json, data/lecture/*.json
@@ -181,7 +189,7 @@ Selection rules:
 - Validate JSON (`python -m json.tool file`) and check `in_quote`/`blank` occur in their sentence.
 
 ## Progress state (localStorage "fge_v1")
-`{settings:{theme,newPerDay,sound,rank,autoplay,talkRate,speakRate}, cloud:{code,at}, talks, talkLast, speak:{lineKey:{r,best,n,day}}, speakLast:'<set>|<i>', xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal}}, lessons:{"<unit>:<lv>":{best,done,date,n}}, fav, layered, couple, listenLevel, writings}`.
+`{settings:{theme,newPerDay,sound,rank,autoplay,talkRate,speakRate}, cloud:{code,at}, talks, talkLast, speak:{lineKey:{r,best,n,day}}, speakPos:{set:i}, speakLast:'<set>|<i>', runs:{"<unit>:<lv>":{i,q,bad,asked,ok,n,xp,max}}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal}}, lessons:{"<unit>:<lv>":{best,done,date,n}}, fav, layered, couple, listenLevel, writings}`.
 Add new fields with defaults in `defaultState()` — `State.merge` fills them for old saves. Never rename item ids.
 Adding content never deletes progress (it is keyed by item id). Safety: `fge_v1_prev` = copy from the first save of
 each day, used if the main save is unreadable; `navigator.storage.persist()`; Settings → "💾 Нөөц файл хадгалах"
@@ -209,6 +217,8 @@ progress survives reload, iPhone viewport (390×844), dark mode.
       pronunciation tricks in Mongolian letters instead of the colour legend; home = review, goal, Friends, then ∞ · 🎧 · 🎙️
 - [x] S03E16–E20 (2026-12-30): 27 items, listening lines and one talk per episode, like S05E19–E23; content only, no app change (still v1.12.0)
 - [x] S03E21–E25 (2026-12-30): the same full set, so S03 is done from E16 to its end; S03E01–E15 not made. Content only (still v1.12.0)
+- [x] v1.13.0 (2026-12-30, user's list of 8): episode picker above the recent episodes, insert/drag words in the listening level, the line is
+      read once more after a right answer, every level goes on where it was left + two numbers, compact 🎙️ card with autoplay
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

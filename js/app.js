@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.12.0';
+const APP_VERSION = '1.13.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -22,6 +22,7 @@ function route() {
     return;
   }
   document.body.classList.toggle('in-session', inSession);
+  document.body.classList.toggle('in-practice', hash.indexOf('#/speak/') === 0);   // 🎙️ lines: no header, more room
   if (inSession) { if (Session.cur) return Session.render(); return go('#/'); }
   if (Session.cur) Session.cur = null;            // left a session with the back button
   Talks.only = hash.indexOf('#/talk/') === 0;
@@ -76,7 +77,7 @@ async function init() {
   // sideways swipe = one step back (left = forward again): questions, 🎙️ lines, the 🎧 talk page
   onSwipe($('#view'), dir => {
     if (Session.cur) {
-      if (!(dir > 0 ? Session.back() : Session.forward()) && dir > 0) toast('Энэ бол эхний асуулт');
+      if (!(dir > 0 ? Session.back() : Session.forward()) && dir > 0) toast('Өмнөх асуулт алга');
     } else if (location.hash.indexOf('#/speak/') === 0 && Speak.view) Speak.goLine(Speak.i - dir);
     else if (/^#\/talks?\//.test(location.hash) && dir > 0) go(Talks.backTo(Talks.view && Talks.view.id));
   });
@@ -86,8 +87,10 @@ async function init() {
     if (document.hidden) {                                // the app is being closed: send score + backup now
       Rank.push().catch(() => {});
       if (Cloud.dirty) Cloud.push().catch(() => {});
+      if (Speak.rec) Speak.cancelRec();
+      Speak.closeMic();
     }
-    else if (!Session.cur) route();
+    else if (!Session.cur && !Speak.view) route();        // (the 🎙️ page stays as it is)
   });
   Rank.schedule(1500);
   if (State.data.profile.name) Cloud.schedule(6000);    // one fresh server copy per app open

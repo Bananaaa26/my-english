@@ -14,6 +14,7 @@ function defaultState() {
     items: {},     // id -> {s, due, n, ok, bad, m, added, last}
     days: {},      // 'YYYY-MM-DD' -> {xp, newN, writeN, sk:{listen,speak,read,write}, goal}
     lessons: {},   // 'friends/s01e01:1' -> {best, done, date, n: items asked}
+    runs: {},      // lesson left half-way: lesson key -> {i, q: [[id, mode]] still to ask, bad, asked, ok, n, xp, max}, see Session.saveRun
     fav: {},       // unit key -> item id
     layered: {},   // layered id -> {myMn, myEn}
     opened: {},    // unit key -> last opened (ms)
@@ -22,9 +23,10 @@ function defaultState() {
     listenLevel: 1,               // stage 2
     writings: [],                 // stage 3
     backupAt: null,               // last time a backup file was saved
-    talks: {},                    // 🎧 talk id -> {n: times listened to the end, r: ok|half|no, last, xpDay}
+    talks: {},                    // 🎧 talk id -> {n: times listened to the end, r: ok|half|no, last, xpDay, pos: seconds, where it was left}
     talkLast: null,               // last talk played
     speak: {},                    // 🎙️ line key -> {r: ok|half|no, best: % understood by speech recognition, n: recordings, day: last XP day}
+    speakPos: {},                 // 🎙️ set key -> line index where it was left
     speakLast: null,              // '<set key>|<line index>' last practised
     cloud: { code: '', at: 0 }    // server backup: secret recovery code + last upload (ms), see cloud.js
   };

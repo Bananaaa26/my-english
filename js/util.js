@@ -296,7 +296,7 @@ function onSwipe(el, fn) {
   let s = null;
   el.addEventListener('touchstart', e => {
     const t = e.touches[0];
-    s = e.touches.length === 1 && t.clientX > 24 && t.clientX < innerWidth - 24 && !e.target.closest('.chips, .tp-bar, input, textarea')
+    s = e.touches.length === 1 && t.clientX > 24 && t.clientX < innerWidth - 24 && !e.target.closest('.chips, .tp-bar, .dict-line, input, textarea')
       ? { x: t.clientX, y: t.clientY, at: Date.now() } : null;
   }, { passive: true });
   el.addEventListener('touchcancel', () => { s = null; }, { passive: true });

@@ -5,13 +5,20 @@ const Session = {
   cur: null,
 
   /* opts: {title, type:'review'|'lesson'|'endless'|'write', queue:[{id, mode, intro}], lessonKey,
-            noRetry, gen() for endless} */
+            noRetry, gen() for endless, run: a lesson left half-way (queue = what is still to ask)} */
   start(opts) {
+    const run = opts.run;
     this.cur = {
       opts, queue: opts.queue.slice(), i: 0,
+      base: 0,            // questions answered before this start (a continued lesson)
+      n: new Set(opts.queue.map(x => x.id)).size,
       pages: [],          // one {card, foot, done} per question shown so far: a swipe brings an earlier one back as it was
       first: {}, retried: {}, combo: 0, maxCombo: 0, xp: 0, asked: 0, okFirst: 0
     };
+    if (run) {
+      Object.assign(this.cur, { base: run.i, n: run.n, asked: run.asked, okFirst: run.ok, xp: run.xp, maxCombo: run.max });
+      run.bad.forEach(k => { this.cur.first[k] = this.cur.retried[k] = true; });
+    }
     if (opts.type === 'endless' && !this.cur.queue.length) this.cur.queue.push(opts.gen());
     Speech.unlock();   // we are inside the tap that started the session (iOS)
     if (location.hash !== '#/session') location.hash = '#/session';
@@ -23,22 +30,27 @@ const Session = {
     const c = this.cur;
     if (c.opts.type === 'endless' && c.asked > 0) return this.finish();
     if (c.asked === 0) { this.cur = null; return go(c.opts.back || '#/'); }
-    const at = Math.max(c.i, c.pages.length - 1);   // the furthest question (the user may be looking at an earlier one)
-    const total = c.queue.length, left = Math.max(0, total - at);
-    const pct = Math.round(at / total * 100);
+    const key = c.opts.lessonKey, open = c.pages.some(p => !p.done) ? 1 : 0;
+    const left = c.queue.length - c.pages.length + open;                  // with the wrong ones that come again
+    // a lesson shows the same numbers as its card on the episode page
+    const total = key ? c.n : c.queue.length, at = key ? c.asked : total - left;
+    const pct = Math.min(99, Math.round(at / total * 100));
     askSheet({
       emoji: left <= 3 ? '🏁' : '🥺',
       title: left <= 3 ? 'So close! Just ' + left + ' to go' : 'Leaving already?',
-      text: 'You\'ve answered ' + at + ' of ' + total + '. Everything you answered is saved.',
+      text: 'You\'ve answered ' + at + ' of ' + total + '. ' + (key ? 'Next time you continue from here.' : 'Everything you answered is saved.'),
       extra: h('div.ask-progress',
         h('div.progress', h('div.progress-bar', { style: 'width:' + pct + '%' })),
-        h('div.ask-stats', h('span', '⭐ +' + c.xp + ' XP'), h('span', '🔥 combo ' + c.combo))),
+        h('div.ask-stats', h('span', pct + '% done'), h('span', Math.round(c.okFirst / c.asked * 100) + '% correct'), h('span', '+' + c.xp + ' XP'))),
       buttons: [
         { label: '💪 Keep going', cls: 'primary', value: 'stay' },
-        { label: 'End session', cls: 'ghost', value: 'quit' }
-      ]
+        { label: 'End session', cls: 'ghost', value: 'quit' },
+        c.opts.fresh && { label: '↺ Start over', cls: 'ghost', value: 'over' }
+      ].filter(Boolean)
     }).then(v => {
-      if (v !== 'quit' || this.cur !== c) return;
+      if (this.cur !== c) return;
+      if (v === 'over') return c.opts.fresh();
+      if (v !== 'quit') return;
       this.cur = null; go(c.opts.back || '#/');
     });
   },
@@ -52,11 +64,11 @@ const Session = {
       else return this.finish();
     }
     const total = c.opts.type === 'endless' ? null : c.queue.length;
-    const at = Math.max(c.i, c.pages.length - 1);
+    const at = c.base + Math.max(c.i, c.pages.length - 1);
     view.innerHTML = '';
     const top = h('div.s-top',
       h('button.btn-icon', { type: 'button', 'aria-label': 'Гарах', onclick: () => this.exit() }, '✕'),
-      total ? h('div.progress', h('div.progress-bar', { style: 'width:' + Math.round(at / total * 100) + '%' }))
+      total ? h('div.progress', h('div.progress-bar', { style: 'width:' + Math.round(at / (c.base + total) * 100) + '%' }))
         : h('div.s-endless', '∞ ' + c.asked + ' асуулт'),
       h('div.combo' + (c.combo >= 5 ? '.hot' : ''), c.combo >= 5 ? '🔥×2' : (c.combo ? c.combo + '✓' : '')));
     window.scrollTo(0, 0);
@@ -96,6 +108,16 @@ const Session = {
     return true;
   },
 
+  // after every answer: a lesson left half-way goes on from the next question (startLesson reads this back)
+  saveRun() {
+    const c = this.cur, key = c.opts.lessonKey;
+    if (!key) return;
+    State.data.runs[key] = {
+      i: c.base + c.i + 1, q: c.queue.slice(c.i + 1).map(x => [x.id, x.mode]), bad: Object.keys(c.retried),
+      asked: c.asked, ok: c.okFirst, n: c.n, xp: c.xp, max: c.maxCombo
+    };
+  },
+
   renderIntro(ctx) {
     const { item, card, foot } = ctx;
     ctx.page.done = true;
@@ -127,6 +149,7 @@ const Session = {
         c.queue.push({ id: q.id, mode: q.mode });
       }
     }
+    this.saveRun();
     State.save();
     if (navigator.vibrate) navigator.vibrate(ok ? 15 : [40, 40, 40]);
 
@@ -157,6 +180,8 @@ const Session = {
     // Lv1: after choosing the meaning, hear the word inside its sentence
     const ex = item.quote || item.example;
     if (q.mode === 'meaning' && ex) setTimeout(() => { if (this.cur === c && c.pages[c.i] === ctx.page) Speech.auto(ex); }, 450);
+    // the listening line once more after a right answer
+    if (q.mode === 'dictate' && ok) setTimeout(() => { if (this.cur === c && c.pages[c.i] === ctx.page) Speech.auto(item.line); }, 450);
     updateHeaderStats();
   },
 
@@ -167,11 +192,12 @@ const Session = {
     const pct = c.asked ? Math.round(c.okFirst / c.asked * 100) : 0;
     if (o.type === 'lesson' && o.lessonKey) {
       const L = State.data.lessons[o.lessonKey] || { best: 0 };
-      const n = new Set(o.queue.map(x => x.id)).size;
+      const n = c.n;
       if (n > SESSION_MAX && L.n !== n) L.best = 0;   // the old score was for the first 12 phrases only
       L.n = n;
       L.best = Math.max(L.best || 0, pct); L.done = true; L.date = today();
       State.data.lessons[o.lessonKey] = L;
+      delete State.data.runs[o.lessonKey];
     }
     State.save();
     this.cur = null;
@@ -569,30 +595,41 @@ Object.assign(Q, {
     let getAnswer, lock, hasAnswer;
     const checkBtn = h('button.btn.btn-primary.btn-block', { type: 'button', disabled: true, onclick: () => check() }, 'Шалгах');
     if (!typing) {
-      const line = h('div.dict-line', h('span.dict-ph', 'Үгсийг сонссон дарааллаар нь дар'));
+      /* A word can also go in the middle: tap the gap between two words (the next words go in there), or drag a word
+         to another place. Tapping a word takes it out. `caret` = where the next word goes. */
+      const line = h('div.dict-line', { onclick: e => { if (e.target === line && !locked) { caret = picked.length; refresh(); } } });
       const bank = h('div.dict-bank');
       const picked = [];
+      let locked = false, caret = 0;
       const refresh = () => {
         line.innerHTML = '';
-        if (!picked.length) line.append(h('span.dict-ph', 'Үгсийг сонссон дарааллаар нь дар'));
-        picked.forEach((p, k) => line.append(h('button.tile-w.in', {
-          type: 'button', onclick: () => { if (locked) return; p.btn.classList.remove('used'); picked.splice(k, 1); refresh(); }
-        }, p.w)));
+        if (!picked.length) line.append(h('span.dict-ph', 'Үгсийг сонссон дарааллаар нь дар. Үгсийн завсрыг дарвал дунд нь үг орно.'));
+        picked.forEach((p, k) => {
+          const tile = h('button.tile-w.in', { type: 'button', onclick: () => {
+            if (locked) return;
+            p.btn.classList.remove('used'); picked.splice(k, 1); if (k < caret) caret--; refresh();
+          } }, p.w);
+          const slot = h('span.dict-slot', h('button.dict-gap' + (k === caret ? '.on' : ''), {
+            type: 'button', 'aria-label': 'Энд үг оруулах', onclick: () => { if (!locked) { caret = k; refresh(); } }
+          }), tile);
+          dragTile(tile, line, slot, () => locked, at => { picked.splice(k, 1); picked.splice(at, 0, p); caret = picked.length; refresh(); });
+          line.append(slot);
+        });
         checkBtn.disabled = !picked.length;
       };
-      let locked = false;
+      refresh();
       shuffle(lineTiles(it.line).concat(it.traps || [])).forEach(w => {
         const b = h('button.tile-w', { type: 'button' }, w);
         b.addEventListener('click', () => {
           if (locked || b.classList.contains('used')) return;
-          b.classList.add('used'); picked.push({ w, btn: b }); refresh();
+          b.classList.add('used'); picked.splice(caret++, 0, { w, btn: b }); refresh();
           if (State.data.settings.sound) Sfx.play('tap');
         });
         bank.append(b);
       });
       card.append(line, bank);
       getAnswer = () => picked.map(p => p.w).join(' ');
-      lock = () => { locked = true; bank.classList.add('locked'); };
+      lock = () => { locked = true; caret = picked.length; refresh(); line.classList.add('locked'); bank.classList.add('locked'); };
     } else {
       const ta = h('textarea.text-in', { rows: 2, autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false', placeholder: 'Сонссоноо англиар бич…' });
       ta.addEventListener('input', () => { checkBtn.disabled = !ta.value.trim(); });
@@ -620,7 +657,34 @@ Object.assign(Q, {
   }
 });
 
-// after answering: how the line really sounds, why, and where it is in the episode
+/* Drag a placed word tile to another place in its line. onDrop(index among the other words); a short tap stays a click. */
+function dragTile(tile, line, slot, off, onDrop) {
+  tile.addEventListener('pointerdown', e => {
+    if (off() || e.button) return;
+    const x0 = e.clientX, y0 = e.clientY;
+    const others = Array.from(line.querySelectorAll('.dict-slot')).filter(s => s !== slot)
+      .map(s => ({ r: s.lastChild.getBoundingClientRect(), gap: s.firstChild }));
+    let moved = false, at = -1;
+    const move = ev => {
+      if (!moved && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 8) return;
+      if (!moved) { moved = true; tile.classList.add('drag'); }
+      tile.style.transform = 'translate(' + (ev.clientX - x0) + 'px,' + (ev.clientY - y0) + 'px)';
+      at = others.findIndex(o => ev.clientY < o.r.top - 4 || (ev.clientY <= o.r.bottom + 4 && ev.clientX < (o.r.left + o.r.right) / 2));
+      if (at < 0) at = others.length;
+      line.querySelectorAll('.dict-gap').forEach(g => g.classList.toggle('on', !!others[at] && others[at].gap === g));
+    };
+    const end = ev => {
+      removeEventListener('pointermove', move); removeEventListener('pointerup', end); removeEventListener('pointercancel', end);
+      if (!moved) return;
+      tile.addEventListener('click', c => c.stopImmediatePropagation(), { capture: true, once: true });   // the drag is not a tap
+      if (ev.type === 'pointerup' && !off()) return onDrop(at);
+      tile.classList.remove('drag'); tile.style.transform = '';
+    };
+    addEventListener('pointermove', move); addEventListener('pointerup', end); addEventListener('pointercancel', end);   // on window: a fast finger leaves the tile
+  });
+}
+
+// after answering: how the line really sounds and why
 function hearReveal(it) {
   return h('div.fb-info.hear-reveal',
     h('div.speed',
@@ -629,8 +693,7 @@ function hearReveal(it) {
     h('div.info-en', it.line), h('div.info-mn', it.mn),
     sayTricks(it.line, it),
     ruleButton(it.rule),
-    h('p.small.muted', '🗣 Одоо дуутай нь зэрэг чангаар дагаж хэлээрэй (2–3 удаа).'),
-    h('div.info-src', '📺 Жинхэнэ ангид: ' + (it.time || '') + ' · ' + it.speaker));
+    h('p.small.muted', '🗣 Одоо дуутай нь зэрэг чангаар дагаж хэлээрэй (2–3 удаа).'));
 }
 
 /* «Ингэж хэлнэ»: the whole line as it sounds + which words change and how they are read in Mongolian letters

@@ -1,9 +1,9 @@
 /* speak.js — 🎙️ "Дуудлага" (the last level of a Friends episode, «Хэлэх»): hear a line, say it after the speaker, and if you
-   like record it and listen to yourself. The original and your own recording each have their own button; nothing plays by itself.
+   like record it and listen to yourself. Opening a line plays the original, stopping a recording plays the recording (v1.13.0).
    «Ингэж хэлнэ» (sayTricks in session.js) shows which words change in speech and how to read them in Mongolian letters
    (come and help → come 'n help «камэн хэлп»); it replaced the legend of the stress colours in v1.12.0 on the user's request.
    The words are still coloured by stress, and a picture shows the loudness hills (rhythm) and pitch dots (intonation) of both sounds.
-   The "original → mine" autoplay stays out.
+   No explanations on the line card (user's request): what the picture and the colours mean is on #/speak.
    Lines come from what the user already studied (no new material):
      u:<unit key>  Friends episode (Lv4 lines + quotes) · Galí section (sentences) · lecture (key sentences)
      t:<talk id>   🎧 Замын яриа dialogue (lines cut out of the talk MP3 by its marks)
@@ -177,8 +177,9 @@ function analyzeSound(snd) {
   return { dur: L * 0.01, env: envT, st, range, gaps, voiced: voiced.length };
 }
 
-function drawCompare(canvas, A, B) {
-  const dpr = window.devicePixelRatio || 1, W = canvas.clientWidth || 320, rowH = 74, gap = 10, H = rowH * 2 + gap;
+// noteB = what stands in the lower half while there is no picture of the recording
+function drawCompare(canvas, A, B, noteB) {
+  const dpr = window.devicePixelRatio || 1, W = canvas.clientWidth || 320, rowH = 54, gap = 6, H = rowH * 2 + gap;
   canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); canvas.style.height = H + 'px';
   const c = canvas.getContext('2d');
   c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
@@ -193,11 +194,11 @@ function drawCompare(canvas, A, B) {
     c.font = '700 12px -apple-system, Segoe UI, Roboto, sans-serif';
     c.fillStyle = muted;
     c.fillText(name + (X ? ' · ' + X.dur.toFixed(1) + ' с' : ''), 8, y0 + 15);
-    if (!X) { c.fillText(r ? '🎙️ бичлэг хийгээрэй' : 'ачаалж байна…', 8, y0 + rowH / 2 + 8); return; }
+    if (!X) { c.fillText(r ? noteB : '…', 8, y0 + rowH / 2 + 12); return; }
     const sx = (W - 8) / dur, base = y0 + rowH - 4;
     // loudness hills
     c.beginPath(); c.moveTo(4, base);
-    for (let i = 0; i < X.env.length; i++) c.lineTo(4 + i * 0.01 * sx, base - Math.sqrt(X.env[i]) * (rowH - 22));
+    for (let i = 0; i < X.env.length; i++) c.lineTo(4 + i * 0.01 * sx, base - Math.sqrt(X.env[i]) * (rowH - 16));
     c.lineTo(4 + X.env.length * 0.01 * sx, base); c.closePath();
     c.globalAlpha = 0.3; c.fillStyle = cols[r]; c.fill(); c.globalAlpha = 1;
     // pitch dots (±9 semitones around the speaker's middle)
@@ -209,22 +210,6 @@ function drawCompare(canvas, A, B) {
       c.beginPath(); c.arc(4 + i * 0.01 * sx, y, 2, 0, 6.3); c.fill();
     }
   });
-}
-
-// short tips from the two pictures
-function compareTips(A, B) {
-  if (B.dur < 0.3) return ['🤫 Таны дуу бараг сонсогдсонгүй. Утсандаа ойртоод дахин бичээрэй.'];
-  const tips = [];
-  const r = B.dur / A.dur;
-  if (r > 1.3) tips.push('🐢 Таных эх дуунаас ' + r.toFixed(1) + ' дахин удаан. Саарал (сул) үгсийг богино, хурдан хэлээрэй.');
-  else if (r < 0.8) tips.push('⚡ Таных арай хурдан (' + r.toFixed(1) + '×). Тод үгсээ хүчтэй, урт хэлээрэй.');
-  else tips.push('👍 Хурд ойролцоо (' + r.toFixed(1) + '×).');
-  if (B.gaps > A.gaps + 1) tips.push('✂️ Та дундуур нь ' + B.gaps + ' удаа зогссон (эх нь ' + A.gaps + '). ‿ тэмдэгтэй газруудыг холбож, нэг амьсгаагаар хэлээрэй.');
-  if (A.range > 3 && B.voiced > 20) {
-    if (B.range < A.range * 0.6) tips.push('📉 Аялга хэт тэгш (таных ' + Math.round(B.range) + ', эх нь ' + Math.round(A.range) + ' хагас ая). Улбар шар үгэн дээр дуугаа өргөөрэй.');
-    else tips.push('🎵 Аялгын өргөн ойролцоо (' + Math.round(B.range) + ' / ' + Math.round(A.range) + ' хагас ая). Цэгүүдийн хэлбэр (дээш/доош) адил эсэхийг хараарай.');
-  }
-  return tips;
 }
 
 /* ---------- sets and lines ---------- */
@@ -258,6 +243,8 @@ function speakTalkLines(t) {
   }).filter(Boolean);
 }
 
+// a line counts as done once it was recorded, checked by the app or rated
+function speakDone(r) { return !!r && !!(r.r || r.n || r.best != null); }
 function speakUnitOpen(u) { return !!State.data.opened[u.key] || u.itemIds.some(id => State.data.items[id]); }
 
 // key → {key, title, kicker, back, lines}
@@ -289,6 +276,9 @@ const Speak = {
   rec: null,       // {mr, stream, timer, tick, line, cancel}
   sr: null,        // speech recognition while listening
   view: null,      // DOM refs of the open page
+  tok: 0,          // changes whenever sound is stopped: a sound that was still loading then does not start any more
+  mic: null,       // the open microphone stream
+  keepMic: false,  // see openMic()
 
   decoder() {
     if (this.dctx) return this.dctx;
@@ -311,21 +301,22 @@ const Speak = {
     a.src = SILENT_WAV; a.play().catch(() => {});
   },
   stopAudio() {
+    this.tok++;
     if (this.audio) { this.audio.onended = null; this.audio.pause(); }
     if (Talks.audio && !Talks.audio.paused) Talks.audio.pause();
     if (Speech.audio) Speech.audio.pause();
     if ('speechSynthesis' in window) speechSynthesis.cancel();
     this.paintPlay(null);
   },
-  play(url, rate, which, then) {
+  play(url, rate, which, auto) {   // auto = not started by a tap on ▶: stay quiet if the browser refuses
     const a = this.ensureAudio();
     this.stopAudio();
     a.src = url;
     a.defaultPlaybackRate = a.playbackRate = rate || 1;
     try { a.preservesPitch = a.webkitPreservesPitch = true; } catch (e) {}
-    a.onended = () => { this.paintPlay(null); if (then) then(); };
+    a.onended = () => this.paintPlay(null);
     this.paintPlay(which);
-    a.play().catch(err => { this.paintPlay(null); if (err && err.name !== 'AbortError') toast('▶ дахин дарна уу'); });
+    a.play().catch(err => { this.paintPlay(null); if (!auto && err && err.name !== 'AbortError') toast('▶ дахин дарна уу'); });
   },
   paintPlay(which) {
     const v = this.view;
@@ -364,21 +355,41 @@ const Speak = {
     return whole;
   },
 
-  playOrig(line, rate) {
-    if (this.rec) return;
+  playOrig(line, rate, auto) {
+    if (this.rec || this.starting) return;
     const f = !line.talk && Speech.clips[line.clip.trim()];
     const o = this.orig[line.key];
-    if (f && !o) { this.play(f, rate, 'orig'); this.origFor(line).then(() => this.paintPics(line)).catch(() => {}); return; }
-    this.origFor(line).then(x => this.play(x.url, rate, 'orig'), () => toast('📡 Эх дууг ачаалж чадсангүй — интернэтээ шалгана уу'));
+    if (f && !o) { this.play(f, rate, 'orig', auto); this.origFor(line).then(() => this.paintPics(line)).catch(() => {}); return; }
+    const tok = ++this.tok;
+    this.origFor(line).then(x => { if (tok === this.tok && this.view && this.view.line === line) this.play(x.url, rate, 'orig', auto); }, () => toast('📡 Эх дууг ачаалж чадсангүй — интернэтээ шалгана уу'));
   },
-  playMine(line) {
+  autoOrig() {
+    if (State.data.settings.autoplay !== false && this.view) this.playOrig(this.view.line, State.data.settings.speakRate || 1, true);
+  },
+  playMine(line, auto) {
     const m = this.mine[line.key];
     if (!m) return toast('🎙️ Эхлээд бичлэг хийгээрэй');
-    this.play(m.url, 1, 'mine');
+    this.play(m.url, 1, 'mine', auto);
   },
+  /* ----- microphone -----
+     iPhone (above all the home-screen app) does not remember the permission: every new getUserMedia may ask again. So when the
+     phone has just asked (the call took long = somebody had to tap), the stream stays open, muted, until the page is left, and the
+     next recordings do not ask. When it did not ask, the mic is freed after each take: an open mic makes iPhone play sound quietly. */
+  async openMic() {
+    const t = this.mic && this.mic.getAudioTracks()[0];
+    if (t && t.readyState === 'live' && !t.muted) { t.enabled = true; return this.mic; }
+    this.closeMic();
+    const t0 = Date.now(), st = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+    if (isApple && Date.now() - t0 > 900) this.keepMic = true;
+    return (this.mic = st);
+  },
+  restMic() { if (this.keepMic && this.mic) this.mic.getTracks().forEach(t => { t.enabled = false; }); else this.closeMic(); },
+  closeMic() { if (this.mic) this.mic.getTracks().forEach(t => t.stop()); this.mic = null; },
+
   /* ----- recording ----- */
   async toggleRec(line) {
-    if (this.rec) return this.stopRec();
+    if (this.starting) return;
+    if (this.rec) { this.unlock(); return this.stopRec(); }     // the recording plays right after this tap
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
       return toast('😕 Энэ хөтөч бичлэг хийж чадахгүй. Safari эсвэл Chrome-оор нээгээрэй.', 3500);
     }
@@ -386,14 +397,16 @@ const Speak = {
     this.stopAudio();
     this.unlock();
     let stream;
+    this.starting = true;
     try {
-      stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+      stream = await this.openMic();
     } catch (e) {
       return askSheet({ emoji: '🎙️', title: 'Микрофон нээгдсэнгүй',
-        text: 'Апп-д микрофон ашиглах зөвшөөрөл хэрэгтэй. iPhone: Тохиргоо → Safari → Микрофон → «Асуух» эсвэл «Зөвшөөрөх». Дараа нь апп-аа дахин нээгээд оролдоорой.',
+        text: 'Апп-д микрофон ашиглах зөвшөөрөл хэрэгтэй. iPhone: Тохиргоо → Апп → Safari → Микрофон → «Зөвшөөрөх». Дараа нь апп-аа дахин нээгээд оролдоорой.',
         buttons: [{ label: 'Ойлголоо', cls: 'primary', value: 1 }] });
-    }
-    if (!this.view || this.view.line !== line) { stream.getTracks().forEach(t => t.stop()); return; }
+    } finally { this.starting = false; }
+    if (!this.view) return this.closeMic();
+    if (this.view.line !== line) return this.restMic();
     const types = isApple ? ['audio/mp4', 'audio/aac', 'audio/webm;codecs=opus', 'audio/webm']
       : ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/aac'];
     const mime = MediaRecorder.isTypeSupported ? types.find(t => MediaRecorder.isTypeSupported(t)) : '';
@@ -402,7 +415,7 @@ const Speak = {
     const chunks = [], rec = this.rec = { mr, stream, line, cancel: false, t0: Date.now() };
     mr.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
     mr.onstop = () => {
-      stream.getTracks().forEach(t => t.stop());      // free the mic (iPhone plays quietly while it is open)
+      if (!this.view) this.closeMic(); else this.restMic();
       clearTimeout(rec.timer); clearInterval(rec.tick);
       if (this.rec === rec) this.rec = null;
       this.paintRec();
@@ -424,19 +437,19 @@ const Speak = {
     if (!v) return;
     const r = this.rec, on = !!r;
     v.btnRec.classList.toggle('rec', on);
-    v.btnRec.textContent = on ? '⏹ Зогсоох · ' + mmss((Date.now() - r.t0) / 1000) : (this.mine[v.line.key] ? '🎙️ Дахин бичих' : '🎙️ Бичиж авах');
+    v.btnRec.textContent = on ? '⏹ Зогсоох ' + mmss((Date.now() - r.t0) / 1000) : (this.mine[v.line.key] ? '🎙️ Дахин бичих' : '🎙️ Бичиж авах');
   },
   gotRec(line, blob) {
     const old = this.mine[line.key];
     if (old) URL.revokeObjectURL(old.url);
     const m = this.mine[line.key] = { url: URL.createObjectURL(blob), an: null, busy: true };
-    if (this.view && this.view.line === line) this.paintLine();
+    const r = this.lineRec(line, true);
+    r.n = (r.n || 0) + 1; State.save();
+    if (this.view && this.view.line === line) { this.paintLine(); this.playMine(line, true); }   // hear yourself at once
     const ctx = this.decoder();
     (ctx ? blob.arrayBuffer().then(ab => decodeAudio(ctx, ab)) : Promise.reject(new Error('no decoder')))
       .then(b => { m.an = analyzeSound(toMono(b)); }, () => { m.fail = true; })
       .then(() => { m.busy = false; this.paintPics(line); });
-    const r = this.lineRec(line, true);
-    r.n = (r.n || 0) + 1; State.save();
   },
 
   /* ----- speech recognition (optional) ----- */
@@ -502,12 +515,12 @@ const Speak = {
     State.save();
     const s = this.set;
     if (s && this.i < s.lines.length - 1) setTimeout(() => { if (this.view && this.view.line === line) this.goLine(this.i + 1); }, 700);
-    else if (s && s.lines.every(l => (State.data.speak[l.key] || {}).r)) celebrate('Бүх мөрийг давтлаа!', s.title, '🎙️');
+    else if (s && s.lines.every(l => speakDone(State.data.speak[l.key]))) celebrate('Бүх мөрийг давтлаа!', s.title, '🎙️');
     else this.paintLine();
   },
 
   leave() {
-    this.cancelRec();
+    this.cancelRec(); this.closeMic(); this.keepMic = false; this.tok++;
     if (this.sr) { try { this.sr.abort(); } catch (e) {} this.sr = null; }
     if (this.audio) { this.audio.onended = null; this.audio.pause(); }
     this.view = null;
@@ -520,11 +533,19 @@ const Speak = {
     if (this.sr) { try { this.sr.abort(); } catch (e) {} this.sr = null; }
     this.stopAudio();
     this.i = i;
-    State.data.speakLast = s.key + '|' + i; State.save(true);
+    this.keepPlace();
     this.paintLine();
-    this.view.card.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.autoOrig();
     // get the next line ready
     if (s.lines[i + 1] && !s.lines[i + 1].talk) this.origFor(s.lines[i + 1]).catch(() => {});
+  },
+
+  keepPlace() {
+    const s = this.set;
+    State.data.speakLast = s.key + '|' + this.i; State.data.speakPos[s.key] = this.i; State.save(true);
+    const on = this.view && this.view.chips[this.i];
+    if (on) on.parentNode.scrollTo({ left: on.offsetLeft - on.parentNode.clientWidth / 2 + on.offsetWidth / 2, behavior: 'smooth' });
   },
 
   /* ----- drawing the line card ----- */
@@ -535,7 +556,7 @@ const Speak = {
     v.line = line;
     v.chips.forEach((c, i) => {
       const r = State.data.speak[s.lines[i].key];
-      c.className = 'chip sp-chip' + (i === this.i ? ' on' : '') + (r && r.r ? ' r-' + r.r : '');
+      c.className = 'chip sp-chip' + (i === this.i ? ' on' : '') + (r && r.r ? ' r-' + r.r : speakDone(r) ? ' r-did' : '');
     });
     const kids = [];
     kids.push(h('div.sp-kicker', h('span', line.src + (line.who ? ' · ' + line.who : '')), h('span', (this.i + 1) + ' / ' + s.lines.length)));
@@ -553,61 +574,44 @@ const Speak = {
       }
     }, l)));
     v.btnRec = h('button.sp-rec', { type: 'button', onclick: () => this.toggleRec(line) });
-    v.btnMine = h('button.sp-btn', { type: 'button', onclick: () => this.playMine(line) }, '▶ Өөрийнхөө бичлэгийг сонсох');
+    v.btnMine = h('button.sp-btn', { type: 'button', onclick: () => this.playMine(line) }, '▶ Миний дуу');
     v.btnMine.disabled = !this.mine[line.key];
-    kids.push(h('div.sp-row', v.btnOrig, speed), v.btnRec, h('div.sp-row', v.btnMine));
+    kids.push(h('div.sp-row', v.btnOrig, speed), h('div.sp-row', v.btnRec, v.btnMine));
+
+    // the app checks the words: only the English words come back, right ones green, wrong ones red
+    v.heardBox = h('div.sp-heard');
+    const hd = this.heard[line.key];
+    if (hd) v.heardBox.append(h('div.sp-words', hd.res.target.map(w => h('span.w' + (w.ok ? '.ok' : '.miss'), w.raw))));
+    if (this.canListen()) {
+      kids.push(h('button.btn.btn-ghost.btn-block.sp-listen' + (this.sr ? '.on' : ''), { type: 'button', onclick: () => this.listen(line) },
+        this.sr ? '⏹ Болсон' : '🗣 Апп-аар шалгуулах'), v.heardBox);
+    }
 
     // the picture of both sounds
     v.canvas = h('canvas.sp-canvas', { role: 'img', 'aria-label': 'Эх дуу болон таны бичлэгийн хэмнэл, аялгын зураг' });
-    v.tips = h('div.sp-tips');
-    kids.push(h('div.sp-pic', h('div.q-label', '📈 Дууны зураг'), v.canvas,
-      h('div.sp-legend', h('span', '⛰ Толгод = дууны хүч: өндөр газар нь өргөлттэй үг'), h('span', '•• Цэг = аялга: дээшилбэл дуу өргөгдөж, доошилбол буурна')),
-      v.tips));
-
-    // speech recognition
-    v.heardBox = h('div.sp-heard');
-    const hd = this.heard[line.key];
-    if (hd) {
-      v.heardBox.append(h('div.sp-score', '🗣 Апп ' + Math.round(hd.res.accuracy * 100) + '% ойлголоо'),
-        h('div.sp-words', hd.res.target.map(w => h('span.w' + (w.ok ? '.ok' : '.miss'), w.raw))),
-        h('div.small.muted', 'Апп сонссон нь: «' + hd.text + '»'),
-        hd.res.accuracy < 1 ? h('div.small', 'Улаан үгсийг эх дуунаас дахин сонсоод давтаарай.') : null);
-    }
-    if (this.canListen()) {
-      kids.push(h('button.btn.btn-ghost.btn-block.sp-listen' + (this.sr ? '.on' : ''), { type: 'button', onclick: () => this.listen(line) },
-        this.sr ? '⏹ Болсон (дарж дуусгана)' : '🗣 Апп-аар шалгуулах'), v.heardBox,
-        h('p.small.muted.sp-note', 'Шалгуулахад таны дуу утасны яриа таних үйлчилгээгээр (Apple / Google) дамжиж текст болно. Бичлэг (🎙️) утаснаасаа гарахгүй.'));
-    }
+    kids.push(h('div.sp-pic', v.canvas));
 
     // self-rating
     const r = State.data.speak[line.key] || {};
-    kids.push(h('div.q-label.sp-rate-h', 'Эх дуутай хэр ойрхон байна?'),
-      h('div.talk-rate', [['ok', '😀 Ойрхон'], ['half', '🙂 Дунд'], ['no', '😕 Хол']].map(([k, l]) =>
-        h('button' + (r.r === k ? '.on' : ''), { type: 'button', onclick: () => this.rate(line, k) }, l))),
-      h('div.sp-nav',
-        h('button.btn.btn-ghost', { type: 'button', disabled: this.i === 0 ? true : null, onclick: () => this.goLine(this.i - 1) }, '‹ Өмнөх'),
-        h('button.btn.btn-ghost', { type: 'button', disabled: this.i === s.lines.length - 1 ? true : null, onclick: () => this.goLine(this.i + 1) }, 'Дараах ›')));
+    kids.push(h('div.talk-rate', { role: 'group', 'aria-label': 'Эх дуутай хэр ойрхон байна?' }, [['ok', '😀 Ойрхон'], ['half', '🙂 Дунд'], ['no', '😕 Хол']].map(([k, l]) =>
+      h('button' + (r.r === k ? '.on' : ''), { type: 'button', onclick: () => this.rate(line, k) }, l))));
+
+    // always at the bottom of the screen
+    v.nav.replaceChildren(
+      h('button.btn.btn-ghost', { type: 'button', disabled: this.i === 0 ? true : null, onclick: () => this.goLine(this.i - 1) }, '‹ Өмнөх'),
+      h('button.btn.btn-primary', { type: 'button', disabled: this.i === s.lines.length - 1 ? true : null, onclick: () => this.goLine(this.i + 1) }, 'Дараах ›'));
 
     v.card.replaceChildren(...kids.filter(Boolean));
     this.paintRec();
     this.paintPics(line);
-    this.origFor(line).then(() => this.paintPics(line)).catch(() => {
-      if (this.view && this.view.line === line) v.tips.replaceChildren(h('div', '📡 Эх дууг ачаалж чадсангүй — интернэтээ шалгана уу.'));
-    });
+    this.origFor(line).then(() => this.paintPics(line)).catch(() => {});
   },
   paintPics(line) {
     const v = this.view;
     if (!v || v.line !== line) return;
     const m = this.mine[line.key];
     const draw = (A) => {
-      if (!this.view || this.view.line !== line) return;
-      drawCompare(v.canvas, A, m && m.an);
-      const tips = [];
-      if (m && m.busy) tips.push('⏳ Таны бичлэгийг шинжилж байна…');
-      else if (m && m.fail) tips.push('🙈 Энэ утсан дээр бичлэгийн зургийг гаргаж чадсангүй. Хоёр бичлэгээ ээлжлэн сонсоод чихээрээ харьцуулаарай.');
-      else if (m && m.an && A) tips.push(...compareTips(A, m.an));
-      else if (!m) tips.push('Дээд зураг = эх дуу. 🎙️ Бичиж авбал доор нь таны зураг гарна: толгод, цэгийн хэлбэр нь төстэй байвал сайн.');
-      v.tips.replaceChildren(...tips.map(t => h('div', t)));
+      if (this.view && this.view.line === line) drawCompare(v.canvas, A, m && m.an, !m ? '🎙️' : m.busy ? '⏳' : '–');
     };
     const o = this.orig[line.key];
     if (o) o.then(x => draw(x.an), () => draw(null)); else draw(null);
@@ -627,9 +631,13 @@ function viewSpeak(view, key) {
       h('li', '«Ингэж хэлнэ» хэсгээс аль үг яаж өөрчлөгдөхийг хар: ', h('b', 'come and help'), ' → ', h('i', "come 'n help"), ' «камэн хэлп».'),
       h('li', 'Өнгийг нь дагаж чангаар хэл: ', h('span.sw-nuc.sw-strong', 'улбар шар'), ' = хамгийн хүчтэй, ', h('span.sw-strong', 'тод'), ' = хүчтэй, урт, ',
         h('span.sw-weak', 'саарал'), ' = сул, богино, ', h('span.sw-link', '‿'), ' = холбож.'),
-      h('li', 'Хүсвэл 🎙️ бичиж аваад өөрийгөө сонсож, дууны зургаа эхтэй нь харьцуул.'),
+      h('li', '🎙️ Бичиж ав: зогсоомогц таны дуу өөрөө тоглоно.'),
+      h('li', 'Дууны зургаа эхтэй нь харьцуул. Толгод = дууны хүч (өндөр нь өргөлттэй үг), цэг = аялга (дээшилбэл дуу өргөгдөнө).'),
+      h('li', '🗣 Апп-аар шалгуул: ногоон = зөв хэлсэн, улаан = буруу сонсогдсон үг.'),
       h('li', 'Өөрийгөө үнэлээд дараагийн мөр рүү.')),
-    h('p.small.muted', 'ℹ️ Өнгийг үгийн төрлөөр нь ойролцоогоор тавьсан. Эргэлзвэл эх дуундаа итгээрэй.')));
+    h('p.small.muted', 'ℹ️ Өнгийг үгийн төрлөөр нь ойролцоогоор тавьсан. Эргэлзвэл эх дуундаа итгээрэй.'),
+    h('p.small.muted', '🔒 Бичлэг (🎙️) утаснаасаа гарахгүй. Апп-аар шалгуулахад (🗣) дуу тань утасны яриа таних үйлчилгээгээр (Apple / Google) дамжиж текст болно.'),
+    isApple ? h('p.small.muted', '🎙️ Микрофоны зөвшөөрлийг дахин дахин асуугаад байвал: iPhone-ы Тохиргоо → Апп → Safari → Микрофон → «Зөвшөөрөх».') : null));
 
   const last = (State.data.speakLast || '').split('|')[0];
   const wait = h('div.loading', h('div.spinner'), 'Ачаалж байна…');
@@ -640,15 +648,15 @@ function viewSpeak(view, key) {
     const row = (k, label, title, sub) => {
       const s = speakSet(k);
       if (!s || !s.lines.length) return null;
-      const done = s.lines.filter(l => (State.data.speak[l.key] || {}).r).length;
-      return h('button.card.talk-row' + (k === last ? '.cur' : ''), { type: 'button', onclick: () => go('#/speak/' + encodeURIComponent(k)) },
+      const done = s.lines.filter(l => speakDone(State.data.speak[l.key])).length;
+      return h('button.card.talk-row' + (k === last ? '.cur' : ''), { type: 'button', onclick: () => { Speak.unlock(); go('#/speak/' + encodeURIComponent(k)); } },
         h('span.sp-lab', label),
         h('span.talk-t', h('span', title), h('span.sec-mn', sub + ' · ' + s.lines.length + ' мөр')),
         h('span.talk-s', done ? done + '/' + s.lines.length : '▶'));
     };
     if (last && speakSet(last)) {
       const s = speakSet(last);
-      view.append(h('button.btn.btn-primary.btn-block.sp-continue', { type: 'button', onclick: () => go('#/speak/' + encodeURIComponent(last)) },
+      view.append(h('button.btn.btn-primary.btn-block.sp-continue', { type: 'button', onclick: () => { Speak.unlock(); go('#/speak/' + encodeURIComponent(last)); } },
         '▶ Үргэлжлүүлэх: ' + s.title));
     }
     let any = false;
@@ -680,22 +688,22 @@ function viewSpeakSet(view, key) {
     const s = speakSet(key);
     if (!s || !s.lines.length) { view.append(h('div.card', '😕 Энэ хэсэгт дасгал хийх өгүүлбэр алга.')); return; }
     head.append(h('div', h('div.page-kicker', '🎙️ Дуудлага · ' + s.kicker), h('h1.page-title', s.title)));
-    let start = 0;
-    const lp = (State.data.speakLast || '').split('|');
-    if (lp[0] === key) start = Math.min(+lp[1] || 0, s.lines.length - 1);
-    else { const k = s.lines.findIndex(l => !(State.data.speak[l.key] || {}).r); start = k < 0 ? 0 : k; }
+    // go on where this set was left; when every line is done, from the first one
+    const todo = s.lines.findIndex(l => !speakDone(State.data.speak[l.key])), lp = (State.data.speakLast || '').split('|');
+    const left = State.data.speakPos[key] != null ? State.data.speakPos[key] : lp[0] === key ? +lp[1] || 0 : todo;
+    const start = todo < 0 ? 0 : Math.min(left, s.lines.length - 1);
     Speak.set = s; Speak.i = start;
-    State.data.speakLast = key + '|' + start; State.save(true);
     const chips = s.lines.map((l, i) => h('button.chip.sp-chip', { type: 'button', onclick: () => Speak.goLine(i) }, String(i + 1)));
-    const card = h('div.card.sp-card');
-    view.append(h('div.chips.sp-chips', chips), card,
+    const card = h('div.card.sp-card'), nav = h('div.sp-nav');
+    view.append(h('div.chips.sp-chips', chips), card, nav,
       h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go(Speak.back.indexOf('#/talk') === 0 ? Speak.back : s.back) }, s.back.indexOf('#/talks') === 0 ? '🎧 Яриаг сонсох' : '📺 Хэсэг рүү буцах'));
-    Speak.view = { card, chips, line: null };
+    Speak.view = { card, chips, nav, line: null };
     if (s.lines[0].talk) Speak.loadTalk(s.lines[0].talk).catch(() => {});
     Speak.paintLine();
+    Speak.keepPlace();
+    Speak.autoOrig();
     // redraw the picture when the phone turns
     const re = () => { if (Speak.view && Speak.view.line) Speak.paintPics(Speak.view.line); else window.removeEventListener('resize', re); };
     window.addEventListener('resize', re);
-    const on = chips[start]; if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest', inline: 'center' });
   }, () => { wait.textContent = '⚠️ Ачаалж чадсангүй. Интернэтээ шалгана уу.'; });
 }
