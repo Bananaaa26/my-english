@@ -32,7 +32,7 @@ function cupSVG(p, full) {
 /* ---------- home ---------- */
 function viewHome(view) {
   const d = State.day();
-  const n = SRS.todayCount();
+  const n = SRS.todayLeft(), done = SRS.reviewDone(), all = done + n;
   if (!d.goal && d.xp >= GOAL_XP) { d.goal = true; State.save(); }   // XP earned before the goal became XP only
   const p = Math.min(d.xp, GOAL_XP) / GOAL_XP;
 
@@ -44,16 +44,19 @@ function viewHome(view) {
       h('span.hello-edit', '✏️')),
 
     h('button.btn-hero', { type: 'button', onclick: startReview },
-      h('span.hero-main', '▶ Өнөөдрийн давталт'),
-      h('span.hero-count', String(n)),
-      h('span.hero-sub', n ? '≈ 5–10 минут · нэг удаад ' + Math.min(n, SESSION_MAX) : 'Бүгд хийгдсэн 👏 — ∞ горим руу')),
+      h('span.hero-main', n ? '▶ Өнөөдрийн давталт' : 'Өнөөдрийн давталт дууслаа 👏'),
+      h('span.hero-count', n ? done + '/' + all : '✓'),
+      h('span.hero-sub', n ? REVIEW_SCOPE.label + ' холимог · өнөөдөр ' + all + ' үг' + (n > SESSION_MAX ? ' · ' + SESSION_MAX + '-аар' : '')
+        : SRS.available() ? 'Хүсвэл дарж нэмж давтаарай' : 'Маргааш шинээр гарна')),
 
     h('div.card.goal',
       h('div.goal-cup', { html: cupSVG(p, d.goal) }),
       h('div.goal-text',
-        h('div.goal-title', d.goal ? 'Зорилго биеллээ ☕' : 'Өнөөдрийн зорилго'),
-        goalRow('⭐', Math.min(d.xp, GOAL_XP) + ' / ' + GOAL_XP + ' XP', p >= 1),
-        h('div.goal-streak', '🔥 Streak: ' + Game.streak() + ' өдөр'))));
+        h('div.goal-title', 'Өнөөдрийн зорилго: ' + GOAL_XP + ' XP'),
+        goalRow('⭐', d.xp + ' / ' + GOAL_XP + ' XP', p >= 1),
+        h('div.goal-streak', '🔥 Streak: ' + Game.streak() + ' өдөр дараалан'),
+        h('div.small.muted', d.goal ? 'Өнөөдрийн +1 өдөр нэмэгдсэн. Маргааш дахин ' + GOAL_XP + ' XP цуглуулна.'
+          : 'Дахиад ' + (GOAL_XP - d.xp) + ' XP цуглуулбал streak +1 өдөр болно.'))));
   const extras = h('div.home-extras',      // below Friends (the user's order)
     h('button.card.talk-home', { type: 'button', onclick: startEndless },
       h('span.tile-ico', '∞'),
@@ -88,18 +91,18 @@ function viewHome(view) {
     });
   }
 
-  // remind to save a backup file once a week (progress lives only on this phone)
+  // the progress has not reached the server for a week
   const learnedN = SRS.learned().length, since = State.daysSinceBackup();
   if (learnedN >= 20 && since >= 7) {
     view.append(h('button.card.backup-nudge', { type: 'button', onclick: () => go('#/settings') },
-      h('span.tile-ico', '💾'),
-      h('span', h('b', 'Явцаа нөөцлөөрэй'), h('br'),
-        h('span.muted.small', since === Infinity ? 'Нөөц файл хараахан хадгалаагүй байна' : since + ' хоногийн өмнө нөөцөлсөн'))));
+      h('span.tile-ico', '📡'),
+      h('span', h('b', 'Явц серверт хадгалагдаагүй байна'), h('br'),
+        h('span.muted.small', (since === Infinity ? '' : 'Сүүлд ' + since + ' хоногийн өмнө. ') + 'Интернэтээ шалгаад энд дарна уу'))));
   }
 
   const learned = SRS.learned().length;
-  view.append(h('button.btn.btn-ghost.btn-block.rules-link', { type: 'button', onclick: () => go('#/rules') }, 'ℹ️ Оноо, level, ранкийн дүрэм'));
-  view.append(h('p.foot-note', '🗂 Item сан: ' + learned + ' / ' + Content.order.length + ' сурсан · давтах: ' + SRS.due().length));
+  view.append(h('button.btn.btn-ghost.btn-block.rules-link', { type: 'button', onclick: () => go('#/rules') }, 'ℹ️ Дүрэм: давталт, XP, streak, ранк'));
+  view.append(h('p.foot-note', '🗂 Item сан: ' + learned + ' / ' + Content.order.length + ' сурсан'));
 }
 
 function goalRow(ico, text, done) {
@@ -107,7 +110,7 @@ function goalRow(ico, text, done) {
 }
 
 function unitCard(u) {
-  const levels = unitLevels(u).filter(L => !L.locked && L.needs !== 'speak');
+  const levels = unitLevels(u).filter(L => !L.locked);
   const learned = u.itemIds.filter(id => State.data.items[id]).length;
   return h('button.card.unit-card', { type: 'button', onclick: () => go('#/u/' + u.key) },
     h('div.unit-label', u.label),
@@ -136,12 +139,14 @@ function talkOf(u) { const t = Talks.list.find(x => x.unit === u.key); return t 
 function friendsIds(u) { return u.itemIds.filter(id => Content.get(id).kind === 'friends'); }
 
 /* The levels an episode really has, numbered 1, 2, 3 … without gaps (`no` = the number on the screen; `lv` = the fixed key
-   progress is saved under, never renumber it). All five where a talk was written, four without one. */
+   progress is saved under, never renumber it). Four where a talk was written, three without one. */
 function unitLevels(u) {
-  return (LEVELS[u.type] || [])
+  return (LEVELS[u.type] || []).filter(L => !L.practice)
     .filter(L => L.needs === 'hear' ? hasHear(u) : L.needs === 'talk' ? !!talkOf(u) : true)
     .map((L, i) => Object.assign({}, L, { no: i + 1 }));
 }
+// 🎙️ Хэлэх and ✍️ Бичих: no number, under their own title (the user's request, 2026-12-30)
+function unitPractice(u) { return (LEVELS[u.type] || []).filter(L => L.practice); }
 function levelNo(u, lv) { const L = unitLevels(u).find(x => x.lv === lv); return L ? L.no : lv; }
 
 // what opens by itself after a level: Lv1 and Lv2 (in any order) → Lv3 → Lv4 → …
@@ -162,7 +167,7 @@ function openLevel(u, L) {
 }
 
 /* A lesson left half-way: State.data.runs[key], or the old 12-phrase half of a 27-phrase lesson made into the same shape. */
-const LESSON_MODE = { 1: 'meaning', 3: 'cloze' };
+const LESSON_MODE = { 1: 'meaning', 3: 'cloze', 7: 'write' };
 function levelRun(u, lv) {
   const key = u.key + ':' + lv, run = State.data.runs[key];
   if (run) return run;
@@ -310,7 +315,8 @@ const LEVELS = {
     { lv: 3, name: 'Контекст', desc: 'Ангид гарсан өгүүлбэрт хоосон зай нөхөх', ico: '🎬' },
     { lv: 4, name: 'Сонсож ойлгох', desc: 'Ангийн жинхэнэ мөрийг сонсоод үгсээр бүрдүүлэх → яг яаж сонсогддогийг мэдэх', ico: '🎧', needs: 'hear' },
     { lv: 5, name: 'Замын яриа', desc: 'Энэ ангийн хэллэгээр зохиосон яриа: сонсох → асуулт → давтах', ico: '🚶', needs: 'talk' },
-    { lv: 6, name: 'Хэлэх', desc: 'Эх дууг сонсоод дагаж хэлэх, өөрийгөө бичиж сонсох', ico: '🎙️', needs: 'speak' }
+    { lv: 6, name: 'Хэлэх', desc: 'Эх дууг сонсоод дагаж хэлэх, өөрийгөө бичиж сонсох', ico: '🎙️', needs: 'speak', practice: true, cls: 'say' },
+    { lv: 7, name: 'Бичих', desc: 'Монгол утгыг нь хараад үгийг англиар өөрөө бичих', ico: '✍️', practice: true, cls: 'write' }
   ],
   gali: [
     { lv: 1, name: 'Нэр томьёо', desc: 'Нэр томьёоны утгыг сонгох', ico: '🔤' },
@@ -341,16 +347,19 @@ function viewUnit(view, key) {
         d.source ? h('div.page-sub.small', '📄 ' + d.source) : null)),
     h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => go('#/list/' + key) }, '📖 Жагсаалтыг харах'));
 
-  unitLevels(u).forEach(L => {
+  const levelCard = L => {
     const rec = levelRec(u, L.lv);
-    view.append(h('button.card.level-card' + (L.locked ? '.locked' : '') + (rec.done ? '.done' : ''), { type: 'button', onclick: () => openLevel(u, L) },
+    return h('button.card.level-card' + (L.cls ? '.p-' + L.cls : '') + (L.locked ? '.locked' : '') + (rec.done ? '.done' : ''), { type: 'button', onclick: () => openLevel(u, L) },
       h('div.level-ico', L.ico),
-      h('div.level-body', h('div.level-name', 'Lv' + L.no + ' · ' + L.name), h('div.level-desc', L.desc),
+      h('div.level-body', h('div.level-name', (L.no ? 'Lv' + L.no + ' · ' : '') + L.name), h('div.level-desc', L.desc),
         L.locked ? null : progressRow(levelProgress(u, L.lv))),
-      h('div.level-state', L.locked ? '🔒' : rec.done ? '✓' : '▶')));
-  });
+      h('div.level-state', L.locked ? '🔒' : rec.done ? '✓' : '▶'));
+  };
+  unitLevels(u).forEach(L => view.append(levelCard(L)));
   if (u.type === 'friends' && !talkOf(u)) view.append(h('p.muted.small', '🚶 Энэ ангийн «Замын яриа»-г хараахан зохиогоогүй байна.'));
   if (hasHear(u)) view.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/sounds') }, '👂 Ярианы 10 дууны дүрэм'));
+  const practice = unitPractice(u);
+  if (practice.length) view.append(h('h2.sec', '💪 Өөрөө хэлж, бичиж үзэх'), ...practice.map(levelCard));
   if (u.type !== 'friends') {
     view.append(h('button.card.level-card', { type: 'button', onclick: () => { Speak.unlock(); Speak.back = '#/u/' + key; go('#/speak/' + encodeURIComponent('u:' + key)); } },
       h('div.level-ico', '🎙️'),
@@ -363,9 +372,7 @@ function viewUnit(view, key) {
     view.append(h('div.card.fav',
       h('div.q-label', '⭐ Хамгийн таалагдсан хэллэг'),
       fav ? h('div.fav-phrase', fav.phrase) : h('div.muted', 'Одоогоор сонгоогүй'),
-      h('button.btn.btn-ghost', { type: 'button', onclick: () => favPicker(view, key) }, fav ? 'Солих' : 'Сонгох')),
-      h('button.card.level-card.locked', { type: 'button', onclick: () => toast('🔒 📺 Үзэх горим Үе шат 2-д нэмэгдэнэ') },
-        h('div.level-ico', '📺'), h('div.level-body', h('div.level-name', 'Үзэх горим'), h('div.level-desc', 'Эхнэртэйгээ үзэхэд: хэллэг сонссон бол +1')), h('div.level-state', '🔒')));
+      h('button.btn.btn-ghost', { type: 'button', onclick: () => favPicker(view, key) }, fav ? 'Солих' : 'Сонгох')));
   }
 }
 
@@ -392,7 +399,7 @@ function startLesson(key, lv, fresh) {
     const mode = LESSON_MODE[lv];
     queue = lv === 4 ? shuffle(ofKind('hear')).map(id => ({ id, mode: 'dictate' }))
       : shuffle(friendsIds(u)).map(id => ({ id, mode }));
-    title = u.label + ' Lv' + levelNo(u, lv);
+    title = u.label + (mode === 'write' ? ' ✍️ Бичих' : ' Lv' + levelNo(u, lv));
   } else if (u.type === 'gali') {
     if (lv === 1) queue = shuffle(ofKind('gali_term')).map(id => ({ id, mode: 'meaning' }));
     if (lv === 2) queue = shuffle(ofKind('gali_pattern')).map(id => ({ id, mode: 'cloze' }));
@@ -416,7 +423,7 @@ function startLesson(key, lv, fresh) {
   if (run && run.n !== new Set(queue.map(x => x.id)).size) run = null;      // the content of the lesson has changed
   if (run) queue = run.q.filter(x => Content.get(x[0])).map(([id, mode]) => ({ id, mode }));
   if (!run) delete State.data.runs[key + ':' + lv];
-  Session.start({ title, type: 'lesson', queue, run, fresh: () => startLesson(key, lv, true), lessonKey: key + ':' + lv, noRetry, next: () => nextLevel(u, lv), unit: u, back: '#/u/' + key, again: () => startLesson(key, lv) });
+  Session.start({ title, type: 'lesson', queue, run, fresh: () => startLesson(key, lv, true), lessonKey: key + ':' + lv, noRetry, next: () => nextLevel(u, lv), unit: u, lv, back: '#/u/' + key, again: () => startLesson(key, lv) });
 }
 
 /* ---------- list ---------- */
@@ -518,13 +525,20 @@ function viewProfile(view, first) {
 
 /* ---------- rules: how XP, levels, goal, streak and the ranking work (#/rules) ---------- */
 function viewRules(view) {
-  const L = Game.levelInfo(State.data.xp);
+  const L = Game.levelInfo(State.data.xp), s = State.data.settings;
   const row = (a, b) => h('tr', h('td', a), h('td', b));
   const lv = LEVEL_XP.map((x, i) => h('tr' + (L.level === i + 1 ? '.on' : ''),
     h('td', 'Lv' + (i + 1)), h('td', TITLES[i]), h('td', x.toLocaleString('en-US').replace(/,/g, ' ') + ' XP')));
   view.append(
     h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => history.length > 1 ? history.back() : go('#/') }, '‹'),
-      h('h1.page-title', 'ℹ️ Оноо ба ранкийн дүрэм')),
+      h('h1.page-title', 'ℹ️ Дүрэм')),
+
+    h('h2.sec', '🔁 Өнөөдрийн давталт'),
+    h('div.card.rules',
+      h('p', 'Өдөрт ', h('b', s.reviewMax + ' үг'), ', ' + SESSION_MAX + '-аар хуваагаад. Одоогоор зөвхөн ', h('b', REVIEW_SCOPE.label), ' ангиудаас холиод, санамсаргүй дарааллаар.'),
+      h('p', 'Эхлээд давтах өдөр нь болсон үгс, зай үлдвэл шинэ үг (өдөрт ихдээ ' + s.newPerDay + ').'),
+      h('p', 'Зөв хариулсан үг улам хол зайтай эргэж ирнэ: ' + INTERVALS.join(' → ') + ' хоног. Буруу бол маргааш дахин.'),
+      h('p.muted.small', 'Амжаагүй үг алга болохгүй, дараагийн өдрүүдэд ээлжлэн гарна. Өдрийн тоог Тохиргоонд өөрчилнө.')),
 
     h('h2.sec', '⭐ XP яаж авах вэ'),
     h('div.card.rules',
@@ -539,8 +553,11 @@ function viewRules(view) {
 
     h('h2.sec', '☕ Өдрийн зорилго ба 🔥 streak'),
     h('div.card.rules',
-      h('p', 'Өдрийн зорилго = ', h('b', GOAL_XP + ' XP'), '. Биелбэл аяга дүүрнэ.'),
-      h('p', '🔥 Streak = зорилгоо дараалан биелүүлсэн өдрийн тоо. Нэг өдөр алгасвал 0-ээс эхэлнэ.')),
+      h('p', 'Зорилго = нэг өдөрт ', h('b', GOAL_XP + ' XP'), ' цуглуулах (ойролцоогоор 5 зөв хариулт). Хичээл, давталт, 🎧, 🎙️, ✍️ — бүгдийн XP тоологдоно.'),
+      h('p', 'Биелмэгц аяга дүүрч, ', h('b', '🔥 streak +1 өдөр'), ' болно. Өдөрт нэг л удаа нэмэгдэнэ.'),
+      h('p', 'Streak = зорилгоо ', h('b', 'дараалан'), ' биелүүлсэн өдрийн тоо. Жишээ: Даваа, Мягмар, Лхагвад ' + GOAL_XP + ' XP → 🔥 3.'),
+      h('p', 'Нэг өдөр ' + GOAL_XP + ' XP хүрээгүй бол streak 0 болж, дахин эхэлнэ. Өдөр шөнийн 00:00-д солигдоно.'),
+      h('p.muted.small', 'Өнөөдрийн давталтыг заавал бүгдийг хийх албагүй: streak зөвхөн XP-ээс хамаарна.')),
 
     h('h2.sec', '🏆 Ранк'),
     h('div.card.rules',
@@ -550,39 +567,28 @@ function viewRules(view) {
       h('p.muted.small', 'Нэг нэрээр нэг л хүн бүртгүүлнэ. Ижил нэр байвал илүү оноотой нь үлдэнэ.'),
       h('p.muted.small', '🔒 Ранк руу зөвхөн нэр, дүрс, XP, level, streak, мөн ижил нэрийг ялгах нууц дугаар очно. Бусад явц тань нууц кодтой нөөц болж хадгалагдах бөгөөд кодгүй хүн харж чадахгүй. ' +
         'Ранкаас гарах: Тохиргоо → «🏆 Ранкад оролцох»-ыг унтраах.'),
-      h('p.muted.small', '⚠️ Нэг утсан дээр Safari болон нүүр дэлгэцийн апп тусдаа тоологдоно — нэг л газраас ороорой.')));
+      h('p.muted.small', '⚠️ Safari болон нүүр дэлгэцийн апп хоёрын явц ижил нууц кодтой үед л нэгдэнэ. Аль болох нэг л газраас ороорой.')));
 }
 
-/* ---------- server backup card (Settings) ---------- */
-function cloudCard() {
-  const c = State.data.cloud;
-  const card = h('div.card.set.cloud-card');
-  const when = c.at ? new Date(c.at) : null;
-  const pad = n => (n < 10 ? '0' : '') + n;
-  const whenText = when ? dateKey(when) + ' ' + pad(when.getHours()) + ':' + pad(when.getMinutes()) : '';
-  const st = Cloud.status === 'denied' ? '⚠️ Сервер бэлэн биш байна (Firebase дүрэм нэмэгдээгүй)'
-    : Cloud.status === 'offline' ? '📡 Интернэтгүй — холбогдохоор автоматаар хадгална'
-    : c.at ? '✅ Сүүлд хадгалсан: ' + whenText : '⏳ Удахгүй анх удаа хадгална';
-  card.append(
-    h('p.muted', 'Таны явц хариулт бүрийн дараа серверт автоматаар хадгалагдана. Утсаа солих эсвэл апп устах үед доорх кодоор бүгдийг буцааж авна.'),
-    h('p.small', st));
-  if (Cloud.valid(c.code)) {
-    card.append(
-      h('div.q-label', '🔑 Таны сэргээх код'),
-      h('div.code-box', c.code),
-      h('p.small.muted', 'Кодоо screenshot хийх эсвэл тэмдэглэж аваарай. Кодгүй хүн таны явцыг харж чадахгүй. Кодоо бусдад бүү өгөөрэй.'),
-      h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => copyText(c.code).then(ok => toast(ok ? '📋 Код хуулагдлаа' : c.code)) }, '📋 Кодыг хуулах'));
-  }
-  card.append(
-    h('button.btn.btn-primary.btn-block', {
-      type: 'button', onclick: (e) => {
-        e.currentTarget.disabled = true;
-        Cloud.push().then(ok => { toast(ok ? '☁️ Хадгалагдлаа' : Cloud.status === 'denied' ? '⚠️ Сервер бэлэн биш' : '📡 Хадгалж чадсангүй'); go('#/settings'); },
-          () => { toast('📡 Хадгалж чадсангүй — интернэтээ шалгана уу'); go('#/settings'); });
-      }
-    }, '☁️ Одоо хадгалах'),
-    h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => restoreFromCode(false).then(ok => { if (ok) go('#/'); }) }, '🔑 Өөр утасны кодоор сэргээх'));
-  return card;
+/* ---------- secret code card (Settings): the only thing the user needs to keep; everything else is on the server ---------- */
+function codeCard() {
+  const c = State.data.cloud, pad = pad2;
+  const st = h('p.small'), box = h('div');
+  const paint = () => {
+    const w = c.at ? new Date(c.at) : null;
+    st.textContent = Cloud.status === 'denied' ? '⚠️ Сервер хүлээж авсангүй'
+      : Cloud.status === 'offline' || Cloud.status === 'error' ? '📡 Сервертэй холбогдсонгүй. Интернэт ормогц өөрөө хадгална'
+      : w ? '✅ Серверт хадгалсан: ' + dateKey(w) + ' ' + pad(w.getHours()) + ':' + pad(w.getMinutes()) : '⏳ Хадгалж байна…';
+    if (Cloud.valid(c.code)) box.replaceChildren(h('div.code-box', c.code),
+      h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => copyText(c.code).then(ok => toast(ok ? '📋 Код хуулагдлаа' : c.code)) }, '📋 Кодоо хуулах'));
+  };
+  paint();
+  if (Cloud.dirty || !c.at) Cloud.push().catch(() => {}).then(paint);     // opening this page = save now
+  return h('div.card.set.cloud-card',
+    h('p.muted', 'Явц тань серверт өөрөө хадгалагдана. Утсаа солих, эсвэл апп-аа дахин суулгах үед энэ кодоор үргэлжлүүлнэ.'),
+    box, st,
+    h('p.small.muted', 'Кодоо тэмдэглэж аваад бусдад бүү өгөөрэй.'),
+    h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => restoreFromCode(false).then(ok => { if (ok) go('#/'); }) }, '🔑 Надад код байгаа'));
 }
 
 /* ---------- settings ---------- */
@@ -591,19 +597,12 @@ function viewSettings(view) {
   const seg = (name, val, opts) => h('div.seg', opts.map(([v, l]) => h('button' + (val === v ? '.on' : ''), {
     type: 'button', onclick: () => { s[name] = v; State.save(); applyTheme(); go('#/settings'); }
   }, l)));
-  const exportTa = h('textarea.text-in.mono', { rows: 4, readonly: true });
-  exportTa.value = State.exportText();
-  const importTa = h('textarea.text-in.mono', { rows: 4, placeholder: 'Нөгөө төхөөрөмжөөс хуулсан JSON-оо энд буулга…' });
-  const fileIn = h('input', { type: 'file', accept: '.json,application/json', style: 'display:none' });
-  fileIn.addEventListener('change', () => {
-    const f = fileIn.files && fileIn.files[0];
-    if (!f) return;
-    f.text().then(text => {
-      if (!confirm('Энэ төхөөрөмжийн одоогийн явцыг «' + f.name + '» файлаар солих уу?')) return;
-      try { State.importText(text); applyTheme(); toast('✅ Сэргээгдлээ'); go('#/'); }
-      catch (e) { alert('Алдаа: ' + e.message); }
-    });
-  });
+  const stepper = (name, step, min, max) => {
+    const set = v => { s[name] = Math.min(max, Math.max(min, v)); State.save(); go('#/settings'); };
+    return h('div.stepper',
+      h('button.btn-icon', { type: 'button', 'aria-label': 'Багасгах', onclick: () => set(s[name] - step) }, '−'), h('b', String(s[name])),
+      h('button.btn-icon', { type: 'button', 'aria-label': 'Нэмэх', onclick: () => set(s[name] + step) }, '+'));
+  };
 
   view.append(
     h('div.page-head', h('button.btn-icon', { type: 'button', 'aria-label': 'Буцах', onclick: () => go('#/') }, '‹'), h('h1.page-title', '⚙️ Тохиргоо')),
@@ -620,50 +619,14 @@ function viewSettings(view) {
           go('#/settings');
         } }, h('span'))),
       h('div.set-row', h('span', 'Өнгө'), seg('theme', s.theme, [['auto', 'Авто'], ['light', '☀️'], ['dark', '🌙']])),
-      h('div.set-row', h('span', 'Шинэ item / өдөр'),
-        h('div.stepper',
-          h('button.btn-icon', { type: 'button', onclick: () => { s.newPerDay = Math.max(0, s.newPerDay - 5); State.save(); go('#/settings'); } }, '−'),
-          h('b', String(s.newPerDay)),
-          h('button.btn-icon', { type: 'button', onclick: () => { s.newPerDay = Math.min(50, s.newPerDay + 5); State.save(); go('#/settings'); } }, '+'))),
+      h('div.set-row', h('span', '🔁 Өдөрт давтах үг'), stepper('reviewMax', SESSION_MAX, SESSION_MAX, 90)),
+      h('div.set-row', h('span', 'Үүнээс шинэ үг (ихдээ)'), stepper('newPerDay', 5, 0, 50)),
       h('div.set-row', h('span', '🔊 Англиар автоматаар уншуулах'),
         h('button.toggle' + (s.autoplay !== false ? '.on' : ''), { type: 'button', 'aria-pressed': String(s.autoplay !== false), onclick: () => { s.autoplay = s.autoplay === false; State.save(); go('#/settings'); } }, h('span'))),
       h('div.set-row', h('span', 'Дуу (зөв/буруу)'),
         h('button.toggle' + (s.sound ? '.on' : ''), { type: 'button', 'aria-pressed': String(!!s.sound), onclick: () => { s.sound = !s.sound; State.save(); if (s.sound) Sfx.play('ok'); go('#/settings'); } }, h('span')))),
 
-    h('h2.sec', '☁️ Автомат нөөц (сервер)'),
-    cloudCard(),
-
-    h('h2.sec', '💾 Нөөц файл (нэмэлт)'),
-    h('div.card.set',
-      h('p.muted', 'Серверийн нөөцөөс гадна явцаа файл болгож хадгалж болно (iPhone: «Save to Files» эсвэл Google Drive).'),
-      h('p.small', State.data.backupAt ? '✅ Сүүлийн нөөц файл: ' + State.data.backupAt : 'Нөөц файл хадгалаагүй'),
-      h('button.btn.btn-primary.btn-block', {
-        type: 'button', onclick: () => State.backupFile().then(ok => { if (ok) { toast('💾 Нөөц хадгалагдлаа'); go('#/settings'); } })
-      }, '💾 Нөөц файл хадгалах'),
-      fileIn,
-      h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => fileIn.click() }, '📂 Нөөц файлаас сэргээх')),
-
-    h('h2.sec', '🔄 Явц экспорт / импорт (хуулах)'),
-    h('div.card.set',
-      h('p.muted', '1) Энэ төхөөрөмж дээр «Хуулах» дар. 2) Нөгөө төхөөрөмж дээр доорх талбарт буулгаад «Импортлох» дар.'),
-      exportTa,
-      h('button.btn.btn-primary.btn-block', {
-        type: 'button', onclick: () => copyText(exportTa.value).then(ok => {
-          if (ok) toast('📋 Хуулагдлаа'); else { exportTa.focus(); exportTa.select(); toast('Сонгогдлоо — «Copy» дарна уу'); }
-        })
-      }, '📋 Хуулах'),
-      importTa,
-      h('button.btn.btn-secondary.btn-block', {
-        type: 'button', onclick: () => {
-          if (!importTa.value.trim()) return importTa.focus();
-          if (!confirm('Энэ төхөөрөмжийн одоогийн явцыг импортоор солих уу?')) return;
-          try { State.importText(importTa.value.trim()); applyTheme(); toast('✅ Импортлогдлоо'); go('#/'); }
-          catch (e) { alert('Алдаа: ' + e.message); }
-        }
-      }, '⬇️ Импортлох')),
-
-    h('h2.sec', 'Бусад'),
-    h('div.card.set',
-      h('p.muted', 'Item сан: ' + SRS.learned().length + ' сурсан · нийт контент ' + Content.order.length + ' · XP ' + State.data.xp),
-      h('p.muted.small', 'Friends & Fun · v' + APP_VERSION)));
+    h('h2.sec', '🔑 Нууц код'),
+    codeCard(),
+    h('p.foot-note', 'Friends & Fun · v' + APP_VERSION));
 }

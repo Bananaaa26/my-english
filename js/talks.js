@@ -315,10 +315,11 @@ function talkPlayer(t) {
 
   // as a level of the episode: once heard to the end, the next level opens (or its button stands here)
   const nextBox = h('div.talk-next'), u = Content.unit(t.unit);
-  const showNext = () => { const nx = Talks.only && nextLevel(u, 5); if (nx) nextBox.replaceChildren(nextLevelButton(u, nx, nextBox)); };
+  const showNext = () => { const nx = Talks.only && nextLevel(u, 5); if (nx) nextBox.replaceChildren(nextLevelButton(u, nx, nextBox)); else if (Talks.only) nextBox.replaceChildren(...practiceButtons(u)); };
   if (Talks.only && r && r.n) {
     const nx = nextLevel(u, 5);
     if (nx) nextBox.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => openLevel(u, nx) }, '▶ Lv' + nx.no + ' · ' + nx.ico + ' ' + nx.name));
+    else nextBox.append(...practiceButtons(u));
   }
 
   Talks.view = { id: t.id, bar, time, playBtn, parts, lines, box, lineNow: null, done: showNext };

@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.13.1';
+const APP_VERSION = '1.14.0';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -93,7 +93,7 @@ async function init() {
     else if (!Session.cur && !Speak.view) route();        // (the 🎙️ page stays as it is)
   });
   Rank.schedule(1500);
-  if (State.data.profile.name) Cloud.schedule(6000);    // one fresh server copy per app open
+  if (State.data.profile.name) Cloud.schedule(2000);    // at each opening: take over what another copy saved, then save
 }
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {

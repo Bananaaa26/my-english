@@ -2,6 +2,7 @@
    Each phone gets a secret recovery code (e.g. K7QM-4TZP-9WXA). The whole progress is stored as one JSON string at
    /backups/<sha256 of the code>; nobody can list /backups, so only someone who knows the code can read it.
    A new phone (or a reinstalled app) types the code and gets everything back.
+   Copies with the same code share one record: sync() first takes over what another copy saved, so they never overwrite each other.
    DB rule needed:  "backups": { "$id": { ".read": "auth != null", ".write": "auth != null", ".validate": ... } } */
 'use strict';
 
@@ -44,6 +45,24 @@ const Cloud = {
     this._timer = setTimeout(() => this.push().catch(() => {}), wait);
   },
 
+  /* Has another copy with this code saved since our last contact? (cloud.at = the `t` of the record we wrote or read last.)
+     Then add its progress to ours. */
+  async sync(url) {
+    const c = State.data.cloud, get = async u => {
+      const res = await fetch(u, { cache: 'no-store' });
+      if (!res.ok) throw new Error(res.status === 401 || res.status === 403 ? 'denied' : 'net');
+      return res.json();
+    };
+    const t = await get(url.replace('.json?', '/t.json?'));
+    if (!t || t === c.at) return;
+    const rec = await get(url);
+    if (!rec || !rec.d) return;
+    State.mergeFrom(JSON.parse(rec.d).data);
+    c.at = rec.t;
+    // show the new numbers, unless the user is in the middle of something
+    if (/^(#\/?|#\/u\/.+)?$/.test(location.hash) && !document.querySelector('.sheet, .celebrate')) route();
+  },
+
   async push() {
     if (!this.usable()) return false;
     if (!navigator.onLine) { this.status = 'offline'; return false; }
@@ -52,17 +71,19 @@ const Cloud = {
     try {
       const c = State.data.cloud;
       if (!this.valid(c.code)) { c.code = this.newCode(); State.save(true); }
+      const url = await this.url(c.code), t = Date.now();
+      if (!document.hidden) await this.sync(url);        // (no time for it while the app is closing; the next sync joins both)
       this.dirty = false;
-      const body = JSON.stringify({ d: State.exportText(), t: Date.now(), v: APP_VERSION });
-      const res = await fetch(await this.url(c.code), { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body });
+      const body = JSON.stringify({ d: State.exportText(), t, v: APP_VERSION });
+      const res = await fetch(url, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body });
       if (res.status === 401 || res.status === 403) { this.status = 'denied'; this.dirty = true; return false; }
       if (!res.ok) throw new Error('backup ' + res.status);
-      c.at = Date.now();
+      c.at = t;
       State.save(true);
       this.status = 'ok';
       return true;
     } catch (e) {
-      this.status = navigator.onLine ? 'error' : 'offline';
+      this.status = !navigator.onLine ? 'offline' : e && e.message === 'denied' ? 'denied' : 'error';
       this.dirty = true;
       throw e;
     } finally {

@@ -4,6 +4,10 @@
 const INTERVALS = [1, 3, 7, 14, 30, 60];   // days
 const SESSION_MAX = 15;                     // questions per daily-review round (5–10 min)
 
+/* The daily review asks only about these episodes for now (the user's request, 2026-12-30). Everything else keeps its
+   dates and waits; widen the range to bring it back. ∞ still uses everything learned. */
+const REVIEW_SCOPE = { season: 3, from: 16, to: 25, label: 'S03E16–E25' };
+
 const MODES = {
   friends: ['meaning', 'listen', 'cloze', 'reverse', 'write'],
   gali_term: ['meaning', 'listen', 'reverse', 'cloze'],
@@ -41,37 +45,32 @@ const SRS = {
     r.last = t;
   },
 
-  due() {
-    const t = today(), out = [];
-    for (const id in State.data.items) {
-      const r = State.data.items[id];
-      if (r.due <= t && Content.get(id)) out.push(id);
-    }
-    return out.sort((a, b) => State.data.items[a].due < State.data.items[b].due ? -1 : 1);
+  reviewUnits() {
+    const S = REVIEW_SCOPE;
+    return Content.units.filter(u => u.type === 'friends' && u.data.season === S.season && u.data.episode >= S.from && u.data.episode <= S.to);
   },
 
-  // New items come only from units the user has opened (most recent first), alternating
-  // between them so Friends and Galí both move forward. Nothing opened yet → the first unit of each source.
+  // learned words of the review episodes whose day has come
+  due() {
+    const t = today(), keys = new Set(this.reviewUnits().map(u => u.key));
+    return this.learned().filter(id => State.data.items[id].due <= t && keys.has(Content.get(id).unit));
+  },
+
+  // Words not learned yet, in random order: from the review episodes already opened, then from the other ones.
   newPool() {
-    const op = State.data.opened || {};
-    let units = Content.units.filter(u => op[u.key]).sort((a, b) => op[b.key] - op[a.key]);
-    if (!units.length) units = ['friends', 'gali'].map(t => Content.units.find(u => u.type === t)).filter(Boolean);
-    const lists = units.map(u => u.itemIds.filter(id =>
-      !State.data.items[id] && AUTO_NEW_KINDS.indexOf(Content.get(id).kind) >= 0));
-    const out = [];
-    let more = true;
-    for (let i = 0; more; i++) {
-      more = false;
-      lists.forEach(l => { if (i < l.length) { out.push(l[i]); more = true; } });
-    }
-    return out;
+    const op = State.data.opened || {}, units = this.reviewUnits();
+    const fresh = list => shuffle([].concat.apply([], list.map(u => u.itemIds.filter(id =>
+      !State.data.items[id] && AUTO_NEW_KINDS.indexOf(Content.get(id).kind) >= 0))));
+    return fresh(units.filter(u => op[u.key])).concat(fresh(units.filter(u => !op[u.key])));
   },
 
   newLeftToday() { return Math.max(0, State.data.settings.newPerDay - State.day().newN); },
 
-  todayCount() {
-    return this.due().length + Math.min(this.newLeftToday(), this.newPool().length);
-  },
+  /* The daily review = at most settings.reviewMax words a day: first the due ones, then new ones if there is room.
+     Without a limit every skipped day piled up (the home screen once said 132). */
+  reviewDone() { return State.day().rev || 0; },
+  available() { return this.due().length + Math.min(this.newLeftToday(), this.newPool().length); },
+  todayLeft() { return Math.max(0, Math.min(State.data.settings.reviewMax - this.reviewDone(), this.available())); },
 
   // Next exercise type for an item (rotates so each item is asked in different ways).
   nextMode(id) {
@@ -124,7 +123,7 @@ const Game = {
     const d = State.day();
     if (!d.goal && d.xp >= GOAL_XP) {
       d.goal = true;
-      setTimeout(() => { Sfx.play('done'); celebrate('Өнөөдрийн зорилго биеллээ!', '☕ Аяга дүүрлээ · 🔥 ' + this.streak() + ' өдөр', '☕'); }, 600);
+      setTimeout(() => { Sfx.play('done'); celebrate('Өнөөдрийн ' + GOAL_XP + ' XP цугларлаа!', '🔥 Streak +1 → ' + this.streak() + ' өдөр дараалан', '☕'); }, 600);
     }
   },
 

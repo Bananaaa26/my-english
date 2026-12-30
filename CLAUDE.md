@@ -45,12 +45,15 @@ js/rank.js     leaderboard #/rank: Firebase Realtime DB via REST (no SDK), anony
 js/cloud.js    automatic server backup: whole progress as one JSON string at /backups/<sha256("fge-backup:"+code)> in the
                same Firebase DB; secret 12-char recovery code in State.data.cloud.code (Settings shows it; welcome screen and
                Settings can restore from a code). State.save() → Cloud.schedule() (15 s debounce), flush on app hide.
-               DB rules: firebase-rules.json (paste into Firebase console → Realtime Database → Rules).
+               DB rules: firebase-rules.json (paste into Firebase console → Realtime Database → Rules; live, checked 2026-12-30).
+               v1.14.0: the server is the only backup (no files, no export/import on the user's request; Settings shows only the secret
+               code). Copies with one code share the record: push() first calls sync() → State.mergeFrom() when another copy wrote
+               since our last contact (`cloud.at` = `t` of the record last written/read), so they do not overwrite each other.
 js/talks.js    🎧 "Замын яриа" #/talks, #/talks/<id> (from home: everything) and #/talk/<id> (a level of its episode, `Talks.only`: only this
                talk, its questions and its people; no list, no ⏮⏭/auto-next; the next level opens when it ends): player for the dialogue MP3s (one <audio>, Media Session = earphone /
                lock-screen buttons, auto-next, 0.8×/1×), line highlight from marks, hidden transcript + mn, questions, self-rating.
                A talk opens when its episode was opened or has a learned item. +5 XP once per talk per day when played to the end.
-js/speak.js    🎙️ "Дуудлага" = the last level of a Friends episode, «Хэлэх», #/speak, #/speak/<set key>.
+js/speak.js    🎙️ "Дуудлага" = «Хэлэх» of a Friends episode (not a level since v1.14.0), #/speak, #/speak/<set key>.
                Sets: u:<unit key> (Friends: listening lines + quotes; Galí: layered, pattern examples, term quotes; lecture: card keys,
                examples; only lines with a clip) and t:<talk id> (lines cut from the talk MP3 by its 'a' marks → WAV blobs).
                Per line: text coloured by stress (stressNodes), «Ингэж хэлнэ» = sayTricks: which words change and how to read them in Mongolian letters, ▶ original (0.75×/1×), 🎙️ MediaRecorder (mic freed after each take; mp4 first on Apple), ▶ own
@@ -128,9 +131,11 @@ That hand-written form is Season 1 only. S03, S05–S06 lists (v1.12.0) come fro
 an episode, so S05E19–S06E24 have 27: items 01–12 are the original phrases, 13–27 are words that help to follow the plot (useful
 single words are welcome, not only idioms). Use 27 for new episodes too. All 27 are ONE lesson (the user did not want parts 1/2,
 v1.10.0). Lesson key `<unit>:<lv>`, `n` = items asked; old `:p2` keys and 12-item scores are still read by `levelRec` in views.js.
-Friends levels (v1.12.0): 1 meaning · 2 context · 3 listening (word tiles) · 4 🚶 talk · 5 🎙️ say it. The user wants FIVE levels; only an episode
-without a written talk has four (S05E01–E18, S06). The number shown is the position among the levels it really has (`unitLevels`).
-The key in `lessons` (`lv` in LEVELS: 1, 3, 4, 5, 6; 2 = removed "hear → choose") is fixed: never renumber it, progress hangs on it.
+Friends levels (v1.14.0): 1 meaning · 2 context · 3 listening (word tiles) · 4 🚶 talk; an episode without a written talk has three
+(S05E01–E18, S06). Below them, under «💪 Өөрөө хэлж, бичиж үзэх» and in their own colours, NOT levels: 🎙️ Хэлэх (lv 6) and ✍️ Бичих (lv 7:
+Mongolian meaning + sentence with a gap → type the phrase, Q.write) = `practice: true` in LEVELS, `unitPractice`, `practiceButtons`.
+They never open by themselves. 📺 watch mode was removed from the page (the user may ask for it later). The number shown is the position among the levels it really has (`unitLevels`).
+The key in `lessons` (`lv` in LEVELS: 1, 3, 4, 5, 6, 7; 2 = removed "hear → choose") is fixed: never renumber it, progress hangs on it.
 `nextLevel`: after Lv1 and Lv2 the third opens by itself, after the third the fourth, … (4 s countdown + «Энд үлдэх»; only a button when that
 level is already done). Nothing is locked: every level can also be opened by hand.
 `in_quote` must occur in `quote` (case-insensitive). `covers` (optional) = later episode codes
@@ -192,13 +197,18 @@ Selection rules:
 - Validate JSON (`python -m json.tool file`) and check `in_quote`/`blank` occur in their sentence.
 
 ## Progress state (localStorage "fge_v1")
-`{settings:{theme,newPerDay,sound,rank,autoplay,talkRate,speakRate}, cloud:{code,at}, talks, talkLast, speak:{lineKey:{r,best,n,day}}, speakPos:{set:i}, speakLast:'<set>|<i>', runs:{"<unit>:<lv>":{i,q,bad,asked,ok,n,xp,max}}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal}}, lessons:{"<unit>:<lv>":{best,done,date,n}}, fav, layered, couple, listenLevel, writings}`.
+`{settings:{theme,reviewMax,newPerDay,sound,rank,autoplay,talkRate,speakRate}, cloud:{code,at}, talks, talkLast, speak:{lineKey:{r,best,n,day}}, speakPos:{set:i}, speakLast:'<set>|<i>', runs:{"<unit>:<lv>":{i,q,bad,asked,ok,n,xp,max}}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal,rev}}, lessons:{"<unit>:<lv>":{best,done,date,n}}, fav, layered, couple, listenLevel, writings}`.
 Add new fields with defaults in `defaultState()` — `State.merge` fills them for old saves. Never rename item ids.
 Adding content never deletes progress (it is keyed by item id). Safety: `fge_v1_prev` = copy from the first save of
-each day, used if the main save is unreadable; `navigator.storage.persist()`; Settings → "💾 Нөөц файл хадгалах"
-(share sheet / download, sets `backupAt`) and "📂 Нөөц файлаас сэргээх"; automatic server backup with a recovery code (cloud.js);
-home shows a nudge after 7 days without any backup. There is no "delete all progress" button (removed on the user's request).
-Progress is per origin: if the GitHub username (URL) changes, the user must save a backup file first and restore it on the new URL.
+each day, used if the main save is unreadable; `navigator.storage.persist()`; automatic server backup with a recovery code (cloud.js);
+home shows a nudge when the progress has not reached the server for 7 days. There is no "delete all progress" button (removed on the user's request).
+Progress is per origin: if the GitHub username (URL) changes, the user must restore with the secret code on the new URL.
+
+## Daily review and goal (v1.14.0)
+Home once said 132 (every due item of every episode + 15 new, no limit) and the user did not understand it. Now: at most
+`settings.reviewMax` (30) words a day in rounds of 15, only from `REVIEW_SCOPE` in srs.js (S03E16–E25 for now, the user's request), in random
+order: due words first, new ones if there is room (`newPerDay`). `days[..].rev` = words done today; the home button shows done/total.
+Items outside the scope keep their dates. Goal = 50 XP a day = streak +1; the goal card and #/rules say this in plain words: keep it so.
 
 ## Testing
 `python -m http.server 8765` in this folder, open http://127.0.0.1:8765/. Check: no console errors,
@@ -224,6 +234,8 @@ progress survives reload, iPhone viewport (390×844), dark mode.
       read once more after a right answer, every level goes on where it was left + two numbers, compact 🎙️ card with autoplay
 - [x] v1.13.1 (2026-12-30): unique names in the rank; fix: automatic backup and score upload after answers never ran (`window.Cloud` /
       `window.Rank` are undefined for top-level `const` — never test globals that way)
+- [x] v1.14.0 (2026-12-30): Settings = only the secret code (no files / export / import), copies with one code are merged, 🎙️ Хэлэх + new
+      ✍️ Бичих under their own title, watch mode removed, daily review = 30 a day from S03E16–E25, goal/streak explained
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

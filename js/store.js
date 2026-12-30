@@ -9,10 +9,10 @@ function defaultState() {
     v: 1,
     created: today(),
     profile: { name: '', avatar: '' },   // shown on home; progress stays on this phone
-    settings: { theme: 'auto', newPerDay: 15, sound: true, rank: true, autoplay: true, dictType: 'tiles', talkRate: 1, speakRate: 1 },
+    settings: { theme: 'auto', reviewMax: 30, newPerDay: 15, sound: true, rank: true, autoplay: true, dictType: 'tiles', talkRate: 1, speakRate: 1 },
     xp: 0,
     items: {},     // id -> {s, due, n, ok, bad, m, added, last}
-    days: {},      // 'YYYY-MM-DD' -> {xp, newN, writeN, sk:{listen,speak,read,write}, goal}
+    days: {},      // 'YYYY-MM-DD' -> {xp, newN, writeN, sk:{listen,speak,read,write}, goal, rev: words of the daily review done}
     lessons: {},   // 'friends/s01e01:1' -> {best, done, date, n: items asked}
     runs: {},      // lesson left half-way: lesson key -> {i, q: [[id, mode]] still to ask, bad, asked, ok, n, xp, max}, see Session.saveRun
     fav: {},       // unit key -> item id
@@ -22,7 +22,6 @@ function defaultState() {
     couple: { me: 0, wife: 0 },   // stage 2 (📺 watch mode)
     listenLevel: 1,               // stage 2
     writings: [],                 // stage 3
-    backupAt: null,               // last time a backup file was saved
     talks: {},                    // 🎧 talk id -> {n: times listened to the end, r: ok|half|no, last, xpDay, pos: seconds, where it was left}
     talkLast: null,               // last talk played
     speak: {},                    // 🎙️ line key -> {r: ok|half|no, best: % understood by speech recognition, n: recordings, day: last XP day}
@@ -85,35 +84,33 @@ const State = {
     this.save(quiet);
   },
 
-  // Save progress as a file (iPhone: share sheet → "Save to Files" / Google Drive; computer: download)
-  async backupFile() {
-    const who = (this.data.profile.name || '').replace(/[\\/:*?"<>|\s]+/g, '_');
-    const name = 'english-progress-' + (who ? who + '-' : '') + today() + '.json';
-    const text = this.exportText();
-    const mark = () => { this.data.backupAt = today(); this.save(); };
-    try {
-      const file = new File([text], name, { type: 'application/json' });
-      if (navigator.canShare && navigator.canShare({ files: [file] })) {
-        await navigator.share({ files: [file], title: name });
-        mark(); return true;
-      }
-    } catch (e) {
-      if (e && e.name === 'AbortError') return false;   // user closed the share sheet
-    }
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
-    a.download = name;
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-    mark(); return true;
+  /* Add what another copy of the app with the same code (Safari / home screen / a second phone) saved: per item, day, lesson …
+     the record that got further wins, nothing is ever taken away. Settings and profile stay as they are here. */
+  mergeFrom(o) {
+    const a = this.data;
+    o = this.merge(o);
+    const take = (k, better) => {
+      for (const id in o[k]) if (!a[k][id] || (better && better(o[k][id], a[k][id]))) a[k][id] = o[k][id];
+    };
+    const goals = Object.keys(o.days).filter(k => o.days[k].goal);
+    for (const k in o.runs) if (!a.runs[k] && a.lessons[k] && a.lessons[k].done) delete o.runs[k];   // finished here in the meantime
+    take('items', (x, y) => x.n !== y.n ? x.n > y.n : x.last > y.last);
+    take('days', (x, y) => x.xp > y.xp);
+    goals.forEach(k => { a.days[k].goal = true; });
+    take('runs', (x, y) => x.asked > y.asked);
+    take('lessons', (x, y) => (x.n || 0) !== (y.n || 0) ? (x.n || 0) > (y.n || 0) : (x.best || 0) > (y.best || 0));
+    take('talks', (x, y) => (x.n || 0) !== (y.n || 0) ? (x.n || 0) > (y.n || 0) : (x.pos || 0) > (y.pos || 0));
+    take('speak', (x, y) => (x.day || '') > (y.day || ''));
+    take('opened', (x, y) => x > y);
+    ['fav', 'layered', 'speakPos'].forEach(k => take(k));
+    a.xp = Math.max(a.xp, o.xp, Object.keys(a.days).reduce((s, k) => s + (a.days[k].xp || 0), 0));
+    this.save(true);
   },
 
-  // days since the last backup of any kind (file or server)
+  // days since the progress last reached the server
   daysSinceBackup() {
-    const days = [];
-    if (this.data.backupAt) days.push(Math.round((new Date(today()) - new Date(this.data.backupAt)) / 864e5));
-    if (this.data.cloud && this.data.cloud.at) days.push(Math.floor((Date.now() - this.data.cloud.at) / 864e5));
-    return days.length ? Math.min.apply(null, days) : Infinity;
+    const at = this.data.cloud.at;
+    return at ? Math.floor((Date.now() - at) / 864e5) : Infinity;
   }
 };
 

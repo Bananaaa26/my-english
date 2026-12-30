@@ -130,7 +130,8 @@ const Session = {
   answer(q, item, ok, ctx, extra) {
     const c = this.cur;
     const firstTime = !c.first[q.id + q.mode];
-    if (firstTime) { c.first[q.id + q.mode] = true; c.asked++; if (ok) c.okFirst++; }
+    if (firstTime) { c.first[q.id + q.mode] = true; c.asked++; if (ok) c.okFirst++;
+      if (c.opts.type === 'review') State.day().rev = SRS.reviewDone() + 1; }
     SRS.grade(q.id, ok);
     Game.skill(q.mode);
     if (q.mode === 'w2' && !(extra && extra.skipped)) Game.addWrite();
@@ -215,8 +216,9 @@ const Session = {
     const btns = h('div.stack');
     const nx = o.next && o.next();
     if (nx) btns.append(nextLevelButton(o.unit, nx, card));
+    else if (o.unit && o.unit.type === 'friends') btns.append(...practiceButtons(o.unit, o.lv));
     if (o.type === 'review') {
-      const left = SRS.todayCount();
+      const left = SRS.todayLeft();
       if (left > 0) btns.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: startReview }, '▶ Дахиад (' + left + ' үлдсэн)'));
     }
     if (o.again) btns.append(h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: o.again }, '🔁 Дахин хийх'));
@@ -244,6 +246,12 @@ function nextLevelButton(u, L, anchor) {
   }, 1000);
   paint();
   return h('div.stack', btn, stay);
+}
+
+/* 🎙️ Хэлэх and ✍️ Бичих are not levels: after the last level they are offered, never opened by themselves. */
+function practiceButtons(u, not) {
+  return unitPractice(u).filter(L => L.lv !== not).map(L =>
+    h('button.btn.btn-block.btn-' + L.cls, { type: 'button', onclick: () => openLevel(u, L) }, L.ico + ' ' + L.name));
 }
 
 /* ---------- info shown in intro cards & after answers ---------- */
@@ -401,8 +409,8 @@ const Q = {
     const it = ctx.item, c = clozeParts(it);
     if (!c.sentence || !c.part) return Q.meaning(ctx);
     const { card, foot } = ctx;
-    card.append(label('Хоосон зайд бич (' + it.mn + ')'), h('div.prompt-quote', clozeNode(c.sentence, c.part)));
-    if (c.mn) card.append(hint(c.mn));
+    card.append(label('✍️ Англиар бич'), h('div.prompt-mn', it.mn), h('div.prompt-quote', clozeNode(c.sentence, c.part)),
+      c.mn ? h('div.prompt-tr', '🇲🇳 ' + c.mn) : '');
     const inp = h('input.text-in', { type: 'text', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false', placeholder: 'Энд бич…', enterkeyhint: 'done' });
     card.append(inp);
     const check = () => {
@@ -737,10 +745,12 @@ function hint(text, open) {
 }
 
 /* ---------- session starters ---------- */
+// one round of the daily review; when today's part is done, a tap gives an extra round
 function startReview() {
-  const due = SRS.due().slice(0, SESSION_MAX);
+  const size = Math.min(SESSION_MAX, SRS.todayLeft() || SESSION_MAX);
+  const due = shuffle(SRS.due()).slice(0, size);
   const blocks = due.map(id => [{ id, mode: SRS.nextMode(id) }]);
-  const room = Math.min(SESSION_MAX - blocks.length, SRS.newLeftToday());
+  const room = Math.min(size - blocks.length, SRS.newLeftToday());
   SRS.newPool().slice(0, Math.max(0, room)).forEach(id => {
     const kind = Content.get(id).kind, b = [];
     if (NO_INTRO_KINDS.indexOf(kind) < 0) b.push({ id, intro: true });
@@ -748,7 +758,7 @@ function startReview() {
     blocks.push(b);
   });
   const queue = [].concat.apply([], shuffle(blocks));   // a different order every time
-  if (!queue.length) { toast('Өнөөдрийн давталт дууссан! ∞ горимоор үргэлжлүүлж болно 👏'); return; }
+  if (!queue.length) { toast('Өнөөдөр давтах үг үлдсэнгүй 👏 ∞ горимоор үргэлжлүүлж болно', 3000); return; }
   State.save();
   Session.start({ title: 'Өнөөдрийн давталт', type: 'review', queue });
 }
