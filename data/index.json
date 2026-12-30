@@ -234,6 +234,46 @@
       "added": "2026-12-30"
     },
     {
+      "key": "friends/s03e21",
+      "type": "friends",
+      "file": "data/friends/s03e21.json",
+      "label": "S03E21",
+      "title": "The One with a Chick and a Duck",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "friends/s03e22",
+      "type": "friends",
+      "file": "data/friends/s03e22.json",
+      "label": "S03E22",
+      "title": "The One with the Screamer",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "friends/s03e23",
+      "type": "friends",
+      "file": "data/friends/s03e23.json",
+      "label": "S03E23",
+      "title": "The One with Ross's Thing",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "friends/s03e24",
+      "type": "friends",
+      "file": "data/friends/s03e24.json",
+      "label": "S03E24",
+      "title": "The One with the Ultimate Fighting Champion",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "friends/s03e25",
+      "type": "friends",
+      "file": "data/friends/s03e25.json",
+      "label": "S03E25",
+      "title": "The One at the Beach",
+      "added": "2026-12-30"
+    },
+    {
       "key": "friends/s05e01",
       "type": "friends",
       "file": "data/friends/s05e01.json",

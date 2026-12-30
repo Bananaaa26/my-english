@@ -1,6 +1,6 @@
 {
   "season": 3,
-  "about_mn": "Нэг жилийн дараа: Tom, Mia хоёр үерхэж байгаа, Sara дарга Gary-даа сэтгэлтэй болж эхэлсэн, Ben хамтлагтаа тоглодог. Яриа бүрт тухайн ангийн 27 үг, хэллэг бүгд орсон.",
+  "about_mn": "Нэг жилийн дараа: Tom, Mia хоёр үерхэж байгаа, Sara дарга Gary-тайгаа болзож эхэлсэн, Ben Лос-Анжелес руу явахаар бэлдэж байна. Яриа бүрт тухайн ангийн 27 үг, хэллэг бүгд орсон.",
   "cast": {
     "Tom": {
       "voice": "en-US-AndrewNeural",
@@ -698,6 +698,711 @@
           "Why is Ben going to Los Angeles?",
           "To be the understudy in a rock musical.",
           "Ben яагаад Лос-Анжелес руу явах гэж байна вэ? — Рок мюзиклд орлон тоглогч болохоор."
+        ]
+      ]
+    },
+    {
+      "id": "t-s03e21",
+      "unit": "friends/s03e21",
+      "title": "The cat in the bathtub",
+      "title_mn": "Ванн дахь муур",
+      "lines": [
+        [
+          "Sara",
+          "Ben, why did you *stay home from work*? And what's that noise in the bathroom?",
+          "Ben, чи яагаад ажилдаа яваагүй юм бэ? Тэгээд угаалгын өрөөнд тэр юу чимээ гаргаад байна?"
+        ],
+        [
+          "Ben",
+          "What noise? I have a cold. I'm *stuck here* all day. You want some coffee? It's *decaf*.",
+          "Ямар чимээ? Би ханиад хүрчихсэн. Энд өдөржин суучихсан. Кофе уух уу? Кофейнгүй шүү."
+        ],
+        [
+          "Mia",
+          "You're hiding something. I'm very *intuitive*. Does it *involve* an animal?",
+          "Чи нэг юм нууж байна. Би их зөн совинтой хүн. Амьтантай холбоотой юу?"
+        ],
+        [
+          "Ben",
+          "An animal? That's a *weird* question!",
+          "Амьтан аа? Хачин асуулт байна шүү!"
+        ],
+        [
+          "Mia",
+          "Is it a dog?",
+          "Нохой юу?"
+        ],
+        [
+          "Ben",
+          "No, but *you're so close*! Okay. Look in the bathtub. But *promise* me you won't tell Tom!",
+          "Үгүй, гэхдээ бараг л оллоо! За яах вэ. Ванн руу хар даа. Гэхдээ Tom-д хэлэхгүй гэж амла!"
+        ],
+        [
+          "Sara",
+          "Oh my God! That cat is *gigantic*!",
+          "Бурхан минь! Энэ муур чинь аварга том юм!"
+        ],
+        [
+          "Ben",
+          "I found him in the rain. His name is Burrito.",
+          "Би түүнийг бороонд олсон юм. Нэр нь Burrito."
+        ],
+        [
+          "Mia",
+          "Aw! That blue towel really *brings out his eyes*. But Ben, you're moving to Los Angeles next month.",
+          "Ёо хөөрхөн! Тэр цэнхэр алчуур нүдийг нь үнэхээр гоё тодруулж байна. Гэхдээ Ben, чи ирэх сард Лос-Анжелес руу нүүнэ шүү дээ."
+        ],
+        [
+          "Ben",
+          "I know. *In a perfect world*, he'd come with me. But my new place doesn't take pets. There's *nothing I can do about it*.",
+          "Мэднэ. Бүх юм төгс байдаг бол тэр надтай хамт явна. Гэхдээ шинэ байранд маань амьтан тэжээж болдоггүй. Би яаж ч чадахгүй."
+        ],
+        [
+          "Sara",
+          "My cousin is *the head chef* at a fish restaurant. Maybe she'll take him.",
+          "Миний үеэл загасны ресторанд ахлах тогооч хийдэг. Магадгүй тэр авах байх."
+        ],
+        [
+          "Mia",
+          "A cat in a restaurant? She *paid her dues* for ten years, Sara. She'll lose her job!",
+          "Ресторанд муур аа? Тэр арван жил хөлсөө урсгаж байж тэнд хүрсэн, Sara. Ажлаа алдана!"
+        ],
+        [
+          "Tom",
+          "Hi, guys. Something strange happened. *A journalist* called me about my \"famous singing cat\". I don't have a cat!",
+          "Сайн уу, залуус аа. Нэг хачин юм боллоо. Сэтгүүлч над руу залгаад «алдартай дуулдаг муурын» тухай асуулаа. Надад муур байхгүй!"
+        ],
+        [
+          "Ben",
+          "Oh, that. I put an ad online with your phone number. The singing part is *fictitious*.",
+          "Аа, тэр үү. Би чиний утасны дугаартай зар тавьсан юм. Дуулдаг гэдэг нь бол зохиомол."
+        ],
+        [
+          "Tom",
+          "Ben! That's not very *subtle*! Wait... why is he sitting on my jacket?",
+          "Ben! Чи арай л илт хийжээ! Хүлээгээрэй... тэр яагаад миний хүрэм дээр суугаад байгаа юм бэ?"
+        ],
+        [
+          "Sara",
+          "I think he's *making a point*.",
+          "Чамд нэг юм ойлгуулах гээд байх шиг байна."
+        ],
+        [
+          "Tom",
+          "Can't we take him to *a shelter*?",
+          "Түүнийг амьтны байр луу аваачиж болохгүй юм уу?"
+        ],
+        [
+          "Ben",
+          "No! He's too *sophisticated*! He only eats warm chicken!",
+          "Болохгүй! Тэр хэтэрхий дэгжин амьтан! Зөвхөн бүлээн тахианы мах иддэг юм!"
+        ],
+        [
+          "Mia",
+          "Cats *require* a lot of love, Ben. But you couldn't leave him in the rain. You *did the right thing*.",
+          "Мууранд их хайр хэрэгтэй, Ben. Гэхдээ чи түүнийг бороонд орхиж чадахгүй шүү дээ. Чи зөв юм хийсэн."
+        ],
+        [
+          "Ben",
+          "Thanks. I'm glad you *see it that way*. So... who can take him?",
+          "Баярлалаа. Чи тэгж бодож байгаад баяртай байна. Тэгэхээр... хэн түүнийг авч чадах вэ?"
+        ],
+        [
+          "Sara",
+          "Gary loves cats. He even *offered me* his old cat bed.",
+          "Gary мууранд хайртай. Тэр бүр надад хуучин муурын орыг нь авах уу гэсэн."
+        ],
+        [
+          "Mia",
+          "Gary again? So you two are really *seeing each other* now!",
+          "Дахиад л Gary юү? Тэгэхээр та хоёр одоо үнэхээр болзоод байгаа юм байна!"
+        ],
+        [
+          "Sara",
+          "Um, let's *come back to that later*.",
+          "Аан, түүн рүү дараа эргэж оръё."
+        ],
+        [
+          "Tom",
+          "Okay. He can stay with me. I'm *okay with* one week. Hey... is he singing?",
+          "За яах вэ. Тэр манайд байж болно. Долоо хоног бол надад зүгээр. Хөөе... тэр дуулж байна уу?"
+        ]
+      ],
+      "questions": [
+        [
+          "What was Ben hiding in the bathroom?",
+          "A gigantic cat.",
+          "Ben угаалгын өрөөнд юу нууж байсан бэ? — Аварга том муур."
+        ],
+        [
+          "Why can't Ben keep the cat?",
+          "He is moving to Los Angeles, and his new place doesn't take pets.",
+          "Ben яагаад муураа авч үлдэж чадахгүй вэ? — Лос-Анжелес руу нүүх гэж байгаа, шинэ байранд нь амьтан тэжээж болдоггүй."
+        ]
+      ]
+    },
+    {
+      "id": "t-s03e22",
+      "unit": "friends/s03e22",
+      "title": "Please stay on the line",
+      "title_mn": "Утсаа таслахгүй хүлээнэ үү",
+      "lines": [
+        [
+          "Ben",
+          "Shh! I'm on the phone! My guitar speaker died. *The warranty* ends tonight, and I can't *get through* to anybody!",
+          "Чшш! Би утсаар ярьж байна! Гитарын чанга яригч маань эвдэрчихлээ. Баталгаат хугацаа нь өнөө шөнө дуусна, тэгтэл би хэнтэй ч холбогдож чадахгүй байна!"
+        ],
+        [
+          "Tom",
+          "How long have you been waiting?",
+          "Чи хэр удаан хүлээж байгаа юм бэ?"
+        ],
+        [
+          "Ben",
+          "Six hours. They keep saying, \"*Stay on the line*. Thank you for your *patience*.\" I don't have any patience!",
+          "Зургаан цаг. Тэд «Утсаа таслахгүй хүлээнэ үү. Тэвчээртэй хүлээсэнд баярлалаа» гээд л байна. Надад тэвчээр байхгүй ээ!"
+        ],
+        [
+          "Tom",
+          "Six hours? Just *hang up*, Ben!",
+          "Зургаан цаг аа? Утсаа тасалчих, Ben!"
+        ],
+        [
+          "Ben",
+          "Never! It's *toll free*. And I *kept myself busy*. I washed the cat.",
+          "Хэзээ ч үгүй! Энэ чинь үнэгүй дугаар. Тэгээд ч би хийх юм олоод л байсан. Муураа угаасан."
+        ],
+        [
+          "Sara",
+          "Mia! *I'm glad I caught you*. What do you think of my *outfit*? Gary's taking me to a play.",
+          "Mia! Чамайг олж амжсан нь сайхан байна. Миний хувцас ямар байна? Gary намайг жүжиг үзүүлэхээр авч явах гэж байгаа."
+        ],
+        [
+          "Mia",
+          "You look *fabulous*! *Mind if I* fix your hair?",
+          "Чи гайхалтай харагдаж байна! Үсийг чинь засаж өгч болох уу?"
+        ],
+        [
+          "Tom",
+          "What's that smell? Is that new *cologne*, Ben?",
+          "Энэ юу үнэртээд байна? Шинэ үнэртэй ус уу, Ben?"
+        ],
+        [
+          "Ben",
+          "No. That's the cat.",
+          "Үгүй. Тэр муур."
+        ],
+        [
+          "Mia",
+          "Hey, Sara! You're back! How was the play?",
+          "Хөөе, Sara! Чи ирчихсэн үү! Жүжиг ямар байв?"
+        ],
+        [
+          "Sara",
+          "Terrible! First, some man *cut in front of* us in line. Then he sat next to me, on *the aisle*. And in the middle of the play, he started to *scream*!",
+          "Аймшигтай! Эхлээд нэг хүн дараалалд бидний урдуур дайрсан. Дараа нь миний хажууд, захын суудалд суусан. Тэгээд жүжгийн дундуур хашхирч эхэлсэн!"
+        ],
+        [
+          "Mia",
+          "At the actors?",
+          "Жүжигчид рүү юү?"
+        ],
+        [
+          "Sara",
+          "At everybody! At *total strangers*! \"This is boring! Good theater is *extinct*!\" And guess what? He's *a critic*!",
+          "Бүгд рүү! Огт танихгүй хүмүүс рүү! «Уйтгартай юм! Сайн театр гэж устаж үгүй болж!» гээд л. Тэгээд юу гэж санана? Тэр шүүмжлэгч юм байна!"
+        ],
+        [
+          "Mia",
+          "Wow. What did Gary do?",
+          "Хөөх. Gary яасан бэ?"
+        ],
+        [
+          "Sara",
+          "He stood up and said, \"Sir, *step away from* my girlfriend.\" We were *surrounded by* people, and he said \"my girlfriend\"!",
+          "Тэр босож ирээд «Ноён, миний найз бүсгүйгээс холдоорой» гэсэн. Бид хүмүүсээр хүрээлүүлчихсэн байхад тэр «миний найз бүсгүй» гэж хэлсэн!"
+        ],
+        [
+          "Mia",
+          "Aw! You sure *know how to pick 'em*!",
+          "Ямар хөөрхөн юм бэ! Чи хүнээ ёстой сонгож мэддэг юм аа!"
+        ],
+        [
+          "Sara",
+          "Then he *walked me home*. We wanted to *stay up all night* and talk. But he has a meeting at seven.",
+          "Дараа нь тэр намайг гэрт хүргэж өгсөн. Бид шөнөжин унталгүй ярих гэсэн юм. Гэхдээ тэр долоон цагт хуралтай."
+        ],
+        [
+          "Ben",
+          "Quiet, everybody! Somebody answered! Hello? Yes! ... What? ... Oh. Sorry. Bye.",
+          "Бүгдээрээ чимээгүй! Хүн утсаа авлаа! Байна уу? Тийм! ... Юу? ... Өө. Уучлаарай. Баяртай."
+        ],
+        [
+          "Tom",
+          "What did they say?",
+          "Тэд юу гэсэн бэ?"
+        ],
+        [
+          "Ben",
+          "It was a shoe store.",
+          "Гутлын дэлгүүр байсан."
+        ],
+        [
+          "Tom",
+          "A shoe store? Ben, didn't you *double check* the number?",
+          "Гутлын дэлгүүр ээ? Ben, чи дугаараа дахин нягтлаагүй юм уу?"
+        ],
+        [
+          "Ben",
+          "I *looked it up* in the dark! Stop laughing! It's *getting old*!",
+          "Би харанхуйд хайж олсон юм! Инээхээ боль! Уйдаамаар болж байна!"
+        ],
+        [
+          "Mia",
+          "It's not midnight yet. Here's the right number. Come on, we'll all *join you*.",
+          "Шөнө дунд болоогүй байна. Зөв дугаар нь энэ. Алив, бид бүгд чамтай хамт хүлээе."
+        ],
+        [
+          "Ben",
+          "You're the best. Hello? ... \"Please hold\"? No!",
+          "Та нар мундаг шүү. Байна уу? ... «Түр хүлээнэ үү» гэнэ ээ? Үгүй ээ!"
+        ]
+      ],
+      "questions": [
+        [
+          "Why was Ben on the phone for six hours?",
+          "His guitar speaker died, and the warranty ends tonight.",
+          "Ben яагаад зургаан цаг утсаар хүлээсэн бэ? — Гитарын чанга яригч нь эвдэрсэн, баталгаат хугацаа нь өнөө шөнө дуусна."
+        ],
+        [
+          "Who was the man at the play?",
+          "A critic. He screamed at everybody.",
+          "Жүжиг дээрх хүн хэн байсан бэ? — Шүүмжлэгч. Тэр бүх хүн рүү хашхирсан."
+        ]
+      ]
+    },
+    {
+      "id": "t-s03e23",
+      "unit": "friends/s03e23",
+      "title": "We need to talk",
+      "title_mn": "Бид ярилцах хэрэгтэй",
+      "lines": [
+        [
+          "Ben",
+          "Mia! Thanks for coming *on such short notice*. There's something on Burrito's back!",
+          "Mia! Ингэж гэнэт дуудахад ирсэнд баярлалаа. Burrito-гийн нуруун дээр нэг юм гарчихаж!"
+        ],
+        [
+          "Mia",
+          "Ben, I'm a nurse, not *a vet*. And I'm *on call* tonight.",
+          "Ben, би сувилагч болохоос малын эмч биш. Тэгээд ч би өнөө орой дуудлагаар бэлэн байх ёстой."
+        ],
+        [
+          "Ben",
+          "Please! He's very *sensitive*. He only trusts you.",
+          "Гуйя! Тэр их мэдрэмтгий амьтан. Зөвхөн чамд л итгэдэг."
+        ],
+        [
+          "Mia",
+          "Okay, let me look. Hmm. It's hard and round. I'm *stumped*. Take him to a real vet.",
+          "За, би хараадахъя. Хмм. Хатуу, дугуй юм байна. Би сайн мэдэхгүй нь. Жинхэнэ малын эмчид үзүүл."
+        ],
+        [
+          "Ben",
+          "I tried! The vet was *reluctant to* touch him. He's *banned* from two animal hospitals!",
+          "Би оролдсон! Малын эмч түүнд хүрэхээс цааргалсан. Тэр хоёр амьтны эмнэлэгт орох хориотой!"
+        ],
+        [
+          "Sara",
+          "Guys, help! Gary sent me a message. \"*We need to talk.*\" He's breaking up with me!",
+          "Залуус аа, туслаарай! Gary надад мессеж явуулсан. «Бид ярилцах хэрэгтэй» гэнэ. Тэр надаас салах гэж байна!"
+        ],
+        [
+          "Mia",
+          "Wait. That *doesn't necessarily mean* something bad.",
+          "Хүлээ. Тэр заавал муу юм гэсэн үг биш."
+        ],
+        [
+          "Sara",
+          "It always does! What if he's *playing the field*? What if he's *juggling* three women?",
+          "Үргэлж тийм байдаг! Тэр олон хүнтэй болзоод байгаа бол яана? Гурван эмэгтэйг зэрэг авч явж байгаа бол яах вэ?"
+        ],
+        [
+          "Mia",
+          "Gary? The man who sings when he *waters his plants*?",
+          "Gary юу? Цэцгээ услахдаа дуулдаг тэр хүн үү?"
+        ],
+        [
+          "Sara",
+          "Well, we never said we were *exclusive*. Maybe I should break up with him first!",
+          "Яахав дээ, бид зөвхөн бие биетэйгээ болзоно гэж хэзээ ч яриагүй. Магадгүй би түүнээс түрүүлж салах хэрэгтэй юм болов уу!"
+        ],
+        [
+          "Mia",
+          "Sara, that's *so unlike you*. *Give yourself a break* and just call him.",
+          "Sara, чи тийм хүн биш шүү дээ. Өөрийгөө битгий зовоо, зүгээр л түүн рүү залга."
+        ],
+        [
+          "Sara",
+          "I wrote about him in my *journal*. *In the long run*, he's perfect for me. *There's only one thing missing*. I never told him that.",
+          "Би өдрийн тэмдэглэлдээ түүний тухай бичсэн. Урт хугацаандаа тэр надад яг таарна. Нэг л юм дутуу байна. Би түүнд үүнийг хэзээ ч хэлээгүй."
+        ],
+        [
+          "Tom",
+          "Help! Somebody *rescue* me! The cat is on my head! His foot *got caught on* my sweater!",
+          "Туслаарай! Хэн нэгэн намайг авраач! Муур толгой дээр минь гарчихлаа! Хөл нь цамцанд минь торчихлоо!"
+        ],
+        [
+          "Ben",
+          "Don't pull him! That's not *the way to go*! Here, give him some chicken. It's *worth a try*.",
+          "Битгий тат! Тэр чинь зөв арга биш! Май, тахианы мах өг. Оролдоод үзэхэд гэмгүй."
+        ],
+        [
+          "Tom",
+          "Ow! Okay, he's off. Hey, something fell off his back. It's... chewing gum?",
+          "Ёо! За, буучихлаа. Хөөе, нуруунаас нь нэг юм уначихлаа. Энэ чинь... бохь уу?"
+        ],
+        [
+          "Mia",
+          "So it's *benign*. That's a doctor's word for \"don't worry\".",
+          "Тэгэхээр хоргүй юм байна. Эмч нар «санаа зоволтгүй» гэдгийг ингэж хэлдэг."
+        ],
+        [
+          "Ben",
+          "Burrito! You sat on my gum! Aw, I can't *be mad at* him. Look at that face.",
+          "Burrito! Чи миний бохин дээр суучихсан юм уу! Ээ, би түүнд уурлаж чадахгүй юм. Царайг нь хараач."
+        ],
+        [
+          "Sara",
+          "Gary's calling! Hi. ... Yes? ... Really? ... Oh, Gary! Okay. Bye!",
+          "Gary залгаж байна! Сайн уу. ... Тийм? ... Үнэн үү? ... Ээ, Gary минь! За. Баяртай!"
+        ],
+        [
+          "Mia",
+          "So? What did he want to talk about?",
+          "Тэгээд? Тэр юуны тухай ярих гэсэн юм бэ?"
+        ],
+        [
+          "Sara",
+          "Ben's last show! He got four seats in *the front row*. It was a surprise, and he can't keep secrets.",
+          "Ben-ий сүүлчийн тоглолт! Тэр урд эгнээнд дөрвөн суудал авчихаж. Гэнэтийн бэлэг байсан юм, гэхдээ тэр нууц хадгалж чаддаггүй."
+        ],
+        [
+          "Ben",
+          "The front row? For my little *run-of-the-mill* show?",
+          "Урд эгнээ? Миний жирийн жижигхэн тоглолтод уу?"
+        ],
+        [
+          "Sara",
+          "He said, \"First our town, then Ben will *conquer* the world.\"",
+          "Тэр «Эхлээд манай хот, дараа нь Ben дэлхийг эзэлнэ» гэсэн."
+        ],
+        [
+          "Ben",
+          "Okay, now I'm crying. I love that man. Does he want a cat?",
+          "За, одоо би уйлж байна. Би тэр хүнд хайртай. Тэр муур авах болов уу?"
+        ]
+      ],
+      "questions": [
+        [
+          "What was on the cat's back?",
+          "Chewing gum.",
+          "Муурын нуруун дээр юу байсан бэ? — Бохь."
+        ],
+        [
+          "What did Gary want to talk about?",
+          "Seats in the front row for Ben's last show.",
+          "Gary юуны тухай ярих гэсэн бэ? — Ben-ий сүүлчийн тоглолтын урд эгнээний суудал."
+        ]
+      ]
+    },
+    {
+      "id": "t-s03e24",
+      "unit": "friends/s03e24",
+      "title": "The pancake champion",
+      "title_mn": "Бинний аварга",
+      "lines": [
+        [
+          "Ben",
+          "*Move over*, Tom! I need space. This is a pancake eating contest, not a picnic!",
+          "Цаашаа суу, Tom! Надад зай хэрэгтэй. Энэ чинь бин идэх тэмцээн болохоос зугаалга биш!"
+        ],
+        [
+          "Tom",
+          "*Don't get me wrong*, I love pancakes. But why are we here?",
+          "Намайг буруу битгий ойлгоорой, би бинд дуртай. Гэхдээ бид яагаад энд байгаа юм бэ?"
+        ],
+        [
+          "Ben",
+          "For the money! *As of* next Friday, I live in Los Angeles. And first prize is five hundred dollars!",
+          "Мөнгөний төлөө! Ирэх Баасан гарагаас эхлэн би Лос-Анжелест амьдарна. Тэгээд нэгдүгээр байрны шагнал таван зуун доллар!"
+        ],
+        [
+          "Sara",
+          "*Say no more*. I'm your coach. What are the rules?",
+          "Ойлголоо. Би чиний дасгалжуулагч. Дүрэм нь юу вэ?"
+        ],
+        [
+          "Ben",
+          "There are no rules. *Anything goes*. Last year it was *brutal*.",
+          "Дүрэм байхгүй. Юу ч хийж болно. Өнгөрсөн жил аймшигтай хатуу байсан."
+        ],
+        [
+          "Mia",
+          "I brought some *painkillers* for your stomach. Just as *a precaution*.",
+          "Би ходоодонд чинь өвчин намдаагч авчирсан. Ямар ч байсан урьдчилан сэргийлээд."
+        ],
+        [
+          "Tom",
+          "Who's your *opponent*? The big *bald* guy?",
+          "Чиний өрсөлдөгч хэн бэ? Тэр том халзан хүн үү?"
+        ],
+        [
+          "Ben",
+          "No. The little grandma next to him. That's Dorothy. She's won nine times.",
+          "Үгүй. Түүний хажууд байгаа жижигхэн эмээ. Тэр Dorothy. Есөн удаа түрүүлсэн."
+        ],
+        [
+          "Sara",
+          "That sweet old lady? Ben, are you *capable of* beating a grandma?",
+          "Тэр хөөрхөн эмээ юү? Ben, чи эмээг ялах чадвартай юу?"
+        ],
+        [
+          "Ben",
+          "Oh, I'm gonna *teach her a lesson*!",
+          "Өө, би түүнд сургамж өгнө өө!"
+        ],
+        [
+          "Sara",
+          "Good! *Concentrate on* your plate. And never *turn your back to* her!",
+          "Сайн байна! Тавган дээрээ төвлөр. Тэгээд түүн рүү хэзээ ч нуруугаа битгий харуул!"
+        ],
+        [
+          "Mia",
+          "Look at her go! She doesn't even stop for *a napkin*!",
+          "Түүнийг хараач! Амны цаас авахаар ч зогсохгүй байна!"
+        ],
+        [
+          "Tom",
+          "Ben? Your face is green. Are you okay?",
+          "Ben? Царай чинь ногоорчихлоо. Зүгээр үү?"
+        ],
+        [
+          "Ben",
+          "It's *not as bad as it looks*. ... No. It's worse. I'm done!",
+          "Харагдаж байгаа шигээ муу биш ээ. ... Үгүй. Бүр муу байна. Би больлоо!"
+        ],
+        [
+          "Sara",
+          "Oh, Ben! You were great! You ate thirty pancakes!",
+          "Ээ, Ben! Чи мундаг байлаа! Чи гучин бин идсэн!"
+        ],
+        [
+          "Ben",
+          "I don't deserve any *praise*. She ate fifty. And now she's having dessert!",
+          "Би магтаал хүртэх эрхгүй. Тэр тавийг идсэн. Одоо бүр амттан идэж байна!"
+        ],
+        [
+          "Mia",
+          "You can't be a champion *overnight*. One day you'll *look back at* this and laugh.",
+          "Нэг шөнийн дотор аварга болдоггүй юм. Нэг өдөр чи үүнийг эргэж дурсаад инээнэ ээ."
+        ],
+        [
+          "Ben",
+          "She just talked to me! She likes my *personality*. She wants to *set me up on a date* with her granddaughter!",
+          "Тэр яг сая надтай ярилаа! Миний зан таалагдсан гэнэ. Тэр намайг ач охинтойгоо болзуулмаар байна гэнэ!"
+        ],
+        [
+          "Mia",
+          "But you're leaving! You have to *let her down easy*.",
+          "Гэхдээ чи явах гэж байгаа шүү дээ! Чи түүнд зөөлхөн татгалзах хэрэгтэй."
+        ],
+        [
+          "Ben",
+          "I did! I said, \"Dorothy, *there are other fish in the sea*.\" And guess what? The granddaughter lives in Los Angeles!",
+          "Тэгсэн! Би «Dorothy, дэлхий дээр ганц би ч биш шүү дээ» гэсэн. Тэгээд юу гэж санана? Ач охин нь Лос-Анжелест амьдардаг юм байна!"
+        ],
+        [
+          "Tom",
+          "That's *ironic*. You lost to a grandma, and you got a date.",
+          "Хувь заяаны ёж юм даа. Чи эмээд ялагдчихаад болзоотой болчихлоо."
+        ],
+        [
+          "Sara",
+          "So, *in conclusion*: no money, one phone number, and a very big stomach.",
+          "Тэгэхээр дүгнэж хэлэхэд: мөнгө байхгүй, нэг утасны дугаар, бас маш том гэдэс."
+        ],
+        [
+          "Ben",
+          "Thanks, coach. I *couldn't have done it without you*.",
+          "Баярлалаа, дасгалжуулагч аа. Чамгүйгээр би чадахгүй байсан."
+        ],
+        [
+          "Tom",
+          "So, are we *still on for* breakfast tomorrow?",
+          "Тэгэхээр маргаашийн өглөөний цай хэвээрээ юү?"
+        ],
+        [
+          "Ben",
+          "Yes. But please, no pancakes.",
+          "Тийм. Гэхдээ гуйя, бин л биш шүү."
+        ]
+      ],
+      "questions": [
+        [
+          "Who won the contest?",
+          "Dorothy, a little grandma. She ate fifty pancakes.",
+          "Тэмцээнд хэн түрүүлсэн бэ? — Жижигхэн эмээ Dorothy. Тэр тавин бин идсэн."
+        ],
+        [
+          "What did Ben get?",
+          "A date with Dorothy's granddaughter in Los Angeles.",
+          "Ben юутай болсон бэ? — Лос-Анжелест амьдардаг Dorothy-гийн ач охинтой болзох болсон."
+        ]
+      ]
+    },
+    {
+      "id": "t-s03e25",
+      "unit": "friends/s03e25",
+      "title": "One last night at the beach",
+      "title_mn": "Далайн эрэг дээрх сүүлчийн шөнө",
+      "lines": [
+        [
+          "Tom",
+          "Okay, nobody panic. I lost the key to the beach house.",
+          "За, хэн ч битгий сандраарай. Би далайн эргийн байшингийн түлхүүрийг хаячихлаа."
+        ],
+        [
+          "Sara",
+          "So we have to *break in*? On Ben's last night? That's bad *karma*!",
+          "Тэгэхээр бид хууль бусаар орох болж байна уу? Ben-ий сүүлчийн шөнө үү? Муу үйлийн үр болно шүү дээ!"
+        ],
+        [
+          "Tom",
+          "*If worst comes to worst*, we can sleep in the van.",
+          "Хамгийн муугаар бодоход бид микроавтобусандаа унтаж болно."
+        ],
+        [
+          "Mia",
+          "Guys, the door's open! My boss *let me off early*, so I got here first.",
+          "Залуус аа, хаалга онгорхой! Дарга намайг эрт тавьсан болохоор би түрүүлээд ирчихсэн."
+        ],
+        [
+          "Sara",
+          "Yay! Um... why is there *sand* in *the fridge*?",
+          "Ураа! Аан... яагаад хөргөгчинд элс байгаа юм бэ?"
+        ],
+        [
+          "Mia",
+          "They had *a flood* last week. But come outside. Look at *the moonlight* on the water!",
+          "Өнгөрсөн долоо хоногт үер болсон гэсэн. Гэхдээ гараад ир. Усан дээрх сарны гэрлийг хараач!"
+        ],
+        [
+          "Ben",
+          "Hi, everybody. Please don't laugh.",
+          "Сайн уу, бүгдээрээ. Битгий инээгээрэй."
+        ],
+        [
+          "Sara",
+          "Ben! Where's your hair?!",
+          "Ben! Үс чинь хаачсан бэ?!"
+        ],
+        [
+          "Ben",
+          "I wanted a new look for L.A., so I *shaved* my head. But *the razor* died in the middle!",
+          "Би Лос-Анжелест шинэ төрхтэй очмоор байсан болохоор толгойгоо хуссан. Гэтэл сахлын машин дундуур нь унтарчихсан!"
+        ],
+        [
+          "Tom",
+          "Relax, it'll *grow back*. Sit down, I'll finish it. *Take it like a man*!",
+          "Тайван бай, буцаад ургана. Суу, би дуусгаад өгье. Эр хүн шиг тэвч!"
+        ],
+        [
+          "Ben",
+          "People were *checking me out* at the gas station. And not in a good way.",
+          "Шатахуун түгээх станц дээр хүмүүс намайг ширтээд байсан. Тэгэхдээ сайн утгаар биш."
+        ],
+        [
+          "Mia",
+          "Here, take my hat. *Hats are back*!",
+          "Май, миний малгайг ав. Малгай дахин моодонд орсон шүү!"
+        ],
+        [
+          "Sara",
+          "Is this all your *luggage*? A guitar and your high school *yearbook*?",
+          "Чиний ачаа ердөө энэ юм уу? Гитар, ахлах сургуулийнхаа цомог хоёр уу?"
+        ],
+        [
+          "Ben",
+          "I don't wanna forget *where I came from*. And I don't wanna *lose track of* anybody.",
+          "Би хаанаас гаралтайгаа мартмааргүй байна. Тэгээд хэнтэй ч холбоогоо алдмааргүй байна."
+        ],
+        [
+          "Mia",
+          "So, are you ready for your *blind date* with Dorothy's granddaughter?",
+          "Тэгээд Dorothy-гийн ач охинтой хийх болзоондоо бэлэн үү?"
+        ],
+        [
+          "Ben",
+          "It's on Sunday. If she sees my head first, she'll *cancel on me*!",
+          "Ням гарагт. Толгойг минь эхлээд харчихвал тэр болзоогоо цуцална!"
+        ],
+        [
+          "Sara",
+          "Ben, you've been *avoiding* me all day. What's wrong? Are you scared?",
+          "Ben, чи өдөржин надаас зайлсхийгээд байна. Юу болсон бэ? Айгаад байна уу?"
+        ],
+        [
+          "Ben",
+          "Yeah. It feels like I'm *ending it* with my best friends. Why am I *putting myself through* this?",
+          "Тийм ээ. Хамгийн сайн найзуудтайгаа харилцаагаа дуусгаж байгаа юм шиг санагдаад байна. Би яах гэж өөрийгөө ингэж зовоож байгаа юм бэ?"
+        ],
+        [
+          "Tom",
+          "Don't *back away* now, man. You've wanted this since you were six.",
+          "Одоо битгий ухар, найз минь. Чи зургаан настайгаасаа л үүнийг хүссэн шүү дээ."
+        ],
+        [
+          "Sara",
+          "And you're not losing us. We'll call you every Sunday. Somebody has to keep you *sane*.",
+          "Тэгээд ч чи биднийг алдахгүй. Бид чам руу Ням гараг бүр залгана. Хэн нэгэн чамайг эрүүл ухаантай байлгах ёстой шүү дээ."
+        ],
+        [
+          "Ben",
+          "Thanks, guys. You always *give me a nudge* when I need it.",
+          "Баярлалаа, залуус аа. Надад хэрэгтэй үед та нар үргэлж түлхэц өгдөг."
+        ],
+        [
+          "Mia",
+          "Now go to bed. Your plane leaves at nine.",
+          "Одоо унт. Онгоц чинь есөн цагт нисэх шүү."
+        ],
+        [
+          "Ben",
+          "I'm gonna *sleep like a log*. Good night. I love you guys.",
+          "Би үхсэн юм шиг унтана даа. Сайхан амраарай. Би та нартаа хайртай."
+        ],
+        [
+          "Tom",
+          "Wait, Ben! Where's the cat?",
+          "Хүлээгээрэй, Ben! Муур хаана байна?"
+        ],
+        [
+          "Ben",
+          "With Gary! He says Burrito can stay forever. And yes, now they sing together.",
+          "Gary-тай хамт! Тэр Burrito-г үүрд үлдэж болно гэсэн. Тийм ээ, одоо тэд хамтдаа дуулдаг."
+        ]
+      ],
+      "questions": [
+        [
+          "What did Ben do to his hair?",
+          "He shaved his head, but the razor died in the middle.",
+          "Ben үсээ яасан бэ? — Толгойгоо хуссан, гэхдээ сахлын машин нь дундуур нь унтарсан."
+        ],
+        [
+          "Where is the cat now?",
+          "With Gary. He can stay there forever.",
+          "Муур одоо хаана байгаа вэ? — Gary-гийнд. Тэнд үүрд үлдэж болно."
         ]
       ]
     }

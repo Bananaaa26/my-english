@@ -1,0 +1,492 @@
+{
+  "id": "s03e21",
+  "type": "friends",
+  "season": 3,
+  "episode": 21,
+  "title": "The One with a Chick and a Duck",
+  "title_mn": "Дэгдээхэй ба нугас",
+  "items": [
+    {
+      "id": "f-s03e21-01",
+      "phrase": "pay (one's) dues",
+      "mn": "хөлсөө урсгаж байж хүрэх",
+      "en_simple": "to work hard for a long time before you get something good",
+      "tip_mn": "Залуудаа хар ажил хийж туршлага хуримтлуулсан хүн: I paid my dues.",
+      "quote": "I mean I can totally do this job, and God knows I paid my dues.",
+      "quote_mn": "Би энэ ажлыг бүрэн хийж чадна, тэгээд ч би үүний төлөө хангалттай хөлсөө урсгасан.",
+      "in_quote": "paid my dues",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈03:48"
+    },
+    {
+      "id": "f-s03e21-02",
+      "phrase": "make a point",
+      "mn": "санаагаа ойлгуулах, нэг юм хэлэх гэх",
+      "en_simple": "to do or say something to show your opinion",
+      "tip_mn": "You made a good point. = Чи зөв юм хэллээ. Хичээл, хуралд их хэрэгтэй.",
+      "quote": "Oh I see, so this suit is making a point.",
+      "quote_mn": "Аа ойлголоо, тэгэхээр энэ костюмаараа чи нэг юм хэлэх гээд байгаа юм байна.",
+      "in_quote": "making a point",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈04:48"
+    },
+    {
+      "id": "f-s03e21-03",
+      "phrase": "be okay with (something)",
+      "mn": "(ямар нэг юмыг) зүгээр гэж үзэх",
+      "en_simple": "to accept something; it is not a problem for you",
+      "tip_mn": "Are you okay with that? = Чамд зүгээр үү?",
+      "quote": "And I'm okay with that.",
+      "quote_mn": "Тэгээд надад бол зүгээр.",
+      "in_quote": "okay with that",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈19:13"
+    },
+    {
+      "id": "f-s03e21-04",
+      "phrase": "see each other",
+      "mn": "болзох, уулзаж байх",
+      "en_simple": "to be dating",
+      "tip_mn": "Үерхэж байгаа хоёрын тухай: They're seeing each other.",
+      "quote": "we probably shouldn't see each other anymore.",
+      "quote_mn": "бид хоёр дахиж уулзахгүй байсан нь дээр байх.",
+      "in_quote": "see each other",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈19:23"
+    },
+    {
+      "id": "f-s03e21-05",
+      "phrase": "bring out (one's eyes)",
+      "mn": "(нүдийг нь) тодруулж гоё харагдуулах",
+      "en_simple": "to make something easier to see and more beautiful",
+      "tip_mn": "Хувцасны өнгө зохиход: That color brings out your eyes.",
+      "quote": "the brown one brings out your eyes",
+      "quote_mn": "бор нь чиний нүдийг гоё тодруулж байна",
+      "in_quote": "brings out your eyes",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈10:03"
+    },
+    {
+      "id": "f-s03e21-06",
+      "phrase": "in a perfect world",
+      "mn": "бүх юм төгс байдаг бол",
+      "en_simple": "if everything were the way we want",
+      "tip_mn": "Дараа нь ихэвчлэн «гэхдээ ...» гэж бодит байдлыг хэлдэг.",
+      "quote": "Well, sure in a perfect world.",
+      "quote_mn": "Тийм ээ, бүх юм төгс байдаг бол тэгэх л байсан.",
+      "in_quote": "in a perfect world",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈13:40"
+    },
+    {
+      "id": "f-s03e21-07",
+      "phrase": "come back to (that) later",
+      "mn": "(түүн рүү) дараа эргэж орох",
+      "en_simple": "to talk about something again later",
+      "tip_mn": "Хурал, хичээл дээр: Let's come back to that later.",
+      "quote": "No, but let's come back to that later!",
+      "quote_mn": "Үгүй ээ, гэхдээ түүн рүү дараа эргэж оръё!",
+      "in_quote": "come back to that later",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈13:59"
+    },
+    {
+      "id": "f-s03e21-08",
+      "phrase": "You're so close!",
+      "mn": "Чи бараг л оллоо!",
+      "en_simple": "You almost have the right answer.",
+      "tip_mn": "Таавар таалгахад хэлдэг. Энд close = «клоус», ойрхон.",
+      "quote": "but you're so close!",
+      "quote_mn": "гэхдээ чи бараг л оллоо шүү дээ!",
+      "in_quote": "so close",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈16:56"
+    },
+    {
+      "id": "f-s03e21-09",
+      "phrase": "do the right thing",
+      "mn": "зөв зүйл хийх",
+      "en_simple": "to do what is good and fair",
+      "tip_mn": "Хэцүү ч шударга шийдвэрийн тухай.",
+      "quote": "Well, you did the right thing man.",
+      "quote_mn": "За, чи зөв юм хийжээ, найз аа.",
+      "in_quote": "did the right thing",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈18:10"
+    },
+    {
+      "id": "f-s03e21-10",
+      "phrase": "see it that way",
+      "mn": "тэгж харах, тэгж бодох",
+      "en_simple": "to have that opinion",
+      "tip_mn": "I don't see it that way. = Би тэгж бодохгүй байна (эелдэг эсэргүүцэл).",
+      "quote": "Thanks, I'm glad you see it that way.",
+      "quote_mn": "Баярлалаа, чи тэгж бодож байгаад баяртай байна.",
+      "in_quote": "see it that way",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈18:12"
+    },
+    {
+      "id": "f-s03e21-11",
+      "phrase": "nothing (you) can do about it",
+      "mn": "яаж ч чадахгүй, арга байхгүй",
+      "en_simple": "it is not possible to change it",
+      "tip_mn": "There's nothing I can do about it. = Надаас шалтгаалахгүй.",
+      "quote": "sorry, nothing you can do about it.",
+      "quote_mn": "уучлаарай, чи яаж ч чадахгүй.",
+      "in_quote": "nothing you can do about it",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈15:06"
+    },
+    {
+      "id": "f-s03e21-12",
+      "phrase": "be stuck (somewhere)",
+      "mn": "(нэг газар) гацах",
+      "en_simple": "to be in a place and not be able to leave",
+      "tip_mn": "stuck in traffic = түгжрэлд гацсан, stuck at home = гэртээ суучихсан.",
+      "quote": "I'm stuck here all day, and then you come in and spend two seconds with us",
+      "quote_mn": "Би энд өдөржин суучихаад байхад чи орж ирээд бидэнтэй хоёрхон секунд болдог",
+      "in_quote": "stuck here",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈09:11"
+    },
+    {
+      "id": "f-s03e21-13",
+      "phrase": "stay home from work",
+      "mn": "ажилдаа явахгүй гэртээ үлдэх",
+      "en_simple": "to not go to work for a day",
+      "tip_mn": "stay home from school = хичээлдээ явахгүй үлдэх.",
+      "quote": "I stayed home from work today while you were at rehearsal",
+      "quote_mn": "Чамайг бэлтгэл дээр байхад би өнөөдөр ажилдаа явалгүй гэртээ үлдсэн",
+      "in_quote": "stayed home from work",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈08:51"
+    },
+    {
+      "id": "f-s03e21-14",
+      "phrase": "offer (someone) (something)",
+      "mn": "(хүнд юм) санал болгох",
+      "en_simple": "to say that you will give someone something",
+      "tip_mn": "a job offer = ажлын санал. Эдийн засагт offer = нийлүүлэгчийн санал болгох үнэ.",
+      "quote": "Can you believe he just offered me a restaurant?",
+      "quote_mn": "Тэр надад зүгээр л ресторан санал болгосон гэдэгт итгэж байна уу?",
+      "in_quote": "offered me",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈03:34"
+    },
+    {
+      "id": "f-s03e21-15",
+      "phrase": "promise",
+      "mn": "амлах",
+      "en_simple": "to say that you will really do something",
+      "tip_mn": "I promise. = Амлаж байна. keep a promise = амлалтдаа хүрэх.",
+      "quote": "can you promise me that you won't tell her though?",
+      "quote_mn": "гэхдээ чи түүнд хэлэхгүй гэж надад амлаж чадах уу?",
+      "in_quote": "promise me",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈08:01"
+    },
+    {
+      "id": "f-s03e21-16",
+      "phrase": "require",
+      "mn": "шаардах, хэрэгтэй байх",
+      "en_simple": "to need something",
+      "tip_mn": "need-ээс албан ёсны: This job requires experience.",
+      "quote": "They require constant care.",
+      "quote_mn": "Тэдэнд байнгын асаргаа хэрэгтэй.",
+      "in_quote": "require",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈05:56"
+    },
+    {
+      "id": "f-s03e21-17",
+      "phrase": "involve",
+      "mn": "хамаарах, хамрах",
+      "en_simple": "to have something as a part",
+      "tip_mn": "What does the job involve? = Энэ ажил юу юунаас бүрддэг вэ?",
+      "quote": "Does it involve travel?",
+      "quote_mn": "Энэ аялалтай холбоотой юу?",
+      "in_quote": "involve",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈16:25"
+    },
+    {
+      "id": "f-s03e21-18",
+      "phrase": "a journalist",
+      "mn": "сэтгүүлч",
+      "en_simple": "a person who writes news",
+      "tip_mn": "«жөрнэлист» гэж хэлнэ. journal = сэтгүүл, өдрийн тэмдэглэл.",
+      "quote": "Her name's Ann, she's a journalist.",
+      "quote_mn": "Түүнийг Энн гэдэг, сэтгүүлч хүн.",
+      "in_quote": "a journalist",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈06:42"
+    },
+    {
+      "id": "f-s03e21-19",
+      "phrase": "fictitious",
+      "mn": "зохиомол, байхгүй",
+      "en_simple": "not real, made up by someone",
+      "tip_mn": "fiction = уран зохиол, зохиомол түүх. fake = хуурамч гэдэгтэй ойр.",
+      "quote": "I'm just saying, this woman, I mean she's fictitious.",
+      "quote_mn": "Би зүгээр л хэлж байна, энэ эмэгтэй чинь зохиомол хүн шүү дээ.",
+      "in_quote": "fictitious",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈07:36"
+    },
+    {
+      "id": "f-s03e21-20",
+      "phrase": "intuitive",
+      "mn": "зөн совинтой",
+      "en_simple": "able to understand things by feeling, without facts",
+      "tip_mn": "intuition = зөн совин. Эдийн засагт: The result is intuitive. = Үр дүн нь ойлгоход амархан, зүй ёсных.",
+      "quote": "I'm fairly intuitive and psychic.",
+      "quote_mn": "Би нэлээд зөн совинтой, юм мэддэг хүн.",
+      "in_quote": "intuitive",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈07:57"
+    },
+    {
+      "id": "f-s03e21-21",
+      "phrase": "subtle",
+      "mn": "нарийн, төдийлөн анзаарагдахгүй",
+      "en_simple": "not easy to notice; not too much",
+      "tip_mn": "b дуудагдахгүй: «садл». a subtle difference = нарийн ялгаа.",
+      "quote": "We don't want it to be too much, we want it to be subtle.",
+      "quote_mn": "Бид хэт их болгохыг хүсэхгүй байна, төдийлөн анзаарагдахгүй байлгамаар байна.",
+      "in_quote": "subtle",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈12:42"
+    },
+    {
+      "id": "f-s03e21-22",
+      "phrase": "sophisticated",
+      "mn": "боловсон, дэгжин; нарийн төвөгтэй",
+      "en_simple": "having good taste and knowing a lot about the world",
+      "tip_mn": "Загвар, техникийн тухай: a sophisticated model = нарийн боловсруулсан загвар.",
+      "quote": "I think this will make you a little more sophisticated.",
+      "quote_mn": "Энэ чамайг арай дэгжин харагдуулна гэж бодож байна.",
+      "in_quote": "sophisticated",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈13:07"
+    },
+    {
+      "id": "f-s03e21-23",
+      "phrase": "a shelter",
+      "mn": "хоргодох байр, асрах газар",
+      "en_simple": "a safe place for animals or people without a home",
+      "tip_mn": "animal shelter = эзэнгүй амьтны байр.",
+      "quote": "So then I took her to the shelter, and you know what I found out?",
+      "quote_mn": "Тэгээд би түүнийг амьтны байр луу аваачсан чинь, юу мэдсэнийг минь мэдэх үү?",
+      "in_quote": "the shelter",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈17:39"
+    },
+    {
+      "id": "f-s03e21-24",
+      "phrase": "gigantic",
+      "mn": "аварга том",
+      "en_simple": "very, very big",
+      "tip_mn": "«жайгэнтик». huge-ээс ч хүчтэй.",
+      "quote": "Wow, look at this refrigerator! It's gigantic!",
+      "quote_mn": "Хөөх, энэ хөргөгчийг хараач! Аварга том юм!",
+      "in_quote": "gigantic",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈18:31"
+    },
+    {
+      "id": "f-s03e21-25",
+      "phrase": "weird",
+      "mn": "хачин",
+      "en_simple": "strange",
+      "tip_mn": "Өдөр тутам маш их хэрэглэнэ: That's weird. = Хачин юм аа.",
+      "quote": "we were going out then, now I think it's weird.",
+      "quote_mn": "тэр үед бид үерхэж байсан, одоо бол хачин санагдаж байна.",
+      "in_quote": "weird",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈14:49"
+    },
+    {
+      "id": "f-s03e21-26",
+      "phrase": "decaf",
+      "mn": "кофейнгүй кофе",
+      "en_simple": "coffee without caffeine",
+      "tip_mn": "Кафед: Regular or decaf? = Энгийн үү, кофейнгүй юү?",
+      "quote": "Regular or decaf?",
+      "quote_mn": "Энгийн үү, кофейнгүй юү?",
+      "in_quote": "decaf",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈03:12"
+    },
+    {
+      "id": "f-s03e21-27",
+      "phrase": "the head chef",
+      "mn": "ахлах тогооч",
+      "en_simple": "the main cook in a restaurant",
+      "tip_mn": "head = ахлагч: head nurse = ахлах сувилагч. chef-ийг «шэф» гэж хэлнэ.",
+      "quote": "I bought a restaurant and I would like you to be the head chef.",
+      "quote_mn": "Би ресторан худалдаж авсан, чамайг ахлах тогооч нь болоосой гэж хүсэж байна.",
+      "in_quote": "the head chef",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈03:21"
+    }
+  ],
+  "listening": [
+    {
+      "id": "f-s03e21-h01",
+      "from": "f-s03e21-02",
+      "line": "Oh I see, so this suit is making a point.",
+      "mn": "Аа ойлголоо, тэгэхээр энэ костюмаараа чи нэг юм хэлэх гээд байгаа юм байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "these",
+        "I'm"
+      ],
+      "time": "≈04:48"
+    },
+    {
+      "id": "f-s03e21-h02",
+      "from": "f-s03e21-04",
+      "line": "we probably shouldn't see each other anymore.",
+      "mn": "бид хоёр дахиж уулзахгүй байсан нь дээр байх.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "they"
+      ],
+      "time": "≈19:23"
+    },
+    {
+      "id": "f-s03e21-h03",
+      "from": "f-s03e21-05",
+      "line": "the brown one brings out your eyes",
+      "mn": "бор нь чиний нүдийг гоё тодруулж байна",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "a",
+        "won't"
+      ],
+      "time": "≈10:03"
+    },
+    {
+      "id": "f-s03e21-h04",
+      "from": "f-s03e21-07",
+      "line": "No, but let's come back to that later!",
+      "mn": "Үгүй ээ, гэхдээ түүн рүү дараа эргэж оръё!",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "pack",
+        "this"
+      ],
+      "time": "≈13:59"
+    },
+    {
+      "id": "f-s03e21-h05",
+      "from": "f-s03e21-09",
+      "line": "Well, you did the right thing man.",
+      "mn": "За, чи зөв юм хийжээ, найз аа.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "your",
+        "do"
+      ],
+      "time": "≈18:10"
+    },
+    {
+      "id": "f-s03e21-h06",
+      "from": "f-s03e21-10",
+      "line": "Thanks, I'm glad you see it that way.",
+      "mn": "Баярлалаа, чи тэгж бодож байгаад баяртай байна.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "I",
+        "your"
+      ],
+      "time": "≈18:12"
+    },
+    {
+      "id": "f-s03e21-h07",
+      "from": "f-s03e21-11",
+      "line": "sorry, nothing you can do about it.",
+      "mn": "уучлаарай, чи яаж ч чадахгүй.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "your",
+        "can't"
+      ],
+      "time": "≈15:06"
+    },
+    {
+      "id": "f-s03e21-h08",
+      "from": "f-s03e21-14",
+      "line": "Can you believe he just offered me a restaurant?",
+      "mn": "Тэр надад зүгээр л ресторан санал болгосон гэдэгт итгэж байна уу?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "can't",
+        "your"
+      ],
+      "time": "≈03:34"
+    },
+    {
+      "id": "f-s03e21-h09",
+      "from": "f-s03e21-19",
+      "line": "I'm just saying, this woman, I mean she's fictitious.",
+      "mn": "Би зүгээр л хэлж байна, энэ эмэгтэй чинь зохиомол хүн шүү дээ.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "must",
+        "these"
+      ],
+      "time": "≈07:36"
+    },
+    {
+      "id": "f-s03e21-h10",
+      "from": "f-s03e21-24",
+      "line": "Wow, look at this refrigerator! It's gigantic!",
+      "mn": "Хөөх, энэ хөргөгчийг хараач! Аварга том юм!",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "like",
+        "these"
+      ],
+      "time": "≈18:31"
+    }
+  ]
+}

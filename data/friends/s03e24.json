@@ -1,0 +1,493 @@
+{
+  "id": "s03e24",
+  "type": "friends",
+  "season": 3,
+  "episode": 24,
+  "title": "The One with the Ultimate Fighting Champion",
+  "title_mn": "Тулааны аварга",
+  "items": [
+    {
+      "id": "f-s03e24-01",
+      "phrase": "set (someone) up on a date",
+      "mn": "(хүнийг) болзуулж өгөх",
+      "en_simple": "to plan a date for two other people",
+      "tip_mn": "Can I set you up with my friend? = Чамайг найзтайгаа танилцуулах уу?",
+      "quote": "would it be okay with you if I set Ross up on a date?",
+      "quote_mn": "би Россыг нэг хүнтэй болзуулбал чамд зүгээр үү?",
+      "in_quote": "set Ross up on a date",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈06:44"
+    },
+    {
+      "id": "f-s03e24-02",
+      "phrase": "Are we still on for ...?",
+      "mn": "Бидний ... хэвээрээ юү?",
+      "en_simple": "Is our plan for ... still happening?",
+      "tip_mn": "Төлөвлөгөөгөө баталгаажуулахад: Are we still on for lunch?",
+      "quote": "Hey, are we still on for tonight?",
+      "quote_mn": "Хөөе, өнөө оройн уулзалт хэвээрээ биз?",
+      "in_quote": "still on for",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈08:20"
+    },
+    {
+      "id": "f-s03e24-03",
+      "phrase": "Anything goes",
+      "mn": "Юу ч хийж болно",
+      "en_simple": "there are no rules",
+      "tip_mn": "Хувцас, тоглоом, үдэшлэгийн тухай.",
+      "quote": "Yeah, anything goes",
+      "quote_mn": "Тийм, юу ч хийж болно",
+      "in_quote": "anything goes",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈03:54"
+    },
+    {
+      "id": "f-s03e24-04",
+      "phrase": "look back (at/on)",
+      "mn": "эргэж харах, дурсах",
+      "en_simple": "to think about something in the past",
+      "tip_mn": "When I look back on my school days ... = Сургуулийн жилүүдээ эргэж бодоход ...",
+      "quote": "And now you can just look back at this thing with no regrets.",
+      "quote_mn": "Одоо чи үүнийг харамсах зүйлгүй эргэж дурсаж болно.",
+      "in_quote": "look back at",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈12:48"
+    },
+    {
+      "id": "f-s03e24-05",
+      "phrase": "There are other fish in the sea",
+      "mn": "Дэлхий дээр ганц тэр ч биш",
+      "en_simple": "there are many other people you can love",
+      "tip_mn": "Салсан хүнийг тайтгаруулахад хэлдэг.",
+      "quote": "there are other fish in the sea.",
+      "quote_mn": "дэлхий дээр ганц тэр ч биш шүү дээ.",
+      "in_quote": "other fish in the sea",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈14:35"
+    },
+    {
+      "id": "f-s03e24-06",
+      "phrase": "let (someone) down easy",
+      "mn": "зөөлнөөр татгалзах, салах",
+      "en_simple": "to say no to someone in a kind way",
+      "tip_mn": "let someone down = урам хугалах; easy = зөөлөн.",
+      "quote": "I hope he lets her down easy.",
+      "quote_mn": "Тэр түүнд зөөлхөн хэлээсэй гэж найдаж байна.",
+      "in_quote": "lets her down easy",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈17:28"
+    },
+    {
+      "id": "f-s03e24-07",
+      "phrase": "teach (someone) a lesson",
+      "mn": "сургамж өгөх, цээрлүүлэх",
+      "en_simple": "to do something so a person won't act badly again",
+      "tip_mn": "That'll teach you! = Чамд сургамж болно доо!",
+      "quote": "you can teach him a lesson.",
+      "quote_mn": "чи түүнд сургамж өгч болно.",
+      "in_quote": "teach him a lesson",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈06:16"
+    },
+    {
+      "id": "f-s03e24-08",
+      "phrase": "Don't get me wrong",
+      "mn": "Намайг буруу битгий ойлгоорой",
+      "en_simple": "don't misunderstand me",
+      "tip_mn": "Шүүмжлэхийн өмнө зөөлрүүлдэг: Don't get me wrong, I like it, but ...",
+      "quote": "Oh, and don't get me wrong, I appreciate the sentiment.",
+      "quote_mn": "Өө, намайг буруу битгий ойлгоорой, би сайхан сэтгэлийг чинь үнэлж байгаа.",
+      "in_quote": "don't get me wrong",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈16:25"
+    },
+    {
+      "id": "f-s03e24-09",
+      "phrase": "Say no more",
+      "mn": "Ойлголоо, цааш хэлэх хэрэггүй",
+      "en_simple": "I understand; you don't need to explain",
+      "tip_mn": "Тусалъя, ойлголоо гэсэн найрсаг өнгөтэй.",
+      "quote": "Well, say no more.",
+      "quote_mn": "За, ойлголоо, цааш хэлэх хэрэггүй.",
+      "in_quote": "say no more",
+      "speaker": "Doug",
+      "gender": "m",
+      "time": "≈16:36"
+    },
+    {
+      "id": "f-s03e24-10",
+      "phrase": "It's not as bad as it looks",
+      "mn": "Харагдаж байгаа шигээ муу биш",
+      "en_simple": "it looks worse than it really is",
+      "tip_mn": "Шарх, эвдрэлийн тухай. looks-ийн оронд sounds байж болно.",
+      "quote": "it's not as bad as it looks",
+      "quote_mn": "харагдаж байгаа шигээ муу биш",
+      "in_quote": "not as bad as it looks",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈18:53"
+    },
+    {
+      "id": "f-s03e24-11",
+      "phrase": "I couldn't have done it without you",
+      "mn": "Чамгүйгээр би чадахгүй байсан",
+      "en_simple": "your help was very important",
+      "tip_mn": "Шагнал авах, ажил бүтэх үед талархаж хэлдэг.",
+      "quote": "Good job, couldn't have done it without ya.",
+      "quote_mn": "Сайн ажиллалаа, чамгүйгээр бүтэхгүй байсан.",
+      "in_quote": "couldn't have done it without ya",
+      "speaker": "Doug",
+      "gender": "m",
+      "time": "≈20:38"
+    },
+    {
+      "id": "f-s03e24-12",
+      "phrase": "turn (one's) back (to/on)",
+      "mn": "нуруугаа харуулах, нүүр буруулах",
+      "en_simple": "to stand so your back is to someone; to stop helping",
+      "tip_mn": "turn your back on a friend = найзаасаа нүүр буруулах.",
+      "quote": "don't turn your back to him.",
+      "quote_mn": "түүн рүү нуруугаа битгий харуул.",
+      "in_quote": "turn your back",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈06:14"
+    },
+    {
+      "id": "f-s03e24-13",
+      "phrase": "move over",
+      "mn": "жаахан наашилж/цаашилж суух",
+      "en_simple": "to move a little to give someone space",
+      "tip_mn": "Буйдан дээр зай гаргуулахад: Can you move over a little?",
+      "quote": "Yeah, move over just a little bit.",
+      "quote_mn": "Тийм, жаахан цаашилж суугаач.",
+      "in_quote": "move over",
+      "speaker": "Billy",
+      "gender": "m",
+      "time": "≈01:01"
+    },
+    {
+      "id": "f-s03e24-14",
+      "phrase": "as of (tomorrow)",
+      "mn": "(маргааш)-аас эхлэн",
+      "en_simple": "starting from a certain time",
+      "tip_mn": "Тайланд: as of June 30 = 6-р сарын 30-ны байдлаар.",
+      "quote": "because as of tomorrow I'm conducting an experiment",
+      "quote_mn": "учир нь маргаашаас эхлэн би нэг туршилт хийх гэж байна",
+      "in_quote": "as of tomorrow",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈15:06"
+    },
+    {
+      "id": "f-s03e24-15",
+      "phrase": "overnight",
+      "mn": "нэг шөнийн дотор, гэнэт",
+      "en_simple": "very quickly; in one night",
+      "tip_mn": "overnight rate = банк хоорондын нэг хоногийн хүү.",
+      "quote": "do you think it just happened overnight?",
+      "quote_mn": "энэ зүгээр л нэг шөнийн дотор болчихсон гэж бодож байна уу?",
+      "in_quote": "overnight",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈13:14"
+    },
+    {
+      "id": "f-s03e24-16",
+      "phrase": "brutal",
+      "mn": "харгис, маш хатуу",
+      "en_simple": "very violent or very hard",
+      "tip_mn": "The exam was brutal. = Шалгалт аймшигтай хэцүү байсан.",
+      "quote": "it's totally brutal.",
+      "quote_mn": "энэ бол үнэхээр харгис.",
+      "in_quote": "brutal",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈03:44"
+    },
+    {
+      "id": "f-s03e24-17",
+      "phrase": "a napkin",
+      "mn": "амны цаас",
+      "en_simple": "a piece of paper to clean your mouth and hands",
+      "tip_mn": "Ресторанд: Can I have a napkin, please?",
+      "quote": "Can I have a napkin, please?",
+      "quote_mn": "Надад амны цаас өгөөч?",
+      "in_quote": "a napkin",
+      "speaker": "Robin",
+      "gender": "m",
+      "time": "≈02:33"
+    },
+    {
+      "id": "f-s03e24-18",
+      "phrase": "an opponent",
+      "mn": "өрсөлдөгч",
+      "en_simple": "the person you play or fight against",
+      "tip_mn": "Спорт, мэтгэлцээнд. Бизнесийнх нь competitor.",
+      "quote": "Hoshi taught me how to use an opponent's strength and weight against him.",
+      "quote_mn": "Хоши надад өрсөлдөгчийн хүч, жинг өөрийнх нь эсрэг ашиглахыг заасан.",
+      "in_quote": "an opponent",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈11:50"
+    },
+    {
+      "id": "f-s03e24-19",
+      "phrase": "bald",
+      "mn": "халзан",
+      "en_simple": "having no hair on the head",
+      "tip_mn": "«болд». go bald = халзрах. bold = зоригтой, андуураарай.",
+      "quote": "Yeah, she was bald, she's not now.",
+      "quote_mn": "Тийм, тэр халзан байсан, одоо тийм биш.",
+      "in_quote": "bald",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈09:22"
+    },
+    {
+      "id": "f-s03e24-20",
+      "phrase": "concentrate on",
+      "mn": "анхаарлаа төвлөрүүлэх",
+      "en_simple": "to give all your attention to something",
+      "tip_mn": "I can't concentrate. = Төвлөрч чадахгүй байна. focus on-той адил.",
+      "quote": "Could we concentrate on my training?",
+      "quote_mn": "Миний бэлтгэл дээр төвлөрөх үү?",
+      "in_quote": "concentrate on",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈07:34"
+    },
+    {
+      "id": "f-s03e24-21",
+      "phrase": "a personality",
+      "mn": "зан чанар",
+      "en_simple": "the kind of person you are",
+      "tip_mn": "She has a great personality. = Тэр сайхан зантай.",
+      "quote": "Maybe Ross won't like her personality.",
+      "quote_mn": "Магадгүй Росст түүний зан таалагдахгүй байх.",
+      "in_quote": "personality",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈09:48"
+    },
+    {
+      "id": "f-s03e24-22",
+      "phrase": "praise",
+      "mn": "магтаал",
+      "en_simple": "good words about someone's work",
+      "tip_mn": "Мөн үйл үг: praise someone for something. price, prize-аас ялгаарай.",
+      "quote": "I certainly don't deserve any praise",
+      "quote_mn": "Би магтаал хүртэх эрхгүй нь лавтай",
+      "in_quote": "praise",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈15:46"
+    },
+    {
+      "id": "f-s03e24-23",
+      "phrase": "a precaution",
+      "mn": "урьдчилан сэргийлэх арга хэмжээ",
+      "en_simple": "something you do to stop a problem before it happens",
+      "tip_mn": "just as a precaution = ямар ч байсан болгоомжлоод.",
+      "quote": "it's a precaution.",
+      "quote_mn": "энэ бол урьдчилан сэргийлж байгаа хэрэг.",
+      "in_quote": "a precaution",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈18:54"
+    },
+    {
+      "id": "f-s03e24-24",
+      "phrase": "a painkiller",
+      "mn": "өвчин намдаагч",
+      "en_simple": "a medicine that stops pain",
+      "tip_mn": "pain = өвдөлт + killer. take a painkiller = өвчин намдаагч уух.",
+      "quote": "I'm on a lot of pain killers now",
+      "quote_mn": "Би одоо өвчин намдаагч их ууж байгаа",
+      "in_quote": "pain killers",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈20:08"
+    },
+    {
+      "id": "f-s03e24-25",
+      "phrase": "ironic",
+      "mn": "ёжтой, хувь заяаны ёж шиг",
+      "en_simple": "funny or strange because it is the opposite of what you expect",
+      "tip_mn": "How ironic! Нэр үг: irony.",
+      "quote": "Well, this is ironic.",
+      "quote_mn": "За, энэ чинь хувь заяаны ёж юм даа.",
+      "in_quote": "ironic",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈21:49"
+    },
+    {
+      "id": "f-s03e24-26",
+      "phrase": "in conclusion",
+      "mn": "дүгнэж хэлэхэд",
+      "en_simple": "used to begin the last part of a talk or essay",
+      "tip_mn": "Илтгэл, эссэний төгсгөлд: In conclusion, ...",
+      "quote": "So, in conclusion, the lines all go up",
+      "quote_mn": "Тэгэхээр дүгнэж хэлэхэд, шугамууд бүгд өсөж байна",
+      "in_quote": "in conclusion",
+      "speaker": "Doug",
+      "gender": "m",
+      "time": "≈20:20"
+    },
+    {
+      "id": "f-s03e24-27",
+      "phrase": "be capable of",
+      "mn": "(хийх) чадвартай байх",
+      "en_simple": "to be able to do something",
+      "tip_mn": "Ард нь -ing: capable of doing.",
+      "quote": "Are you capable of talking about anything else?",
+      "quote_mn": "Чи өөр юмны тухай ярьж чаддаг уу?",
+      "in_quote": "capable of",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈14:42"
+    }
+  ],
+  "listening": [
+    {
+      "id": "f-s03e24-h01",
+      "from": "f-s03e24-02",
+      "line": "Hey, are we still on for tonight?",
+      "mn": "Хөөе, өнөө оройн уулзалт хэвээрээ биз?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "were",
+        "from"
+      ],
+      "time": "≈08:20"
+    },
+    {
+      "id": "f-s03e24-h02",
+      "from": "f-s03e24-05",
+      "line": "there are other fish in the sea.",
+      "mn": "дэлхий дээр ганц тэр ч биш шүү дээ.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "that",
+        "were"
+      ],
+      "time": "≈14:35"
+    },
+    {
+      "id": "f-s03e24-h03",
+      "from": "f-s03e24-06",
+      "line": "I hope he lets her down easy.",
+      "mn": "Тэр түүнд зөөлхөн хэлээсэй гэж найдаж байна.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "him",
+        "I'm"
+      ],
+      "time": "≈17:28"
+    },
+    {
+      "id": "f-s03e24-h04",
+      "from": "f-s03e24-10",
+      "line": "it's not as bad as it looks",
+      "mn": "харагдаж байгаа шигээ муу биш",
+      "speaker": "Pete",
+      "gender": "m",
+      "traps": [
+        "is",
+        "now"
+      ],
+      "time": "≈18:53"
+    },
+    {
+      "id": "f-s03e24-h05",
+      "from": "f-s03e24-11",
+      "line": "Good job, couldn't have done it without ya.",
+      "mn": "Сайн ажиллалаа, чамгүйгээр бүтэхгүй байсан.",
+      "speaker": "Doug",
+      "gender": "m",
+      "traps": [
+        "could",
+        "had"
+      ],
+      "time": "≈20:38"
+    },
+    {
+      "id": "f-s03e24-h06",
+      "from": "f-s03e24-14",
+      "line": "because as of tomorrow I'm conducting an experiment",
+      "mn": "учир нь маргаашаас эхлэн би нэг туршилт хийх гэж байна",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "I",
+        "off"
+      ],
+      "time": "≈15:06"
+    },
+    {
+      "id": "f-s03e24-h07",
+      "from": "f-s03e24-15",
+      "line": "do you think it just happened overnight?",
+      "mn": "энэ зүгээр л нэг шөнийн дотор болчихсон гэж бодож байна уу?",
+      "speaker": "Pete",
+      "gender": "m",
+      "traps": [
+        "your",
+        "thing"
+      ],
+      "time": "≈13:14"
+    },
+    {
+      "id": "f-s03e24-h08",
+      "from": "f-s03e24-24",
+      "line": "I'm on a lot of pain killers now",
+      "mn": "Би одоо өвчин намдаагч их ууж байгаа",
+      "speaker": "Pete",
+      "gender": "m",
+      "traps": [
+        "I",
+        "not"
+      ],
+      "time": "≈20:08"
+    },
+    {
+      "id": "f-s03e24-h09",
+      "from": "f-s03e24-26",
+      "line": "So, in conclusion, the lines all go up",
+      "mn": "Тэгэхээр дүгнэж хэлэхэд, шугамууд бүгд өсөж байна",
+      "speaker": "Doug",
+      "gender": "m",
+      "traps": [
+        "a",
+        "always"
+      ],
+      "time": "≈20:20"
+    },
+    {
+      "id": "f-s03e24-h10",
+      "from": "f-s03e24-27",
+      "line": "Are you capable of talking about anything else?",
+      "mn": "Чи өөр юмны тухай ярьж чаддаг уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "were",
+        "your"
+      ],
+      "time": "≈14:42"
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "id": "s03e25",
+  "type": "friends",
+  "season": 3,
+  "episode": 25,
+  "title": "The One at the Beach",
+  "title_mn": "Далайн эрэг дээр",
+  "items": [
+    {
+      "id": "f-s03e25-01",
+      "phrase": "if worst comes to worst",
+      "mn": "хамгийн муугаар бодоход",
+      "en_simple": "if the worst thing happens",
+      "tip_mn": "Нөөц төлөвлөгөөгөө хэлэхийн өмнө. if worse comes to worst гэж бас хэлдэг.",
+      "quote": "if worst comes to worst, I'll be your boyfriend.",
+      "quote_mn": "хамгийн муугаар бодоход би чиний найз залуу болъё.",
+      "in_quote": "worst comes to worst",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈02:24"
+    },
+    {
+      "id": "f-s03e25-02",
+      "phrase": "lose track of",
+      "mn": "холбоогоо алдах, тоогоо алдах",
+      "en_simple": "to not know where someone is, or how much there is",
+      "tip_mn": "I lost track of time. = Цаг яаж өнгөрснийг анзаарсангүй.",
+      "quote": "I guess we lost track of everybody after high school.",
+      "quote_mn": "Ахлах сургуулийн дараа бид бүгдтэй холбоогоо алдсан байх.",
+      "in_quote": "lost track of",
+      "speaker": "Phoebe Sr.",
+      "gender": "f",
+      "time": "≈06:08"
+    },
+    {
+      "id": "f-s03e25-03",
+      "phrase": "take it like a man",
+      "mn": "эр хүн шиг тэвчих",
+      "en_simple": "to accept something bad without complaining",
+      "tip_mn": "Хошигнож хэлэх нь элбэг.",
+      "quote": "Take it like a man, Ross!",
+      "quote_mn": "Эр хүн шиг тэвч дээ, Росс!",
+      "in_quote": "like a man",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈07:42"
+    },
+    {
+      "id": "f-s03e25-04",
+      "phrase": "sleep like a log",
+      "mn": "үхсэн юм шиг унтах",
+      "en_simple": "to sleep very well",
+      "tip_mn": "log = гуалин. I slept like a baby гэж бас хэлдэг.",
+      "quote": "Like a log.",
+      "quote_mn": "Үхсэн юм шиг унтсан.",
+      "in_quote": "a log",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈13:12"
+    },
+    {
+      "id": "f-s03e25-05",
+      "phrase": "give (someone) a nudge",
+      "mn": "жаахан түлхэц өгөх",
+      "en_simple": "to push someone gently, so they do something",
+      "tip_mn": "nudge = тохойгоороо зөөлөн түлхэх. Эдийн засагт nudge theory бий.",
+      "quote": "That was her idea, I just gave her a nudge.",
+      "quote_mn": "Энэ түүний санаа байсан, би зүгээр л жаахан түлхэц өгсөн.",
+      "in_quote": "gave her a nudge",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈16:01"
+    },
+    {
+      "id": "f-s03e25-06",
+      "phrase": "put myself through (something)",
+      "mn": "өөрийгөө (хэцүү юм) туулгах",
+      "en_simple": "to make yourself live through something hard",
+      "tip_mn": "Why put yourself through that? = Яах гэж өөрийгөө тэгж зовоох юм бэ?",
+      "quote": "Do I really wanna put myself through that again?",
+      "quote_mn": "Би үнэхээр өөрийгөө дахиад тэр бүхнийг туулгамаар байна уу?",
+      "in_quote": "put myself through that",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈20:53"
+    },
+    {
+      "id": "f-s03e25-07",
+      "phrase": "check (someone) out",
+      "mn": "(хүнийг) сонирхож харах",
+      "en_simple": "to look at someone because you like how they look",
+      "tip_mn": "check something out = юмыг очиж, нээж үзэх.",
+      "quote": "I saw you checking me out during the game last night.",
+      "quote_mn": "Өчигдөр орой тоглоомын үеэр чи намайг сонирхож хараад байхыг би харсан.",
+      "in_quote": "checking me out",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈12:22"
+    },
+    {
+      "id": "f-s03e25-08",
+      "phrase": "let (someone) off early",
+      "mn": "эрт тавьж явуулах",
+      "en_simple": "to allow someone to leave work before the usual time",
+      "tip_mn": "Дарга, багшийн тухай хэлнэ.",
+      "quote": "My boss let me off early, so I took the train.",
+      "quote_mn": "Дарга намайг эрт тавьсан, тэгээд би галт тэргэнд суусан.",
+      "in_quote": "let me off early",
+      "speaker": "Bonnie",
+      "gender": "f",
+      "time": "≈11:58"
+    },
+    {
+      "id": "f-s03e25-09",
+      "phrase": "back away",
+      "mn": "ухрах, холдох",
+      "en_simple": "to move away slowly; to stop getting involved",
+      "tip_mn": "Аюултай амьтнаас: Back away slowly.",
+      "quote": "then you gotta back away, all right?",
+      "quote_mn": "тэгвэл чи холдох хэрэгтэй, за юу?",
+      "in_quote": "back away",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈19:58"
+    },
+    {
+      "id": "f-s03e25-10",
+      "phrase": "where (I) came from",
+      "mn": "(миний) хаанаас гаралтай",
+      "en_simple": "your family and your beginnings",
+      "tip_mn": "Don't forget where you came from. = Уг гарлаа бүү март.",
+      "quote": "I deserve to know where I came from.",
+      "quote_mn": "Би хаанаас гаралтайгаа мэдэх эрхтэй.",
+      "in_quote": "where I came from",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈18:55"
+    },
+    {
+      "id": "f-s03e25-11",
+      "phrase": "cancel on (someone)",
+      "mn": "(хүнтэй) тохирсноо цуцлах",
+      "en_simple": "to tell someone that you won't meet them as planned",
+      "tip_mn": "He cancelled on me again! = Тэр дахиад л болзсоноо цуцалчихлаа!",
+      "quote": "My namesake cancelled on me!",
+      "quote_mn": "Нэр нэгт маань надтай уулзахаа цуцалчихлаа!",
+      "in_quote": "cancelled on me",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈14:36"
+    },
+    {
+      "id": "f-s03e25-12",
+      "phrase": "end it",
+      "mn": "(харилцаагаа) дуусгах, салах",
+      "en_simple": "to finish a relationship",
+      "tip_mn": "break up-тай ойролцоо, хэн нь эхэлснийг онцолно.",
+      "quote": "You're the one who ended it, remember?",
+      "quote_mn": "Дуусгасан нь чи шүү дээ, санаж байна уу?",
+      "in_quote": "ended it",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈16:37"
+    },
+    {
+      "id": "f-s03e25-13",
+      "phrase": "break in",
+      "mn": "хууль бусаар нэвтрэх",
+      "en_simple": "to enter a house without a key or permission",
+      "tip_mn": "Нэр үг: a break-in. Мөн: break in new shoes = шинэ гутлаа зөөлрүүлэх.",
+      "quote": "Then don't break in!",
+      "quote_mn": "Тэгвэл битгий хууль бусаар ор!",
+      "in_quote": "break in",
+      "speaker": "Phoebe Sr.",
+      "gender": "f",
+      "time": "≈18:35"
+    },
+    {
+      "id": "f-s03e25-14",
+      "phrase": "grow back",
+      "mn": "буцаж ургах",
+      "en_simple": "to grow again after it was cut",
+      "tip_mn": "Үс, хумс, өвсний тухай.",
+      "quote": "Hey, it'll grow back, right?",
+      "quote_mn": "Хөөе, буцаад ургачихна биз дээ?",
+      "in_quote": "grow back",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈20:32"
+    },
+    {
+      "id": "f-s03e25-15",
+      "phrase": "be back (in style)",
+      "mn": "дахин моодонд орох",
+      "en_simple": "to be popular again",
+      "tip_mn": "go out of style = моодноос гарах.",
+      "quote": "I am here to tell you that hats are back.",
+      "quote_mn": "Малгай дахин моодонд орсон гэдгийг би та нарт хэлэх гэж ирлээ.",
+      "in_quote": "hats are back",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈04:03"
+    },
+    {
+      "id": "f-s03e25-16",
+      "phrase": "a blind date",
+      "mn": "танихгүй хүнтэй хийх болзоо",
+      "en_simple": "a date with a person you have never met",
+      "tip_mn": "blind = сохор: уулзахаасаа өмнө хараагүй гэсэн үг.",
+      "quote": "say it's a blind date.",
+      "quote_mn": "танихгүй хүнтэй болзож байна гэж бодъё.",
+      "in_quote": "a blind date",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈02:52"
+    },
+    {
+      "id": "f-s03e25-17",
+      "phrase": "a yearbook",
+      "mn": "төгсөлтийн цомог",
+      "en_simple": "a school book with photos of all the students",
+      "tip_mn": "Америкийн сургууль жил бүр хэвлэдэг.",
+      "quote": "According to her high school yearbook, they were like B.F.F.",
+      "quote_mn": "Ахлах сургуулийнх нь цомгоор бол тэд хамгийн дотны найзууд байсан.",
+      "in_quote": "yearbook",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈01:16"
+    },
+    {
+      "id": "f-s03e25-18",
+      "phrase": "avoid",
+      "mn": "зайлсхийх",
+      "en_simple": "to stay away from someone or something",
+      "tip_mn": "Ард нь -ing: avoid making mistakes. tax avoidance = татвараас зайлсхийх.",
+      "quote": "She's avoiding me, she doesn't want to tell me where my Father is.",
+      "quote_mn": "Тэр надаас зайлсхийж байна, аавыг минь хаана байгааг хэлэхийг хүсэхгүй байна.",
+      "in_quote": "avoiding",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈14:43"
+    },
+    {
+      "id": "f-s03e25-19",
+      "phrase": "a flood",
+      "mn": "үер",
+      "en_simple": "too much water covering a place",
+      "tip_mn": "«флад» гэж хэлнэ, «флүүд» биш. blood = «блад»-тай адил.",
+      "quote": "Bob said there might be flood damage.",
+      "quote_mn": "Боб үерт гэмтсэн юм байж магадгүй гэсэн.",
+      "in_quote": "flood",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈04:34"
+    },
+    {
+      "id": "f-s03e25-20",
+      "phrase": "karma",
+      "mn": "үйлийн үр",
+      "en_simple": "the idea that good or bad things come back to you",
+      "tip_mn": "That's karma! = Үйлийн үр гэдэг энэ!",
+      "quote": "I am having the best karma this week.",
+      "quote_mn": "Энэ долоо хоногт миний үйлийн үр ёстой сайхан байна.",
+      "in_quote": "karma",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈03:16"
+    },
+    {
+      "id": "f-s03e25-21",
+      "phrase": "luggage",
+      "mn": "ачаа тээш",
+      "en_simple": "the bags you take on a trip",
+      "tip_mn": "Тоологдохгүй: a piece of luggage. Олон тоо авдаггүй.",
+      "quote": "No, it's just my luggage.",
+      "quote_mn": "Үгүй ээ, энэ зүгээр л миний ачаа.",
+      "in_quote": "luggage",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈03:09"
+    },
+    {
+      "id": "f-s03e25-22",
+      "phrase": "shave",
+      "mn": "хусах",
+      "en_simple": "to cut hair very close to the skin",
+      "tip_mn": "shave your head = толгойгоо хусах, shave your beard = сахлаа хусах.",
+      "quote": "It was so much easier when I used to shave my head.",
+      "quote_mn": "Толгойгоо хусдаг байхад хамаагүй амархан байсан.",
+      "in_quote": "shave my head",
+      "speaker": "Bonnie",
+      "gender": "f",
+      "time": "≈13:52"
+    },
+    {
+      "id": "f-s03e25-23",
+      "phrase": "a razor",
+      "mn": "сахлын хутга",
+      "en_simple": "a tool for shaving",
+      "tip_mn": "electric razor = цахилгаан сахлын машин.",
+      "quote": "She said you gave her the razor!",
+      "quote_mn": "Чи түүнд сахлын хутга өгсөн гэж тэр хэлсэн!",
+      "in_quote": "the razor",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈16:04"
+    },
+    {
+      "id": "f-s03e25-24",
+      "phrase": "a fridge",
+      "mn": "хөргөгч",
+      "en_simple": "the cold box in the kitchen",
+      "tip_mn": "refrigerator гэдгийн ярианы хэлбэр.",
+      "quote": "I took this picture from your fridge.",
+      "quote_mn": "Би энэ зургийг танай хөргөгчнөөс авсан.",
+      "in_quote": "fridge",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈18:45"
+    },
+    {
+      "id": "f-s03e25-25",
+      "phrase": "moonlight",
+      "mn": "сарны гэрэл",
+      "en_simple": "the light from the moon",
+      "tip_mn": "Мөн үйл үг: to moonlight = шөнө нэмэлт ажил хийх.",
+      "quote": "You can see the moonlight bouncing off her head!",
+      "quote_mn": "Толгойноос нь сарны гэрэл ойхыг хүртэл харж болно!",
+      "in_quote": "the moonlight",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈16:20"
+    },
+    {
+      "id": "f-s03e25-26",
+      "phrase": "sand",
+      "mn": "элс",
+      "en_simple": "the small yellow grains on a beach",
+      "tip_mn": "a sand castle = элсэн цайз.",
+      "quote": "What's with all this sand?",
+      "quote_mn": "Энэ их элс чинь юу вэ?",
+      "in_quote": "sand",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈04:27"
+    },
+    {
+      "id": "f-s03e25-27",
+      "phrase": "sane",
+      "mn": "эрүүл ухаантай",
+      "en_simple": "having a healthy, normal mind",
+      "tip_mn": "Эсрэг нь insane = солиотой.",
+      "quote": "I'm finally feeling sane again.",
+      "quote_mn": "Би эцэст нь дахиад эрүүл ухаантай болсон юм шиг санагдаж байна.",
+      "in_quote": "sane",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈20:44"
+    }
+  ],
+  "listening": [
+    {
+      "id": "f-s03e25-h01",
+      "from": "f-s03e25-01",
+      "line": "if worst comes to worst, I'll be your boyfriend.",
+      "mn": "хамгийн муугаар бодоход би чиний найз залуу болъё.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "I",
+        "you"
+      ],
+      "time": "≈02:24"
+    },
+    {
+      "id": "f-s03e25-h02",
+      "from": "f-s03e25-05",
+      "line": "That was her idea, I just gave her a nudge.",
+      "mn": "Энэ түүний санаа байсан, би зүгээр л жаахан түлхэц өгсөн.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "this",
+        "is"
+      ],
+      "time": "≈16:01"
+    },
+    {
+      "id": "f-s03e25-h03",
+      "from": "f-s03e25-06",
+      "line": "Do I really wanna put myself through that again?",
+      "mn": "Би үнэхээр өөрийгөө дахиад тэр бүхнийг туулгамаар байна уу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "already",
+        "this"
+      ],
+      "time": "≈20:53"
+    },
+    {
+      "id": "f-s03e25-h04",
+      "from": "f-s03e25-09",
+      "line": "then you gotta back away, all right?",
+      "mn": "тэгвэл чи холдох хэрэгтэй, за юу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "your",
+        "pack"
+      ],
+      "time": "≈19:58"
+    },
+    {
+      "id": "f-s03e25-h05",
+      "from": "f-s03e25-10",
+      "line": "I deserve to know where I came from.",
+      "mn": "Би хаанаас гаралтайгаа мэдэх эрхтэй.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "now",
+        "when"
+      ],
+      "time": "≈18:55"
+    },
+    {
+      "id": "f-s03e25-h06",
+      "from": "f-s03e25-12",
+      "line": "You're the one who ended it, remember?",
+      "mn": "Дуусгасан нь чи шүү дээ, санаж байна уу?",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "you",
+        "a"
+      ],
+      "time": "≈16:37"
+    },
+    {
+      "id": "f-s03e25-h07",
+      "from": "f-s03e25-19",
+      "line": "Bob said there might be flood damage.",
+      "mn": "Боб үерт гэмтсэн юм байж магадгүй гэсэн.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "say",
+        "that"
+      ],
+      "time": "≈04:34"
+    },
+    {
+      "id": "f-s03e25-h08",
+      "from": "f-s03e25-20",
+      "line": "I am having the best karma this week.",
+      "mn": "Энэ долоо хоногт миний үйлийн үр ёстой сайхан байна.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "a",
+        "these"
+      ],
+      "time": "≈03:16"
+    },
+    {
+      "id": "f-s03e25-h09",
+      "from": "f-s03e25-22",
+      "line": "It was so much easier when I used to shave my head.",
+      "mn": "Толгойгоо хусдаг байхад хамаагүй амархан байсан.",
+      "speaker": "Bonnie",
+      "gender": "f",
+      "traps": [
+        "is",
+        "where"
+      ],
+      "time": "≈13:52"
+    },
+    {
+      "id": "f-s03e25-h10",
+      "from": "f-s03e25-23",
+      "line": "She said you gave her the razor!",
+      "mn": "Чи түүнд сахлын хутга өгсөн гэж тэр хэлсэн!",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "he",
+        "say"
+      ],
+      "time": "≈16:04"
+    }
+  ]
+}

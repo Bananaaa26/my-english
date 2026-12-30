@@ -1,0 +1,493 @@
+{
+  "id": "s03e23",
+  "type": "friends",
+  "season": 3,
+  "episode": 23,
+  "title": "The One with Ross's Thing",
+  "title_mn": "Россын «юм»",
+  "items": [
+    {
+      "id": "f-s03e23-01",
+      "phrase": "play the field",
+      "mn": "зэрэг олон хүнтэй болзох",
+      "en_simple": "to date many people, not just one",
+      "tip_mn": "Нэг хүнд тогтохгүй байгаа хүний тухай.",
+      "quote": "I'm like playing the field.",
+      "quote_mn": "Би нэг хүнд тогтолгүй хэд хэдэн хүнтэй болзоод байгаа юм.",
+      "in_quote": "playing the field",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈02:42"
+    },
+    {
+      "id": "f-s03e23-02",
+      "phrase": "on call",
+      "mn": "дуудлагаар бэлэн",
+      "en_simple": "ready to go to work if they call you",
+      "tip_mn": "Эмч, гал сөнөөгч, инженерүүдэд хэрэглэнэ.",
+      "quote": "I'm on call tonight.",
+      "quote_mn": "Би өнөө орой дуудлагаар бэлэн байх ёстой.",
+      "in_quote": "on call",
+      "speaker": "Vince",
+      "gender": "m",
+      "time": "≈02:20"
+    },
+    {
+      "id": "f-s03e23-03",
+      "phrase": "on short notice",
+      "mn": "гэнэт хэлэхэд, бэлтгэх хугацаагүй",
+      "en_simple": "with very little time to prepare",
+      "tip_mn": "Уучлаарай гэхэд: Sorry for the short notice. = Гэнэт хэлсэнд уучлаарай.",
+      "quote": "Thank you ... for coming on such a short notice.",
+      "quote_mn": "Ингэж гэнэт дуудахад ирсэнд баярлалаа.",
+      "in_quote": "on such a short notice",
+      "speaker": "Dr. Rhodes",
+      "gender": "m",
+      "time": "≈07:45"
+    },
+    {
+      "id": "f-s03e23-04",
+      "phrase": "We need to talk",
+      "mn": "Бид ярилцах хэрэгтэй",
+      "en_simple": "I have something serious to tell you",
+      "tip_mn": "Хосуудын хооронд ихэвчлэн муу мэдээний өмнө хэлдэг.",
+      "quote": "he said that when he gets back from Atlanta, we need to talk.",
+      "quote_mn": "тэр Атлантагаас буцаж ирэхээрээ бид ярилцах хэрэгтэй гэсэн.",
+      "in_quote": "we need to talk",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈04:16"
+    },
+    {
+      "id": "f-s03e23-05",
+      "phrase": "That's so unlike you",
+      "mn": "Чи тийм хүн биш шүү дээ",
+      "en_simple": "you don't usually do that",
+      "tip_mn": "Эсрэг нь: That's so like you! / That's so you!",
+      "quote": "That's so unlike you.",
+      "quote_mn": "Чи тийм хүн биш шүү дээ.",
+      "in_quote": "so unlike you",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈02:39"
+    },
+    {
+      "id": "f-s03e23-06",
+      "phrase": "in the long run",
+      "mn": "урт хугацаандаа",
+      "en_simple": "after a long time; in the end",
+      "tip_mn": "Эдийн засагт: in the long run ↔ in the short run.",
+      "quote": "And in the long run, I think sensitive it's just better",
+      "quote_mn": "Тэгээд урт хугацаандаа бол мэдрэмтгий хүн л дээр гэж би боддог",
+      "in_quote": "in the long run",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈12:03"
+    },
+    {
+      "id": "f-s03e23-07",
+      "phrase": "(It's) worth a try",
+      "mn": "оролдоод үзэхэд гэмгүй",
+      "en_simple": "it may work, so we should try",
+      "tip_mn": "worth a shot-той яг адил утгатай.",
+      "quote": "I guess it's worth a try.",
+      "quote_mn": "Оролдоод үзэхэд гэмгүй байх.",
+      "in_quote": "worth a try",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈16:55"
+    },
+    {
+      "id": "f-s03e23-08",
+      "phrase": "the way to go",
+      "mn": "хамгийн зөв арга",
+      "en_simple": "the best way to do something",
+      "tip_mn": "Way to go! = Сайн байна! гэдгээс өөр утгатай, андуураарай.",
+      "quote": "Clearly not the way to go!",
+      "quote_mn": "Энэ бол зөв арга биш нь тодорхой!",
+      "in_quote": "the way to go",
+      "speaker": "Guru Saj",
+      "gender": "m",
+      "time": "≈16:59"
+    },
+    {
+      "id": "f-s03e23-09",
+      "phrase": "Give yourself a break",
+      "mn": "Өөрийгөө битгий хэт буруутга",
+      "en_simple": "don't be so hard on yourself",
+      "tip_mn": "Give me a break! = Боль доо, битгий худлаа яриад бай!",
+      "quote": "Give yourself a break.",
+      "quote_mn": "Өөрийгөө битгий хэт буруутга.",
+      "in_quote": "yourself a break",
+      "speaker": "Jason",
+      "gender": "m",
+      "time": "≈20:28"
+    },
+    {
+      "id": "f-s03e23-10",
+      "phrase": "(That) doesn't necessarily mean ...",
+      "mn": "заавал ... гэсэн үг биш",
+      "en_simple": "it is possible, but not certain",
+      "tip_mn": "Эссэ, хэлэлцүүлэгт маш хэрэгтэй: Correlation doesn't necessarily mean causation.",
+      "quote": "that doesn't necessarily mean that he's breaking up with you.",
+      "quote_mn": "энэ нь заавал чамаас салах гэж байна гэсэн үг биш.",
+      "in_quote": "doesn't necessarily mean",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈04:27"
+    },
+    {
+      "id": "f-s03e23-11",
+      "phrase": "be mad at (someone)",
+      "mn": "(хүнд) уурлах",
+      "en_simple": "to be angry with someone",
+      "tip_mn": "Америкт mad = уурласан. Британид mad = галзуу.",
+      "quote": "Okay, don't be mad at me, but I couldn't resist.",
+      "quote_mn": "За, надад битгий уурлаарай, би тэссэнгүй.",
+      "in_quote": "be mad at me",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈13:48"
+    },
+    {
+      "id": "f-s03e23-12",
+      "phrase": "There's one thing missing",
+      "mn": "Нэг юм дутуу байна",
+      "en_simple": "everything is there except one thing",
+      "tip_mn": "Something is missing. = Нэг юм дутаад байна.",
+      "quote": "There's one thing missing.",
+      "quote_mn": "Нэг л юм дутуу байна.",
+      "in_quote": "one thing missing",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈18:15"
+    },
+    {
+      "id": "f-s03e23-13",
+      "phrase": "run-of-the-mill",
+      "mn": "жирийн, онцгүй",
+      "en_simple": "ordinary, not special",
+      "tip_mn": "a run-of-the-mill movie = онцгүй кино.",
+      "quote": "Just your run-of-the-mill third nipple.",
+      "quote_mn": "Зүгээр л нэг жирийн гурав дахь хөхний товч.",
+      "in_quote": "run-of-the-mill",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈05:30"
+    },
+    {
+      "id": "f-s03e23-14",
+      "phrase": "get caught on (something)",
+      "mn": "(юманд) торох",
+      "en_simple": "to be held by something sharp or small so it can't move",
+      "tip_mn": "My sleeve got caught on the door. = Ханцуй хаалганд торчихлоо.",
+      "quote": "It got caught on my watch.",
+      "quote_mn": "Энэ миний цаганд торчихлоо.",
+      "in_quote": "got caught on",
+      "speaker": "Guru Saj",
+      "gender": "m",
+      "time": "≈17:34"
+    },
+    {
+      "id": "f-s03e23-15",
+      "phrase": "the front row",
+      "mn": "урд эгнээ",
+      "en_simple": "the seats closest to the stage",
+      "tip_mn": "Эсрэг нь the back row. row-г «роу» гэнэ.",
+      "quote": "I want you there in the front row when I win.",
+      "quote_mn": "Намайг ялахад чамайг урд эгнээнд байгаасай гэж хүсэж байна.",
+      "in_quote": "the front row",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈18:58"
+    },
+    {
+      "id": "f-s03e23-16",
+      "phrase": "juggle",
+      "mn": "зэрэг олон юм амжуулах",
+      "en_simple": "to do many things at the same time",
+      "tip_mn": "Шууд утга нь бөмбөг ээлжлэн шидэх. juggle work and study = ажил, сургуулиа зэрэг авч явах.",
+      "quote": "juggling two guys",
+      "quote_mn": "хоёр залууг зэрэг авч явж байгаа",
+      "in_quote": "juggling",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈02:45"
+    },
+    {
+      "id": "f-s03e23-17",
+      "phrase": "exclusive",
+      "mn": "зөвхөн бие биетэйгээ",
+      "en_simple": "dating only each other and nobody else",
+      "tip_mn": "Өөр утга: an exclusive club = хүн болгоныг оруулдаггүй клуб.",
+      "quote": "I mean we never said this was exclusive.",
+      "quote_mn": "Бид зөвхөн бие биетэйгээ л болзоно гэж хэзээ ч яриагүй шүү дээ.",
+      "in_quote": "exclusive",
+      "speaker": "Vince",
+      "gender": "m",
+      "time": "≈20:23"
+    },
+    {
+      "id": "f-s03e23-18",
+      "phrase": "sensitive",
+      "mn": "мэдрэмтгий",
+      "en_simple": "understanding feelings; easily hurt",
+      "tip_mn": "Эдийн засагт: interest-sensitive = хүүд мэдрэмтгий. sensible = ухаалаг, андуураарай.",
+      "quote": "Yeah, but Jason's really sensitive.",
+      "quote_mn": "Тийм, гэхдээ Жэйсон их мэдрэмтгий хүн.",
+      "in_quote": "sensitive",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈07:17"
+    },
+    {
+      "id": "f-s03e23-19",
+      "phrase": "rescue",
+      "mn": "аврах",
+      "en_simple": "to save someone from danger",
+      "tip_mn": "a rescue team = аврах баг.",
+      "quote": "Have you ever rescued anyone from a burning building before?",
+      "quote_mn": "Та шатаж байгаа барилгаас хүн аварч байсан уу?",
+      "in_quote": "rescued",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈01:59"
+    },
+    {
+      "id": "f-s03e23-20",
+      "phrase": "benign",
+      "mn": "хоргүй",
+      "en_simple": "not dangerous (medical)",
+      "tip_mn": "g дуудагдахгүй: «бинайн». Эсрэг нь malignant = хортой.",
+      "quote": "it's totally benign.",
+      "quote_mn": "огт хоргүй гэсэн.",
+      "in_quote": "benign",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈03:22"
+    },
+    {
+      "id": "f-s03e23-21",
+      "phrase": "be reluctant to",
+      "mn": "(хийхээс) цааргалах, дурамжхан байх",
+      "en_simple": "to not really want to do something",
+      "tip_mn": "Банкны текстэд: Banks are reluctant to lend. = Банкууд зээл өгөхдөө дурамжхан байна.",
+      "quote": "he was reluctant to remove it.",
+      "quote_mn": "тэр үүнийг авахаас цааргалсан.",
+      "in_quote": "reluctant to",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈03:35"
+    },
+    {
+      "id": "f-s03e23-22",
+      "phrase": "be stumped",
+      "mn": "толгой нь эргэх, хариуг нь олохгүй байх",
+      "en_simple": "to have no idea about the answer",
+      "tip_mn": "This question has me stumped. = Энэ асуултад би мухардчихлаа.",
+      "quote": "I've been practicing medicine for twenty-three years, and I'm stumped.",
+      "quote_mn": "Би хорин гурван жил эмч хийж байна, гэтэл толгой минь эргэчихлээ.",
+      "in_quote": "stumped",
+      "speaker": "Dr. Rhodes",
+      "gender": "m",
+      "time": "≈07:51"
+    },
+    {
+      "id": "f-s03e23-23",
+      "phrase": "water the plants",
+      "mn": "цэцэг услах",
+      "en_simple": "to give water to plants",
+      "tip_mn": "Энд water бол үйл үг.",
+      "quote": "just here watering the plants.",
+      "quote_mn": "зүгээр л энд цэцэг услаж байна.",
+      "in_quote": "watering the plants",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈09:19"
+    },
+    {
+      "id": "f-s03e23-24",
+      "phrase": "conquer",
+      "mn": "эзлэх, байлдан дагуулах",
+      "en_simple": "to win and take control of something",
+      "tip_mn": "conquer a fear = айдсаа ялан дийлэх.",
+      "quote": "It's time for me to conquer the physical world.",
+      "quote_mn": "Одоо надад бие хүчний ертөнцийг эзлэх цаг болсон.",
+      "in_quote": "conquer",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈18:19"
+    },
+    {
+      "id": "f-s03e23-25",
+      "phrase": "be banned",
+      "mn": "хориотой байх",
+      "en_simple": "to be not allowed by law or a rule",
+      "tip_mn": "ban = хориглох. Smoking is banned here.",
+      "quote": "it's banned in 49 states!",
+      "quote_mn": "үүнийг 49 мужид хориглосон!",
+      "in_quote": "banned",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈18:38"
+    },
+    {
+      "id": "f-s03e23-26",
+      "phrase": "a journal",
+      "mn": "өдрийн тэмдэглэл",
+      "en_simple": "a book where you write your thoughts",
+      "tip_mn": "Өөр утга: эрдэм шинжилгээний сэтгүүл (an economics journal).",
+      "quote": "I'm gonna go write in my journal.",
+      "quote_mn": "Би явж өдрийн тэмдэглэлээ бичлээ.",
+      "in_quote": "my journal",
+      "speaker": "Vince",
+      "gender": "m",
+      "time": "≈13:14"
+    },
+    {
+      "id": "f-s03e23-27",
+      "phrase": "a vet",
+      "mn": "малын эмч",
+      "en_simple": "a doctor for animals",
+      "tip_mn": "veterinarian гэдгийн товчлол.",
+      "quote": "our vet, he can't do anything about it.",
+      "quote_mn": "манай малын эмч яаж ч чадахгүй байна.",
+      "in_quote": "our vet",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈21:43"
+    }
+  ],
+  "listening": [
+    {
+      "id": "f-s03e23-h01",
+      "from": "f-s03e23-06",
+      "line": "And in the long run, I think sensitive it's just better",
+      "mn": "Тэгээд урт хугацаандаа бол мэдрэмтгий хүн л дээр гэж би боддог",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "a",
+        "thing"
+      ],
+      "time": "≈12:03"
+    },
+    {
+      "id": "f-s03e23-h02",
+      "from": "f-s03e23-07",
+      "line": "I guess it's worth a try.",
+      "mn": "Оролдоод үзэхэд гэмгүй байх.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "is",
+        "I'm"
+      ],
+      "time": "≈16:55"
+    },
+    {
+      "id": "f-s03e23-h03",
+      "from": "f-s03e23-08",
+      "line": "Clearly not the way to go!",
+      "mn": "Энэ бол зөв арга биш нь тодорхой!",
+      "speaker": "Guru Saj",
+      "gender": "m",
+      "traps": [
+        "now",
+        "a"
+      ],
+      "time": "≈16:59"
+    },
+    {
+      "id": "f-s03e23-h04",
+      "from": "f-s03e23-11",
+      "line": "Okay, don't be mad at me, but I couldn't resist.",
+      "mn": "За, надад битгий уурлаарай, би тэссэнгүй.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "that"
+      ],
+      "time": "≈13:48"
+    },
+    {
+      "id": "f-s03e23-h05",
+      "from": "f-s03e23-13",
+      "line": "Just your run-of-the-mill third nipple.",
+      "mn": "Зүгээр л нэг жирийн гурав дахь хөхний товч.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "must",
+        "you"
+      ],
+      "time": "≈05:30"
+    },
+    {
+      "id": "f-s03e23-h06",
+      "from": "f-s03e23-15",
+      "line": "I want you there in the front row when I win.",
+      "mn": "Намайг ялахад чамайг урд эгнээнд байгаасай гэж хүсэж байна.",
+      "speaker": "Pete",
+      "gender": "m",
+      "traps": [
+        "won't",
+        "your"
+      ],
+      "time": "≈18:58"
+    },
+    {
+      "id": "f-s03e23-h07",
+      "from": "f-s03e23-17",
+      "line": "I mean we never said this was exclusive.",
+      "mn": "Бид зөвхөн бие биетэйгээ л болзоно гэж хэзээ ч яриагүй шүү дээ.",
+      "speaker": "Vince",
+      "gender": "m",
+      "traps": [
+        "say",
+        "these"
+      ],
+      "time": "≈20:23"
+    },
+    {
+      "id": "f-s03e23-h08",
+      "from": "f-s03e23-24",
+      "line": "It's time for me to conquer the physical world.",
+      "mn": "Одоо надад бие хүчний ертөнцийг эзлэх цаг болсон.",
+      "speaker": "Pete",
+      "gender": "m",
+      "traps": [
+        "is",
+        "from"
+      ],
+      "time": "≈18:19"
+    },
+    {
+      "id": "f-s03e23-h09",
+      "from": "f-s03e23-26",
+      "line": "I'm gonna go write in my journal.",
+      "mn": "Би явж өдрийн тэмдэглэлээ бичлээ.",
+      "speaker": "Vince",
+      "gender": "m",
+      "traps": [
+        "I",
+        "gone"
+      ],
+      "time": "≈13:14"
+    },
+    {
+      "id": "f-s03e23-h10",
+      "from": "f-s03e23-27",
+      "line": "our vet, he can't do anything about it.",
+      "mn": "манай малын эмч яаж ч чадахгүй байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "can",
+        "out"
+      ],
+      "time": "≈21:43"
+    }
+  ]
+}

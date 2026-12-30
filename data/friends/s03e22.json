@@ -1,0 +1,493 @@
+{
+  "id": "s03e22",
+  "type": "friends",
+  "season": 3,
+  "episode": 22,
+  "title": "The One with the Screamer",
+  "title_mn": "Хашхирдаг залуу",
+  "items": [
+    {
+      "id": "f-s03e22-01",
+      "phrase": "get through on the phone",
+      "mn": "(утсаар) холбогдож чадах",
+      "en_simple": "to reach someone by phone",
+      "tip_mn": "I can't get through. = Холбогдож чадахгүй байна.",
+      "quote": "if I don't get through, they're not gonna fix my crappy, broken phone for free!",
+      "quote_mn": "би холбогдож чадахгүй бол тэд миний муу эвдэрхий утсыг үнэгүй засаж өгөхгүй!",
+      "in_quote": "get through",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈00:46"
+    },
+    {
+      "id": "f-s03e22-02",
+      "phrase": "hang up (the phone)",
+      "mn": "утсаа таслах",
+      "en_simple": "to end a phone call",
+      "tip_mn": "Эсрэг нь pick up. Don't hang up on me! = Намайг ярьж байхад утсаа битгий таслаарай!",
+      "quote": "And yet, she's still not hanging up the phone.",
+      "quote_mn": "Тэгсэн ч гэсэн тэр утсаа таслахгүй л байна.",
+      "in_quote": "hanging up the phone",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈21:43"
+    },
+    {
+      "id": "f-s03e22-03",
+      "phrase": "stay on the line",
+      "mn": "утсаа таслахгүй хүлээх",
+      "en_simple": "to not end the call; to keep waiting",
+      "tip_mn": "Банк, компани руу залгахад автомат хоолой ингэж хэлдэг.",
+      "quote": "Please stay on the line.",
+      "quote_mn": "Утсаа таслахгүй хүлээнэ үү.",
+      "in_quote": "stay on the line",
+      "speaker": "Hold Voice",
+      "gender": "f",
+      "time": "≈03:18"
+    },
+    {
+      "id": "f-s03e22-04",
+      "phrase": "(Do you) mind if I ...?",
+      "mn": "Би ... болох уу?",
+      "en_simple": "Is it okay if I ...?",
+      "tip_mn": "Зөвшөөрөх бол «No, go ahead» гэж хариулна! mind = дургүйцэх гэсэн үг.",
+      "quote": "Hey, mind if I use the phone?",
+      "quote_mn": "Хөөе, утсаар чинь ярьж болох уу?",
+      "in_quote": "mind if I",
+      "speaker": "Tommy",
+      "gender": "m",
+      "time": "≈17:40"
+    },
+    {
+      "id": "f-s03e22-05",
+      "phrase": "get old",
+      "mn": "уйдаамаар болох",
+      "en_simple": "to stop being funny or interesting",
+      "tip_mn": "This joke is getting old. = Энэ хошигнол уйтгартай болж байна.",
+      "quote": "It's getting really old.",
+      "quote_mn": "Үнэхээр уйдаамаар болж байна.",
+      "in_quote": "getting really old",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈18:08"
+    },
+    {
+      "id": "f-s03e22-06",
+      "phrase": "know how to pick 'em",
+      "mn": "(ёжилж) хүнээ сонгож мэддэг",
+      "en_simple": "to be good at choosing people (often said as a joke about bad choices)",
+      "tip_mn": "Ихэвчлэн муу сонголт хийчхээд өөрийгөө шоолж хэлдэг.",
+      "quote": "I sure know how to pick 'em, huh?",
+      "quote_mn": "Би хүнээ сонгохдоо ёстой мундаг юм аа, тийм ээ?",
+      "in_quote": "know how to pick 'em",
+      "speaker": "Kate",
+      "gender": "f",
+      "time": "≈10:33"
+    },
+    {
+      "id": "f-s03e22-07",
+      "phrase": "walk (someone) home",
+      "mn": "гэрт нь хүргэж өгөх (явган)",
+      "en_simple": "to walk with someone to their house",
+      "tip_mn": "Машинаар бол: drive someone home.",
+      "quote": "Let me walk you home.",
+      "quote_mn": "Би чамайг гэрт чинь хүргээд өгье.",
+      "in_quote": "walk you home",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈10:44"
+    },
+    {
+      "id": "f-s03e22-08",
+      "phrase": "stay up all night",
+      "mn": "шөнөжин унтахгүй суух",
+      "en_simple": "to not go to bed the whole night",
+      "tip_mn": "stay up late = орой болтол суух.",
+      "quote": "we stayed up all night talking",
+      "quote_mn": "бид шөнөжин унталгүй ярьсан",
+      "in_quote": "stayed up all night",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈13:16"
+    },
+    {
+      "id": "f-s03e22-09",
+      "phrase": "look (someone/something) up",
+      "mn": "хайж олох",
+      "en_simple": "to try to find a person or information",
+      "tip_mn": "look up a word = үг толь бичгээс хайх.",
+      "quote": "So you tell your great-great-granddaughter to look me up",
+      "quote_mn": "Тэгэхээр чи ач охиныхоо охинд намайг хайж олоорой гэж хэлээрэй",
+      "in_quote": "look me up",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈20:48"
+    },
+    {
+      "id": "f-s03e22-10",
+      "phrase": "I'm glad I caught you",
+      "mn": "Чамайг олж амжсан нь сайхан байна",
+      "en_simple": "I'm happy I found you before you left",
+      "tip_mn": "Явахын өмнөхөн таарахад хэлдэг. catch = олж амжих.",
+      "quote": "glad I caught you, I couldn't find you before.",
+      "quote_mn": "чамайг олж амжсан нь сайхан байна, түрүүн олоогүй юм.",
+      "in_quote": "glad I caught you",
+      "speaker": "Kate",
+      "gender": "f",
+      "time": "≈19:24"
+    },
+    {
+      "id": "f-s03e22-11",
+      "phrase": "keep (oneself) busy",
+      "mn": "өөрийгөө завгүй байлгах",
+      "en_simple": "to have things to do so you are not bored",
+      "tip_mn": "keep busy = завгүй байх.",
+      "quote": "I kept myself busy.",
+      "quote_mn": "Би хийх юм олоод л байсан.",
+      "in_quote": "kept myself busy",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈09:42"
+    },
+    {
+      "id": "f-s03e22-12",
+      "phrase": "cut in front of (someone)",
+      "mn": "дараалалд урдуур нь дайрах",
+      "en_simple": "to go in front of someone who is waiting in line",
+      "tip_mn": "Англиар: You're cutting in line! = Чи дараалал дайрч байна!",
+      "quote": "someone just cut in front of him, I think he's gonna snap.",
+      "quote_mn": "нэг хүн яг сая түүний урдуур дайрчихлаа, тэр одоо дэлбэрэх нь дээ.",
+      "in_quote": "cut in front of him",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈08:09"
+    },
+    {
+      "id": "f-s03e22-13",
+      "phrase": "double check",
+      "mn": "дахин нягтлах",
+      "en_simple": "to check something one more time",
+      "tip_mn": "Ажил дээр их хэрэглэнэ: Let me double check the numbers.",
+      "quote": "I gotta double check for tickets tonight.",
+      "quote_mn": "Би өнөө оройн тасалбарыг дахин нягтлах хэрэгтэй.",
+      "in_quote": "double check",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈00:58"
+    },
+    {
+      "id": "f-s03e22-14",
+      "phrase": "join (someone)",
+      "mn": "нэгдэх, хамт явах",
+      "en_simple": "to go or do something together with someone",
+      "tip_mn": "Can I join you? = Би хамт сууж (явж) болох уу? join-ий ард with орохгүй.",
+      "quote": "I'll join you.",
+      "quote_mn": "Би хамт явъя.",
+      "in_quote": "join you",
+      "speaker": "Cailin",
+      "gender": "f",
+      "time": "≈04:46"
+    },
+    {
+      "id": "f-s03e22-15",
+      "phrase": "step away from",
+      "mn": "-аас холдох",
+      "en_simple": "to move back from something",
+      "tip_mn": "Кинонд цагдаа нар ингэж хэлдэг: Step away from the car!",
+      "quote": "Step away from the duck.",
+      "quote_mn": "Нугаснаас холд.",
+      "in_quote": "Step away from",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈19:00"
+    },
+    {
+      "id": "f-s03e22-16",
+      "phrase": "be surrounded by",
+      "mn": "-аар хүрээлүүлэх",
+      "en_simple": "to have something on every side",
+      "tip_mn": "Mongolia is surrounded by two countries.",
+      "quote": "Look you're surrounded by even numbers!",
+      "quote_mn": "Хараач, чи тэгш тоонуудаар хүрээлүүлчихсэн байна!",
+      "in_quote": "surrounded by",
+      "speaker": "Tommy",
+      "gender": "m",
+      "time": "≈05:36"
+    },
+    {
+      "id": "f-s03e22-17",
+      "phrase": "patience",
+      "mn": "тэвчээр",
+      "en_simple": "the ability to wait and stay calm",
+      "tip_mn": "Тэмдэг нэр: patient = тэвчээртэй (бас «өвчтөн»).",
+      "quote": "Thank you for your patience, you're the next caller.",
+      "quote_mn": "Тэвчээртэй хүлээсэнд баярлалаа, дараагийн залгагч нь та.",
+      "in_quote": "your patience",
+      "speaker": "Hold Voice",
+      "gender": "f",
+      "time": "≈03:29"
+    },
+    {
+      "id": "f-s03e22-18",
+      "phrase": "a warranty",
+      "mn": "баталгаат хугацаа",
+      "en_simple": "a promise that the company will fix a thing for free",
+      "tip_mn": "under warranty = баталгаат хугацаандаа.",
+      "quote": "My warranty expires tomorrow",
+      "quote_mn": "Миний баталгаат хугацаа маргааш дуусна",
+      "in_quote": "warranty",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈00:44"
+    },
+    {
+      "id": "f-s03e22-19",
+      "phrase": "cologne",
+      "mn": "эрэгтэй үнэртэй ус",
+      "en_simple": "a nice smell that men put on",
+      "tip_mn": "«кэлоун». Эмэгтэйнх нь perfume.",
+      "quote": "Yeah, and I don't have any cologne.",
+      "quote_mn": "Тийм ээ, тэгээд ч надад үнэртэй ус байхгүй.",
+      "in_quote": "cologne",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈02:11"
+    },
+    {
+      "id": "f-s03e22-20",
+      "phrase": "toll free",
+      "mn": "үнэгүй (дугаар)",
+      "en_simple": "a phone number that costs nothing to call",
+      "tip_mn": "toll = хураамж. Америкт 800-гаар эхэлдэг дугаар үнэгүй.",
+      "quote": "800 is toll free",
+      "quote_mn": "800 бол үнэгүй дугаар",
+      "in_quote": "toll free",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈21:21"
+    },
+    {
+      "id": "f-s03e22-21",
+      "phrase": "an aisle",
+      "mn": "эгнээ хоорондын зам",
+      "en_simple": "the place to walk between seats",
+      "tip_mn": "s дуудагдахгүй: «айл». Онгоцонд: Window or aisle? = Цонхны тал уу, замын тал уу?",
+      "quote": "Hey man, you want the aisle?",
+      "quote_mn": "Найз аа, чи захын суудалд суух уу?",
+      "in_quote": "the aisle",
+      "speaker": "Tommy",
+      "gender": "m",
+      "time": "≈05:53"
+    },
+    {
+      "id": "f-s03e22-22",
+      "phrase": "a stranger",
+      "mn": "танихгүй хүн",
+      "en_simple": "a person you don't know",
+      "tip_mn": "Don't talk to strangers. = Танихгүй хүнтэй битгий ярь.",
+      "quote": "screamed at total strangers!",
+      "quote_mn": "огт танихгүй хүмүүс рүү хашхирсан!",
+      "in_quote": "strangers",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈06:42"
+    },
+    {
+      "id": "f-s03e22-23",
+      "phrase": "scream",
+      "mn": "хашхирах",
+      "en_simple": "to shout very loudly",
+      "tip_mn": "scream at someone = хүн рүү уурлаж хашхирах. yell-ээс чанга.",
+      "quote": "he definitely will scream.",
+      "quote_mn": "тэр гарцаагүй хашхирна.",
+      "in_quote": "scream",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈08:27"
+    },
+    {
+      "id": "f-s03e22-24",
+      "phrase": "fabulous",
+      "mn": "гайхалтай",
+      "en_simple": "very, very good",
+      "tip_mn": "You look fabulous! = Чи гайхалтай харагдаж байна!",
+      "quote": "Joey, sweetheart, you were fabulous!",
+      "quote_mn": "Жоуи, хонгор минь, чи гайхалтай байлаа!",
+      "in_quote": "fabulous",
+      "speaker": "Estelle",
+      "gender": "f",
+      "time": "≈07:34"
+    },
+    {
+      "id": "f-s03e22-25",
+      "phrase": "a critic",
+      "mn": "шүүмжлэгч",
+      "en_simple": "a person whose job is to write opinions about plays, films or food",
+      "tip_mn": "critical = шүүмжлэлтэй; criticize = шүүмжлэх.",
+      "quote": "Become a drama critic!",
+      "quote_mn": "Жүжгийн шүүмжлэгч болох!",
+      "in_quote": "critic",
+      "speaker": "Kate",
+      "gender": "f",
+      "time": "≈10:19"
+    },
+    {
+      "id": "f-s03e22-26",
+      "phrase": "extinct",
+      "mn": "устаж үгүй болсон",
+      "en_simple": "not existing any more (about animals)",
+      "tip_mn": "Dinosaurs are extinct. = Үлэг гүрвэл устсан.",
+      "quote": "how are you not yet extinct!",
+      "quote_mn": "чи яагаад одоо болтол устаж үгүй болоогүй юм бэ!",
+      "in_quote": "extinct",
+      "speaker": "Tommy",
+      "gender": "m",
+      "time": "≈18:45"
+    },
+    {
+      "id": "f-s03e22-27",
+      "phrase": "an outfit",
+      "mn": "хослуулж өмссөн хувцас",
+      "en_simple": "a set of clothes worn together",
+      "tip_mn": "Nice outfit! = Гоё хувцасласан байна!",
+      "quote": "Didn't you have that outfit on last night?",
+      "quote_mn": "Чи өчигдөр орой яг энэ хувцастай байгаагүй бил үү?",
+      "in_quote": "outfit",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈12:42"
+    }
+  ],
+  "listening": [
+    {
+      "id": "f-s03e22-h01",
+      "from": "f-s03e22-02",
+      "line": "And yet, she's still not hanging up the phone.",
+      "mn": "Тэгсэн ч гэсэн тэр утсаа таслахгүй л байна.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "in",
+        "she"
+      ],
+      "time": "≈21:43"
+    },
+    {
+      "id": "f-s03e22-h02",
+      "from": "f-s03e22-04",
+      "line": "Hey, mind if I use the phone?",
+      "mn": "Хөөе, утсаар чинь ярьж болох уу?",
+      "speaker": "Tommy",
+      "gender": "m",
+      "traps": [
+        "a",
+        "is"
+      ],
+      "time": "≈17:40"
+    },
+    {
+      "id": "f-s03e22-h03",
+      "from": "f-s03e22-06",
+      "line": "I sure know how to pick 'em, huh?",
+      "mn": "Би хүнээ сонгохдоо ёстой мундаг юм аа, тийм ээ?",
+      "speaker": "Kate",
+      "gender": "f",
+      "traps": [
+        "now",
+        "who"
+      ],
+      "time": "≈10:33"
+    },
+    {
+      "id": "f-s03e22-h04",
+      "from": "f-s03e22-08",
+      "line": "we stayed up all night talking",
+      "mn": "бид шөнөжин унталгүй ярьсан",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "always",
+        "they"
+      ],
+      "time": "≈13:16"
+    },
+    {
+      "id": "f-s03e22-h05",
+      "from": "f-s03e22-10",
+      "line": "glad I caught you, I couldn't find you before.",
+      "mn": "чамайг олж амжсан нь сайхан байна, түрүүн олоогүй юм.",
+      "speaker": "Kate",
+      "gender": "f",
+      "traps": [
+        "your",
+        "I'm"
+      ],
+      "time": "≈19:24"
+    },
+    {
+      "id": "f-s03e22-h06",
+      "from": "f-s03e22-12",
+      "line": "someone just cut in front of him, I think he's gonna snap.",
+      "mn": "нэг хүн яг сая түүний урдуур дайрчихлаа, тэр одоо дэлбэрэх нь дээ.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "must",
+        "them"
+      ],
+      "time": "≈08:09"
+    },
+    {
+      "id": "f-s03e22-h07",
+      "from": "f-s03e22-13",
+      "line": "I gotta double check for tickets tonight.",
+      "mn": "Би өнөө оройн тасалбарыг дахин нягтлах хэрэгтэй.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "from",
+        "I'm"
+      ],
+      "time": "≈00:58"
+    },
+    {
+      "id": "f-s03e22-h08",
+      "from": "f-s03e22-17",
+      "line": "Thank you for your patience, you're the next caller.",
+      "mn": "Тэвчээртэй хүлээсэнд баярлалаа, дараагийн залгагч нь та.",
+      "speaker": "Hold Voice",
+      "gender": "f",
+      "traps": [
+        "from",
+        "a"
+      ],
+      "time": "≈03:29"
+    },
+    {
+      "id": "f-s03e22-h09",
+      "from": "f-s03e22-19",
+      "line": "Yeah, and I don't have any cologne.",
+      "mn": "Тийм ээ, тэгээд ч надад үнэртэй ус байхгүй.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "in",
+        "didn't"
+      ],
+      "time": "≈02:11"
+    },
+    {
+      "id": "f-s03e22-h10",
+      "from": "f-s03e22-27",
+      "line": "Didn't you have that outfit on last night?",
+      "mn": "Чи өчигдөр орой яг энэ хувцастай байгаагүй бил үү?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "don't",
+        "your"
+      ],
+      "time": "≈12:42"
+    }
+  ]
+}
