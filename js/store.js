@@ -9,7 +9,7 @@ function defaultState() {
     v: 1,
     created: today(),
     profile: { name: '', avatar: '' },   // shown on home; progress stays on this phone
-    settings: { theme: 'auto', reviewMax: 30, newPerDay: 15, sound: true, rank: true, autoplay: true, dictType: 'tiles', talkRate: 1, speakRate: 1 },
+    settings: { theme: 'auto', goalXp: 100, reviewMax: 30, newPerDay: 15, sound: true, rank: true, autoplay: true, dictType: 'tiles', talkRate: 1, speakRate: 1 },
     xp: 0,
     items: {},     // id -> {s, due, n, ok, bad, m, added, last}
     days: {},      // 'YYYY-MM-DD' -> {xp, newN, writeN, sk:{listen,speak,read,write}, goal, rev: words of the daily review done}

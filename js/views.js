@@ -33,8 +33,8 @@ function cupSVG(p, full) {
 function viewHome(view) {
   const d = State.day();
   const n = SRS.todayLeft(), done = SRS.reviewDone(), all = done + n;
-  if (!d.goal && d.xp >= GOAL_XP) { d.goal = true; State.save(); }   // XP earned before the goal became XP only
-  const p = Math.min(d.xp, GOAL_XP) / GOAL_XP;
+  const goalXp = Game.goalXp(), p = Math.min(d.xp, goalXp) / goalXp;
+  if (!d.goal && p >= 1) { d.goal = true; State.save(); }   // the goal was lowered in Settings below today's XP
 
   const pf = State.data.profile;
   view.append(
@@ -43,20 +43,18 @@ function viewHome(view) {
       h('span.hello-text', 'Сайн уу, ', h('b', pf.name), '!'),
       h('span.hello-edit', '✏️')),
 
+    h('div.card.goal',      // the first card (user's request), without explanations: they are on #/rules
+      h('div.goal-cup', { html: cupSVG(p, p >= 1) }),
+      h('div.goal-text',
+        h('div.goal-title', 'Өнөөдрийн зорилго: ' + goalXp + ' XP'),
+        goalRow('⭐', d.xp + ' / ' + goalXp + ' XP', p >= 1),
+        h('div.goal-streak', '🔥 Streak: ' + Game.streak() + ' өдөр дараалан'))),
+
     h('button.btn-hero', { type: 'button', onclick: startReview },
       h('span.hero-main', n ? '▶ Өнөөдрийн давталт' : 'Өнөөдрийн давталт дууслаа 👏'),
       h('span.hero-count', n ? done + '/' + all : '✓'),
       h('span.hero-sub', n ? REVIEW_SCOPE.label + ' холимог · өнөөдөр ' + all + ' үг' + (n > SESSION_MAX ? ' · ' + SESSION_MAX + '-аар' : '')
-        : SRS.available() ? 'Хүсвэл дарж нэмж давтаарай' : 'Маргааш шинээр гарна')),
-
-    h('div.card.goal',
-      h('div.goal-cup', { html: cupSVG(p, d.goal) }),
-      h('div.goal-text',
-        h('div.goal-title', 'Өнөөдрийн зорилго: ' + GOAL_XP + ' XP'),
-        goalRow('⭐', d.xp + ' / ' + GOAL_XP + ' XP', p >= 1),
-        h('div.goal-streak', '🔥 Streak: ' + Game.streak() + ' өдөр дараалан'),
-        h('div.small.muted', d.goal ? 'Өнөөдрийн +1 өдөр нэмэгдсэн. Маргааш дахин ' + GOAL_XP + ' XP цуглуулна.'
-          : 'Дахиад ' + (GOAL_XP - d.xp) + ' XP цуглуулбал streak +1 өдөр болно.'))));
+        : SRS.available() ? 'Хүсвэл дарж нэмж давтаарай' : 'Маргааш шинээр гарна')));
   const extras = h('div.home-extras',      // below Friends (the user's order)
     h('button.card.talk-home', { type: 'button', onclick: startEndless },
       h('span.tile-ico', '∞'),
@@ -167,7 +165,7 @@ function openLevel(u, L) {
 }
 
 /* A lesson left half-way: State.data.runs[key], or the old 12-phrase half of a 27-phrase lesson made into the same shape. */
-const LESSON_MODE = { 1: 'meaning', 3: 'cloze', 7: 'write' };
+const LESSON_MODE = { 1: 'meaning', 3: 'cloze', 7: 'sentence' };
 function levelRun(u, lv) {
   const key = u.key + ':' + lv, run = State.data.runs[key];
   if (run) return run;
@@ -316,7 +314,7 @@ const LEVELS = {
     { lv: 4, name: 'Сонсож ойлгох', desc: 'Ангийн жинхэнэ мөрийг сонсоод үгсээр бүрдүүлэх → яг яаж сонсогддогийг мэдэх', ico: '🎧', needs: 'hear' },
     { lv: 5, name: 'Замын яриа', desc: 'Энэ ангийн хэллэгээр зохиосон яриа: сонсох → асуулт → давтах', ico: '🚶', needs: 'talk' },
     { lv: 6, name: 'Хэлэх', desc: 'Эх дууг сонсоод дагаж хэлэх, өөрийгөө бичиж сонсох', ico: '🎙️', needs: 'speak', practice: true, cls: 'say' },
-    { lv: 7, name: 'Бичих', desc: 'Монгол утгыг нь хараад үгийг англиар өөрөө бичих', ico: '✍️', practice: true, cls: 'write' }
+    { lv: 7, name: 'Бичих', desc: 'Монгол орчуулгыг нь хараад өгүүлбэрийг англиар бүтнээр нь бичих', ico: '✍️', practice: true, cls: 'write' }
   ],
   gali: [
     { lv: 1, name: 'Нэр томьёо', desc: 'Нэр томьёоны утгыг сонгох', ico: '🔤' },
@@ -399,7 +397,7 @@ function startLesson(key, lv, fresh) {
     const mode = LESSON_MODE[lv];
     queue = lv === 4 ? shuffle(ofKind('hear')).map(id => ({ id, mode: 'dictate' }))
       : shuffle(friendsIds(u)).map(id => ({ id, mode }));
-    title = u.label + (mode === 'write' ? ' ✍️ Бичих' : ' Lv' + levelNo(u, lv));
+    title = u.label + (lv === 7 ? ' ✍️ Бичих' : ' Lv' + levelNo(u, lv));
   } else if (u.type === 'gali') {
     if (lv === 1) queue = shuffle(ofKind('gali_term')).map(id => ({ id, mode: 'meaning' }));
     if (lv === 2) queue = shuffle(ofKind('gali_pattern')).map(id => ({ id, mode: 'cloze' }));
@@ -421,6 +419,10 @@ function startLesson(key, lv, fresh) {
   if (!queue || !queue.length) return toast('Энэ түвшинд контент алга');
   let run = fresh ? null : levelRun(u, lv);
   if (run && run.n !== new Set(queue.map(x => x.id)).size) run = null;      // the content of the lesson has changed
+  if (run && lv === 7) {      // ✍️ runs saved before v1.15.0 say 'write' (only the phrase was typed)
+    run.q.forEach(x => { x[1] = LESSON_MODE[7]; });
+    run.bad = run.bad.map(k => k.replace(/write$/, LESSON_MODE[7]));
+  }
   if (run) queue = run.q.filter(x => Content.get(x[0])).map(([id, mode]) => ({ id, mode }));
   if (!run) delete State.data.runs[key + ':' + lv];
   Session.start({ title, type: 'lesson', queue, run, fresh: () => startLesson(key, lv, true), lessonKey: key + ':' + lv, noRetry, next: () => nextLevel(u, lv), unit: u, lv, back: '#/u/' + key, again: () => startLesson(key, lv) });
@@ -553,10 +555,10 @@ function viewRules(view) {
 
     h('h2.sec', '☕ Өдрийн зорилго ба 🔥 streak'),
     h('div.card.rules',
-      h('p', 'Зорилго = нэг өдөрт ', h('b', GOAL_XP + ' XP'), ' цуглуулах (ойролцоогоор 5 зөв хариулт). Хичээл, давталт, 🎧, 🎙️, ✍️ — бүгдийн XP тоологдоно.'),
+      h('p', 'Зорилго = нэг өдөрт ', h('b', Game.goalXp() + ' XP'), ' цуглуулах. Хэмжээг нь Тохиргоонд өөрчилнө. Хичээл, давталт, 🎧, 🎙️, ✍️ — бүгдийн XP тоологдоно.'),
       h('p', 'Биелмэгц аяга дүүрч, ', h('b', '🔥 streak +1 өдөр'), ' болно. Өдөрт нэг л удаа нэмэгдэнэ.'),
-      h('p', 'Streak = зорилгоо ', h('b', 'дараалан'), ' биелүүлсэн өдрийн тоо. Жишээ: Даваа, Мягмар, Лхагвад ' + GOAL_XP + ' XP → 🔥 3.'),
-      h('p', 'Нэг өдөр ' + GOAL_XP + ' XP хүрээгүй бол streak 0 болж, дахин эхэлнэ. Өдөр шөнийн 00:00-д солигдоно.'),
+      h('p', 'Streak = зорилгоо ', h('b', 'дараалан'), ' биелүүлсэн өдрийн тоо. Жишээ: Даваа, Мягмар, Лхагвад ' + Game.goalXp() + ' XP → 🔥 3.'),
+      h('p', 'Нэг өдөр ' + Game.goalXp() + ' XP хүрээгүй бол streak 0 болж, дахин эхэлнэ. Өдөр шөнийн 00:00-д солигдоно.'),
       h('p.muted.small', 'Өнөөдрийн давталтыг заавал бүгдийг хийх албагүй: streak зөвхөн XP-ээс хамаарна.')),
 
     h('h2.sec', '🏆 Ранк'),
@@ -619,6 +621,7 @@ function viewSettings(view) {
           go('#/settings');
         } }, h('span'))),
       h('div.set-row', h('span', 'Өнгө'), seg('theme', s.theme, [['auto', 'Авто'], ['light', '☀️'], ['dark', '🌙']])),
+      h('div.set-row', h('span', '☕ Өдрийн зорилго (XP)'), stepper('goalXp', 10, 10, 500)),
       h('div.set-row', h('span', '🔁 Өдөрт давтах үг'), stepper('reviewMax', SESSION_MAX, SESSION_MAX, 90)),
       h('div.set-row', h('span', 'Үүнээс шинэ үг (ихдээ)'), stepper('newPerDay', 5, 0, 50)),
       h('div.set-row', h('span', '🔊 Англиар автоматаар уншуулах'),

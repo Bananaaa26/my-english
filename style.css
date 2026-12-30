@@ -137,7 +137,7 @@ body.in-session .hdr { display: none; }
 
 /* ---------- goal (coffee cup) ---------- */
 .goal { display: flex; gap: 14px; align-items: center; }
-.goal-cup { width: 104px; flex: none; }
+.goal-cup { width: 64px; flex: none; }
 .cup { width: 100%; height: auto; display: block; }
 .cup .cup-line { fill: none; stroke: var(--text); stroke-width: 4; stroke-linejoin: round; }
 .cup .saucer { fill: var(--card2); }
@@ -147,8 +147,9 @@ body.in-session .hdr { display: none; }
 .cup.full .steam path:nth-child(2) { animation-delay: .5s; }
 .cup.full .steam path:nth-child(3) { animation-delay: 1s; }
 @keyframes steam { 0% { opacity: 0; transform: translateY(6px); } 40% { opacity: .8; } 100% { opacity: 0; transform: translateY(-8px); } }
-.goal-text { flex: 1; }
-.goal-title { font-weight: 800; margin-bottom: 4px; }
+.goal-text { flex: 1; min-width: 0; }
+.goal-title { font-weight: 800; margin-bottom: 4px; white-space: nowrap; font-size: clamp(12px, 3.8vw, 18px); }   /* always one line */
+.hint-line { padding: 10px 2px; color: var(--muted); }
 .goal-row { display: flex; gap: 8px; align-items: center; font-size: 16px; }
 .goal-row.done { color: var(--ok); font-weight: 700; }
 .goal-streak { margin-top: 6px; font-size: 15px; color: var(--accent); font-weight: 700; }

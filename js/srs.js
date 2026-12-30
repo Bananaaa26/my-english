@@ -19,7 +19,7 @@ const MODES = {
   myth: ['truefalse'],
   hear: ['dictate']                   // Friends listening line: hear it, rebuild it
 };
-const MODE_SKILL = { meaning: 'read', reverse: 'read', cloze: 'read', layers: 'read', explain: 'read', order: 'read', truefalse: 'read', listen: 'listen', dictate: 'listen', write: 'write', w2: 'write', speak: 'speak' };
+const MODE_SKILL = { meaning: 'read', reverse: 'read', cloze: 'read', layers: 'read', explain: 'read', order: 'read', truefalse: 'read', listen: 'listen', dictate: 'listen', write: 'write', w2: 'write', sentence: 'write', speak: 'speak' };
 // kinds that enter the bank automatically as "new" in the daily review
 const AUTO_NEW_KINDS = ['friends', 'gali_term', 'gali_pattern', 'lecture', 'insight', 'myth'];
 // kinds that are asked straight away (no "new" card first: it would give the answer away)
@@ -86,9 +86,10 @@ const SRS = {
 /* ---------- game ---------- */
 const TITLES = ['Gunther', 'Joey', 'Phoebe', 'Rachel', 'Chandler', 'Monica', 'Ross', 'Friend'];
 const LEVEL_XP = [0, 150, 500, 1200, 2500, 4500, 7500, 12000];
-const GOAL_XP = 50;
 
 const Game = {
+  goalXp() { return State.data.settings.goalXp; },   // XP a day for streak +1 (Settings)
+
   levelInfo(xp) {
     let lvl = 0;
     while (lvl + 1 < LEVEL_XP.length && xp >= LEVEL_XP[lvl + 1]) lvl++;
@@ -121,9 +122,9 @@ const Game = {
 
   checkGoal() {
     const d = State.day();
-    if (!d.goal && d.xp >= GOAL_XP) {
+    if (!d.goal && d.xp >= this.goalXp()) {
       d.goal = true;
-      setTimeout(() => { Sfx.play('done'); celebrate('Өнөөдрийн ' + GOAL_XP + ' XP цугларлаа!', '🔥 Streak +1 → ' + this.streak() + ' өдөр дараалан', '☕'); }, 600);
+      setTimeout(() => { Sfx.play('done'); celebrate('Өнөөдрийн ' + this.goalXp() + ' XP цугларлаа!', '🔥 Streak +1 → ' + this.streak() + ' өдөр дараалан', '☕'); }, 600);
     }
   },
 

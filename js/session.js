@@ -426,6 +426,37 @@ const Q = {
     setTimeout(() => inp.focus(), 300);
   },
 
+  /* ✍️ Бичих of an episode: the whole sentence from its Mongolian translation. Right = at least 80 % of the words with the
+     studied phrase among them; otherwise the differences are shown and the user decides (another wording can be right too). */
+  sentence(ctx) {
+    const it = ctx.item, c = clozeParts(it), { card, foot } = ctx;
+    if (!c.sentence || !c.mn) return Q.write(ctx);
+    card.append(label('✍️ Өгүүлбэрийг англиар бүтнээр нь бич'), h('div.prompt-mn', c.mn));
+    const ta = h('textarea.text-in', { rows: 3, autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false', placeholder: 'Энд бич…', enterkeyhint: 'done' });
+    const start = tokenize(c.sentence).slice(0, 2).map(t => t.raw).join(' ');
+    const hintBtn = h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => {
+      hintBtn.replaceWith(h('div.hint-line', '💡 ' + start + ' … · ', h('b', it.en))); ta.focus();
+    } }, '💡 Сануулга');
+    card.append(ta, hintBtn);
+    const finish = ok => ctx.done(ok, { noInfo: true });
+    const check = () => {
+      if (ta.disabled) return;
+      if (!ta.value.trim()) return ta.focus();
+      const res = compareText(c.sentence, ta.value);
+      show(res);
+      if (res.exact || (res.accuracy >= 0.8 && compareText(c.part, ta.value).accuracy === 1)) return finish(true);
+      foot.replaceChildren(
+        h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: () => finish(true) }, '✓ Утга нь зөв байсан — зөвд тооц'),
+        h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => finish(false) }, '✗ Буруу гэж тооцох'));
+      setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 60);
+    };
+    const show = res => { ta.disabled = true; hintBtn.remove(); card.prepend(diffView(res), h('div.fb-info', infoBlock(it, false))); };
+    ta.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); check(); } });
+    foot.append(h('button.btn.btn-primary.btn-block', { type: 'button', onclick: check }, 'Шалгах'),
+      h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { ta.value = ''; show(compareText(c.sentence, '')); finish(false); } }, 'Мэдэхгүй байна'));
+    setTimeout(() => ta.focus(), 300);
+  },
+
   // W2: write the English sentence from its Mongolian translation
   w2(ctx) {
     const it = ctx.item, { card, foot } = ctx;

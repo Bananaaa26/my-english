@@ -133,7 +133,7 @@ single words are welcome, not only idioms). Use 27 for new episodes too. All 27 
 v1.10.0). Lesson key `<unit>:<lv>`, `n` = items asked; old `:p2` keys and 12-item scores are still read by `levelRec` in views.js.
 Friends levels (v1.14.0): 1 meaning · 2 context · 3 listening (word tiles) · 4 🚶 talk; an episode without a written talk has three
 (S05E01–E18, S06). Below them, under «💪 Өөрөө хэлж, бичиж үзэх» and in their own colours, NOT levels: 🎙️ Хэлэх (lv 6) and ✍️ Бичих (lv 7:
-Mongolian meaning + sentence with a gap → type the phrase, Q.write) = `practice: true` in LEVELS, `unitPractice`, `practiceButtons`.
+since v1.15.0 Mongolian translation → type the WHOLE sentence, Q.sentence: right from 80 % of the words incl. the phrase, else the user decides; the review and ∞ still use Q.write = only the phrase) = `practice: true` in LEVELS, `unitPractice`, `practiceButtons`.
 They never open by themselves. 📺 watch mode was removed from the page (the user may ask for it later). The number shown is the position among the levels it really has (`unitLevels`).
 The key in `lessons` (`lv` in LEVELS: 1, 3, 4, 5, 6, 7; 2 = removed "hear → choose") is fixed: never renumber it, progress hangs on it.
 `nextLevel`: after Lv1 and Lv2 the third opens by itself, after the third the fourth, … (4 s countdown + «Энд үлдэх»; only a button when that
@@ -197,7 +197,7 @@ Selection rules:
 - Validate JSON (`python -m json.tool file`) and check `in_quote`/`blank` occur in their sentence.
 
 ## Progress state (localStorage "fge_v1")
-`{settings:{theme,reviewMax,newPerDay,sound,rank,autoplay,talkRate,speakRate}, cloud:{code,at}, talks, talkLast, speak:{lineKey:{r,best,n,day}}, speakPos:{set:i}, speakLast:'<set>|<i>', runs:{"<unit>:<lv>":{i,q,bad,asked,ok,n,xp,max}}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal,rev}}, lessons:{"<unit>:<lv>":{best,done,date,n}}, fav, layered, couple, listenLevel, writings}`.
+`{settings:{theme,goalXp,reviewMax,newPerDay,sound,rank,autoplay,talkRate,speakRate}, cloud:{code,at}, talks, talkLast, speak:{lineKey:{r,best,n,day}}, speakPos:{set:i}, speakLast:'<set>|<i>', runs:{"<unit>:<lv>":{i,q,bad,asked,ok,n,xp,max}}, xp, items:{id:{s,due,n,ok,bad,added,last}}, days:{date:{xp,newN,writeN,sk:{listen,speak,read,write},goal,rev}}, lessons:{"<unit>:<lv>":{best,done,date,n}}, fav, layered, couple, listenLevel, writings}`.
 Add new fields with defaults in `defaultState()` — `State.merge` fills them for old saves. Never rename item ids.
 Adding content never deletes progress (it is keyed by item id). Safety: `fge_v1_prev` = copy from the first save of
 each day, used if the main save is unreadable; `navigator.storage.persist()`; automatic server backup with a recovery code (cloud.js);
@@ -208,7 +208,8 @@ Progress is per origin: if the GitHub username (URL) changes, the user must rest
 Home once said 132 (every due item of every episode + 15 new, no limit) and the user did not understand it. Now: at most
 `settings.reviewMax` (30) words a day in rounds of 15, only from `REVIEW_SCOPE` in srs.js (S03E16–E25 for now, the user's request), in random
 order: due words first, new ones if there is room (`newPerDay`). `days[..].rev` = words done today; the home button shows done/total.
-Items outside the scope keep their dates. Goal = 50 XP a day = streak +1; the goal card and #/rules say this in plain words: keep it so.
+Items outside the scope keep their dates. Goal = `settings.goalXp` (default 100, set in Settings; `Game.goalXp()`)
+XP a day = streak +1. The goal card is the first card on home, title on one line, no explanation text (user's request, v1.15.0); #/rules explains it.
 
 ## Testing
 `python -m http.server 8765` in this folder, open http://127.0.0.1:8765/. Check: no console errors,
@@ -236,6 +237,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
       `window.Rank` are undefined for top-level `const` — never test globals that way)
 - [x] v1.14.0 (2026-12-30): Settings = only the secret code (no files / export / import), copies with one code are merged, 🎙️ Хэлэх + new
       ✍️ Бичих under their own title, watch mode removed, daily review = 30 a day from S03E16–E25, goal/streak explained
+- [x] v1.15.0 (2026-12-30): daily goal adjustable (default 100 XP) and first on home, ✍️ Бичих = the whole sentence
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file
