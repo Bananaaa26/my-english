@@ -12,6 +12,8 @@ const AUTH_KEY = 'fge_rank_auth';   // kept apart from progress, so a backup res
 const Rank = {
   _timer: null,
   _last: '',
+  _rows: null,      // the table as last loaded
+  clash: '',        // my name stands in the table with more XP: 'me' = my own other copy (Safari / home screen), 'other' = somebody else
 
   enabled() { return State.data.settings.rank !== false && !!State.data.profile.name; },
 
@@ -46,6 +48,24 @@ const Rank = {
     try { return (JSON.parse(localStorage.getItem(AUTH_KEY) || 'null') || {}).uid || null; } catch (e) { return null; }
   },
 
+  // ---- one row per name (the user's request, 2026-12-30) ----
+  norm(name) { return String(name || '').trim().replace(/\s+/g, ' ').toLowerCase(); },
+  // the same person on another browser has the same recovery code: a one-way id made from it tells the copies from other people
+  async owner() {
+    if (!Cloud.usable()) return '';
+    const c = State.data.cloud;
+    if (!Cloud.valid(c.code)) { c.code = Cloud.newCode(); State.save(true); }
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('fge-owner:' + Cloud.norm(c.code)));
+    return Array.from(new Uint8Array(buf)).slice(0, 10).map(b => b.toString(16).padStart(2, '0')).join('');
+  },
+  // does a row with this name belong to somebody else? (asked before a name is saved)
+  async taken(name) {
+    const rows = await this.rows(), me = this.myUid(), own = State.data.cloud.code ? await this.owner() : '';
+    return rows.some(r => this.norm(r.name) === this.norm(name) && r.uid !== me && !(own && r.owner === own));
+  },
+  // a before b: more XP first (the uid decides a tie, so that two phones never both step back)
+  before(a, b) { return a.xp !== b.xp ? a.xp > b.xp : a.uid < b.uid; },
+
   // ---- week = Monday..Sunday ----
   weekKey(key) {
     key = key || today();
@@ -71,7 +91,7 @@ const Rank = {
   // ---- send my score (debounced; skipped when nothing changed) ----
   schedule(ms) {
     clearTimeout(this._timer);
-    this._timer = setTimeout(() => this.push().catch(() => {}), ms == null ? 4000 : ms);
+    this._timer = setTimeout(() => this.push().catch(() => {}), ms == null ? 15000 : ms);
   },
   async push(force) {
     if (!this.enabled() || !navigator.onLine) return;
@@ -79,7 +99,22 @@ const Rank = {
     const sig = JSON.stringify(Object.assign({}, p, { updated: 0 }));
     if (!force && sig === this._last) return;
     const a = await this.token();
-    const res = await fetch(FIREBASE.db + '/scores/' + a.uid + '.json?auth=' + encodeURIComponent(a.idToken), {
+    const url = FIREBASE.db + '/scores/' + a.uid + '.json?auth=' + encodeURIComponent(a.idToken);
+    p.owner = await this.owner();
+    // the same name with more XP: that row stays, mine goes (while the app is closing there is no time to load the table again)
+    const rows = document.hidden && this._rows ? this._rows : await this.rows();
+    const top = rows.find(r => r.uid !== a.uid && this.norm(r.name) === this.norm(p.name) && this.before(r, { xp: p.xp, uid: a.uid }));
+    this.clash = !top ? '' : top.owner && top.owner !== p.owner ? 'other' : 'me';
+    if (top) {
+      if (rows.some(r => r.uid === a.uid)) {
+        const del = await fetch(url, { method: 'DELETE', keepalive: true });
+        if (!del.ok) throw new Error('delete ' + del.status);
+        this._rows = rows.filter(r => r.uid !== a.uid);
+      }
+      this._last = sig;
+      return;
+    }
+    const res = await fetch(url, {
       method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(p), keepalive: true
     });
     if (!res.ok) throw new Error('save ' + res.status);
@@ -94,15 +129,17 @@ const Rank = {
     this._last = '';
   },
 
-  async list() {
+  async rows() {
     const res = await fetch(FIREBASE.db + '/scores.json', { cache: 'no-store' });
     if (!res.ok) throw new Error('load ' + res.status);
     const all = (await res.json()) || {};
-    const wk = this.weekKey();
-    return Object.keys(all).map(uid => {
-      const r = all[uid];
-      return Object.assign({ uid }, r, { weekXp: r.week === wk ? (r.weekXp || 0) : 0 });
-    });
+    return (this._rows = Object.keys(all).map(uid => Object.assign({}, all[uid], { uid })));
+  },
+  // the table as shown: of rows with the same name only the one with the most XP
+  async list() {
+    const wk = this.weekKey(), best = {};
+    (await this.rows()).forEach(r => { const k = this.norm(r.name); if (!best[k] || this.before(r, best[k])) best[k] = r; });
+    return Object.keys(best).map(k => Object.assign({}, best[k], { weekXp: best[k].week === wk ? (best[k].weekXp || 0) : 0 }));
   }
 };
 
@@ -128,19 +165,22 @@ function viewRank(view, mode) {
   }
 
   Rank.push(true).catch(() => {}).then(() => Rank.list()).then(rows => {
-    const me = Rank.myUid();
+    const uid = Rank.myUid(), myName = Rank.norm(State.data.profile.name);
+    const mine = r => r.uid === uid || (Rank.clash === 'me' && Rank.norm(r.name) === myName);
     const key = mode === 'week' ? 'weekXp' : 'xp';
     rows.sort((a, b) => (b[key] - a[key]) || (b.xp - a.xp) || ((a.name || '') < (b.name || '') ? -1 : 1));
     box.innerHTML = '';
+    if (Rank.clash === 'other') box.append(h('div.card', h('p', '«' + State.data.profile.name + '» гэсэн нэртэй, илүү оноотой хүн байна. Ранкад орохын тулд нэрээ солиорой. Явц тань хэвээр үлдэнэ.'),
+      h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => go('#/profile') }, '✏️ Нэрээ солих')));
     if (!rows.length) { box.append(h('p.muted', 'Одоогоор хэн ч алга.')); return; }
     let place = 0, prev = null;
     rows.forEach((r, i) => {
       if (r[key] !== prev) { place = i + 1; prev = r[key]; }
       const medal = ['🥇', '🥈', '🥉'][place - 1] || String(place);
-      box.append(h('div.rank-row' + (r.uid === me ? '.me' : ''),
+      box.append(h('div.rank-row' + (mine(r) ? '.me' : ''),
         h('span.rank-place', medal),
         h('span.rank-ava', r.avatar || '🙂'),
-        h('span.rank-who', h('b', r.name + (r.uid === me ? ' (та)' : '')),
+        h('span.rank-who', h('b', r.name + (mine(r) ? ' (та)' : '')),
           h('span.small.muted', 'Lv' + r.level + ' · ' + r.title + (r.streak ? ' · 🔥' + r.streak : ''))),
         h('span.rank-xp', String(r[key]), h('small', ' XP'))));
     });

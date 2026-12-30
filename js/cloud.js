@@ -11,6 +11,7 @@ const Cloud = {
   _timer: null,
   _busy: false,
   dirty: false,
+  dirtyAt: 0,        // since when something is not uploaded yet
   status: '',        // '' | 'ok' | 'denied' | 'offline' | 'error'
 
   info() { return State.data.cloud; },
@@ -36,9 +37,11 @@ const Cloud = {
 
   // called from State.save(): send a copy a little later (many saves in a row = one upload)
   schedule(ms) {
-    this.dirty = true;
+    if (!this.dirty) { this.dirty = true; this.dirtyAt = Date.now(); }
     clearTimeout(this._timer);
-    this._timer = setTimeout(() => this.push().catch(() => {}), ms == null ? 15000 : ms);
+    // answering without a pause must not put the upload off for ever: once a minute at least
+    const wait = ms == null ? Math.min(15000, Math.max(0, this.dirtyAt + 60000 - Date.now())) : ms;
+    this._timer = setTimeout(() => this.push().catch(() => {}), wait);
   },
 
   async push() {

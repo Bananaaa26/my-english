@@ -39,6 +39,9 @@ js/views.js    screens: home, unit, list, settings; startLesson()
 js/rank.js     leaderboard #/rank: Firebase Realtime DB via REST (no SDK), anonymous auth (token in localStorage
                "fge_rank_auth"), sends only name/avatar/xp/weekXp/streak/level; DB rules allow writing /scores/<own uid> only.
                Settings toggle settings.rank (off = own row deleted).
+               One row per name (v1.13.1, user's request): `taken()` blocks a used name on the profile screen; of equal names only the row
+               with the most XP is shown, and a phone whose row is the lower one deletes it itself in push() (rules let nobody delete
+               another's row). `owner` = one-way id from the recovery code: the user's Safari and home-screen copies count as one person.
 js/cloud.js    automatic server backup: whole progress as one JSON string at /backups/<sha256("fge-backup:"+code)> in the
                same Firebase DB; secret 12-char recovery code in State.data.cloud.code (Settings shows it; welcome screen and
                Settings can restore from a code). State.save() → Cloud.schedule() (15 s debounce), flush on app hide.
@@ -219,6 +222,8 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] S03E21–E25 (2026-12-30): the same full set, so S03 is done from E16 to its end; S03E01–E15 not made. Content only (still v1.12.0)
 - [x] v1.13.0 (2026-12-30, user's list of 8): episode picker above the recent episodes, insert/drag words in the listening level, the line is
       read once more after a right answer, every level goes on where it was left + two numbers, compact 🎙️ card with autoplay
+- [x] v1.13.1 (2026-12-30): unique names in the rank; fix: automatic backup and score upload after answers never ran (`window.Cloud` /
+      `window.Rank` are undefined for top-level `const` — never test globals that way)
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

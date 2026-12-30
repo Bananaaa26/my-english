@@ -56,7 +56,7 @@ const State = {
   },
   // quiet = do not schedule a server backup (used by cloud.js itself)
   save(quiet) {
-    if (!quiet && window.Cloud && this.data.profile.name) Cloud.schedule();
+    if (!quiet && this.data.profile.name) Cloud.schedule();
     try {
       const text = JSON.stringify(this.data);
       localStorage.setItem(STORE_KEY, text);

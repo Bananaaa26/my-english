@@ -478,15 +478,28 @@ function viewProfile(view, first) {
       grid.querySelectorAll('.ava').forEach(b => b.classList.toggle('on', b === e.currentTarget));
     }
   }, a)));
-  function save() {
+  async function save() {
     const name = nameIn.value.trim().replace(/\s+/g, ' ');
     if (!name) { nameIn.focus(); toast('Please type your name'); return; }
     if (!checkName()) { nameIn.focus(); return; }
+    // one person per name (without internet it is let through; Rank.push checks again later)
+    if (Rank.norm(name) !== Rank.norm(pf.name)) {
+      saveBtn.disabled = true;
+      const taken = await Rank.taken(name).catch(() => false);
+      saveBtn.disabled = false;
+      if (!nameIn.isConnected) return;
+      if (taken) {
+        nameErr.textContent = '"' + name + '" is already taken. Please choose another name.' + (first ? ' If it is you, use your recovery code below.' : '');
+        nameIn.classList.add('is-bad'); nameIn.focus();
+        return;
+      }
+    }
     pf.name = name; pf.avatar = ava; State.save(); Rank.schedule(0);
     if (first) toast('👋 Welcome, ' + name + '!', 2600);
     go(first ? '#/' : '#/settings');
   }
-  nameIn.addEventListener('keydown', e => { if (e.key === 'Enter') save(); });
+  const saveBtn = h('button.btn.btn-primary.btn-block', { type: 'button', onclick: save }, first ? "Let's go ▶" : '✅ Save');
+  nameIn.addEventListener('keydown', e => { if (e.key === 'Enter' && !saveBtn.disabled) save(); });
 
   view.append(
     first ? h('div.welcome', h('div.welcome-emoji', '☕'), h('h1.page-title', 'Welcome to Friends & Fun!'),
@@ -495,7 +508,7 @@ function viewProfile(view, first) {
     h('div.card',
       h('label.small.muted', 'Your name (English letters)'), nameIn, nameErr,
       h('div.small.muted', 'Avatar'), grid,
-      h('button.btn.btn-primary.btn-block', { type: 'button', onclick: save }, first ? "Let's go ▶" : '✅ Save')),
+      saveBtn),
     first ? h('button.btn.btn-ghost.btn-block', {
       type: 'button', onclick: () => restoreFromCode(true).then(ok => { if (ok) go('#/'); })
     }, '🔑 I already have a recovery code') : null);
@@ -534,7 +547,8 @@ function viewRules(view) {
       h('p', h('b', 'Энэ 7 хоног'), ' — Даваа гаригаас хойш авсан XP. Даваа бүр хүн бүр 0-ээс эхэлнэ, тиймээс шинэ хүн ч тэргүүлж болно.'),
       h('p', h('b', 'Нийт XP'), ' — анх эхэлснээс хойших бүх XP.'),
       h('p', 'Оноо тань асуултад хариулах, апп нээх, хаах үед автоматаар илгээгдэнэ.'),
-      h('p.muted.small', '🔒 Ранк руу зөвхөн нэр, дүрс, XP, level, streak очно. Бусад явц тань нууц кодтой нөөц болж хадгалагдах бөгөөд кодгүй хүн харж чадахгүй. ' +
+      h('p.muted.small', 'Нэг нэрээр нэг л хүн бүртгүүлнэ. Ижил нэр байвал илүү оноотой нь үлдэнэ.'),
+      h('p.muted.small', '🔒 Ранк руу зөвхөн нэр, дүрс, XP, level, streak, мөн ижил нэрийг ялгах нууц дугаар очно. Бусад явц тань нууц кодтой нөөц болж хадгалагдах бөгөөд кодгүй хүн харж чадахгүй. ' +
         'Ранкаас гарах: Тохиргоо → «🏆 Ранкад оролцох»-ыг унтраах.'),
       h('p.muted.small', '⚠️ Нэг утсан дээр Safari болон нүүр дэлгэцийн апп тусдаа тоологдоно — нэг л газраас ороорой.')));
 }

@@ -1,7 +1,7 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.13.0';
+const APP_VERSION = '1.13.1';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -101,7 +101,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   const hadSW = !!navigator.serviceWorker.controller;
   let reloaded = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!hadSW || reloaded || (window.Session && Session.cur)) return;
+    if (!hadSW || reloaded || Session.cur) return;
     reloaded = true; location.reload();
   });
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {}));
