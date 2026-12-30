@@ -219,6 +219,11 @@ def check_read(path, d, book_n):
     for x in d["questions"]:
         if len(set(x["opts"])) != 4 or not x.get("why_mn") or not 0 <= x["s"] < len(full):
             problems.append(f"{x['id']}: needs 4 different answers, why_mn and a sentence number")
+    ch = d.get("chain")
+    if d["shelf"] == "lecture" and not ch:
+        problems.append(f"{path.name}: a lecture text needs a logic chain")
+    if ch and not (3 <= len(set(ch["steps"])) == len(ch["steps"]) <= 5 and ch["key"] and ch["key_mn"]):
+        problems.append(f"{path.name}: chain needs 3–5 different steps, key and key_mn")
     for i in d["build"]:
         if not 3 <= len(d["sents"][i]["c"]) <= 10:
             problems.append(f"{d['id']}: build sentence {i + 1} has {len(d['sents'][i]['c'])} chunks (want 3–10)")

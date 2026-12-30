@@ -192,6 +192,10 @@ Levels: Lv1 terms (meaning) · Lv2 cards (explain) · Lv3 order + true/false. Au
 Copyright: whole real texts only from the public domain (federalreserve.gov: statements, Beige Book, FEDS Notes; name the source, link it). Never paste
 newspaper articles or journal papers. Galí = own easy sentences + 2–3 short quotes. Real texts are checked word for word against `sources/read/<id>.txt`
 (gitignored; save the page text there first). Never write invented news: an invented example must say so.
+🎓 shelf `lecture` (v1.18.0, ids m11–m14 = Macro I L1–L4, m21–m23 = Macro II L1–L3): from the user's own Final PDFs, own easy sentences in the order of
+the lecture's argument. Extra fields: `f` on a sentence = its formula in plain Unicode (the user understands through formulas; use the PDF's notation), and
+`"chain":{"q","steps":[3–5 causal steps],"key","key_mn"}` = the last task of level 3 (Q.order). `book` = PDF pages to read next. No teacher's name, no Drive path.
+Sticky = «хөшүүн» here too. Add deeper texts per lecture with new ids (m15 …), one topic of the PDF each.
 **"Унших нэм: [сэдэв / линк]"** → text → JSON → check_data → build_index → make_audio → commit & push.
 
 ## Content commands (the user says these in Mongolian)
@@ -263,6 +267,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] v1.16.0 (2026-12-30): S01 (27 items, long talks) and S06 (talks) brought to the full set of S03E16–E25; both in the daily review.
       Only S05E01–E18 still has 12 items and no talks; S03E01–E15 and S02, S04 are not made
 - [x] v1.17.0 (2026-12-30): 📖 Унших, first version: 3 news, 3 paper, 3 Galí texts; reading + writing in one path of 4 levels
+- [x] v1.18.0 (2026-12-30): 🎓 lecture shelf in 📖 Унших: 7 texts (one per Macro I/II lecture) with formulas and a logic-chain task
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

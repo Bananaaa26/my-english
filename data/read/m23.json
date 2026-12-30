@@ -1,0 +1,250 @@
+{
+ "id": "m23",
+ "type": "read",
+ "shelf": "lecture",
+ "order": 7,
+ "level": 2,
+ "title": "Macro II · L3 · Why healthy banks can fail",
+ "title_mn": "Банк ба банкны сандрал",
+ "source": "Final PDF · Macro II L3 · х.19–46",
+ "book": "Дараа нь Final_MacroII_L03-аа нээ: гэрээ х.24, run х.26, хамгаалалт х.29, капиталын суваг х.33.",
+ "intro_mn": "Банкны ашиг тус ба эмзэг байдал нь нэг л шалтгаантай. «even if», «in that case» гэсэн нөхцөлийн хэллэгүүд гол санааг барьж байгаа.",
+ "sents": [
+  {
+   "c": [
+    ["Nobody knows exactly", "Хэн ч яг мэддэггүй", 1],
+    ["when they will need cash.", "хэзээ бэлэн мөнгө хэрэг болохоо"]
+   ],
+   "mn": "Хэн ч хэзээ бэлэн мөнгө хэрэг болохоо яг мэддэггүй."
+  },
+  {
+   "c": [
+    ["A bank", "Банк", 1],
+    ["pools the deposits of many people,", "олон хүний хадгаламжийг нэгтгэдэг", 1],
+    ["so it knows roughly", "тиймээс ойролцоогоор мэддэг", 1],
+    ["how many will need cash early.", "хэд нь эрт бэлэн мөнгө хэрэгтэй болохыг"]
+   ],
+   "mn": "Банк олон хүний хадгаламжийг нэгтгэдэг тул хэд нь эрт бэлэн мөнгө хэрэгтэй болохыг ойролцоогоор мэддэг."
+  },
+  {
+   "c": [
+    ["It can therefore invest", "Тиймээс хөрөнгө оруулж чадна", 1],
+    ["the rest of the money", "үлдсэн мөнгийг"],
+    ["in long projects", "урт хугацааны төсөлд"],
+    ["and still offer liquidity insurance.", "бөгөөд хөрвөх чадварын даатгал ч санал болгоно", 1]
+   ],
+   "f": "нөөц: 1 − y = π·d₁,   урт төсөл: y",
+   "mn": "Тиймээс үлдсэн мөнгийг урт хугацааны төсөлд хийгээд, хөрвөх чадварын даатгал ч санал болгож чадна."
+  },
+  {
+   "c": [
+    ["However,", "Гэвч"],
+    ["this", "энэ нь", 1],
+    ["makes the bank vulnerable", "банкийг эмзэг болгодог", 1],
+    ["to runs.", "сандралд (run)"]
+   ],
+   "f": "бүгд ирвэл хүрэлцэхгүй: d₁ > (1 − y) + γ·y",
+   "mn": "Гэвч энэ нь банкийг сандралд эмзэг болгодог."
+  },
+  {
+   "c": [
+    ["If everyone else is withdrawing,", "Бусад бүгд мөнгөө татаж байвал"],
+    ["withdrawing is the best response,", "татах нь хамгийн зөв хариу", 1],
+    ["even if the bank is healthy.", "банк эрүүл байсан ч"]
+   ],
+   "mn": "Бусад бүгд мөнгөө татаж байвал банк эрүүл байсан ч татах нь хамгийн зөв хариу юм."
+  },
+  {
+   "c": [
+    ["Credible deposit insurance", "Итгэлтэй хадгаламжийн даатгал", 1],
+    ["stops the run,", "сандралыг зогсоодог", 1],
+    ["and in that case", "мөн тэр тохиолдолд"],
+    ["it is never used.", "хэзээ ч ашиглагддаггүй", 1]
+   ],
+   "mn": "Итгэлтэй хадгаламжийн даатгал сандралыг зогсоодог бөгөөд тэр тохиолдолд өөрөө хэзээ ч ашиглагддаггүй."
+  },
+  {
+   "c": [
+    ["Bank capital", "Банкны капитал", 1],
+    ["also matters", "бас чухал", 1],
+    ["for the whole economy.", "бүх эдийн засагт"]
+   ],
+   "p": 1,
+   "mn": "Банкны капитал бүх эдийн засагт ч чухал."
+  },
+  {
+   "c": [
+    ["When capital falls,", "Капитал буурахад"],
+    ["banks cut lending", "банкууд зээлээ хумьж", 1],
+    ["and the downturn deepens.", "уналт гүнзгийрдэг", 1]
+   ],
+   "f": "зээл = леверэж × капитал",
+   "mn": "Капитал буурахад банкууд зээлээ хумьж, уналт гүнзгийрдэг."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-m23-w01",
+   "phrase": "pool",
+   "mn": "нэгтгэх, нэг дор цуглуулах",
+   "en_simple": "to put together for shared use",
+   "in_quote": "pools",
+   "s": 1
+  },
+  {
+   "id": "r-m23-w02",
+   "phrase": "deposit",
+   "mn": "хадгаламж (банканд)",
+   "en_simple": "money you put in a bank",
+   "in_quote": "deposits",
+   "s": 1
+  },
+  {
+   "id": "r-m23-w03",
+   "phrase": "roughly",
+   "mn": "ойролцоогоор",
+   "en_simple": "about, not exactly",
+   "in_quote": "roughly",
+   "s": 1
+  },
+  {
+   "id": "r-m23-w04",
+   "phrase": "insurance",
+   "mn": "даатгал",
+   "en_simple": "protection against a loss",
+   "in_quote": "insurance",
+   "s": 2
+  },
+  {
+   "id": "r-m23-w05",
+   "phrase": "vulnerable to",
+   "mn": "-д эмзэг, өртөмтгий",
+   "en_simple": "easily hurt by something",
+   "in_quote": "vulnerable",
+   "s": 3
+  },
+  {
+   "id": "r-m23-w06",
+   "phrase": "withdraw",
+   "mn": "(мөнгөө) татах",
+   "en_simple": "to take money out of a bank",
+   "in_quote": "withdrawing",
+   "s": 4
+  },
+  {
+   "id": "r-m23-w07",
+   "phrase": "lending",
+   "mn": "зээл олголт",
+   "en_simple": "giving loans",
+   "in_quote": "lending",
+   "s": 7
+  },
+  {
+   "id": "r-m23-w08",
+   "phrase": "deepen",
+   "mn": "гүнзгийрэх",
+   "en_simple": "to become more serious",
+   "in_quote": "deepens",
+   "s": 7
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-m23-q01",
+   "q": "Why can a bank invest in long projects?",
+   "q_mn": "Банк яагаад урт төсөлд хөрөнгө оруулж чаддаг вэ?",
+   "opts": [
+    "It knows about how many people will need cash early",
+    "It knows exactly who will come tomorrow",
+    "It has no deposits",
+    "Nobody ever needs cash"
+   ],
+   "why_mn": "Их тооны хууль: хувь хүн мэдэхгүй, гэхдээ нийт хувь π мэдэгдэнэ.",
+   "s": 1
+  },
+  {
+   "id": "r-m23-q02",
+   "q": "\"However, this makes the bank vulnerable …\" What does \"this\" refer to?",
+   "q_mn": "«this» юуг зааж байна вэ?",
+   "opts": [
+    "promising cash early while investing long",
+    "having too few customers",
+    "refusing to give loans",
+    "paying high taxes"
+   ],
+   "why_mn": "Өмнөх өгүүлбэрийг бүхэлд нь: ашиг тус нь эмзэг байдлынх нь шалтгаан.",
+   "s": 3
+  },
+  {
+   "id": "r-m23-q03",
+   "q": "Is a person who runs to the bank irrational?",
+   "q_mn": "Банк руу гүйж буй хүн ухаалаг бус уу?",
+   "opts": [
+    "No, if others run, running is the best choice",
+    "Yes, always",
+    "No, because the bank is always bad",
+    "Yes, if other people run"
+   ],
+   "why_mn": "«withdrawing is the best response»: Нэшийн хоёр дахь тэнцвэр.",
+   "s": 4
+  },
+  {
+   "id": "r-m23-q04",
+   "q": "\"Even if the bank is healthy\" means …",
+   "q_mn": "Энэ хэсэг … гэсэн утгатай.",
+   "opts": [
+    "the bank may be healthy, but people still withdraw",
+    "people withdraw only if the bank is healthy",
+    "the bank becomes healthy later",
+    "the bank is never healthy"
+   ],
+   "why_mn": "even if = «… байсан ч гэсэн». only if = «зөвхөн … бол».",
+   "s": 4
+  },
+  {
+   "id": "r-m23-q05",
+   "q": "Why is good deposit insurance never used?",
+   "q_mn": "Сайн хадгаламжийн даатгал яагаад ашиглагддаггүй вэ?",
+   "opts": [
+    "People trust it, so nobody runs",
+    "It is too expensive to use",
+    "Banks hide it from people",
+    "It works only after a run"
+   ],
+   "why_mn": "Галын хор байгааг мэддэг бол хэн ч гүйхгүй. Муу тэнцвэр алга болно.",
+   "s": 5
+  }
+ ],
+ "build": [
+  3,
+  4,
+  7
+ ],
+ "type_words": [
+  0,
+  4,
+  5
+ ],
+ "summary": {
+  "ask_mn": "Хадгаламжийн даатгал яагаад хэрэгтэй вэ? 2–3 өгүүлбэрээр бич.",
+  "use": [
+   "withdraw",
+   "healthy",
+   "deposit insurance"
+  ],
+  "model": "If people expect others to withdraw their money, they will do the same. Even a healthy bank can fail in this way. Credible deposit insurance removes this fear, so nobody runs.",
+  "model_mn": "Хүмүүс бусдыг мөнгөө татна гэж хүлээвэл өөрсдөө ч адил үйлдэнэ. Эрүүл банк ч ингэж дампуурч болно. Итгэлтэй хадгаламжийн даатгал энэ айдсыг арилгах тул хэн ч гүйхгүй."
+ },
+ "chain": {
+  "q": "Эрүүл банк яаж сандралд унадаг вэ?",
+  "steps": [
+   "Банк хадгаламжийн ихэнхийг урт төсөлд хийсэн байна",
+   "Хүн «бусад нь мөнгөө татна» гэж хүлээнэ",
+   "Бүгд татвал сүүлд нь юу ч үлдэхгүйг ойлгоно",
+   "Тиймээс түүнд ч одоо татах нь хамгийн зөв болно",
+   "Банк урт төслөө хямд зарж, дампуурна"
+  ],
+  "key": "A run can happen only because people expect it.",
+  "key_mn": "Хүмүүс хүлээж байгаа учраас л сандрал болж чадна."
+ }
+}

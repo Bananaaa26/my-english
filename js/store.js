@@ -183,6 +183,8 @@ const Content = {
       const task = it => { this.add(Object.assign({ unit: u.key }, it)); return it.id; };
       u.askIds = d.questions.map(x => task(Object.assign({ kind: 'rq', sent: d.full[x.s], sent_mn: d.sents[x.s].mn }, x)));
       u.buildIds = d.build.map(i => task({ id: 'r-' + d.id + '-b' + i, kind: 'rsent', c: d.sents[i].c, en: d.full[i], mn: d.sents[i].mn }));
+      // a lecture text also has its logic chain: put the steps in order (Q.order)
+      u.chainId = d.chain ? task(Object.assign({ id: 'r-' + d.id + '-c', kind: 'insight', en: d.chain.key, mn: d.chain.q }, d.chain)) : null;
       u.sumId = task(Object.assign({ id: 'r-' + d.id + '-sum', kind: 'rsum' }, d.summary));
     }
   },

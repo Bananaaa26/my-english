@@ -7,7 +7,8 @@
 const READ_SHELVES = [
   { id: 'news', name: '☀️ Мэдээ', note: 'Төв банкны жинхэнэ мэдэгдэл, тойм' },
   { id: 'paper', name: '📄 Paper', note: 'Судалгааны өгүүллийн жинхэнэ эхлэл' },
-  { id: 'gali', name: '📘 Galí', note: 'Хялбар дүгнэлт + номын жинхэнэ өгүүлбэр' }
+  { id: 'gali', name: '📘 Galí', note: 'Хялбар дүгнэлт + номын жинхэнэ өгүүлбэр' },
+  { id: 'lecture', name: '🎓 Лекц', note: 'Macro I, II: лекц бүрийн гол логик, томьёотой нь' }
 ];
 const READ_LEVEL = ['', 'Хялбар', 'Дунд', 'Хүнд'];
 const NATIVE_WPM = 240;      // average silent reading speed of native readers (words a minute)
@@ -122,7 +123,8 @@ const Reader = {
       Speech.say(cleanSpeak(w.en), 1);
     };
     if (i > 0) card.append(h('div.read-prev', u.data.full[i - 1]));      // the sentence before: this, that, it … point to it
-    card.append(h('div.read-sent', s.page ? h('span.read-real', '📘 p.' + s.page + ' ') : null, readSentence(u, i, onWord)), gloss, help);
+    card.append(h('div.read-sent', s.page ? h('span.read-real', '📘 p.' + s.page + ' ') : null, readSentence(u, i, onWord)),
+      s.f ? h('div.read-f', s.f) : null, gloss, help);
 
     const trBtn = h('button.chip', { type: 'button', onclick: () => {
       if (trBtn.classList.toggle('on')) help.append(h('div.read-tr', s.mn)); else help.querySelector('.read-tr').remove();

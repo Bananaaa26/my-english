@@ -1,0 +1,243 @@
+{
+ "id": "m14",
+ "type": "read",
+ "shelf": "lecture",
+ "order": 4,
+ "level": 2,
+ "title": "Macro I · L4 · Two policies, one budget",
+ "title_mn": "Төсөв ба мөнгөний бодлого",
+ "source": "Final PDF · Macro I L4 · х.18–33",
+ "book": "Дараа нь Final_MacroI_L04-өө нээ: төсвийн хязгаар х.19, төсвийн давамгайлал х.21, FTPL х.25, хоёр дүрэм х.30.",
+ "intro_mn": "Төв банкны хүний хувьд чухал санаа: бие даасан төв банк хэрэгтэй, гэхдээ хангалтгүй. «not sufficient», «requires both» гэсэн логикийн хэллэгүүдийг тогтоогоорой.",
+ "sents": [
+  {
+   "c": [
+    ["The central bank and the government", "Төв банк, засгийн газар", 1],
+    ["sit in different buildings,", "өөр өөр барилгад суудаг", 1],
+    ["but they share one budget constraint.", "гэхдээ нэг төсвийн хязгаартай", 1]
+   ],
+   "mn": "Төв банк, засгийн газар өөр барилгад суудаг ч нэг төсвийн хязгаартай."
+  },
+  {
+   "c": [
+    ["If the government always runs deficits,", "Засгийн газар үргэлж алдагдалтай ажиллавал"],
+    ["the central bank", "төв банк", 1],
+    ["may be forced", "албадагдаж магадгүй", 1],
+    ["to print money.", "мөнгө хэвлэхээр", 1]
+   ],
+   "mn": "Засгийн газар үргэлж алдагдалтай ажиллавал төв банк мөнгө хэвлэхээс өөр аргагүй болж магадгүй."
+  },
+  {
+   "c": [
+    ["This situation", "Энэ байдал", 1],
+    ["is called", "гэж нэрлэгддэг", 1],
+    ["fiscal dominance.", "төсвийн давамгайлал", 1]
+   ],
+   "mn": "Энэ байдлыг төсвийн давамгайлал гэдэг."
+  },
+  {
+   "c": [
+    ["An independent central bank", "Бие даасан төв банк", 1],
+    ["can refuse to print,", "хэвлэхээс татгалзаж чадна", 1],
+    ["but that is not sufficient", "гэхдээ энэ нь хангалтгүй", 1],
+    ["for price stability.", "үнийн тогтвортой байдалд"]
+   ],
+   "mn": "Бие даасан төв банк мөнгө хэвлэхээс татгалзаж чадна, гэхдээ энэ нь үнийн тогтвортой байдалд хангалтгүй."
+  },
+  {
+   "c": [
+    ["Nominal debt is already fixed,", "Нэрлэсэн өр аль хэдийн тогтсон", 1],
+    ["so if future surpluses do not cover it,", "тиймээс ирээдүйн илүүдэл нөхөхгүй бол"],
+    ["the price level must rise.", "үнийн түвшин өсөх ёстой", 1]
+   ],
+   "p": 1,
+   "f": "(1 + i₋₁)·B₋₁ / P₀ = ирээдүйн илүүдлийн өнөөгийн үнэ цэн",
+   "mn": "Нэрлэсэн өр аль хэдийн тогтсон тул ирээдүйн илүүдэл түүнийг нөхөхгүй бол үнийн түвшин өсөх ёстой."
+  },
+  {
+   "c": [
+    ["The reason", "Шалтгаан нь", 1],
+    ["is a wealth effect:", "баялгийн нөлөө", 1],
+    ["people", "хүмүүс", 1],
+    ["who do not expect higher taxes", "татвар нэмэгдэнэ гэж хүлээгээгүй"],
+    ["feel richer and spend more.", "өөрсдийгөө баян гэж мэдэрч, илүү зарцуулна", 1]
+   ],
+   "mn": "Шалтгаан нь баялгийн нөлөө: татвар нэмэгдэнэ гэж хүлээгээгүй хүмүүс өөрсдийгөө баян гэж мэдэрч, илүү зарцуулна."
+  },
+  {
+   "c": [
+    ["In short,", "Товчхондоо"],
+    ["price stability", "үнийн тогтвортой байдал", 1],
+    ["requires", "шаарддаг", 1],
+    ["both sound monetary policy", "зөв мөнгөний бодлого", 1],
+    ["and sound fiscal policy.", "ба зөв төсвийн бодлого хоёуланг", 1]
+   ],
+   "mn": "Товчхондоо, үнийн тогтвортой байдалд зөв мөнгөний бодлого, зөв төсвийн бодлого хоёулаа хэрэгтэй."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-m14-w01",
+   "phrase": "share",
+   "mn": "хуваалцах, нэгийг хамт хэрэглэх",
+   "en_simple": "to have or use together",
+   "in_quote": "share",
+   "s": 0
+  },
+  {
+   "id": "r-m14-w02",
+   "phrase": "deficit",
+   "mn": "(төсвийн) алдагдал",
+   "en_simple": "when spending is more than income",
+   "in_quote": "deficits",
+   "s": 1
+  },
+  {
+   "id": "r-m14-w03",
+   "phrase": "be forced to",
+   "mn": "албадагдах, өөр аргагүй болох",
+   "en_simple": "to have no other choice",
+   "in_quote": "be forced to",
+   "s": 1
+  },
+  {
+   "id": "r-m14-w04",
+   "phrase": "refuse",
+   "mn": "татгалзах",
+   "en_simple": "to say no",
+   "in_quote": "refuse",
+   "s": 3
+  },
+  {
+   "id": "r-m14-w05",
+   "phrase": "sufficient",
+   "mn": "хангалттай",
+   "en_simple": "enough",
+   "in_quote": "sufficient",
+   "s": 3
+  },
+  {
+   "id": "r-m14-w06",
+   "phrase": "surplus",
+   "mn": "илүүдэл",
+   "en_simple": "when income is more than spending",
+   "in_quote": "surpluses",
+   "s": 4
+  },
+  {
+   "id": "r-m14-w07",
+   "phrase": "cover",
+   "mn": "нөхөх, хүрэлцэх",
+   "en_simple": "to be enough to pay for something",
+   "in_quote": "cover",
+   "s": 4
+  },
+  {
+   "id": "r-m14-w08",
+   "phrase": "sound",
+   "mn": "зөв, эрүүл, найдвартай (бодлого)",
+   "en_simple": "healthy and sensible",
+   "in_quote": "sound",
+   "s": 6
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-m14-q01",
+   "q": "What is fiscal dominance?",
+   "q_mn": "Төсвийн давамгайлал гэж юу вэ?",
+   "opts": [
+    "Deficits push the central bank to print money",
+    "The central bank controls the government",
+    "Taxes are always too high",
+    "The government has no debt"
+   ],
+   "why_mn": "«This situation» нь өмнөх өгүүлбэрийг бүхэлд нь зааж байна.",
+   "s": 1
+  },
+  {
+   "id": "r-m14-q02",
+   "q": "\"… but that is not sufficient for price stability.\" This means …",
+   "q_mn": "Энэ нь … гэсэн үг.",
+   "opts": [
+    "independence helps, but something else is also needed",
+    "independence is useless",
+    "independence is all we need",
+    "independence causes inflation"
+   ],
+   "why_mn": "sufficient = хангалттай. Хэрэгтэй (necessary) ба хангалттай (sufficient) хоёрыг ялга.",
+   "s": 3
+  },
+  {
+   "id": "r-m14-q03",
+   "q": "Why must the price level rise in sentence 5?",
+   "q_mn": "5-р өгүүлбэрт үнийн түвшин яагаад өсөх ёстой вэ?",
+   "opts": [
+    "To make the real value of the debt smaller",
+    "To make the surpluses negative",
+    "To pay higher wages",
+    "To raise the nominal debt"
+   ],
+   "why_mn": "Тоологч (нэрлэсэн өр) тогтсон, баруун тал буурсан: тэнцлийг зөвхөн P₀ засна.",
+   "s": 4
+  },
+  {
+   "id": "r-m14-q04",
+   "q": "In sentence 6, who spends more?",
+   "q_mn": "6-р өгүүлбэрт хэн илүү зарцуулдаг вэ?",
+   "opts": [
+    "People who expect no higher taxes",
+    "People who expect higher taxes",
+    "Only the government",
+    "People with no bonds and no income"
+   ],
+   "why_mn": "who-гоор эхэлсэн хэсэг people-ийг тодорхойлж байна. Татвар өснө гэж бодвол бонд баялаг биш болно.",
+   "s": 5
+  },
+  {
+   "id": "r-m14-q05",
+   "q": "Can inflation rise even if the central bank prints no money?",
+   "q_mn": "Төв банк мөнгө хэвлээгүй байхад инфляц өсөж болох уу?",
+   "opts": [
+    "Yes, if fiscal policy does not back the debt",
+    "No, this is impossible",
+    "Yes, but only when debt is zero",
+    "No, because taxes are fixed"
+   ],
+   "why_mn": "FTPL-ийн гол санаа. Бразилийн жишээг Final PDF х.23-аас хараарай.",
+   "s": 4
+  }
+ ],
+ "build": [
+  1,
+  4,
+  6
+ ],
+ "type_words": [
+  2,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Бие даасан төв банк инфляцыг дангаараа барьж чадах уу? 2–3 өгүүлбэрээр хариул.",
+  "use": [
+   "independent",
+   "not sufficient",
+   "fiscal policy"
+  ],
+  "model": "An independent central bank is necessary, but it is not sufficient. If future surpluses do not cover the debt, the price level must rise. Therefore, price stability also requires sound fiscal policy.",
+  "model_mn": "Бие даасан төв банк хэрэгтэй, гэхдээ хангалтгүй. Ирээдүйн илүүдэл өрийг нөхөхгүй бол үнийн түвшин өсөх ёстой. Тиймээс үнийн тогтвортой байдалд зөв төсвийн бодлого ч хэрэгтэй."
+ },
+ "chain": {
+  "q": "Ирээдүйн илүүдэл буурна гэж хүлээхэд үнэ яагаад өсдөг вэ (FTPL)?",
+  "steps": [
+   "Хүмүүс ирээдүйн төсвийн илүүдэл буурна, татвар өсөхгүй гэж бодно",
+   "Гарт байгаа засгийн газрын бонд нь цэвэр баялаг мэт санагдана",
+   "Өрхүүд хэрэглээгээ нэмэхийг оролдоно",
+   "Барааны хэмжээ тогтсон тул эрэлт илүүдэж, үнэ өснө",
+   "Өрийн бодит үнэ цэн буурч, илүүдэлтэй тэнцэнэ"
+  ],
+  "key": "Somebody must pay for the debt: taxpayers or prices.",
+  "key_mn": "Өрийг хэн нэг нь заавал төлнө: татвар төлөгч эсвэл үнэ."
+ }
+}

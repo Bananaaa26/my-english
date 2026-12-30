@@ -1,0 +1,250 @@
+{
+ "id": "m13",
+ "type": "read",
+ "shelf": "lecture",
+ "order": 3,
+ "level": 2,
+ "title": "Macro I · L3 · What keeps inflation anchored?",
+ "title_mn": "Мөнгө ба инфляц",
+ "source": "Final PDF · Macro I L3 · х.19–32",
+ "book": "Дараа нь Final_MacroI_L03-аа нээ: хүүг хадах х.24, Тейлорын зарчим х.26, итгэлтэй дезинфляц х.30.",
+ "intro_mn": "Энэ загварт үнэ уян. Тиймээс гарцын тухай биш, зөвхөн «үнийг юу барьж байна вэ?» гэдгийг асууна. simply, only, before гэсэн жижиг үгс утгыг шийдэж байгааг ажиглаарай.",
+ "sents": [
+  {
+   "c": [
+    ["What", "Юу", 1],
+    ["keeps inflation stable?", "инфляцыг тогтвортой барьдаг вэ", 1]
+   ],
+   "mn": "Инфляцыг юу тогтвортой барьдаг вэ?"
+  },
+  {
+   "c": [
+    ["Announcing an interest rate", "Хүү зарлах нь", 1],
+    ["is not enough.", "хангалтгүй", 1]
+   ],
+   "mn": "Хүү зарлах нь хангалтгүй."
+  },
+  {
+   "c": [
+    ["If the central bank simply fixes the rate,", "Хэрэв төв банк хүүг зүгээр л хадвал"],
+    ["only expected inflation is determined,", "зөвхөн хүлээгдэж буй инфляц тогтоно", 1],
+    ["and actual inflation", "харин бодит гарсан инфляц", 1],
+    ["can move for no reason.", "ямар ч шалтгаангүй хөдөлж болно", 1]
+   ],
+   "f": "iₜ = rₜⁿ + Eₜπₜ₊₁   (πₜ чөлөөтэй)",
+   "mn": "Төв банк хүүг зүгээр л хадвал зөвхөн хүлээгдэж буй инфляц тогтож, бодит гарсан инфляц шалтгаангүй хөдөлж болно."
+  },
+  {
+   "c": [
+    ["To anchor inflation,", "Инфляцыг зангуудахын тулд"],
+    ["the policy rate", "бодлогын хүү", 1],
+    ["must rise", "өсөх ёстой", 1],
+    ["more than one-for-one", "нэгд нэгээс илүү"],
+    ["with inflation.", "инфляцтай хамт"]
+   ],
+   "f": "îₜ = φ·π̂ₜ + vₜ,   φ > 1",
+   "mn": "Инфляцыг зангуудахын тулд бодлогын хүү инфляцаас илүү хэмжээгээр өсөх ёстой."
+  },
+  {
+   "c": [
+    ["This rule", "Энэ дүрэм", 1],
+    ["is called", "гэж нэрлэгддэг", 1],
+    ["the Taylor principle.", "Тейлорын зарчим", 1]
+   ],
+   "mn": "Энэ дүрмийг Тейлорын зарчим гэдэг."
+  },
+  {
+   "c": [
+    ["Prices also look forward:", "Үнэ бас урагш хардаг", 1],
+    ["today's price level", "өнөөдрийн үнийн түвшин", 1],
+    ["depends on", "хамаардаг", 1],
+    ["expected future policy.", "хүлээгдэж буй ирээдүйн бодлогоос"]
+   ],
+   "p": 1,
+   "f": "Pₜ ⇐ Eₜ{Mₜ, Mₜ₊₁, Mₜ₊₂, …}",
+   "mn": "Үнэ бас урагш хардаг: өнөөдрийн үнийн түвшин хүлээгдэж буй ирээдүйн бодлогоос хамаарна."
+  },
+  {
+   "c": [
+    ["Therefore,", "Тиймээс"],
+    ["a credible announcement", "итгэл төрүүлэхүйц мэдэгдэл", 1],
+    ["can lower inflation", "инфляцыг бууруулж чадна", 1],
+    ["before the policy is implemented.", "бодлого хэрэгжихээс өмнө"]
+   ],
+   "mn": "Тиймээс итгэл төрүүлэхүйц мэдэгдэл бодлого хэрэгжихээс өмнө инфляцыг бууруулж чадна."
+  },
+  {
+   "c": [
+    ["If people do not fully believe the announcement,", "Хүмүүс мэдэгдэлд бүрэн итгэхгүй бол"],
+    ["inflation falls less today.", "инфляц өнөөдөр бага буурна", 1]
+   ],
+   "f": "итгэл ½ ⇒ өнөөдрийн бууралт ½",
+   "mn": "Хүмүүс мэдэгдэлд бүрэн итгэхгүй бол инфляц өнөөдөр бага буурна."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-m13-w01",
+   "phrase": "announce",
+   "mn": "зарлах, мэдэгдэх",
+   "en_simple": "to tell the public officially",
+   "in_quote": "Announcing",
+   "s": 1
+  },
+  {
+   "id": "r-m13-w02",
+   "phrase": "actual",
+   "mn": "бодит, жинхэнэ гарсан",
+   "en_simple": "real, what really happened",
+   "in_quote": "actual",
+   "s": 2
+  },
+  {
+   "id": "r-m13-w03",
+   "phrase": "for no reason",
+   "mn": "ямар ч шалтгаангүй",
+   "en_simple": "without any cause",
+   "in_quote": "for no reason",
+   "s": 2
+  },
+  {
+   "id": "r-m13-w04",
+   "phrase": "anchor",
+   "mn": "зангуудах, тогтоон барих",
+   "en_simple": "to hold something firmly in place",
+   "in_quote": "anchor",
+   "s": 3
+  },
+  {
+   "id": "r-m13-w05",
+   "phrase": "one-for-one",
+   "mn": "нэгд нэгээр, ижил хэмжээгээр",
+   "en_simple": "by exactly the same amount",
+   "in_quote": "one-for-one",
+   "s": 3
+  },
+  {
+   "id": "r-m13-w06",
+   "phrase": "depend on",
+   "mn": "-аас хамаарах",
+   "en_simple": "to change when something else changes",
+   "in_quote": "depends on",
+   "s": 5
+  },
+  {
+   "id": "r-m13-w07",
+   "phrase": "credible",
+   "mn": "итгэл төрүүлэхүйц",
+   "en_simple": "that people can believe",
+   "in_quote": "credible",
+   "s": 6
+  },
+  {
+   "id": "r-m13-w08",
+   "phrase": "implement",
+   "mn": "хэрэгжүүлэх",
+   "en_simple": "to start using a plan or policy",
+   "in_quote": "implemented",
+   "s": 6
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-m13-q01",
+   "q": "What happens if the central bank simply fixes the interest rate?",
+   "q_mn": "Хүүг зүгээр л хадвал юу болох вэ?",
+   "opts": [
+    "Actual inflation is not pinned down",
+    "Inflation is always zero",
+    "Expected inflation is not determined",
+    "The price level falls for ever"
+   ],
+   "why_mn": "Зөвхөн Eπ тогтоно. Гарсан инфляц цуурхлаар (sunspot) ч хөдөлж болно.",
+   "s": 2
+  },
+  {
+   "id": "r-m13-q02",
+   "q": "Inflation rises by 2 points. Which response follows the Taylor principle?",
+   "q_mn": "Инфляц 2 нэгж өслөө. Аль нь Тейлорын зарчимд нийцэх вэ?",
+   "opts": [
+    "Raise the rate by 3 points",
+    "Raise the rate by 1 point",
+    "Raise the rate by 2 points",
+    "Keep the rate the same"
+   ],
+   "why_mn": "«more than one-for-one»: 2-оос ИХ байх ёстой. Яг 2 бол бодит хүү өөрчлөгдөхгүй.",
+   "s": 3
+  },
+  {
+   "id": "r-m13-q03",
+   "q": "When does inflation react to a credible announcement?",
+   "q_mn": "Итгэлтэй мэдэгдэлд инфляц хэзээ хариулдаг вэ?",
+   "opts": [
+    "Before the policy starts",
+    "Only after the policy starts",
+    "Many years later",
+    "Never"
+   ],
+   "why_mn": "«before the policy is implemented»: үнэ урагш хардаг тул зарлах мөчид хөдөлнө.",
+   "s": 6
+  },
+  {
+   "id": "r-m13-q04",
+   "q": "What does \"therefore\" connect in this text?",
+   "q_mn": "«Therefore» юуг юутай холбож байна вэ?",
+   "opts": [
+    "Prices look forward → announcements work",
+    "Inflation is low → rates are zero",
+    "Rules are strict → people disagree",
+    "Money is old → prices are fixed"
+   ],
+   "why_mn": "Therefore = «тиймээс»: өмнөх өгүүлбэр шалтгаан, дараах нь дүгнэлт.",
+   "s": 6
+  },
+  {
+   "id": "r-m13-q05",
+   "q": "Why does this model say disinflation has no cost in output?",
+   "q_mn": "Энэ загварт инфляц буулгахад гарц яагаад алдагддаггүй вэ?",
+   "opts": [
+    "Because prices are flexible in it",
+    "Because people never change their minds",
+    "Because the interest rate is always zero",
+    "Because output is always falling"
+   ],
+   "why_mn": "Дүгнэх асуулт. L3-д үнэ уян, гарц гаднаас өгөгдсөн. Хөшүүн үнэ Macro II-т орж ирнэ.",
+   "s": 5
+  }
+ ],
+ "build": [
+  3,
+  5,
+  6
+ ],
+ "type_words": [
+  1,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Төв банкны итгэл (credibility) яагаад чухал вэ? 2–3 өгүүлбэрээр бич.",
+  "use": [
+   "look forward",
+   "credible",
+   "Therefore"
+  ],
+  "model": "Prices look forward, so today's inflation depends on expected future policy. Therefore, a credible announcement can lower inflation immediately. If people do not believe the central bank, the effect is smaller.",
+  "model_mn": "Үнэ урагш хардаг тул өнөөдрийн инфляц хүлээгдэж буй бодлогоос хамаарна. Тиймээс итгэлтэй мэдэгдэл инфляцыг шууд бууруулж чадна. Хүмүүс төв банкинд итгэхгүй бол нөлөө нь бага байна."
+ },
+ "chain": {
+  "q": "Итгэлтэй дезинфляц зарлахад үнэ яагаад өнөөдөр буурдаг вэ?",
+  "steps": [
+   "Төв банк ирээдүйн мөнгөний өсөлтийг бууруулна гэж зарлаж, хүмүүс итгэнэ",
+   "Ирээдүйн инфляцын хүлээлт буурна",
+   "Нэрлэсэн хүү буурч, мөнгө барих өртөг багасна",
+   "Бодит мөнгөний эрэлт өснө",
+   "Өнөөдрийн M хэвээр тул P өнөөдөр буурах ёстой болно"
+  ],
+  "key": "Credibility moves prices before policy does.",
+  "key_mn": "Бодлогоос өмнө итгэл үнийг хөдөлгөдөг."
+ }
+}

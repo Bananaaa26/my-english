@@ -1,0 +1,255 @@
+{
+ "id": "m21",
+ "type": "read",
+ "shelf": "lecture",
+ "order": 5,
+ "level": 2,
+ "title": "Macro II · L1 · Sticky prices and the power of a promise",
+ "title_mn": "Шинэ Кейнсийн загвар ба мөнгөний бодлого",
+ "source": "Final PDF · Macro II L1 · х.53–114",
+ "book": "Дараа нь Final_MacroII_L01-ээ нээ: NKPC х.72–81, зорилго х.99, өртгийн шок х.104, амлалт х.106.",
+ "intro_mn": "Төв банкинд анх удаа жинхэнэ хүч, жинхэнэ сонголт гарч байна. trade-off гэдэг үг хаана гарч, хаана гарахгүй байгааг ажиглаарай.",
+ "sents": [
+  {
+   "c": [
+    ["Because prices are sticky,", "Үнэ хөшүүн учраас"],
+    ["the central bank", "төв банк", 1],
+    ["can move", "хөдөлгөж чадна", 1],
+    ["the real interest rate.", "бодит хүүг", 1]
+   ],
+   "f": "rₜ = iₜ − Eₜπₜ₊₁",
+   "mn": "Үнэ хөшүүн учраас төв банк бодит хүүг хөдөлгөж чадна."
+  },
+  {
+   "c": [
+    ["Its goal", "Түүний зорилго", 1],
+    ["is not to maximize output,", "гарцыг хамгийн их болгох биш", 1],
+    ["but to keep output at its natural level.", "харин гарцыг байгалийн түвшинд нь барих", 1]
+   ],
+   "f": "xₜ = yₜ − yₜⁿ → 0",
+   "mn": "Түүний зорилго нь гарцыг хамгийн их болгох биш, харин байгалийн түвшинд нь барих юм."
+  },
+  {
+   "c": [
+    ["A firm", "Пүүс", 1],
+    ["that resets its price today", "өнөөдөр үнээ шинэчилж буй"],
+    ["may keep it for several periods,", "түүнийгээ хэд хэдэн үе барьж магадгүй", 1],
+    ["so it thinks about future costs.", "тиймээс ирээдүйн зардлаа боддог", 1]
+   ],
+   "f": "πₜ = β·Eₜπₜ₊₁ + κ·xₜ",
+   "mn": "Өнөөдөр үнээ шинэчилж буй пүүс түүнийгээ хэд хэдэн үе барьж магадгүй тул ирээдүйн зардлаа боддог."
+  },
+  {
+   "c": [
+    ["This is why", "Ийм учраас", 1],
+    ["expected inflation", "хүлээгдэж буй инфляц", 1],
+    ["affects", "нөлөөлдөг", 1],
+    ["inflation today.", "өнөөдрийн инфляцад", 1]
+   ],
+   "mn": "Ийм учраас хүлээгдэж буй инфляц өнөөдрийн инфляцад нөлөөлдөг."
+  },
+  {
+   "c": [
+    ["After a demand shock,", "Эрэлтийн шокийн дараа"],
+    ["there is no trade-off:", "сонголт хийх шаардлагагүй", 1],
+    ["stabilizing inflation", "инфляцыг тогтворжуулах нь", 1],
+    ["also stabilizes the output gap.", "гарцын зөрүүг ч тогтворжуулдаг", 1]
+   ],
+   "p": 1,
+   "f": "π = 0 ⇔ x = 0",
+   "mn": "Эрэлтийн шокийн дараа сонголт хийх шаардлагагүй: инфляцыг тогтворжуулбал гарцын зөрүү ч тогтворжино."
+  },
+  {
+   "c": [
+    ["A cost-push shock is different,", "Өртгийн шок өөр", 1],
+    ["because it creates a trade-off", "учир нь сонголт үүсгэдэг", 1],
+    ["between inflation and the output gap.", "инфляц ба гарцын зөрүүний хооронд"]
+   ],
+   "f": "πₜ = β·Eₜπₜ₊₁ + κ·xₜ + uₜ",
+   "mn": "Өртгийн шок өөр, учир нь инфляц ба гарцын зөрүүний хооронд сонголт үүсгэдэг."
+  },
+  {
+   "c": [
+    ["A central bank", "Төв банк", 1],
+    ["that keeps its promises", "амлалтаа биелүүлдэг"],
+    ["can lower expected inflation", "хүлээгдэж буй инфляцыг бууруулж", 1],
+    ["and pay a smaller cost today.", "өнөөдөр бага өртөг төлж чадна", 1]
+   ],
+   "mn": "Амлалтаа биелүүлдэг төв банк хүлээгдэж буй инфляцыг бууруулж, өнөөдөр бага өртөг төлж чадна."
+  },
+  {
+   "c": [
+    ["The problem is that,", "Асуудал нь", 1],
+    ["later,", "дараа нь"],
+    ["it has an incentive", "түүнд сонирхол төрдөг", 1],
+    ["to break the promise.", "амлалтаа зөрчих", 1]
+   ],
+   "mn": "Асуудал нь дараа нь түүнд амлалтаа зөрчих сонирхол төрдөг."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-m21-w01",
+   "phrase": "maximize",
+   "mn": "хамгийн их болгох",
+   "en_simple": "to make as large as possible",
+   "in_quote": "maximize",
+   "s": 1
+  },
+  {
+   "id": "r-m21-w02",
+   "phrase": "several",
+   "mn": "хэд хэдэн",
+   "en_simple": "more than two, but not many",
+   "in_quote": "several",
+   "s": 2
+  },
+  {
+   "id": "r-m21-w03",
+   "phrase": "affect",
+   "mn": "нөлөөлөх",
+   "en_simple": "to change something",
+   "in_quote": "affects",
+   "s": 3
+  },
+  {
+   "id": "r-m21-w04",
+   "phrase": "trade-off",
+   "mn": "нэгийг нь авахын тулд нөгөөгөө алдах сонголт",
+   "en_simple": "you get more of one thing but less of another",
+   "in_quote": "trade-off",
+   "s": 4
+  },
+  {
+   "id": "r-m21-w05",
+   "phrase": "stabilize",
+   "mn": "тогтворжуулах",
+   "en_simple": "to stop something from moving a lot",
+   "in_quote": "stabilizing",
+   "s": 4
+  },
+  {
+   "id": "r-m21-w06",
+   "phrase": "cost-push shock",
+   "mn": "өртгийн шок",
+   "en_simple": "a sudden rise in costs that pushes prices up",
+   "in_quote": "cost-push shock",
+   "s": 5
+  },
+  {
+   "id": "r-m21-w07",
+   "phrase": "incentive",
+   "mn": "сонирхол, өдөөгч шалтгаан",
+   "en_simple": "a reason that makes you want to do something",
+   "in_quote": "incentive",
+   "s": 7
+  },
+  {
+   "id": "r-m21-w08",
+   "phrase": "break a promise",
+   "mn": "амлалтаа зөрчих",
+   "en_simple": "not to do what you said you would do",
+   "in_quote": "break the promise",
+   "s": 7
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-m21-q01",
+   "q": "What should the central bank aim for?",
+   "q_mn": "Төв банк юуг зорих ёстой вэ?",
+   "opts": [
+    "Output at its natural level",
+    "Output as high as possible",
+    "An interest rate of zero",
+    "Prices that never move"
+   ],
+   "why_mn": "«not to …, but to …» = «… биш, харин …». Гол нь but-ийн дараа байна.",
+   "s": 1
+  },
+  {
+   "id": "r-m21-q02",
+   "q": "Why does a firm think about future costs?",
+   "q_mn": "Пүүс яагаад ирээдүйн зардлаа боддог вэ?",
+   "opts": [
+    "Its price may stay the same for a while",
+    "Its costs are always falling",
+    "The central bank tells it to do so",
+    "It changes its price every day"
+   ],
+   "why_mn": "Calvo: хэдэн үе өөрчилж чадахгүй байж магадгүй тул ирээдүйн ахиу зардлыг тооцно.",
+   "s": 2
+  },
+  {
+   "id": "r-m21-q03",
+   "q": "Fuel import prices jump. What kind of shock is this?",
+   "q_mn": "Импортын шатахууны үнэ огцом өсөв. Энэ ямар шок вэ?",
+   "opts": [
+    "A cost-push shock, so there is a trade-off",
+    "A demand shock, so there is no trade-off",
+    "A cost-push shock, so there is no trade-off",
+    "Not a shock at all"
+   ],
+   "why_mn": "Өртөг өссөн тул инфляц өсөж, гарц буурах талдаа. Нэг хүүгээр хоёуланг засаж чадахгүй.",
+   "s": 5
+  },
+  {
+   "id": "r-m21-q04",
+   "q": "What does a credible promise change today?",
+   "q_mn": "Итгэлтэй амлалт өнөөдөр юуг өөрчилдөг вэ?",
+   "opts": [
+    "Expected inflation",
+    "The natural level of output",
+    "The cost of fuel",
+    "The number of firms"
+   ],
+   "why_mn": "«can lower expected inflation»: NKPC-ийн эхний гишүүн буурах тул x-ийг бага алдана.",
+   "s": 6
+  },
+  {
+   "id": "r-m21-q05",
+   "q": "Why is the promise hard to keep?",
+   "q_mn": "Амлалтаа биелүүлэхэд яагаад хэцүү вэ?",
+   "opts": [
+    "Later, breaking it looks attractive",
+    "People forget about it",
+    "Prices become flexible",
+    "The law does not allow promises"
+   ],
+   "why_mn": "«has an incentive to break the promise» = time inconsistency (цаг хугацааны зөрчил).",
+   "s": 7
+  }
+ ],
+ "build": [
+  1,
+  5,
+  6
+ ],
+ "type_words": [
+  1,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Эрэлтийн шок ба өртгийн шок төв банкны хувьд юугаараа ялгаатай вэ? 2–3 өгүүлбэрээр бич.",
+  "use": [
+   "demand shock",
+   "cost-push shock",
+   "trade-off"
+  ],
+  "model": "After a demand shock, the central bank can stabilize inflation and output together. A cost-push shock creates a trade-off. In that case, a credible promise about future policy reduces the cost.",
+  "model_mn": "Эрэлтийн шокийн дараа төв банк инфляц, гарцыг зэрэг тогтворжуулж чадна. Өртгийн шок сонголт үүсгэдэг. Тэр үед ирээдүйн бодлогын тухай итгэлтэй амлалт өртгийг бууруулна."
+ },
+ "chain": {
+  "q": "Амлалт (commitment) өртгийн шокийн өртгийг яаж бууруулдаг вэ?",
+  "steps": [
+   "Өртгийн шок инфляцыг өсгөнө",
+   "Төв банк «дараагийн хэдэн үед ч хатуу бодлого барина» гэж амлана",
+   "Хүмүүс итгэж, хүлээгдэж буй инфляц буурна",
+   "Урагш харсан Филлипсийн муруйгаар өнөөдрийн инфляц буурна",
+   "Тиймээс өнөөдөр гарцыг бага алдаж болно"
+  ],
+  "key": "A promise about tomorrow makes policy cheaper today.",
+  "key_mn": "Маргаашийн тухай амлалт өнөөдрийн бодлогыг хямд болгодог."
+ }
+}

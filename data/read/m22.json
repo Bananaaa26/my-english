@@ -1,0 +1,249 @@
+{
+ "id": "m22",
+ "type": "read",
+ "shelf": "lecture",
+ "order": 6,
+ "level": 2,
+ "title": "Macro II · L2 · How a small shock becomes a big one",
+ "title_mn": "Зээлийн үрэлт",
+ "source": "Final PDF · Macro II L2 · х.20–68",
+ "book": "Дараа нь Final_MacroII_L02-оо нээ: нэмэгдэл х.22, гол үр дүн х.37, санхүүгийн хурдасгагч х.44, TFP х.54.",
+ "intro_mn": "Энэ текст бол гогцоо: нэг үр дагавар дараагийнхаа шалтгаан болно. Гинжийг цаасан дээр сумаар зурж уншаарай.",
+ "sents": [
+  {
+   "c": [
+    ["In a perfect market,", "Төгс зах зээлд"],
+    ["every good project", "сайн төсөл бүр", 1],
+    ["finds money.", "санхүүжилт олдог", 1]
+   ],
+   "mn": "Төгс зах зээлд сайн төсөл бүр санхүүжилт олдог."
+  },
+  {
+   "c": [
+    ["In reality,", "Бодит амьдралд"],
+    ["lenders cannot see everything,", "зээлдүүлэгчид бүгдийг харж чадахгүй", 1],
+    ["and borrowers", "мөн зээлдэгчдийг", 1],
+    ["cannot always be forced to repay.", "үргэлж төлүүлж чадахгүй", 1]
+   ],
+   "mn": "Бодит амьдралд зээлдүүлэгчид бүгдийг харж чадахгүй, зээлдэгчдийг үргэлж төлүүлж ч чадахгүй."
+  },
+  {
+   "c": [
+    ["A firm", "Пүүс", 1],
+    ["with little net worth", "цэвэр хөрөнгө багатай"],
+    ["therefore pays more", "тиймээс илүү төлдөг", 1],
+    ["for external funds.", "гадны санхүүжилтэд"]
+   ],
+   "f": "QK/N = ψ(s),   ψ′ > 0,   s = E[Rᵏ/R]:   N ↓ ⇒ s ↑",
+   "mn": "Тиймээс цэвэр хөрөнгө багатай пүүс гадны санхүүжилтэд илүү төлдөг."
+  },
+  {
+   "c": [
+    ["When a shock lowers asset prices,", "Шок хөрөнгийн үнийг бууруулахад"],
+    ["net worth falls", "цэвэр хөрөнгө буурч", 1],
+    ["and borrowing becomes more expensive.", "зээл авах нь үнэтэй болдог", 1]
+   ],
+   "f": "Q ↓ ⇒ N ↓ ⇒ s ↑",
+   "mn": "Шок хөрөнгийн үнийг бууруулахад цэвэр хөрөнгө буурч, зээл үнэтэй болдог."
+  },
+  {
+   "c": [
+    ["Investment drops,", "Хөрөнгө оруулалт унаж", 1],
+    ["asset prices fall further,", "хөрөнгийн үнэ улам буурч", 1],
+    ["and the loop starts again.", "гогцоо дахин эхэлдэг", 1]
+   ],
+   "f": "I ↓ ⇒ Q ↓ ⇒ N ↓ ⇒ …",
+   "mn": "Хөрөнгө оруулалт унаж, хөрөнгийн үнэ улам буурч, гогцоо дахин эхэлдэг."
+  },
+  {
+   "c": [
+    ["This mechanism", "Энэ механизм", 1],
+    ["is called", "гэж нэрлэгддэг", 1],
+    ["the financial accelerator.", "санхүүгийн хурдасгагч", 1]
+   ],
+   "mn": "Энэ механизмыг санхүүгийн хурдасгагч гэдэг."
+  },
+  {
+   "c": [
+    ["Credit frictions", "Зээлийн үрэлт", 1],
+    ["amplify shocks", "шокийг өсгөж", 1],
+    ["and make them last longer.", "удаан үргэлжлүүлдэг", 1]
+   ],
+   "p": 1,
+   "mn": "Зээлийн үрэлт шокийг өсгөж, удаан үргэлжлүүлдэг."
+  },
+  {
+   "c": [
+    ["Even total productivity can fall,", "Нийт бүтээмж ч буурч болно", 1],
+    ["because money does not reach", "учир нь мөнгө хүрдэггүй", 1],
+    ["the most productive people.", "хамгийн бүтээмжтэй хүмүүст"]
+   ],
+   "mn": "Мөнгө хамгийн бүтээмжтэй хүмүүст хүрдэггүй тул нийт бүтээмж ч буурч болно."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-m22-w01",
+   "phrase": "lender",
+   "mn": "зээлдүүлэгч",
+   "en_simple": "a person or bank that gives a loan",
+   "in_quote": "lenders",
+   "s": 1
+  },
+  {
+   "id": "r-m22-w02",
+   "phrase": "borrower",
+   "mn": "зээлдэгч",
+   "en_simple": "a person or firm that takes a loan",
+   "in_quote": "borrowers",
+   "s": 1
+  },
+  {
+   "id": "r-m22-w03",
+   "phrase": "repay",
+   "mn": "эргүүлэн төлөх",
+   "en_simple": "to pay back money",
+   "in_quote": "repay",
+   "s": 1
+  },
+  {
+   "id": "r-m22-w04",
+   "phrase": "net worth",
+   "mn": "цэвэр хөрөнгө",
+   "en_simple": "what you own minus what you owe",
+   "in_quote": "net worth",
+   "s": 2
+  },
+  {
+   "id": "r-m22-w05",
+   "phrase": "external funds",
+   "mn": "гадны санхүүжилт",
+   "en_simple": "money that comes from outside the firm",
+   "in_quote": "external funds",
+   "s": 2
+  },
+  {
+   "id": "r-m22-w06",
+   "phrase": "further",
+   "mn": "улам, цааш",
+   "en_simple": "more than before",
+   "in_quote": "further",
+   "s": 4
+  },
+  {
+   "id": "r-m22-w07",
+   "phrase": "friction",
+   "mn": "үрэлт, саад",
+   "en_simple": "something that stops a market from working perfectly",
+   "in_quote": "frictions",
+   "s": 6
+  },
+  {
+   "id": "r-m22-w08",
+   "phrase": "amplify",
+   "mn": "өсгөх, хүчжүүлэх",
+   "en_simple": "to make something stronger",
+   "in_quote": "amplify",
+   "s": 6
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-m22-q01",
+   "q": "Why are credit markets not perfect?",
+   "q_mn": "Зээлийн зах зээл яагаад төгс биш вэ?",
+   "opts": [
+    "Lenders lack information and cannot always enforce repayment",
+    "Banks do not like good projects",
+    "There are too many lenders",
+    "Borrowers always tell the truth"
+   ],
+   "why_mn": "Хоёр шалтгаан: харж чадахгүй (BGG), төлүүлж чадахгүй (Kiyotaki).",
+   "s": 1
+  },
+  {
+   "id": "r-m22-q02",
+   "q": "Two firms have the same project. Who pays a higher premium?",
+   "q_mn": "Хоёр пүүс ижил төсөлтэй. Хэн өндөр нэмэгдэл төлөх вэ?",
+   "opts": [
+    "The firm with less of its own money",
+    "The firm with more of its own money",
+    "Both pay the same",
+    "Neither can borrow"
+   ],
+   "why_mn": "«little net worth»: N бага, QK/N өндөр тул нэмэгдэл s өндөр.",
+   "s": 2
+  },
+  {
+   "id": "r-m22-q03",
+   "q": "\"… and the loop starts again.\" Where does it go back to?",
+   "q_mn": "Гогцоо хаана буцаж очдог вэ?",
+   "opts": [
+    "Lower asset prices reduce net worth again",
+    "Lenders see everything again",
+    "The shock disappears",
+    "Productivity becomes higher"
+   ],
+   "why_mn": "asset prices fall further → net worth falls → … дахин 4-р өгүүлбэрт очно.",
+   "s": 4
+  },
+  {
+   "id": "r-m22-q04",
+   "q": "\"… make them last longer.\" What does \"them\" refer to?",
+   "q_mn": "«them» юуг зааж байна вэ?",
+   "opts": [
+    "shocks",
+    "frictions",
+    "credit markets",
+    "lenders"
+   ],
+   "why_mn": "them = хамгийн ойрын олон тоотой нэр үг: shocks. make + X + verb = X-ийг … болгох.",
+   "s": 6
+  },
+  {
+   "id": "r-m22-q05",
+   "q": "Productivity fell, but technology did not change. What could explain this?",
+   "q_mn": "Технологи хэвээр байхад бүтээмж яагаад буурав?",
+   "opts": [
+    "Money went to less productive people",
+    "People had too much leisure",
+    "Prices were too flexible",
+    "Lenders became richer"
+   ],
+   "why_mn": "Misallocation (буруу хуваарилалт): L2 дахь RBC-ийн «бүтээмж унав» гэдэг өөр тайлбартай болж байна.",
+   "s": 7
+  }
+ ],
+ "build": [
+  2,
+  3,
+  6
+ ],
+ "type_words": [
+  3,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Санхүүгийн хурдасгагчийг хамт ажиллагчдаа 2–3 өгүүлбэрээр тайлбарла.",
+  "use": [
+   "net worth",
+   "more expensive",
+   "amplify"
+  ],
+  "model": "When asset prices fall, the net worth of firms falls too. Borrowing becomes more expensive, so firms invest less and asset prices fall further. In this way, credit frictions amplify a small shock.",
+  "model_mn": "Хөрөнгийн үнэ унахад пүүсүүдийн цэвэр хөрөнгө ч буурна. Зээл үнэтэй болж, пүүсүүд бага хөрөнгө оруулж, хөрөнгийн үнэ улам унана. Ингэж зээлийн үрэлт жижиг шокийг өсгөдөг."
+ },
+ "chain": {
+  "q": "Санхүүгийн хурдасгагч яаж ажилладаг вэ?",
+  "steps": [
+   "Муу шок хөрөнгийн үнийг (Q) бууруулна",
+   "Пүүсийн цэвэр хөрөнгө (N) түүнээс илүү хувиар буурна",
+   "Гадаад санхүүжилтийн нэмэгдэл (s) өснө",
+   "Хөрөнгө оруулалт буурна",
+   "Капиталын эрэлт буурч, хөрөнгийн үнэ улам унана"
+  ],
+  "key": "The balance sheet turns a small shock into a big one.",
+  "key_mn": "Баланс жижиг шокийг том болгодог."
+ }
+}

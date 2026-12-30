@@ -1,0 +1,253 @@
+{
+ "id": "m12",
+ "type": "read",
+ "shelf": "lecture",
+ "order": 2,
+ "level": 2,
+ "title": "Macro I · L2 · Business cycles without mistakes: the RBC model",
+ "title_mn": "Бизнесийн мөчлөг, DSGE ба RBC",
+ "source": "Final PDF · Macro I L2 · х.22–43",
+ "book": "Дараа нь Final_MacroI_L02-оо нээ: баримт х.22, RBC х.33, хариу үйлдэл х.38, асуудлууд х.41.",
+ "intro_mn": "L1-д орлого, хүү гаднаас өгөгдсөн байсан. Одоо бүгд загвар дотроос гарна. Загвар юуг чаддаг, юуг чаддаггүйг ялгаж уншаарай.",
+ "sents": [
+  {
+   "c": [
+    ["The first lecture", "Эхний лекц", 1],
+    ["took income and interest rates as given.", "орлого, хүүг өгөгдсөн гэж авсан", 1]
+   ],
+   "mn": "Эхний лекц орлого, хүүг өгөгдсөн гэж авсан."
+  },
+  {
+   "c": [
+    ["Now", "Одоо"],
+    ["households, firms, and markets are put together,", "өрх, пүүс, зах зээлийг нэгтгэнэ", 1],
+    ["so wages, interest rates, and output", "тиймээс цалин, хүү, гарц", 1],
+    ["are determined", "тогтоно", 1],
+    ["inside the model.", "загвар дотроос"]
+   ],
+   "mn": "Одоо өрх, пүүс, зах зээлийг нэгтгэх тул цалин, хүү, гарц загвар дотроос тогтоно."
+  },
+  {
+   "c": [
+    ["In the RBC model,", "RBC загварт"],
+    ["fluctuations", "савлаа", 1],
+    ["are the efficient response", "үр ашигтай хариу юм", 1],
+    ["to productivity shocks.", "бүтээмжийн шокт үзүүлэх"]
+   ],
+   "f": "Yₜ = Aₜ·Kₜ^α·hₜ^(1−α)",
+   "mn": "RBC загварт савлаа бол бүтээмжийн шокт үзүүлэх үр ашигтай хариу юм."
+  },
+  {
+   "c": [
+    ["When productivity is temporarily high,", "Бүтээмж түр өндөр үед"],
+    ["people work more today", "хүмүүс өнөөдөр илүү ажиллаж", 1],
+    ["and enjoy leisure later.", "дараа нь амардаг", 1]
+   ],
+   "mn": "Бүтээмж түр өндөр үед хүмүүс өнөөдөр илүү ажиллаж, дараа нь амардаг."
+  },
+  {
+   "c": [
+    ["Since households smooth consumption,", "Өрхүүд хэрэглээгээ тэгшитгэдэг тул"],
+    ["most of the extra output", "нэмэлт гарцын ихэнх нь", 1],
+    ["is saved,", "хуримтлагддаг", 1],
+    ["which makes investment more volatile", "энэ нь хөрөнгө оруулалтыг илүү савлуулдаг"],
+    ["than consumption.", "хэрэглээнээс"]
+   ],
+   "f": "Y = C + I:   C тэгш ⇒ I савлана",
+   "mn": "Өрхүүд хэрэглээгээ тэгшитгэдэг тул нэмэлт гарцын ихэнх нь хуримтлагдаж, хөрөнгө оруулалт хэрэглээнээс илүү савладаг."
+  },
+  {
+   "c": [
+    ["The model", "Загвар", 1],
+    ["has problems,", "асуудалтай", 1],
+    ["however.", "гэхдээ"]
+   ],
+   "p": 1,
+   "mn": "Гэхдээ загвар асуудалтай."
+  },
+  {
+   "c": [
+    ["It", "Энэ нь", 1],
+    ["needs a labor supply elasticity of around four,", "4 орчим хөдөлмөрийн нийлүүлэлтийн мэдрэмж шаарддаг", 1],
+    ["whereas micro estimates", "харин микро үнэлгээ", 1],
+    ["are below one.", "1-ээс бага байдаг", 1]
+   ],
+   "f": "хэрэгтэй: Фриш ≈ 4   ·   микро: < 1",
+   "mn": "Загварт хөдөлмөрийн нийлүүлэлтийн мэдрэмж 4 орчим байх хэрэгтэй, гэтэл микро үнэлгээ 1-ээс бага."
+  },
+  {
+   "c": [
+    ["Still,", "Гэсэн ч"],
+    ["it is a useful benchmark:", "энэ бол хэрэгтэй жишиг", 1],
+    ["it tells us", "бидэнд хэлж өгдөг", 1],
+    ["what would happen without frictions.", "саадгүй бол юу болохыг"]
+   ],
+   "mn": "Гэсэн ч энэ бол хэрэгтэй жишиг: саадгүй бол юу болохыг хэлж өгдөг."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-m12-w01",
+   "phrase": "determine",
+   "mn": "тогтоох, тодорхойлох",
+   "en_simple": "to decide or fix the value of something",
+   "in_quote": "determined",
+   "s": 1
+  },
+  {
+   "id": "r-m12-w02",
+   "phrase": "fluctuation",
+   "mn": "савлаа, хэлбэлзэл",
+   "en_simple": "a movement up and down",
+   "in_quote": "fluctuations",
+   "s": 2
+  },
+  {
+   "id": "r-m12-w03",
+   "phrase": "leisure",
+   "mn": "чөлөөт цаг, амралт",
+   "en_simple": "time when you do not work",
+   "in_quote": "leisure",
+   "s": 3
+  },
+  {
+   "id": "r-m12-w04",
+   "phrase": "extra",
+   "mn": "нэмэлт, илүү",
+   "en_simple": "more than usual",
+   "in_quote": "extra",
+   "s": 4
+  },
+  {
+   "id": "r-m12-w05",
+   "phrase": "volatile",
+   "mn": "савлаа ихтэй, тогтворгүй",
+   "en_simple": "changing a lot and quickly",
+   "in_quote": "volatile",
+   "s": 4
+  },
+  {
+   "id": "r-m12-w06",
+   "phrase": "elasticity",
+   "mn": "мэдрэмж",
+   "en_simple": "how strongly one thing reacts to another",
+   "in_quote": "elasticity",
+   "s": 6
+  },
+  {
+   "id": "r-m12-w07",
+   "phrase": "whereas",
+   "mn": "харин, гэтэл (хоёрыг харьцуулна)",
+   "en_simple": "but, when you compare two facts",
+   "in_quote": "whereas",
+   "s": 6
+  },
+  {
+   "id": "r-m12-w08",
+   "phrase": "benchmark",
+   "mn": "жишиг, харьцуулах хэмжүүр",
+   "en_simple": "something you compare other things with",
+   "in_quote": "benchmark",
+   "s": 7
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-m12-q01",
+   "q": "What is new in this lecture?",
+   "q_mn": "Энэ лекцэд юу шинэ вэ?",
+   "opts": [
+    "Wages and interest rates come from the model",
+    "Money and inflation are added",
+    "People stop saving",
+    "Income is taken as given"
+   ],
+   "why_mn": "«are determined inside the model»: гаднаас өгөгдсөн зүйлс одоо эндоген болно.",
+   "s": 1
+  },
+  {
+   "id": "r-m12-q02",
+   "q": "Why do people work more when productivity is temporarily high?",
+   "q_mn": "Бүтээмж түр өндөр үед хүмүүс яагаад илүү ажилладаг вэ?",
+   "opts": [
+    "Today's wage is high compared with the future",
+    "They are poorer than before",
+    "The government asks them to",
+    "They cannot find leisure later"
+   ],
+   "why_mn": "«temporarily» гол үг: түр учраас ажлаа өнөөдөр рүү шилжүүлэх нь ашигтай (intertemporal substitution).",
+   "s": 3
+  },
+  {
+   "id": "r-m12-q03",
+   "q": "\"… which makes investment more volatile …\" What does \"which\" refer to?",
+   "q_mn": "«which» юуг зааж байна вэ?",
+   "opts": [
+    "the fact that most extra output is saved",
+    "the household",
+    "consumption",
+    "the model"
+   ],
+   "why_mn": "Таслалын дараах which өмнөх санааг бүхэлд нь заана.",
+   "s": 4
+  },
+  {
+   "id": "r-m12-q04",
+   "q": "What is the problem with the labor supply elasticity?",
+   "q_mn": "Мэдрэмжийн асуудал юу вэ?",
+   "opts": [
+    "The model needs a much higher value than the data show",
+    "The model needs a much lower value than the data show",
+    "Nobody can estimate it",
+    "It changes every year"
+   ],
+   "why_mn": "4 хэрэгтэй, гэтэл микро судалгаа 1-ээс бага. whereas хоёр баримтыг эсэргүүцүүлж байна.",
+   "s": 6
+  },
+  {
+   "id": "r-m12-q05",
+   "q": "If output falls because productivity fell, what does this model say about policy?",
+   "q_mn": "Гарц бүтээмжээс болж унасан бол энэ загвар бодлогын талаар юу хэлэх вэ?",
+   "opts": [
+    "There is nothing to fix",
+    "The central bank must cut rates quickly",
+    "Firms should raise their prices",
+    "The government must print money"
+   ],
+   "why_mn": "Савлаа нь efficient response. Засах гажуудал алга. Саад нэмэгдэхэд (Macro II) хариу өөрчлөгдөнө.",
+   "s": 2
+  }
+ ],
+ "build": [
+  2,
+  3,
+  7
+ ],
+ "type_words": [
+  1,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "RBC загвар юуг сайн тайлбарладаг, юуг муу тайлбарладаг вэ? 2–3 өгүүлбэрээр бич.",
+  "use": [
+   "productivity",
+   "volatile",
+   "However"
+  ],
+  "model": "In the RBC model, productivity shocks cause business cycles. The model explains why investment is more volatile than consumption. However, it needs a labor supply elasticity that is too high.",
+  "model_mn": "RBC загварт бүтээмжийн шок мөчлөг үүсгэдэг. Загвар хөрөнгө оруулалт хэрэглээнээс яагаад илүү савладгийг тайлбарладаг. Гэвч хэтэрхий өндөр хөдөлмөрийн нийлүүлэлтийн мэдрэмж шаарддаг."
+ },
+ "chain": {
+  "q": "Бүтээмж түр өсөхөд RBC загварт юу болох вэ?",
+  "steps": [
+   "Бүтээмж A түр хугацаанд өснө",
+   "Өнөөдрийн цалин ирээдүйнхээс харьцангуй өндөр болно",
+   "Өрхүүд өнөөдөр илүү ажиллана",
+   "Гарц A-аас ч илүү хувиар өснө",
+   "Хэрэглээ тэгш тул нэмэгдлийн ихэнх нь хөрөнгө оруулалт болно"
+  ],
+  "key": "Without frictions, a recession is a response, not a mistake.",
+  "key_mn": "Саадгүй ертөнцөд уналт бол хариу үйлдэл, алдаа биш."
+ }
+}

@@ -92,6 +92,7 @@ def collect():
             for x in d["sents"]:
                 add(" ".join(c[0] for c in x["c"]))
             add(d["summary"]["model"])
+            add(d.get("chain", {}).get("key"))
     return texts
 
 

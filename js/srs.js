@@ -39,7 +39,7 @@ const SRS = {
     let r = items[id];
     if (!r) {
       r = items[id] = { s: 0, due: addDays(t, INTERVALS[0]), n: 0, ok: 0, bad: 0, m: 0, added: t, last: t };
-      if (!/^r/.test(Content.get(id).kind)) State.day().newN++;   // 📖 words do not take the place of new Friends words
+      if (!/^read\//.test(Content.get(id).unit)) State.day().newN++;   // 📖 words do not take the place of new Friends words
     } else if (!correct) {
       r.s = 0; r.due = addDays(t, INTERVALS[0]);
     } else if (r.due <= t) {

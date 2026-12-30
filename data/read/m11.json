@@ -1,0 +1,255 @@
+{
+ "id": "m11",
+ "type": "read",
+ "shelf": "lecture",
+ "order": 1,
+ "level": 1,
+ "title": "Macro I · L1 · Why people do not simply spend what they earn",
+ "title_mn": "Хэрэглээ ба хөрөнгийн үнэ",
+ "source": "Final PDF · Macro I L1 · х.21–48",
+ "book": "Дараа нь Final_MacroI_L01-ээ нээ: Эйлер х.21, MPC х.25, байнгын орлого х.36, q = E[mx] х.40, ковариац х.43.",
+ "intro_mn": "Нэг тэгшитгэл хоёр асуултад хариулна: хэр их хуримтлуулах вэ, хөрөнгө хэд хүрэх вэ. Томьёог нь мэддэг тул өгүүлбэр бүрийг томьёотой нь холбож уншаарай.",
+ "sents": [
+  {
+   "c": [
+    ["People", "Хүмүүс", 1],
+    ["do not simply spend", "зүгээр л зарцуулдаггүй", 1],
+    ["what they earn today.", "өнөөдөр олсноо", 1]
+   ],
+   "mn": "Хүмүүс өнөөдөр олсноо зүгээр л зарцуулаад байдаггүй."
+  },
+  {
+   "c": [
+    ["They", "Тэд", 1],
+    ["look at their whole life", "бүх амьдралаа хардаг", 1],
+    ["and try to keep consumption smooth.", "мөн хэрэглээгээ тэгш байлгахыг хичээдэг", 1]
+   ],
+   "mn": "Тэд насан туршаа харж, хэрэглээгээ тэгш байлгахыг хичээдэг."
+  },
+  {
+   "c": [
+    ["At the optimum,", "Оновчтой цэгт"],
+    ["the cost", "өртөг нь", 1],
+    ["of saving one more unit today", "өнөөдөр нэг нэгж илүү хуримтлуулахын"],
+    ["equals", "тэнцүү байдаг", 1],
+    ["the expected benefit tomorrow.", "маргаашийн хүлээгдэж буй ашигтай", 1]
+   ],
+   "f": "U′(Cₜ) = β(1 + r)·Eₜ[U′(Cₜ₊₁)]",
+   "mn": "Оновчтой цэгт өнөөдөр нэг нэгж илүү хуримтлуулахын өртөг маргаашийн хүлээгдэж буй ашигтай тэнцэнэ."
+  },
+  {
+   "c": [
+    ["So households", "Тиймээс өрхүүд", 1],
+    ["save most of a temporary income gain,", "түр орлогын ихэнхийг хуримтлуулдаг", 1],
+    ["but they spend most of a permanent one.", "харин байнгын орлогын ихэнхийг зарцуулдаг", 1]
+   ],
+   "f": "түр: ΔC ≈ (1 − β)·ΔY   ·   байнгын: ΔC ≈ ΔY",
+   "mn": "Тиймээс өрхүүд түр нэмэгдсэн орлогын ихэнхийг хуримтлуулж, байнгын нэмэгдлийн ихэнхийг зарцуулдаг."
+  },
+  {
+   "c": [
+    ["However,", "Гэвч"],
+    ["some households cannot borrow,", "зарим өрх зээлж чаддаггүй", 1],
+    ["so their consumption follows their income.", "тиймээс хэрэглээ нь орлогоо дагадаг", 1]
+   ],
+   "f": "хязгаар үйлчилбэл: MPC = 1",
+   "mn": "Гэвч зарим өрх зээлж чаддаггүй тул хэрэглээ нь орлогоо дагадаг."
+  },
+  {
+   "c": [
+    ["The same equation", "Яг тэр тэгшитгэл", 1],
+    ["also gives", "бас өгдөг", 1],
+    ["the price of every asset.", "хөрөнгө бүрийн үнийг", 1]
+   ],
+   "p": 1,
+   "f": "q = E[m·x],   m = β·U′(Cₜ₊₁)/U′(Cₜ)",
+   "mn": "Яг тэр тэгшитгэл хөрөнгө бүрийн үнийг ч өгдөг."
+  },
+  {
+   "c": [
+    ["An asset", "Хөрөнгө", 1],
+    ["is risky", "эрсдэлтэй", 1],
+    ["if it pays off", "хэрэв мөнгөө өгдөг бол"],
+    ["when consumption is already high.", "хэрэглээ аль хэдийн өндөр үед"]
+   ],
+   "f": "Cov(m, x) < 0",
+   "mn": "Хэрэглээ аль хэдийн өндөр үед мөнгөө өгдөг хөрөнгө эрсдэлтэй."
+  },
+  {
+   "c": [
+    ["Investors", "Хөрөнгө оруулагчид", 1],
+    ["buy such an asset", "ийм хөрөнгийг авдаг", 1],
+    ["only at a low price,", "зөвхөн хямд үнээр"],
+    ["that is,", "өөрөөр хэлбэл"],
+    ["with a high expected return.", "өндөр хүлээгдэж буй өгөөжтэйгөөр"]
+   ],
+   "f": "E[R] − Rᶠ = −Rᶠ·Cov(m, R) > 0",
+   "mn": "Хөрөнгө оруулагчид ийм хөрөнгийг зөвхөн хямд үнээр, өөрөөр хэлбэл хүлээгдэж буй өгөөж нь өндөр үед л авдаг."
+  }
+ ],
+ "words": [
+  {
+   "id": "r-m11-w01",
+   "phrase": "smooth",
+   "mn": "тэгш, савлаагүй",
+   "en_simple": "not going up and down",
+   "in_quote": "smooth",
+   "s": 1
+  },
+  {
+   "id": "r-m11-w02",
+   "phrase": "benefit",
+   "mn": "ашиг, хожоо",
+   "en_simple": "something good that you get",
+   "in_quote": "benefit",
+   "s": 2
+  },
+  {
+   "id": "r-m11-w03",
+   "phrase": "temporary",
+   "mn": "түр зуурын",
+   "en_simple": "only for a short time",
+   "in_quote": "temporary",
+   "s": 3
+  },
+  {
+   "id": "r-m11-w04",
+   "phrase": "permanent",
+   "mn": "байнгын",
+   "en_simple": "lasting for ever",
+   "in_quote": "permanent",
+   "s": 3
+  },
+  {
+   "id": "r-m11-w05",
+   "phrase": "borrow",
+   "mn": "зээлж авах",
+   "en_simple": "to take money and give it back later",
+   "in_quote": "borrow",
+   "s": 4
+  },
+  {
+   "id": "r-m11-w06",
+   "phrase": "pay off",
+   "mn": "үр өгөөжөө өгөх",
+   "en_simple": "to bring money or success",
+   "in_quote": "pays off",
+   "s": 6
+  },
+  {
+   "id": "r-m11-w07",
+   "phrase": "asset",
+   "mn": "хөрөнгө",
+   "en_simple": "something valuable that you own, like stocks or land",
+   "in_quote": "asset",
+   "s": 6
+  },
+  {
+   "id": "r-m11-w08",
+   "phrase": "expected return",
+   "mn": "хүлээгдэж буй өгөөж",
+   "en_simple": "the gain you think you will get on average",
+   "in_quote": "expected return",
+   "s": 7
+  }
+ ],
+ "questions": [
+  {
+   "id": "r-m11-q01",
+   "q": "What do households try to do?",
+   "q_mn": "Өрхүүд юуг хичээдэг вэ?",
+   "opts": [
+    "Keep their consumption smooth",
+    "Spend all their income each month",
+    "Keep their income smooth",
+    "Avoid saving completely"
+   ],
+   "why_mn": "«try to keep consumption smooth» = consumption smoothing. Орлого савлаж болно, хэрэглээ тэгш.",
+   "s": 1
+  },
+  {
+   "id": "r-m11-q02",
+   "q": "You win a small prize once. What does the theory predict?",
+   "q_mn": "Нэг удаа жижиг шагнал хожлоо. Онол юу гэж таамаглах вэ?",
+   "opts": [
+    "You save most of it",
+    "You spend all of it at once",
+    "You work much more",
+    "You borrow more money"
+   ],
+   "why_mn": "Нэг удаагийн шагнал = temporary income gain. Зөвхөн (1 − β) орчим нь хэрэглээнд орно.",
+   "s": 3
+  },
+  {
+   "id": "r-m11-q03",
+   "q": "\"… they spend most of a permanent one.\" What does \"one\" mean?",
+   "q_mn": "«one» юуг орлож байна вэ?",
+   "opts": [
+    "an income gain",
+    "a household",
+    "one unit of money",
+    "a life"
+   ],
+   "why_mn": "one = өмнө гарсан тоологдох нэр үгийг орлоно: a temporary income gain … a permanent income gain.",
+   "s": 3
+  },
+  {
+   "id": "r-m11-q04",
+   "q": "Whose consumption follows their income?",
+   "q_mn": "Хэний хэрэглээ орлогоо дагадаг вэ?",
+   "opts": [
+    "Households that cannot borrow",
+    "Households with many liquid savings",
+    "All households in the economy",
+    "Investors who buy stocks"
+   ],
+   "why_mn": "Hand-to-mouth өрх: хязгаар үйлчилж байгаа тул MPC = 1.",
+   "s": 4
+  },
+  {
+   "id": "r-m11-q05",
+   "q": "Why is an umbrella for a rainy day expensive in this theory?",
+   "q_mn": "Энэ онолоор бороотой өдрийн шүхэр яагаад үнэтэй вэ?",
+   "opts": [
+    "It helps when times are bad",
+    "It is hard to produce",
+    "It pays off in good times",
+    "Its price moves a lot"
+   ],
+   "why_mn": "Муу үед (хэрэглээ бага) тусалдаг хөрөнгийн Cov(m, x) > 0 тул үнэ өндөр. Хувьцаа эсрэгээрээ.",
+   "s": 6
+  }
+ ],
+ "build": [
+  1,
+  3,
+  6
+ ],
+ "type_words": [
+  2,
+  4,
+  7
+ ],
+ "summary": {
+  "ask_mn": "Нэг удаагийн бэлэн мөнгөний тусламжид ямар өрх хүчтэй хариулах вэ, яагаад? 2–3 өгүүлбэрээр бич.",
+  "use": [
+   "temporary",
+   "cannot borrow",
+   "save"
+  ],
+  "model": "A cash transfer is a temporary income gain, so most households save a large part of it. However, households that cannot borrow spend it immediately. Therefore, the effect on consumption depends on who receives the money.",
+  "model_mn": "Бэлэн мөнгөний тусламж бол түр орлого тул ихэнх өрх нэлээд хэсгийг нь хуримтлуулна. Харин зээлж чаддаггүй өрхүүд шууд зарцуулна. Тиймээс хэрэглээнд үзүүлэх нөлөө нь мөнгийг хэн авахаас хамаарна."
+ },
+ "chain": {
+  "q": "Хувьцааны дундаж өгөөж яагаад өндөр байдаг вэ?",
+  "steps": [
+   "Хувьцаа эдийн засаг сайн үед л их өгдөг",
+   "Тэр үед хэрэглээ аль хэдийн өндөр байна",
+   "Тиймээс нэмэлт орлогын ахиу хэрэгцээ бага",
+   "Хөрөнгө оруулагч өндөр үнэ төлөхгүй, үнэ нь хямд тогтоно",
+   "Хямд авсан тул хүлээгдэж буй өгөөж нь өндөр"
+  ],
+  "key": "Only the risk that moves with consumption is rewarded.",
+  "key_mn": "Зөвхөн хэрэглээтэй хамт хөдөлдөг эрсдэл л шагналтай."
+ }
+}

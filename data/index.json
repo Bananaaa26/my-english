@@ -1009,6 +1009,62 @@
       "label": "📘3",
       "title": "Galí 3.1 · Building the basic model: households",
       "added": "2026-12-30"
+    },
+    {
+      "key": "read/m11",
+      "type": "read",
+      "file": "data/read/m11.json",
+      "label": "🎓1",
+      "title": "Macro I · L1 · Why people do not simply spend what they earn",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/m12",
+      "type": "read",
+      "file": "data/read/m12.json",
+      "label": "🎓2",
+      "title": "Macro I · L2 · Business cycles without mistakes: the RBC model",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/m13",
+      "type": "read",
+      "file": "data/read/m13.json",
+      "label": "🎓3",
+      "title": "Macro I · L3 · What keeps inflation anchored?",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/m14",
+      "type": "read",
+      "file": "data/read/m14.json",
+      "label": "🎓4",
+      "title": "Macro I · L4 · Two policies, one budget",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/m21",
+      "type": "read",
+      "file": "data/read/m21.json",
+      "label": "🎓5",
+      "title": "Macro II · L1 · Sticky prices and the power of a promise",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/m22",
+      "type": "read",
+      "file": "data/read/m22.json",
+      "label": "🎓6",
+      "title": "Macro II · L2 · How a small shock becomes a big one",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "read/m23",
+      "type": "read",
+      "file": "data/read/m23.json",
+      "label": "🎓7",
+      "title": "Macro II · L3 · Why healthy banks can fail",
+      "added": "2026-12-30"
     }
   ]
 }

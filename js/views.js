@@ -81,7 +81,7 @@ function viewHome(view) {
   if (Content.units.some(u => u.type === 'read')) {
     view.append(h('h2.sec', '📖 Унших'), h('button.card.talk-home', { type: 'button', onclick: () => go('#/read') },
       h('span.tile-ico', '📖'),
-      h('span', h('b', 'Мэдээ · paper · Galí'), h('br'), h('span.muted.small', 'Унш → ойлго → өөрийн үгээр бич')),
+      h('span', h('b', 'Мэдээ · paper · Galí · лекц'), h('br'), h('span.muted.small', 'Унш → ойлго → өөрийн үгээр бич')),
       h('span.chev', '›')));
     recentUnits('read', 1).filter(u => State.data.opened[u.key]).forEach(u => view.append(unitCard(u)));
   }
@@ -332,7 +332,7 @@ const LEVELS = {
   read: [
     { lv: 1, name: 'Үг', desc: 'Текстийн түлхүүр 8 үг', ico: '🔤' },
     { lv: 2, name: 'Унших', desc: 'Өгүүлбэр бүрийг задалж ойлгоод, бүтнээр нь унших', ico: '👓', needs: 'reader' },
-    { lv: 3, name: 'Ойлгох', desc: '5 асуулт: гол санаа, холбоос үг, дүгнэлт', ico: '🧠' },
+    { lv: 3, name: 'Ойлгох', desc: 'Асуулт: гол санаа, холбоос үг, логик', ico: '🧠' },
     { lv: 4, name: 'Бичих', desc: 'Өгүүлбэр угсрах → үг бичих → өөрийн үгээр 2–3 өгүүлбэр', ico: '✍️' }
   ],
   gali: [
@@ -442,7 +442,7 @@ function startLesson(key, lv, fresh) {
   }
   if (u.type === 'read') {
     if (lv === 1) queue = shuffle(ids).map(id => ({ id, mode: 'meaning' }));
-    if (lv === 3) queue = u.askIds.map(id => ({ id, mode: 'choice' }));
+    if (lv === 3) queue = u.askIds.map(id => ({ id, mode: 'choice' })).concat(u.chainId ? { id: u.chainId, mode: 'order' } : []);
     if (lv === 4) queue = u.buildIds.map(id => ({ id, mode: 'chunks' }))
       .concat(u.data.type_words.map(i => ({ id: ids[i], mode: 'write' })), { id: u.sumId, mode: 'summary' });
     title = u.label + ' Lv' + lv;

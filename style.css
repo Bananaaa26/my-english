@@ -613,6 +613,7 @@ a.btn { text-decoration: none; }
 .read-prev { font-size: 15px; line-height: 1.45; color: var(--muted); margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
 .read-sent { font-size: 23px; line-height: 1.55; font-weight: 600; }
 .read-real { font-size: 14px; font-weight: 800; color: var(--accent); }
+.read-f { margin-top: 12px; padding: 8px 12px; border-left: 4px solid var(--accent); font: 600 17px/1.5 Cambria, 'Times New Roman', serif; color: var(--muted); overflow-wrap: anywhere; }
 .read-gloss:not(:empty) { background: var(--added); border-radius: 12px; padding: 10px 12px; margin-top: 12px; font-size: 17px; }
 .read-tr { margin-top: 14px; font-size: 18px; font-weight: 600; color: var(--primary); }
 .read-chunks { margin-top: 16px; }
