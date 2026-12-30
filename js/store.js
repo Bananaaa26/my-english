@@ -129,7 +129,7 @@ const State = {
 // Sources switched off for now (the user asked 2026-12-29): not loaded, so they are nowhere in the app — home, reviews, ∞.
 // Their files and the user's progress stay; empty this list to bring everything back at once.
 const HIDDEN_TYPES = ['gali', 'lecture'];
-const HIDDEN_READ = /^read\/m\d/;      // 🎓 macro lecture texts: taken out on the user's request; files and progress stay
+const HIDDEN_READ = /^read\/[mg]\d/;      // 🎓 macro lecture texts and 📘 Galí texts: taken out on the user's request; files and progress stay
 
 const Content = {
   units: [],        // [{key, type, label, title, data, itemIds}]
@@ -189,6 +189,14 @@ const Content = {
       u.chainId = d.chain ? task(Object.assign({ id: 'r-' + d.id + '-c', kind: 'insight', en: d.chain.key, mn: d.chain.q }, d.chain)) : null;
       u.sumId = task(Object.assign({ id: 'r-' + d.id + '-sum', kind: 'rsum' }, d.summary));
     }
+  },
+
+  // the private paper file is opened again: its old units and items make room for the new ones
+  unregister(u) {
+    this.units = this.units.filter(x => x !== u);
+    const mine = id => this.items[id].unit === u.key;
+    this.order.filter(mine).forEach(id => { delete this.items[id]; });
+    this.order = this.order.filter(id => this.items[id]);
   },
 
   unit(key) { return this.units.find(u => u.key === key); },

@@ -1,16 +1,16 @@
 /* read.js — 📖 Унших: news, papers and Galí, read sentence by sentence, then written about.
-   A text = data/read/<id>.json (unit "read/<id>") with four levels: 1 words · 2 reading (#/reader/<id>, this file) ·
+   A text = data/read/<id>.json or a part of the private paper file (unit "read/<id>") with four levels: 1 words · 2 reading (#/reader/<id>, this file) ·
    3 understanding (Q.choice) · 4 writing (Q.chunks → Q.write → Q.summary).
    Sentences are stored in chunks, in English word order, each with its Mongolian; `1` marks the core (who + did what). */
 'use strict';
 
 const READ_SHELVES = [
   { id: 'news', name: '☀️ Мэдээ', note: 'Төв банкны жинхэнэ мэдэгдэл, тойм' },
-  { id: 'paper', name: '📄 Paper', note: 'Aruoba & Drechsel (2024): бүтэн өгүүлэл 13 хэсгээр, илтгэлд бэлтгэнэ' },
-  { id: 'gali', name: '📘 Galí', note: 'Хялбар дүгнэлт + номын жинхэнэ өгүүлбэр' }
+  { id: 'paper', name: '📄 Paper', note: 'Aruoba & Drechsel (2024): өгүүлэл бүтнээрээ, үгчлэн, 26 хэсэг' }
 ];
 const READ_LEVEL = ['', 'Хялбар', 'Дунд', 'Хүнд'];
-const READ_OFF = ['p01', 'p02', 'p03'];      // off the shelf (the user wants one paper there); files, progress and learned words stay
+const READ_OFF = ['p01', 'p02', 'p03', 'p22', 'p23'];      // nowhere in the app: other papers; questions and talk for the presentation (the user: later). Files, progress and learned words stay
+const READ_EASY = /^p(1[1-9]|2[01])$/;      // easy versions: opened from the part of the paper they belong to, not from the shelf
 const NATIVE_WPM = 240;      // average silent reading speed of native readers (words a minute)
 
 function readRec(u) { const R = State.data.reads; return R[u.data.id] || (R[u.data.id] = { pos: 0, runs: [], text: '', day: '' }); }
@@ -22,19 +22,17 @@ function dueReadWords() {
 
 /* ---------- #/read: all texts ---------- */
 function viewRead(view) {
-  pickHead(view, 'Мэдээ · paper · ном', '📖 Унших');
+  pickHead(view, 'Мэдээ · paper', '📖 Унших');
   const due = dueReadWords();
   if (due.length) view.append(h('button.btn.btn-secondary.btn-block', { type: 'button', onclick: startReadReview },
     '🔁 Уншлагын үг давтах · ' + Math.min(due.length, SESSION_MAX)));
   READ_SHELVES.forEach(S => {
-    const units = Content.units.filter(u => u.type === 'read' && u.data.shelf === S.id && READ_OFF.indexOf(u.data.id) < 0);
-    if (!units.length) return;
+    const units = Content.units.filter(u => u.type === 'read' && u.data.shelf === S.id && READ_OFF.indexOf(u.data.id) < 0 && !READ_EASY.test(u.data.id));
+    if (!units.length && S.id !== 'paper') return;
     view.append(h('h2.sec', S.name), h('div.sec-note', S.note));
-    if (S.id === 'paper') view.append(h('button.card.talk-home', { type: 'button', onclick: () => go('#/full') },
-      h('span.tile-ico', '📜'),
-      h('span', h('b', 'Бүтэн эх бичвэр'), h('br'), h('span.muted.small', FullText.doc ? 'Үгчлэн, өгүүлбэр бүр орчуулгатай · ' + FullText.doneN() + '/' + FullText.units.length + ' хэсэг' : 'Үгчлэн, өгүүлбэр бүр орчуулгатай: файлаа нэг удаа оруул')),
-      h('span.chev', '›')));
+    if (S.id === 'paper' && !FullText.doc) view.append(...importFile());
     units.forEach(u => view.append(unitCard(u)));
+    if (S.id === 'paper' && FullText.doc) view.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/full') }, '📥 Файлаа шинэчлэх'));
   });
 }
 
@@ -63,11 +61,13 @@ function readSentence(u, i, onWord) {
 
 function readFullText(u) {
   const box = h('div.read-text');
+  const seen = {};
   let par = null;
   u.data.sents.forEach((s, i) => {
     (s.h || []).forEach(x => box.append(h('p.read-h', x[0])));
     if (!par || s.p) box.append(par = h(s.k ? 'p.read-note' : 'p'));
     par.append(u.data.full[i] + ' ');
+    (s.fig || []).filter(x => !seen[x]).forEach(x => { seen[x] = 1; box.append(FullText.figure(x)); par = null; });
   });
   return box;
 }
@@ -78,9 +78,10 @@ function showReadText(u) {
 
 /* ---------- 📜 the whole paper, word for word ----------
    A paper under copyright must not be on this public site. Its text comes from a private file that the user opens once
-   (made from the user's own PDF); it stays in this device's IndexedDB and is never sent anywhere. Progress = reads[<part id>]. */
+   (made from the user's own PDF); it stays in this device's IndexedDB and is never sent anywhere. Each part of the file is a
+   normal text of the 📄 shelf (unit "read/<part id>") with the same four levels as the news; figures come with the file. */
 const FullText = {
-  doc: null, units: [], byWord: null,
+  doc: null, old: false, units: [], byWord: null,
 
   db(mode, fn) {
     return new Promise((ok, no) => {
@@ -94,38 +95,49 @@ const FullText = {
       };
     });
   },
-  async load() {
-    try { const d = await this.db('readonly', s => s.get('paper')); if (d) this.use(d); } catch (e) { /* private window: no storage */ }
+  // The storage of a phone can stay silent for a while; the app must open anyway, and the paper joins when it answers.
+  load() {
+    let late = false;
+    const read = this.db('readonly', s => s.get('paper')).then(d => {
+      if (this.doc) return;                                     // a file was opened in the meantime
+      if (d && d.v === 2) this.use(d); else this.old = !!d;      // v1 (v1.20.0) had only the sentences: ask for the new file
+      if (late && /^#\/(read)?$/.test(location.hash || '#/')) window.dispatchEvent(new Event('hashchange'));
+    }).catch(() => { /* private window: no storage */ });
+    return Promise.race([read, new Promise(ok => setTimeout(() => { late = true; ok(); }, 3000))]);
   },
   // a wrong file must not replace a good one
   async open(file) {
     const d = JSON.parse(await file.text());
-    if (!d || d.app !== 'friends-fun-text' || !Array.isArray(d.parts) || !d.parts.length ||
-      !d.parts.every(p => p.id && p.title && p.sents.length && p.sents.every(s => s.en && s.mn))) throw new Error('format');
+    if (!d || d.app !== 'friends-fun-text' || !Array.isArray(d.parts) || !d.parts.length) throw new Error('format');
+    if (d.v !== 2) throw new Error('old');
+    if (!d.parts.every(p => p.id && p.words && p.questions && p.summary && p.sents.every(s => s.c.length && s.mn))) throw new Error('format');
     await this.db('readwrite', s => s.put(d, 'paper'));
     this.use(d);
   },
   use(d) {
-    this.doc = d; this.byWord = null;
+    this.units.forEach(u => Content.unregister(u));
+    this.doc = d; this.old = false; this.byWord = null;
     this.units = d.parts.map((p, i) => {
-      const u = { key: 'full/' + p.id, type: 'full', label: String(i + 1), title: p.title, itemIds: [], gloss: n => this.gloss(u, n),
-        data: { id: p.id, src: d.id, title: p.title, title_mn: p.title_mn, units: p.units || [], full: p.sents.map(s => s.en),
-          sents: p.sents.map(s => Object.assign({}, s, { c: [[s.en, s.mn, 1]] })) } };
+      const a = p.sents[0].page, b = p.sents[p.sents.length - 1].page;
+      const u = { key: 'read/' + p.id, type: 'read', label: '📄 ' + (i + 1), title: p.title, gloss: n => this.gloss(u, n),
+        data: Object.assign({ shelf: 'paper', level: 3, src: d.id, link: d.link, source: d.source + ' · PDF х.' + a + (b > a ? '–' + b : '') }, p) };
+      Content.units.push(u); Content.register(u);
+      const r = State.data.reads[p.id], L = State.data.lessons;      // read to the end in v1.20.0, before the levels existed
+      if (r && r.runs.length && !L[u.key + ':2']) L[u.key + ':2'] = { best: 100, done: true, date: r.runs[r.runs.length - 1][0], n: r.runs.length };
       return u;
     });
   },
-  unit(id) { return this.units.find(u => u.data.id === id); },
-  after(u) { return u.type === 'full' ? this.units[this.units.indexOf(u) + 1] || null : null; },
+  after(u) { const i = this.units.indexOf(u); return i < 0 ? null : this.units[i + 1] || null; },
   partsOf(id) { return this.units.filter(u => u.data.units.indexOf(id) >= 0); },
-  doneN() { return this.units.filter(u => readRec(u).runs.length).length; },
+  easyOf(u) { return this.units.indexOf(u) < 0 ? [] : u.data.units.filter(id => READ_OFF.indexOf(id) < 0).map(id => Content.unit('read/' + id)).filter(Boolean); },
 
   // words with a known meaning in sentence n: longest first, each one once
   gloss(u, n) {
     if (!this.byWord) {
       const G = Object.entries(this.doc.gloss || {}).map(([w, mn]) => ({ en: w, mn }));
       Content.units.filter(x => x.type === 'read' && x.data.src === this.doc.id).forEach(x => x.itemIds.forEach(id => {
-        const w = Content.get(id);
-        if (!G.some(g => g.en === w.in_quote.toLowerCase())) G.push({ en: w.in_quote.toLowerCase(), mn: w.mn, en_simple: w.en_simple });
+        const w = Content.get(id), en = w.in_quote.toLowerCase(), g = G.find(y => y.en === en);
+        if (!g) G.push({ en, mn: w.mn, en_simple: w.en_simple }); else if (!g.en_simple) g.en_simple = w.en_simple;
       }));
       this.byWord = G.sort((a, b) => b.en.length - a.en.length);
     }
@@ -137,44 +149,39 @@ const FullText = {
       out.push({ en: g.en, mn: g.mn, en_simple: g.en_simple, in_quote: g.en });
     });
     return out;
+  },
+
+  // a figure or table of the paper with how to read it; a tap makes it large
+  figure(id) {
+    const f = this.doc && this.doc.figs && this.doc.figs[id];
+    if (!f) return '';
+    return h('figure.read-fig', h('img', { src: f.src, alt: f.name, role: 'button', onclick: () => {
+      const box = h('div.fig-zoom', h('div.fig-scroll', h('img', { src: f.src, alt: f.name })),
+        h('button.btn-icon.fig-close', { type: 'button', 'aria-label': 'Хаах', onclick: () => box.remove() }, '✕'));
+      document.body.append(box);
+    } }), h('figcaption', h('b', '📊 ' + f.name + ' · '), f.mn, h('span.muted', ' (дарж томруул)')));
   }
 };
-function readBack(u) { return u.type === 'full' ? '#/full' : '#/u/' + u.key; }
 
-function fullCard(u) {
-  const r = State.data.reads[u.data.id] || { pos: 0, runs: [] }, n = u.data.sents.length, S = u.data.sents, a = S[0].page, b = S[n - 1].page;
-  return h('button.card.unit-card', { type: 'button', onclick: () => go('#/reader/' + u.data.id) },
-    h('div.unit-label', '📜' + u.label),
-    h('div.unit-body',
-      h('div.unit-title', u.title),
-      h('div.unit-meta', h('span.muted.small', u.data.title_mn + ' · PDF х.' + a + (b > a ? '–' + b : '')),
-        h('span.unit-count', r.pos ? Math.min(r.pos, n) + '/' + n : r.runs.length ? '✓ ' + n : '0/' + n))),
-    h('div.chev', '›'));
-}
-
+/* ---------- #/full: open the private file ---------- */
 function viewFull(view) {
-  const d = FullText.doc;
-  pickHead(view, 'Paper · эх бичвэр', '📜 Бүтэн эх бичвэр', '#/read');
+  pickHead(view, '📄 Paper', FullText.doc ? 'Файлаа шинэчлэх' : 'Файлаа оруулах', '#/read');
+  view.append(...importFile());
+}
+function importFile() {
   const inp = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: () => {
     const f = inp.files[0];
     if (!f) return;
-    FullText.open(f).then(() => { toast('📜 Бүтэн эх бичвэр орлоо'); route(); },
-      e => toast(e && e.message === 'format' || e instanceof SyntaxError ? 'Энэ файл биш байна. w32417-friends-fun.json-ийг сонгоорой' : 'Утсанд хадгалж чадсангүй. Дахин оролдоорой', 4000));
+    FullText.open(f).then(() => { toast('📄 Өгүүлэл орлоо'); if (location.hash === '#/read') route(); else go('#/read'); },
+      e => toast(e && e.message === 'old' ? 'Энэ хуучин файл байна. w32417-v2-friends-fun.json-ийг сонгоорой'
+        : e && e.message === 'format' || e instanceof SyntaxError ? 'Энэ файл биш байна. w32417-v2-friends-fun.json-ийг сонгоорой' : 'Утсанд хадгалж чадсангүй. Дахин оролдоорой', 4000));
     inp.value = '';
   } });
-  const pick = (label, cls) => h('button.btn.btn-block' + cls, { type: 'button', onclick: () => inp.click() }, label);
-  view.append(inp);
-  if (!d) {
-    view.append(h('div.card.read-intro',
-      h('p', 'Өгүүлэл зохиогчийн эрхтэй тул эх бичвэр нь нийтийн сайт дээр биш, зөвхөн энэ утсанд хадгалагдана. Нэг л удаа оруулна.'),
-      h('p', '1. Доорх товчийг дар'), h('p', '2. Google Drive → 00_Inbox'), h('p', '3. ', h('b', 'w32417-friends-fun.json'), '-ийг сонго')),
-      pick('📥 Файлаа сонгох', '.btn-primary'));
-    return;
-  }
-  view.append(h('div.card.read-intro', h('b', d.title), h('div.small.muted', d.by)));
-  FullText.units.forEach(u => view.append(fullCard(u)));
-  if (d.link) view.append(h('a.btn.btn-ghost.btn-block', { href: d.link, target: '_blank', rel: 'noopener' }, '🌐 NBER дээр нээх'));
-  view.append(pick('📥 Файлаа шинэчлэх', '.btn-ghost'));
+  return [inp, h('div.card.read-intro',
+    h('p', FullText.old ? 'Өгүүлэл мэдээ шиг бүтэцтэй боллоо. Шинэ файлаа нэг удаа оруулаарай (явц хэвээр үлдэнэ).'
+      : 'Өгүүлэл зохиогчийн эрхтэй тул эх бичвэр нь нийтийн сайт дээр биш, зөвхөн энэ утсанд хадгалагдана. Нэг л удаа оруулна.'),
+    h('p', '1. Доорх товчийг дар'), h('p', '2. Google Drive → 00_Inbox'), h('p', '3. ', h('b', 'w32417-v2-friends-fun.json'), '-ийг сонго')),
+    h('button.btn.btn-block.btn-primary', { type: 'button', onclick: () => inp.click() }, '📥 Файлаа сонгох')];
 }
 
 /* ---------- level 2: the reader ---------- */
@@ -184,9 +191,9 @@ const Reader = {
   leave() { this.view = null; this.t0 = 0; this.hidAt = 0; },
 
   open(view, id) {
-    const u = Content.unit('read/' + id) || FullText.unit(id);
+    const u = Content.unit('read/' + id);
     if (!u) return go('#/read');
-    if (u.type === 'read') State.data.opened[u.key] = Date.now();
+    State.data.opened[u.key] = Date.now();
     this.u = u; this.view = view;
     const pos = readRec(u).pos || 0;
     this.i = pos <= u.data.sents.length ? pos : 0;
@@ -212,7 +219,7 @@ const Reader = {
     this.view.innerHTML = '';
     const card = h('div.card.read-card' + (d < 0 ? '.slide-back' : d > 0 ? '.slide-fwd' : '')), foot = h('div.s-foot.read-foot');
     this.view.append(h('div.s-top',
-      h('button.btn-icon', { type: 'button', 'aria-label': 'Гарах', onclick: () => go(readBack(u)) }, '✕'),
+      h('button.btn-icon', { type: 'button', 'aria-label': 'Гарах', onclick: () => go('#/u/' + u.key) }, '✕'),
       h('div.progress', h('div.progress-bar', { style: 'width:' + Math.round(this.i / n * 100) + '%' })),
       h('div.combo', this.i < n ? (this.i + 1) + '/' + n : '⏱')), card, foot);
     window.scrollTo(0, 0);
@@ -232,7 +239,7 @@ const Reader = {
     if (s.k) card.append(h('div.q-label', s.k === 'fn' ? 'Зүүлт тайлбар' : 'Зураг, хүснэгтийн тайлбар'));
     if (i > 0) card.append(h('div.read-prev', u.data.full[i - 1]));      // the sentence before: this, that, it … point to it
     card.append(h('div.read-sent', s.page ? h('span.read-real', (u.data.src ? '📄 PDF х.' : '📘 p.') + s.page + ' ') : null, readSentence(u, i, onWord)),
-      s.f ? h('div.read-f', s.f) : '', gloss, help);          // '' and not null: append() would print the word null
+      s.f ? h('div.read-f', s.f) : '', gloss, help, ...(s.fig || []).map(x => FullText.figure(x)));          // '' and not null: append() would print the word null
 
     const trBtn = h('button.chip', { type: 'button', onclick: () => {
       if (trBtn.classList.toggle('on')) help.append(h('div.read-tr', s.mn)); else help.querySelector('.read-tr').remove();
@@ -284,7 +291,7 @@ const Reader = {
     const rate = r => {
       const rec = readRec(u), first = rec.runs[0], t = today();
       rec.runs.push([t, wpm, r]); rec.pos = 0;
-      if (u.type === 'read') State.data.lessons[u.key + ':2'] = { best: 100, done: true, date: t, n: rec.runs.length };
+      State.data.lessons[u.key + ':2'] = { best: 100, done: true, date: t, n: rec.runs.length };
       let gain = 0;
       if (rec.day !== t) { rec.day = t; gain = 10; Game.addXP(gain); Game.skill('choice'); }
       State.save(); updateHeaderStats(); Sfx.play('ok');
@@ -292,10 +299,10 @@ const Reader = {
         first ? h('p', 'Анхны уншилт: ' + first[1] + ' үг/мин' + (wpm > first[1] ? ' → ' + Math.round((wpm / first[1] - 1) * 100) + '% хурдан 🎉' : '')) : null,
         gain ? h('p.muted', '+' + gain + ' XP') : null,
         r === 'no' ? h('p', 'Зүгээр. Асуултын дараа өгүүлбэрүүдээ дахин нэг задлаад үзээрэй.') : null].filter(Boolean));
-      const nx = nextLevel(u, 2), np = FullText.after(u);
-      foot.replaceChildren(nx ? nextLevelButton(u, nx, card) : np ? h('button.btn.btn-primary.btn-block', { type: 'button', onclick: () => go('#/reader/' + np.data.id) }, 'Дараагийн хэсэг ▶') : '',
+      const nx = nextLevel(u, 2);
+      foot.replaceChildren(nx ? nextLevelButton(u, nx, card) : '',
         h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => { this.i = 0; this.render(); } }, '🔁 Дахин унших'),
-        h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go(readBack(u)) }, '← Буцах'));
+        h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/u/' + u.key) }, '← Буцах'));
     };
     foot.replaceChildren(h('div.talk-rate', [['ok', '😀 Ойлгосон'], ['half', '🙂 Гол санааг'], ['no', '😕 Хэцүү']].map(([v, t]) =>
       h('button', { type: 'button', onclick: () => rate(v) }, t))));

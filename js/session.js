@@ -325,7 +325,7 @@ function options(item, field, n) {
   const seen = {}; seen[mine.toLowerCase()] = 1;
   let pool = Content.ofKind(item.kind).filter(x => x.id !== item.id);
   pool = shuffle(pool).filter(x => {
-    const v = x[field]; if (!v || seen[v.toLowerCase()]) return false;
+    const v = x[field]; if (!v || seen[v.toLowerCase()] || (x.mn && x.mn === item.mn)) return false;      // same meaning = also right
     seen[v.toLowerCase()] = 1; return true;
   });
   return shuffle([mine].concat(pool.slice(0, n || 3).map(x => x[field])));
@@ -403,6 +403,7 @@ const Q = {
     const it = ctx.item, c = clozeParts(it);
     if (!c.sentence || !c.part) return Q.meaning(ctx);
     const box = h('div.prompt-quote', clozeNode(c.sentence, c.part));
+    if (it.kind === 'rword') ctx.card.classList.add('read-cloze');      // sentences of a paper are long
     ctx.skip = { quote: !!c.mn };             // the sentence and its translation stay: only the blank is filled in
     ctx.onAnswer = () => box.replaceChildren(markPart(c.sentence, c.part), ' ', speakBtn(c.sentence));
     mc(ctx, !c.mn && it.page ? h('div.info-src', 'Galí, p.' + it.page) : null,

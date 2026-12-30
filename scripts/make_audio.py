@@ -93,6 +93,9 @@ def collect():
                 add(" ".join(c[0] for c in x["c"]))
             add(d["summary"]["model"])
             add(d.get("chain", {}).get("key"))
+    # words and model answers (own text) of the private paper file; its sentences are never listed here
+    for t in json.loads((ROOT / "data" / "extra_clips.json").read_text(encoding="utf-8")):
+        add(clean_speak(t) if len(t.split()) < 9 else t)
     return texts
 
 

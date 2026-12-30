@@ -102,7 +102,7 @@ function viewHome(view) {
   if (Content.units.some(u => u.type === 'read')) {
     view.append(h('h2.sec', '📖 Унших'), h('button.card.talk-home', { type: 'button', onclick: () => go('#/read') },
       h('span.tile-ico', '📖'),
-      h('span', h('b', 'Мэдээ · paper · Galí'), h('br'), h('span.muted.small', 'Унш → ойлго → өөрийн үгээр бич')),
+      h('span', h('b', 'Мэдээ · paper'), h('br'), h('span.muted.small', 'Унш → ойлго → өөрийн үгээр бич')),
       h('span.chev', '›')));
     recentUnits('read', 1).filter(u => State.data.opened[u.key] && READ_OFF.indexOf(u.data.id) < 0).forEach(u => view.append(unitCard(u)));
   }
@@ -382,7 +382,10 @@ function viewUnit(view, key) {
   const practice = unitPractice(u);
   if (practice.length) view.append(h('h2.sec', '💪 Өөрөө хэлж, бичиж үзэх'), ...practice.map(levelCard));
   if (u.type === 'read') {
-    FullText.partsOf(d.id).forEach(x => view.append(fullCard(x)));      // the same pages, word for word
+    const np = FullText.after(u), easy = FullText.easyOf(u), full = FullText.partsOf(d.id);
+    if (np) view.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/u/' + np.key) }, 'Дараагийн хэсэг: ' + np.title + ' ›'));
+    if (easy.length) view.append(h('h2.sec', '🌱 Хялбар хувилбар'), h('div.sec-note', 'Хэцүү байвал эхлээд үүнийг унш'), ...easy.map(unitCard));
+    if (full.length) view.append(h('h2.sec', '📄 Эх бичвэр'), ...full.map(unitCard));      // the same pages, word for word
     if (d.speak) view.append(h('button.card.level-card', { type: 'button', onclick: () => { Speak.unlock(); Speak.back = '#/u/' + key; go('#/speak/' + encodeURIComponent('u:' + key)); } },
       h('div.level-ico', '🎙️'),
       h('div.level-body', h('div.level-name', 'Илтгэлээ чангаар хэлэх'), h('div.level-desc', 'Өгүүлбэр бүрийг сонсоод дагаж хэлэх')),

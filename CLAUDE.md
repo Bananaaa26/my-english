@@ -204,8 +204,16 @@ p01–p03 are off the shelf (`READ_OFF` in read.js); their files and progress st
 **Full text, word for word (v1.20.0, user's rule: the paper itself must be read, not only an easy version).** The repo and site are public, so a copyrighted text
 NEVER goes into the repo: it is a private file `<id>-friends-fun.json` (gitignored) that the user opens once per device in the app (`#/full`, file picker);
 it is kept in IndexedDB `fge_private` (`FullText` in read.js) and never sent anywhere. State holds only positions (`reads['w32417-NN']`), no text.
-Format: `{"app":"friends-fun-text","v":1,"id","title","by","link","parts":[{"id","title","title_mn","units":["p14"],"sents":[{"en","mn","page","p","h","k"}]}],"gloss":{}}`
-(`h` = section heading before the sentence, `k` = "fn" / "note", `units` = the easy parts that go with it). Never rename part ids (progress).
+**v1.21.0 (user's rule: the whole paper in the SAME structure as the news):** every part of the private file is a normal unit `read/w32417-NN` with the four levels.
+Format v2: `{"app":"friends-fun-text","v":2,"id","title","title_mn","by","source","link","parts":[…],"gloss":{},"figs":{"f5":{"name","mn","src":"data:image/png;base64,…"}}}`;
+a part = the fields of a normal text (`words` 8 · `questions` 5 · `build` 3 · `type_words` 3 · `summary` · `intro_mn` · `title_mn`, ids `r-wNN-wMM` / `r-wNN-qMM`) +
+`units` (its easy parts) + `sents:[{"c":[[en,mn,1?]],"mn","page","p","h","k","fig":["f5"]}]`. The chunks joined together = the original sentence letter for letter.
+`h` = section heading before the sentence, `k` = "fn" / "note", `fig` = figures shown under the sentence (`mn` = how to read it, tap = zoom). Never rename part ids.
+`FullText.use()` registers the units at start and after import; a v1 file is refused ("old"); `load()` waits at most 3 s for the phone's storage.
+Own words/phrases and model summaries of the private file (never its sentences) are in `data/extra_clips.json` so that make_audio gives them neural clips.
+Paper shelf = only the full parts. Easy versions p11–p21 (`READ_EASY`) open from the page of the part they go with; p22 (audience questions) and p23 (the talk) are
+in `READ_OFF`: the user wants to do the presentation later ("дараа нь харъя") → take them out of `READ_OFF` when asked.
+📘 Galí texts (g…) are hidden too since v1.21.0 (`HIDDEN_READ`), for now; files and progress stay.
 🎓 lectures are hidden since v1.20.0 (`HIDDEN_READ` in store.js + no shelf in read.js), at the user's request; files and progress stay. 📖 Унших is the last section on home.
 **"Унших нэм: [сэдэв / линк]"** → text → JSON → check_data → build_index → make_audio → commit & push.
 
@@ -281,6 +289,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] v1.18.0 (2026-12-30): 🎓 lecture shelf in 📖 Унших: 7 texts (one per Macro I/II lecture) with formulas and a logic-chain task
 - [x] v1.19.0 (2026-12-30): 📄 shelf = one whole paper (NBER w32417) in 13 parts with logic chains, audience questions and a spoken talk
 - [x] v1.20.0 (2026-12-31): the same paper word for word from a private file (26 parts, 693 sentences + translation), lectures hidden, 📖 last on home
+- [x] v1.21.0 (2026-12-31): the whole paper in the news structure (26 parts × 4 levels, chunks, 19 figures/tables), presentation parts and Galí texts hidden for now
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file

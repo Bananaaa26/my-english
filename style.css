@@ -618,6 +618,14 @@ a.btn { text-decoration: none; }
 .read-head span { display: block; font-weight: 500; font-size: 14px; color: var(--muted); }
 .read-text .read-h { font-weight: 800; }
 .read-text .read-note { font-size: .85em; color: var(--muted); }
+/* a figure of the paper: whole on the screen, large and scrollable after a tap */
+.read-fig { margin: 16px 0 0; }
+.read-fig img { display: block; width: 100%; background: #fff; border-radius: 10px; padding: 6px; }
+.read-fig figcaption { font-size: 15px; line-height: 1.45; font-weight: 500; color: var(--text); margin-top: 8px; }
+.fig-zoom { position: fixed; inset: 0; z-index: 200; background: #fff; }
+.fig-scroll { position: absolute; inset: 0; overflow: auto; -webkit-overflow-scrolling: touch; padding: calc(60px + env(safe-area-inset-top)) 12px 24px; }
+.fig-scroll img { display: block; width: 240vw; max-width: 1300px; }
+.fig-close { position: absolute; top: calc(8px + env(safe-area-inset-top)); right: 10px; background: #fff; color: #222; box-shadow: 0 1px 6px rgba(0,0,0,.3); }
 .read-gloss:not(:empty) { background: var(--added); border-radius: 12px; padding: 10px 12px; margin-top: 12px; font-size: 17px; }
 .read-tr { margin-top: 14px; font-size: 18px; font-weight: 600; color: var(--primary); }
 .read-chunks { margin-top: 16px; }
@@ -647,7 +655,11 @@ a.btn { text-decoration: none; }
 @media (max-height: 720px) {   /* four long answers must fit above the bottom edge */
   .read-ask .q-above { min-height: 20px; }
   .options .opt.read-opt { min-height: 44px; padding: 5px 12px; font-size: 15px; line-height: 1.25; }
-  .read-ask .options { gap: 6px; margin-top: 8px; }
+  .read-ask .options, .read-cloze .options { gap: 6px; margin-top: 8px; }
+  .read-cloze .q-above { min-height: 0; }
+  .read-cloze .prompt-quote { font-size: 18px; line-height: 1.4; }
+  .read-cloze .prompt-tr { font-size: 15px; line-height: 1.35; margin-top: 6px; }
+  .read-cloze .options .opt { min-height: 46px; padding: 6px 12px; font-size: 16px; }
   .read-ask .read-q { font-size: 18px; margin-bottom: 6px; }
   .read-ask .read-qtools .chip { min-height: 44px; }
 }
