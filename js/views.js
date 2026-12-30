@@ -53,7 +53,7 @@ function viewHome(view) {
     h('button.btn-hero', { type: 'button', onclick: startReview },
       h('span.hero-main', n ? '▶ Өнөөдрийн давталт' : 'Өнөөдрийн давталт дууслаа 👏'),
       h('span.hero-count', n ? done + '/' + all : '✓'),
-      h('span.hero-sub', n ? REVIEW_SCOPE.label + ' холимог · өнөөдөр ' + all + ' үг' + (n > SESSION_MAX ? ' · ' + SESSION_MAX + '-аар' : '')
+      h('span.hero-sub', n ? REVIEW_SCOPE.label + ' · өнөөдөр ' + all + ' үг'
         : SRS.available() ? 'Хүсвэл дарж нэмж давтаарай' : 'Маргааш шинээр гарна')));
   const extras = h('div.home-extras',      // below Friends (the user's order)
     h('button.card.talk-home', { type: 'button', onclick: startEndless },

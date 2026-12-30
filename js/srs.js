@@ -6,7 +6,10 @@ const SESSION_MAX = 15;                     // questions per daily-review round 
 
 /* The daily review asks only about these episodes for now (the user's request, 2026-12-30). Everything else keeps its
    dates and waits; widen the range to bring it back. ∞ still uses everything learned. */
-const REVIEW_SCOPE = { season: 3, from: 16, to: 25, label: 'S03E16–E25' };
+const REVIEW_SCOPE = {
+  label: 'S03E16–E25, S05E21–E24',
+  parts: [{ season: 3, from: 16, to: 25 }, { season: 5, from: 21, to: 24 }]
+};
 
 const MODES = {
   friends: ['meaning', 'listen', 'cloze', 'reverse', 'write'],
@@ -46,8 +49,8 @@ const SRS = {
   },
 
   reviewUnits() {
-    const S = REVIEW_SCOPE;
-    return Content.units.filter(u => u.type === 'friends' && u.data.season === S.season && u.data.episode >= S.from && u.data.episode <= S.to);
+    return Content.units.filter(u => u.type === 'friends' &&
+      REVIEW_SCOPE.parts.some(S => u.data.season === S.season && u.data.episode >= S.from && u.data.episode <= S.to));
   },
 
   // learned words of the review episodes whose day has come

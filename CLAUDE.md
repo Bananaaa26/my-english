@@ -206,7 +206,7 @@ Progress is per origin: if the GitHub username (URL) changes, the user must rest
 
 ## Daily review and goal (v1.14.0)
 Home once said 132 (every due item of every episode + 15 new, no limit) and the user did not understand it. Now: at most
-`settings.reviewMax` (30) words a day in rounds of 15, only from `REVIEW_SCOPE` in srs.js (S03E16–E25 for now, the user's request), in random
+`settings.reviewMax` (30) words a day in rounds of 15, only from `REVIEW_SCOPE` in srs.js (S03E16–E25 + S05E21–E24 since v1.15.1, the user's request), in random
 order: due words first, new ones if there is room (`newPerDay`). `days[..].rev` = words done today; the home button shows done/total.
 Items outside the scope keep their dates. Goal = `settings.goalXp` (default 100, set in Settings; `Game.goalXp()`)
 XP a day = streak +1. The goal card is the first card on home, title on one line, no explanation text (user's request, v1.15.0); #/rules explains it.
@@ -238,6 +238,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] v1.14.0 (2026-12-30): Settings = only the secret code (no files / export / import), copies with one code are merged, 🎙️ Хэлэх + new
       ✍️ Бичих under their own title, watch mode removed, daily review = 30 a day from S03E16–E25, goal/streak explained
 - [x] v1.15.0 (2026-12-30): daily goal adjustable (default 100 XP) and first on home, ✍️ Бичих = the whole sentence
+- [x] v1.15.1 (2026-12-30): daily review also from S05E21–E24
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file
