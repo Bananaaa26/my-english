@@ -1,0 +1,493 @@
+{
+  "id": "s03e20",
+  "type": "friends",
+  "season": 3,
+  "episode": 20,
+  "title": "The One with the Dollhouse",
+  "title_mn": "Хүүхэлдэйн байшин",
+  "items": [
+    {
+      "id": "f-s03e20-01",
+      "phrase": "You have no idea",
+      "mn": "Чи төсөөлөх ч үгүй",
+      "en_simple": "It is much more than you think.",
+      "tip_mn": "I have no idea = мэдэхгүй. You have no idea = чиний бодсоноос ч илүү.",
+      "quote": "Oh, you have no idea.",
+      "quote_mn": "Өө, чи төсөөлөх ч үгүй дээ.",
+      "in_quote": "have no idea",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈00:31"
+    },
+    {
+      "id": "f-s03e20-02",
+      "phrase": "be shaken up",
+      "mn": "цочирдож, сэтгэл нь хөдлөх",
+      "en_simple": "to be shocked and upset",
+      "tip_mn": "Осол, муу мэдээний дараа: She was shaken up but not hurt.",
+      "quote": "We were all pretty shaken up about it.",
+      "quote_mn": "Бид бүгд үүнд нэлээд цочирдсон.",
+      "in_quote": "shaken up",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈00:55"
+    },
+    {
+      "id": "f-s03e20-03",
+      "phrase": "Am I missing something?",
+      "mn": "Би нэг юм ойлгоогүй юм биш биз?",
+      "en_simple": "Is there something I don't understand here?",
+      "tip_mn": "Ярианы учрыг олохгүй байхад эелдэг асуух хэлбэр.",
+      "quote": "Wait, am I missing something though?",
+      "quote_mn": "Хүлээгээрэй, би нэг юм ойлгоогүй байна уу?",
+      "in_quote": "am I missing something",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈00:58"
+    },
+    {
+      "id": "f-s03e20-04",
+      "phrase": "click (with someone)",
+      "mn": "шууд л таарч тохирох",
+      "en_simple": "to like and understand each other right away",
+      "tip_mn": "We clicked. = Бид шууд л таарсан. hit it off-той ойролцоо.",
+      "quote": "Oh God, we just clicked!",
+      "quote_mn": "Бурхан минь, бид шууд л таарчихсан!",
+      "in_quote": "clicked",
+      "speaker": "Joanna",
+      "gender": "f",
+      "time": "≈09:10"
+    },
+    {
+      "id": "f-s03e20-05",
+      "phrase": "What do you see in (him)?",
+      "mn": "Чи түүний юунд нь татагддаг юм бэ?",
+      "en_simple": "Why do you like him?",
+      "tip_mn": "Гайхаж, жаахан шүүмжилж асуудаг.",
+      "quote": "What do you see in him anyway?",
+      "quote_mn": "Ер нь чи түүний юунд нь татагддаг юм бэ?",
+      "in_quote": "see in him",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈10:06"
+    },
+    {
+      "id": "f-s03e20-06",
+      "phrase": "Since when ...?",
+      "mn": "Хэзээнээс ... болчихсон юм бэ?",
+      "en_simple": "used to show surprise at something new",
+      "tip_mn": "Since when do you cook? = Чи хэзээнээс хоол хийдэг болчихсон юм?",
+      "quote": "since when do you care who I'm going out with?",
+      "quote_mn": "чи хэзээнээс намайг хэнтэй болзохыг сонирхдог болчихсон юм бэ?",
+      "in_quote": "since when",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈10:22"
+    },
+    {
+      "id": "f-s03e20-07",
+      "phrase": "(It's) more than I can say for ...",
+      "mn": "...-ийг бол ингэж хэлэх аргагүй",
+      "en_simple": "this one is good, but the other one is not",
+      "tip_mn": "Харьцуулж хатгахад: He's polite, which is more than I can say for you.",
+      "quote": "Which is more than I can say for that sweater you're dating.",
+      "quote_mn": "Чиний болзож байгаа тэр цамцыг бол ингэж хэлэх аргагүй.",
+      "in_quote": "more than I can say for",
+      "speaker": "Kate",
+      "gender": "f",
+      "time": "≈10:10"
+    },
+    {
+      "id": "f-s03e20-08",
+      "phrase": "pick up where (we) left off",
+      "mn": "зогссон газраасаа үргэлжлүүлэх",
+      "en_simple": "to start again from the point where you stopped",
+      "tip_mn": "Хичээл, хурал эхлэхэд их хэлдэг.",
+      "quote": "let's pick it up where we left off.",
+      "quote_mn": "зогссон газраасаа үргэлжлүүлье.",
+      "in_quote": "where we left off",
+      "speaker": "Director",
+      "gender": "m",
+      "time": "≈10:36"
+    },
+    {
+      "id": "f-s03e20-09",
+      "phrase": "get it all wrong",
+      "mn": "бүр буруу ойлгох",
+      "en_simple": "to understand something completely incorrectly",
+      "tip_mn": "You've got it all wrong. = Чи бүр буруу ойлгожээ.",
+      "quote": "I'm telling ya, Joanna's got it all wrong.",
+      "quote_mn": "Би хэлээд байна шүү дээ, Жоанна бүр буруу ойлгосон.",
+      "in_quote": "got it all wrong",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈13:29"
+    },
+    {
+      "id": "f-s03e20-10",
+      "phrase": "give (someone) a call",
+      "mn": "(хүн рүү) залгах",
+      "en_simple": "to phone someone",
+      "tip_mn": "Give me a call. = Над руу залгаарай. Болзооны төгсгөлд эелдэг хэлдэг, үргэлж үнэн биш 😄",
+      "quote": "I'll give you a call.",
+      "quote_mn": "Би чам руу залгана аа.",
+      "in_quote": "give you a call",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈13:36"
+    },
+    {
+      "id": "f-s03e20-11",
+      "phrase": "take (someone) out",
+      "mn": "(хүнийг) гадуур дагуулж хооллох, болзох",
+      "en_simple": "to invite someone to a restaurant or on a date",
+      "tip_mn": "He took her out to dinner. = Тэр түүнийг оройн хоолонд урьсан.",
+      "quote": "Well then you're going to have to take her out again.",
+      "quote_mn": "Тэгвэл чи түүнийг дахиад нэг болзоонд урих болно.",
+      "in_quote": "take her out",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈15:40"
+    },
+    {
+      "id": "f-s03e20-12",
+      "phrase": "be caught up in (the moment)",
+      "mn": "(тухайн агшинд) автах, хөтлөгдөх",
+      "en_simple": "to be so involved in something that you don't think",
+      "tip_mn": "caught up in work = ажилдаа баригдсан.",
+      "quote": "I was just caught up in the moment.",
+      "quote_mn": "Би зүгээр л тэр агшинд автчихсан юм.",
+      "in_quote": "caught up in the moment",
+      "speaker": "Kate",
+      "gender": "f",
+      "time": "≈17:59"
+    },
+    {
+      "id": "f-s03e20-13",
+      "phrase": "a dollhouse",
+      "mn": "хүүхэлдэйн байшин",
+      "en_simple": "a toy house for dolls",
+      "tip_mn": "doll = хүүхэлдэй.",
+      "quote": "Did Dad say I get the dollhouse?",
+      "quote_mn": "Аав надад хүүхэлдэйн байшинг өгнө гэсэн үү?",
+      "in_quote": "the dollhouse",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈01:16"
+    },
+    {
+      "id": "f-s03e20-14",
+      "phrase": "goofy",
+      "mn": "маанаг, хөгжилтэй",
+      "en_simple": "silly in a funny, nice way",
+      "tip_mn": "Дургүйцсэн биш, хайрласан өнгөтэй.",
+      "quote": "he's just goofy like that",
+      "quote_mn": "тэр зүгээр л тийм маанагдуу хүн",
+      "in_quote": "goofy",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈02:58"
+    },
+    {
+      "id": "f-s03e20-15",
+      "phrase": "an invoice",
+      "mn": "нэхэмжлэх",
+      "en_simple": "a paper that says how much must be paid",
+      "tip_mn": "send an invoice = нэхэмжлэх явуулах. Оффисын чухал үг.",
+      "quote": "Rachel, I need the Versachi invoice.",
+      "quote_mn": "Рэйчел, надад Версачигийн нэхэмжлэх хэрэгтэй байна.",
+      "in_quote": "invoice",
+      "speaker": "Joanna",
+      "gender": "f",
+      "time": "≈02:32"
+    },
+    {
+      "id": "f-s03e20-16",
+      "phrase": "faded",
+      "mn": "өнгө нь гандсан",
+      "en_simple": "having lost its color",
+      "tip_mn": "faded jeans = гандсан жинсэн өмд.",
+      "quote": "Wallpaper's a little faded, that's okay.",
+      "quote_mn": "Ханын цаас нь жаахан гандаж, зүгээр ээ.",
+      "in_quote": "faded",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈03:38"
+    },
+    {
+      "id": "f-s03e20-17",
+      "phrase": "an attic",
+      "mn": "дээврийн өрөө",
+      "en_simple": "a room under the roof of a house",
+      "tip_mn": "basement = подвал, attic = дээврийн өрөө.",
+      "quote": "No, no, that's the ghost for the attic.",
+      "quote_mn": "Үгүй ээ, тэр бол дээврийн өрөөний сүнс.",
+      "in_quote": "the attic",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈04:23"
+    },
+    {
+      "id": "f-s03e20-18",
+      "phrase": "ancient",
+      "mn": "эртний, маш хуучин",
+      "en_simple": "very, very old",
+      "tip_mn": "ancient history = эртний түүх; хошигнож: аль эрт өнгөрсөн явдал.",
+      "quote": "the house is sitting on an ancient Indian burial ground.",
+      "quote_mn": "байшин эртний индиан оршуулгын газар дээр байгаа юм.",
+      "in_quote": "ancient",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈04:32"
+    },
+    {
+      "id": "f-s03e20-19",
+      "phrase": "a phase",
+      "mn": "үе шат, түр зуурын үе",
+      "en_simple": "a period of time that will pass",
+      "tip_mn": "It's just a phase. = Түр зуурын л үе, өнгөрнө. Эдийн засагт: a phase of the cycle.",
+      "quote": "I'm glad you guys are past that little awkward phase.",
+      "quote_mn": "Та хоёр тэр жаахан эвгүй үеийг давсанд баяртай байна.",
+      "in_quote": "phase",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈05:01"
+    },
+    {
+      "id": "f-s03e20-20",
+      "phrase": "consider (someone's) feelings",
+      "mn": "(хүний) сэтгэлийг бодох",
+      "en_simple": "to think about how someone will feel",
+      "tip_mn": "consider = харгалзан үзэх, бодолцох.",
+      "quote": "I should've considered your feelings before I went home with you that night.",
+      "quote_mn": "Тэр шөнө чамтай хамт харихаасаа өмнө би чиний сэтгэлийг бодох ёстой байсан юм.",
+      "in_quote": "considered your feelings",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈21:30"
+    },
+    {
+      "id": "f-s03e20-21",
+      "phrase": "an understudy",
+      "mn": "орлон тоглогч жүжигчин",
+      "en_simple": "an actor who plays the role if the main actor can't",
+      "tip_mn": "Гол жүжигчин өвдвөл орлож тоглодог хүн.",
+      "quote": "I'm Lauren, Kate's understudy.",
+      "quote_mn": "Намайг Лорен гэдэг, Кейтийн орлон тоглогч.",
+      "in_quote": "understudy",
+      "speaker": "Lauren",
+      "gender": "f",
+      "time": "≈06:37"
+    },
+    {
+      "id": "f-s03e20-22",
+      "phrase": "Get out of here!",
+      "mn": "Худлаа биз! Үнэн үү?!",
+      "en_simple": "I can't believe it! (friendly surprise)",
+      "tip_mn": "Шууд утга нь «эндээс гар», гэхдээ энд баярлаж гайхсан өнгөтэй.",
+      "quote": "Get out of here, really?!",
+      "quote_mn": "Худлаа биз, үнэн үү?!",
+      "in_quote": "Get out of here",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈06:53"
+    },
+    {
+      "id": "f-s03e20-23",
+      "phrase": "imagination",
+      "mn": "төсөөлөх чадвар",
+      "en_simple": "the ability to think of new things",
+      "tip_mn": "use your imagination = төсөөллөө ашигла.",
+      "quote": "we're not welcome in the house of no imagination.",
+      "quote_mn": "төсөөлөлгүй байшинд биднийг хүлээж авахгүй нь.",
+      "in_quote": "imagination",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈06:01"
+    },
+    {
+      "id": "f-s03e20-24",
+      "phrase": "a compulsion",
+      "mn": "дийлдэшгүй дадал, хүсэл",
+      "en_simple": "a strong need to do something that you can't stop",
+      "tip_mn": "Тэмдэг нэр: compulsive. a compulsive shopper = дэлгүүр хэсэхээ барьж чаддаггүй хүн.",
+      "quote": "I can't help it, it's a compulsion.",
+      "quote_mn": "Би яаж ч чадахгүй, өөрөө л тэгчихдэг юм.",
+      "in_quote": "a compulsion",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈13:59"
+    },
+    {
+      "id": "f-s03e20-25",
+      "phrase": "dull",
+      "mn": "уйтгартай",
+      "en_simple": "boring, not interesting",
+      "tip_mn": "Хутга мохоо гэсэн утгатай ч байдаг: a dull knife.",
+      "quote": "She's really dull!",
+      "quote_mn": "Тэр үнэхээр уйтгартай!",
+      "in_quote": "dull",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈15:45"
+    },
+    {
+      "id": "f-s03e20-26",
+      "phrase": "honesty",
+      "mn": "шударга, үнэнч байдал",
+      "en_simple": "the quality of telling the truth",
+      "tip_mn": "h дуудагдахгүй: «онэсти». Тэмдэг нэр: honest.",
+      "quote": "but I guess I have to appreciate your honesty.",
+      "quote_mn": "гэхдээ би чиний үнэнийг хэлснийг чинь үнэлэх ёстой байх.",
+      "in_quote": "honesty",
+      "speaker": "Joanna",
+      "gender": "f",
+      "time": "≈21:06"
+    },
+    {
+      "id": "f-s03e20-27",
+      "phrase": "pathetic",
+      "mn": "өрөвдөлтэй, арчаагүй",
+      "en_simple": "so weak or bad that people feel sorry for you",
+      "tip_mn": "a pathetic excuse = өрөвдөлтэй муу шалтаг.",
+      "quote": "I'm weak, and pathetic, and sorry.",
+      "quote_mn": "Би сул дорой, арчаагүй хүн, уучлаарай.",
+      "in_quote": "pathetic",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈20:25"
+    }
+  ],
+  "listening": [
+    {
+      "id": "f-s03e20-h01",
+      "from": "f-s03e20-02",
+      "line": "We were all pretty shaken up about it.",
+      "mn": "Бид бүгд үүнд нэлээд цочирдсон.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "are",
+        "always"
+      ],
+      "time": "≈00:55"
+    },
+    {
+      "id": "f-s03e20-h02",
+      "from": "f-s03e20-05",
+      "line": "What do you see in him anyway?",
+      "mn": "Ер нь чи түүний юунд нь татагддаг юм бэ?",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "that",
+        "your"
+      ],
+      "time": "≈10:06"
+    },
+    {
+      "id": "f-s03e20-h03",
+      "from": "f-s03e20-08",
+      "line": "let's pick it up where we left off.",
+      "mn": "зогссон газраасаа үргэлжлүүлье.",
+      "speaker": "Director",
+      "gender": "m",
+      "traps": [
+        "when",
+        "that"
+      ],
+      "time": "≈10:36"
+    },
+    {
+      "id": "f-s03e20-h04",
+      "from": "f-s03e20-09",
+      "line": "I'm telling ya, Joanna's got it all wrong.",
+      "mn": "Би хэлээд байна шүү дээ, Жоанна бүр буруу ойлгосон.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "I",
+        "get"
+      ],
+      "time": "≈13:29"
+    },
+    {
+      "id": "f-s03e20-h05",
+      "from": "f-s03e20-11",
+      "line": "Well then you're going to have to take her out again.",
+      "mn": "Тэгвэл чи түүнийг дахиад нэг болзоонд урих болно.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "you",
+        "doing"
+      ],
+      "time": "≈15:40"
+    },
+    {
+      "id": "f-s03e20-h06",
+      "from": "f-s03e20-12",
+      "line": "I was just caught up in the moment.",
+      "mn": "Би зүгээр л тэр агшинд автчихсан юм.",
+      "speaker": "Kate",
+      "gender": "f",
+      "traps": [
+        "is",
+        "must"
+      ],
+      "time": "≈17:59"
+    },
+    {
+      "id": "f-s03e20-h07",
+      "from": "f-s03e20-17",
+      "line": "No, no, that's the ghost for the attic.",
+      "mn": "Үгүй ээ, тэр бол дээврийн өрөөний сүнс.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "that",
+        "a"
+      ],
+      "time": "≈04:23"
+    },
+    {
+      "id": "f-s03e20-h08",
+      "from": "f-s03e20-19",
+      "line": "I'm glad you guys are past that little awkward phase.",
+      "mn": "Та хоёр тэр жаахан эвгүй үеийг давсанд баяртай байна.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "I",
+        "your"
+      ],
+      "time": "≈05:01"
+    },
+    {
+      "id": "f-s03e20-h09",
+      "from": "f-s03e20-24",
+      "line": "I can't help it, it's a compulsion.",
+      "mn": "Би яаж ч чадахгүй, өөрөө л тэгчихдэг юм.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "can",
+        "is"
+      ],
+      "time": "≈13:59"
+    },
+    {
+      "id": "f-s03e20-h10",
+      "from": "f-s03e20-26",
+      "line": "but I guess I have to appreciate your honesty.",
+      "mn": "гэхдээ би чиний үнэнийг хэлснийг чинь үнэлэх ёстой байх.",
+      "speaker": "Joanna",
+      "gender": "f",
+      "traps": [
+        "that",
+        "had"
+      ],
+      "time": "≈21:06"
+    }
+  ]
+}

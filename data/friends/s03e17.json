@@ -1,0 +1,492 @@
+{
+  "id": "s03e17",
+  "type": "friends",
+  "season": 3,
+  "episode": 17,
+  "title": "The One Without the Ski Trip",
+  "title_mn": "Цанын аялалд Росс яваагүй нь",
+  "items": [
+    {
+      "id": "f-s03e17-01",
+      "phrase": "hit the road",
+      "mn": "замд гарах, хөдлөх",
+      "en_simple": "to leave and start a trip",
+      "tip_mn": "It's late. Let's hit the road. = Орой болчихлоо. Хөдөлцгөөе.",
+      "quote": "Okay, let's go!! Let's hit the road!!",
+      "quote_mn": "За, явцгаая!! Замдаа гарцгаая!!",
+      "in_quote": "hit the road",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈02:09"
+    },
+    {
+      "id": "f-s03e17-02",
+      "phrase": "play by the rules",
+      "mn": "дүрмээр нь явах",
+      "en_simple": "to do what is fair and allowed",
+      "tip_mn": "Эсрэг нь: break the rules, cheat.",
+      "quote": "I mean I'm playing by the rules.",
+      "quote_mn": "Би дүрмээр нь л явж байна шүү дээ.",
+      "in_quote": "playing by the rules",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈05:31"
+    },
+    {
+      "id": "f-s03e17-03",
+      "phrase": "set (time) aside",
+      "mn": "(цаг, мөнгө) тусад нь гаргаж тавих",
+      "en_simple": "to keep time or money for something",
+      "tip_mn": "set aside money for a trip = аялалд зориулж мөнгө гаргаж тавих.",
+      "quote": "we set that night aside",
+      "quote_mn": "бид тэр оройг тусад нь гаргачихсан",
+      "in_quote": "set that night aside",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈04:11"
+    },
+    {
+      "id": "f-s03e17-04",
+      "phrase": "in the first place",
+      "mn": "анхнаасаа, угаасаа",
+      "en_simple": "at the beginning; before everything else",
+      "tip_mn": "Why did you go in the first place? = Анхнаасаа яах гэж очсон юм бэ?",
+      "quote": "which is when I started smoking in the first place",
+      "quote_mn": "яг тэр үед л би анх тамхи татаж эхэлсэн юм",
+      "in_quote": "in the first place",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈04:51"
+    },
+    {
+      "id": "f-s03e17-05",
+      "phrase": "with my luck",
+      "mn": "миний азаар бол (муугаар эргэнэ)",
+      "en_simple": "I am unlucky, so something bad will happen",
+      "tip_mn": "Шоглож хэлдэг: With my luck, it'll rain. = Миний азаар бол бороо орно доо.",
+      "quote": "Oh that's great, with my luck, that's gonna be him.",
+      "quote_mn": "Өө гоё байна, миний азаар бол энэ яг тэр байж таарна.",
+      "in_quote": "with my luck",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈05:03"
+    },
+    {
+      "id": "f-s03e17-06",
+      "phrase": "split up",
+      "mn": "салах",
+      "en_simple": "to end a relationship",
+      "tip_mn": "break up-тай ижил. Бүлэг хүн тал тал тийш явахад ч хэлдэг: Let's split up.",
+      "quote": "when you and I split up, did you get the tape",
+      "quote_mn": "чи бид хоёр салахад тэр хуурцгийг чи авсан бил үү",
+      "in_quote": "split up",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈11:46"
+    },
+    {
+      "id": "f-s03e17-07",
+      "phrase": "be free (for)",
+      "mn": "завтай байх",
+      "en_simple": "to have time to do something",
+      "tip_mn": "Are you free on Friday? = Баасан гаригт завтай юу?",
+      "quote": "are you free for dinner tomorrow night?",
+      "quote_mn": "маргааш орой хамт хооллох завтай юу?",
+      "in_quote": "free for dinner",
+      "speaker": "Carol",
+      "gender": "f",
+      "time": "≈12:41"
+    },
+    {
+      "id": "f-s03e17-08",
+      "phrase": "step on (someone's) toes",
+      "mn": "хүний эрх ажилд халдах, дургүйг нь хүргэх",
+      "en_simple": "to upset someone by doing their job or entering their area",
+      "tip_mn": "Ажил дээр их хэрэглэнэ: I don't want to step on anyone's toes.",
+      "quote": "unless of course I'm stepping on some toes here",
+      "quote_mn": "мэдээж би энд хэн нэгний дургүйг хүргээгүй бол",
+      "in_quote": "stepping on some toes",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈17:09"
+    },
+    {
+      "id": "f-s03e17-09",
+      "phrase": "be around (someone)",
+      "mn": "(хэн нэгэнтэй) хамт, ойр байх",
+      "en_simple": "to be in the same place as someone",
+      "tip_mn": "I like being around you. = Чамтай хамт байх надад таалагддаг.",
+      "quote": "you have to figure out a way to be around each other",
+      "quote_mn": "та хоёр бие биетэйгээ хамт байх аргаа олох ёстой",
+      "in_quote": "be around each other",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈19:58"
+    },
+    {
+      "id": "f-s03e17-10",
+      "phrase": "stock up (on)",
+      "mn": "нөөцөлж авах",
+      "en_simple": "to buy a lot of something to keep",
+      "tip_mn": "We stocked up on rice. = Бид будаа нөөцөлж авлаа.",
+      "quote": "Let's stock up.",
+      "quote_mn": "Нөөцөлж авцгаая.",
+      "in_quote": "stock up",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈15:21"
+    },
+    {
+      "id": "f-s03e17-11",
+      "phrase": "brace yourself",
+      "mn": "бэлдээрэй, барьцалдаарай",
+      "en_simple": "to get ready for something bad or a shock",
+      "tip_mn": "Муу мэдээ хэлэхийн өмнө: Brace yourself. = Сэтгэлээ бэлдээрэй.",
+      "quote": "Here we go. Okay, brace yourselves.",
+      "quote_mn": "За эхэллээ. Сайн барьцгаагаарай.",
+      "in_quote": "brace yourselves",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈08:28"
+    },
+    {
+      "id": "f-s03e17-12",
+      "phrase": "skimp (on)",
+      "mn": "хэт хэмнэх, харамлах",
+      "en_simple": "to spend too little on something important",
+      "tip_mn": "Don't skimp on sleep. = Нойроо бүү харамла.",
+      "quote": "I got you the best one I could, 'cause that's not where you want to skimp.",
+      "quote_mn": "Би чамд хамгийн сайныг нь авсан, яагаад гэвэл энэ бол хэмнэх газар биш.",
+      "in_quote": "skimp",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈21:30"
+    },
+    {
+      "id": "f-s03e17-13",
+      "phrase": "borrow",
+      "mn": "(хүнээс) түр авах, зээлэх",
+      "en_simple": "to take something and give it back later",
+      "tip_mn": "borrow = авах, lend = өгөх. Can I borrow your pen?",
+      "quote": "Rachel came over to borrow something.",
+      "quote_mn": "Рэйчел нэг юм түр авахаар ирсэн.",
+      "in_quote": "borrow",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈00:49"
+    },
+    {
+      "id": "f-s03e17-14",
+      "phrase": "the opposite",
+      "mn": "эсрэг, эсрэгээрээ",
+      "en_simple": "completely different",
+      "tip_mn": "It's the opposite. = Яг эсрэгээрээ.",
+      "quote": "Oh, I had the opposite dream.",
+      "quote_mn": "Өө, би яг эсрэг зүүд зүүдэлсэн.",
+      "in_quote": "the opposite",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈01:51"
+    },
+    {
+      "id": "f-s03e17-15",
+      "phrase": "get divorced",
+      "mn": "(гэр бүл) салах",
+      "en_simple": "to legally end a marriage",
+      "tip_mn": "They got divorced. = Тэд салсан. Эсрэг нь: get married.",
+      "quote": "This is like when my parents got divorced.",
+      "quote_mn": "Энэ чинь аав ээж хоёрыг минь салж байх үетэй адилхан байна.",
+      "in_quote": "got divorced",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈01:30"
+    },
+    {
+      "id": "f-s03e17-16",
+      "phrase": "a defense mechanism",
+      "mn": "өөрийгөө хамгаалах арга",
+      "en_simple": "something you do so you don't feel hurt",
+      "tip_mn": "Чандлер хошигнолоор сэтгэлээ хамгаалдаг. Британи бичлэг: defence.",
+      "quote": "When my parents got divorced is when I started using humour as a defence mechanism.",
+      "quote_mn": "Аав ээж хоёрыг минь салах үед би хошигнолыг өөрийгөө хамгаалах арга болгож эхэлсэн.",
+      "in_quote": "a defence mechanism",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈05:11"
+    },
+    {
+      "id": "f-s03e17-17",
+      "phrase": "on hold",
+      "mn": "утсан дээр хүлээлгэсэн, түр зогссон",
+      "en_simple": "waiting on the phone; stopped for a time",
+      "tip_mn": "The project is on hold. = Төсөл түр зогссон.",
+      "quote": "Because I have my sister on hold",
+      "quote_mn": "Учир нь би эгчийгээ утсан дээр хүлээлгэчихсэн байгаа",
+      "in_quote": "on hold",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈05:22"
+    },
+    {
+      "id": "f-s03e17-18",
+      "phrase": "a marathon",
+      "mn": "марафон; дараалан үзэх",
+      "en_simple": "a long race; doing one thing for many hours",
+      "tip_mn": "a movie marathon = кино дараалан үзэх өдөр.",
+      "quote": "how about this weekend we have a laser disc marathon",
+      "quote_mn": "энэ амралтын өдрүүдэд дараалан кино үзвэл ямар вэ",
+      "in_quote": "marathon",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈06:12"
+    },
+    {
+      "id": "f-s03e17-19",
+      "phrase": "a rest stop",
+      "mn": "замын амрах газар",
+      "en_simple": "a place by the highway to stop and rest",
+      "tip_mn": "Америкт хурдны замын дагуу бие засах, амрах газар.",
+      "quote": "there's a rest stop right up there!",
+      "quote_mn": "яг тэнд амрах газар байна!",
+      "in_quote": "a rest stop",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈08:18"
+    },
+    {
+      "id": "f-s03e17-20",
+      "phrase": "litter",
+      "mn": "хог хаях",
+      "en_simple": "to throw trash on the ground",
+      "tip_mn": "No littering. = Хог хаяхыг хориглоно. Чандлер 1970-аад оны хогны эсрэг алдартай сурталчилгааг хэлж байна.",
+      "quote": "Well, I thought if I littered, that crying Indian might come by and save us.",
+      "quote_mn": "Хог хаявал нөгөө уйлдаг индиан хүрч ирээд биднийг аварч магадгүй гэж бодсон юм.",
+      "in_quote": "littered",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈10:50"
+    },
+    {
+      "id": "f-s03e17-21",
+      "phrase": "a tow truck",
+      "mn": "ачдаг машин, чирэгч машин",
+      "en_simple": "a truck that pulls broken cars",
+      "tip_mn": "tow = чирэх.",
+      "quote": "we don't know where we are, so we can't get a tow truck",
+      "quote_mn": "бид хаана байгаагаа мэдэхгүй болохоор ачдаг машин дуудаж чадахгүй байна",
+      "in_quote": "a tow truck",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈15:26"
+    },
+    {
+      "id": "f-s03e17-22",
+      "phrase": "collapse",
+      "mn": "унаж тэнцвэрээ алдах, нурах",
+      "en_simple": "to fall down suddenly",
+      "tip_mn": "Эдийн засагт: the collapse of the banking system = банкны систем нуран унах.",
+      "quote": "Smokey Joe here got half way to the highway and collapsed.",
+      "quote_mn": "Энэ тамхичин Жо маань хурдны замын хагаст ч хүрээгүй байж уначихсан.",
+      "in_quote": "collapsed",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈14:09"
+    },
+    {
+      "id": "f-s03e17-23",
+      "phrase": "sulk",
+      "mn": "гомдож дуугүй суух, бүлтийх",
+      "en_simple": "to be quiet and unhappy because you are angry",
+      "tip_mn": "Stop sulking! = Гомдоод суухаа боль!",
+      "quote": "So you can either sulk here for a half hour and then go pick them up",
+      "quote_mn": "Тэгэхээр чи энд хагас цаг бүлтийж суугаад дараа нь очиж авч болно",
+      "in_quote": "sulk",
+      "speaker": "Carol",
+      "gender": "f",
+      "time": "≈15:00"
+    },
+    {
+      "id": "f-s03e17-24",
+      "phrase": "backwards",
+      "mn": "буруу харуулж, арагш нь",
+      "en_simple": "in the opposite direction",
+      "tip_mn": "Your hat is on backwards. = Малгай чинь буруу харчихаж.",
+      "quote": "That's 'help' spelled backwards so that the helicopters can read it from the air!",
+      "quote_mn": "Энэ нисдэг тэрэг агаараас уншиж чадахаар «help»-ийг арагш нь бичсэн юм!",
+      "in_quote": "backwards",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈16:48"
+    },
+    {
+      "id": "f-s03e17-25",
+      "phrase": "valid",
+      "mn": "үндэслэлтэй, хүчинтэй",
+      "en_simple": "based on good reasons; acceptable",
+      "tip_mn": "a valid argument = үндэслэлтэй нотолгоо. a valid ticket = хүчинтэй тасалбар.",
+      "quote": "Hey-hey, it's valid okay?",
+      "quote_mn": "Хөөе, энэ үндэслэлтэй, за юу?",
+      "in_quote": "valid",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈18:45"
+    },
+    {
+      "id": "f-s03e17-26",
+      "phrase": "civil",
+      "mn": "эелдэг, соёлтой",
+      "en_simple": "polite, even if you are not friends",
+      "tip_mn": "Дургүй хүнтэйгээ ч соёлтой харилцах: Let's be civil.",
+      "quote": "Can you be civil?",
+      "quote_mn": "Та хоёр соёлтой байж чадах уу?",
+      "in_quote": "civil",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈20:12"
+    },
+    {
+      "id": "f-s03e17-27",
+      "phrase": "freezing",
+      "mn": "хөлдөм хүйтэн",
+      "en_simple": "very, very cold",
+      "tip_mn": "It's freezing! = Ямар хүйтэн юм бэ! I'm freezing. = Би даарч байна.",
+      "quote": "let's get back in the car, 'cause it's freezing",
+      "quote_mn": "машиндаа буцаж сууцгаая, хөлдөм хүйтэн байна",
+      "in_quote": "freezing",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈20:17"
+    }
+  ],
+  "listening": [
+    {
+      "id": "f-s03e17-h01",
+      "from": "f-s03e17-02",
+      "line": "I mean I'm playing by the rules.",
+      "mn": "Би дүрмээр нь л явж байна шүү дээ.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "a"
+      ],
+      "time": "≈05:31"
+    },
+    {
+      "id": "f-s03e17-h02",
+      "from": "f-s03e17-04",
+      "line": "which is when I started smoking in the first place",
+      "mn": "яг тэр үед л би анх тамхи татаж эхэлсэн юм",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "where",
+        "a"
+      ],
+      "time": "≈04:51"
+    },
+    {
+      "id": "f-s03e17-h03",
+      "from": "f-s03e17-06",
+      "line": "when you and I split up, did you get the tape",
+      "mn": "чи бид хоёр салахад тэр хуурцгийг чи авсан бил үү",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "where",
+        "your"
+      ],
+      "time": "≈11:46"
+    },
+    {
+      "id": "f-s03e17-h04",
+      "from": "f-s03e17-07",
+      "line": "are you free for dinner tomorrow night?",
+      "mn": "маргааш орой хамт хооллох завтай юу?",
+      "speaker": "Carol",
+      "gender": "f",
+      "traps": [
+        "were",
+        "your"
+      ],
+      "time": "≈12:41"
+    },
+    {
+      "id": "f-s03e17-h05",
+      "from": "f-s03e17-08",
+      "line": "unless of course I'm stepping on some toes here",
+      "mn": "мэдээж би энд хэн нэгний дургүйг хүргээгүй бол",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "I",
+        "off"
+      ],
+      "time": "≈17:09"
+    },
+    {
+      "id": "f-s03e17-h06",
+      "from": "f-s03e17-09",
+      "line": "you have to figure out a way to be around each other",
+      "mn": "та хоёр бие биетэйгээ хамт байх аргаа олох ёстой",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "had"
+      ],
+      "time": "≈19:58"
+    },
+    {
+      "id": "f-s03e17-h07",
+      "from": "f-s03e17-15",
+      "line": "This is like when my parents got divorced.",
+      "mn": "Энэ чинь аав ээж хоёрыг минь салж байх үетэй адилхан байна.",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "these",
+        "look"
+      ],
+      "time": "≈01:30"
+    },
+    {
+      "id": "f-s03e17-h08",
+      "from": "f-s03e17-17",
+      "line": "Because I have my sister on hold",
+      "mn": "Учир нь би эгчийгээ утсан дээр хүлээлгэчихсэн байгаа",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "had",
+        "I'm"
+      ],
+      "time": "≈05:22"
+    },
+    {
+      "id": "f-s03e17-h09",
+      "from": "f-s03e17-19",
+      "line": "there's a rest stop right up there!",
+      "mn": "яг тэнд амрах газар байна!",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "that",
+        "the"
+      ],
+      "time": "≈08:18"
+    },
+    {
+      "id": "f-s03e17-h10",
+      "from": "f-s03e17-27",
+      "line": "let's get back in the car, 'cause it's freezing",
+      "mn": "машиндаа буцаж сууцгаая, хөлдөм хүйтэн байна",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "got",
+        "pack"
+      ],
+      "time": "≈20:17"
+    }
+  ]
+}

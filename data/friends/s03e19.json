@@ -1,0 +1,493 @@
+{
+  "id": "s03e19",
+  "type": "friends",
+  "season": 3,
+  "episode": 19,
+  "title": "The One with the Tiny T-Shirt",
+  "title_mn": "Жижигхэн футболк",
+  "items": [
+    {
+      "id": "f-s03e19-01",
+      "phrase": "out of spite",
+      "mn": "хорсолдоо, өс санаж",
+      "en_simple": "because you want to hurt or annoy someone",
+      "tip_mn": "He did it out of spite. = Тэр хорсолдоо л тэгсэн.",
+      "quote": "You are so just doing this out of spite.",
+      "quote_mn": "Чи зүгээр л хорсолдоо ингэж байна.",
+      "in_quote": "out of spite",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈08:24"
+    },
+    {
+      "id": "f-s03e19-02",
+      "phrase": "have it coming",
+      "mn": "өөрөө гай болсон, хохь нь",
+      "en_simple": "to deserve something bad that happens to you",
+      "tip_mn": "He had it coming. = Хохь нь, өөрөө л буруутай.",
+      "quote": "Oh, well, I guess I had that one coming.",
+      "quote_mn": "Яах вэ дээ, би өөрөө л үүнийг хүссэн юм байна.",
+      "in_quote": "had that one coming",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈21:05"
+    },
+    {
+      "id": "f-s03e19-03",
+      "phrase": "bug (someone)",
+      "mn": "(хүнд) төвөг болох, уур хүргэх",
+      "en_simple": "to annoy someone",
+      "tip_mn": "Stop bugging me! = Намайг битгий төвөгшөөгөөд бай! bug = хорхой ч гэсэн үг.",
+      "quote": "It's so annoying. Does it bug you?",
+      "quote_mn": "Ямар ядаргаатай юм бэ. Чиний дургүйг хүргэж байна уу?",
+      "in_quote": "bug you",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈11:54"
+    },
+    {
+      "id": "f-s03e19-04",
+      "phrase": "name (something) after (someone)",
+      "mn": "(хүний) нэрээр нэрлэх",
+      "en_simple": "to give something the same name as a person",
+      "tip_mn": "She was named after her grandma. = Түүнд эмээгийнх нь нэрийг өгсөн.",
+      "quote": "you should buy a state and then just name it after yourself.",
+      "quote_mn": "чи нэг муж худалдаж аваад өөрийнхөө нэрээр нэрлэх хэрэгтэй.",
+      "in_quote": "name it after yourself",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈09:27"
+    },
+    {
+      "id": "f-s03e19-05",
+      "phrase": "keep track (of)",
+      "mn": "бүртгэж, хянаж байх",
+      "en_simple": "to always know what is happening or how many there are",
+      "tip_mn": "keep track of your spending = зардлаа бүртгэж байх. Эсрэг нь: lose track.",
+      "quote": "That's so Monica can keep track.",
+      "quote_mn": "Моника бүртгэж байхын тулд тэр.",
+      "in_quote": "keep track",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈14:51"
+    },
+    {
+      "id": "f-s03e19-06",
+      "phrase": "for the wrong reasons",
+      "mn": "буруу шалтгаанаар",
+      "en_simple": "with a bad or wrong motive",
+      "tip_mn": "Эсрэг нь: for the right reasons.",
+      "quote": "Mark, I'm doing this for the wrong reasons, y'know?",
+      "quote_mn": "Марк, би үүнийг буруу шалтгаанаар хийж байна, ойлгож байна уу?",
+      "in_quote": "for the wrong reasons",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈15:18"
+    },
+    {
+      "id": "f-s03e19-07",
+      "phrase": "be crazy about (someone)",
+      "mn": "(хэн нэгэнд) галзуу дуртай байх",
+      "en_simple": "to like or love someone very much",
+      "tip_mn": "I'm crazy about this song. = Би энэ дуунд галзуу дуртай.",
+      "quote": "who's crazy about me, and who's absolutely perfect for me",
+      "quote_mn": "надад галзуу дуртай, надад төгс тохирсон хүн",
+      "in_quote": "crazy about me",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈10:18"
+    },
+    {
+      "id": "f-s03e19-08",
+      "phrase": "There's something I need to say",
+      "mn": "Надад хэлэх ёстой нэг юм байна",
+      "en_simple": "I want to tell you something important.",
+      "tip_mn": "Нухацтай яриа эхлэхэд. Мөн: There's something I need to tell you.",
+      "quote": "there's something I need to say.",
+      "quote_mn": "надад хэлэх ёстой нэг юм байна.",
+      "in_quote": "something I need to say",
+      "speaker": "Mark",
+      "gender": "m",
+      "time": "≈00:38"
+    },
+    {
+      "id": "f-s03e19-09",
+      "phrase": "Where do I know you from?",
+      "mn": "Би таныг хаанаас таних билээ?",
+      "en_simple": "I think we have met before. Where?",
+      "tip_mn": "Танил царайтай хүнтэй тааралдахад.",
+      "quote": "Where do I know you from?",
+      "quote_mn": "Би чамайг хаанаас таних билээ?",
+      "in_quote": "know you from",
+      "speaker": "Kate",
+      "gender": "f",
+      "time": "≈04:10"
+    },
+    {
+      "id": "f-s03e19-10",
+      "phrase": "pretty much",
+      "mn": "бараг, үндсэндээ",
+      "en_simple": "almost; nearly completely",
+      "tip_mn": "I'm pretty much done. = Би бараг дууслаа.",
+      "quote": "voice recognition is gonna be pretty much standard on any computer you buy.",
+      "quote_mn": "дуу таних нь худалдаж авах бүх компьютерт бараг стандарт болно.",
+      "in_quote": "pretty much",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈01:31"
+    },
+    {
+      "id": "f-s03e19-11",
+      "phrase": "have a history",
+      "mn": "(хоорондоо) өнгөрсөн түүхтэй байх",
+      "en_simple": "to know each other from the past, often romantically",
+      "tip_mn": "They have a history. = Тэр хоёр урьд нь юмтай байсан.",
+      "quote": "I'm really starting to feel like you guys have a history",
+      "quote_mn": "Та хоёрыг хоорондоо түүхтэй юм шиг надад үнэхээр мэдрэгдэж эхэллээ",
+      "in_quote": "have a history",
+      "speaker": "Director",
+      "gender": "m",
+      "time": "≈10:54"
+    },
+    {
+      "id": "f-s03e19-12",
+      "phrase": "feel guilty",
+      "mn": "гэмшиж, буруутай мэт санагдах",
+      "en_simple": "to feel bad because you think you did something wrong",
+      "tip_mn": "Нэр үг: guilt. I feel guilty about it. = Үүндээ гэмшиж байна.",
+      "quote": "which I'm allowed to do, and I felt guilty.",
+      "quote_mn": "би тэгэх эрхтэй шүү дээ, гэтэл өөрийгөө буруутай юм шиг санасан.",
+      "in_quote": "felt guilty",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈05:31"
+    },
+    {
+      "id": "f-s03e19-13",
+      "phrase": "be out of (something)",
+      "mn": "(юм нь) дууссан байх",
+      "en_simple": "to have no more of something",
+      "tip_mn": "We're out of milk. = Сүү дууссан. run out of = дуусах (үйл явц).",
+      "quote": "We were out of Doritos.",
+      "quote_mn": "Манайд Doritos дууссан байсан юм.",
+      "in_quote": "out of Doritos",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈02:13"
+    },
+    {
+      "id": "f-s03e19-14",
+      "phrase": "sold separately",
+      "mn": "тусад нь зарна",
+      "en_simple": "you must buy it apart from the main thing",
+      "tip_mn": "Тоглоомын хайрцаг дээр: Batteries sold separately. = Батарейг тусад нь зарна.",
+      "quote": "Third wife sold separately.",
+      "quote_mn": "Гурав дахь эхнэрийг тусад нь зарна.",
+      "in_quote": "sold separately",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈02:22"
+    },
+    {
+      "id": "f-s03e19-15",
+      "phrase": "choke on (food)",
+      "mn": "(хоолонд) хахах",
+      "en_simple": "to be unable to breathe because of food in your throat",
+      "tip_mn": "Don't talk and eat, you'll choke. = Ярьж байж бүү ид, хахна.",
+      "quote": "Right, at the end, you choked on a cookie.",
+      "quote_mn": "Тийм, төгсгөлд нь чи жигнэмэг дээр хахсан.",
+      "in_quote": "choked on",
+      "speaker": "Kate",
+      "gender": "f",
+      "time": "≈04:46"
+    },
+    {
+      "id": "f-s03e19-16",
+      "phrase": "for free",
+      "mn": "үнэгүй",
+      "en_simple": "without paying money",
+      "tip_mn": "I got it for free. = Би үүнийг үнэгүй авсан.",
+      "quote": "Ross, you got that for free from the museum gift shop.",
+      "quote_mn": "Росс, чи үүнийг музейн бэлгийн дэлгүүрээс үнэгүй авсан шүү дээ.",
+      "in_quote": "for free",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈07:31"
+    },
+    {
+      "id": "f-s03e19-17",
+      "phrase": "petty",
+      "mn": "өчүүхэн зүйлд хорсдог, жижиг санаатай",
+      "en_simple": "caring too much about small, unimportant things",
+      "tip_mn": "petty cash = бага зэргийн бэлэн мөнгө (оффист).",
+      "quote": "Oh, you are a petty man.",
+      "quote_mn": "Чи ямар жижиг санаатай хүн бэ.",
+      "in_quote": "petty",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈08:07"
+    },
+    {
+      "id": "f-s03e19-18",
+      "phrase": "fit (someone)",
+      "mn": "(хэмжээ нь) таарах, багтах",
+      "en_simple": "to be the right size",
+      "tip_mn": "These shoes don't fit me. = Энэ гутал надад таарахгүй байна.",
+      "quote": "It doesn't even fit you anymore!",
+      "quote_mn": "Энэ чамд чинь багтахаа ч больсон!",
+      "in_quote": "fit you",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈08:39"
+    },
+    {
+      "id": "f-s03e19-19",
+      "phrase": "a script",
+      "mn": "жүжиг, киноны зохиол",
+      "en_simple": "the written words of a play or movie",
+      "tip_mn": "stick to the script = бичсэнээс гажихгүй ярих.",
+      "quote": "It doesn't say that in the script.",
+      "quote_mn": "Зохиолд тэгж бичээгүй байна.",
+      "in_quote": "the script",
+      "speaker": "Kate",
+      "gender": "f",
+      "time": "≈11:32"
+    },
+    {
+      "id": "f-s03e19-20",
+      "phrase": "a peephole",
+      "mn": "хаалганы дуран, шагайх нүх",
+      "en_simple": "a small hole in a door to look through",
+      "tip_mn": "peep = шагайх.",
+      "quote": "You can't just stare through the peep hole for three hours!",
+      "quote_mn": "Чи гурван цаг хаалганы дурангаар ширтээд байж болохгүй!",
+      "in_quote": "the peep hole",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈12:22"
+    },
+    {
+      "id": "f-s03e19-21",
+      "phrase": "there's no future (in it)",
+      "mn": "ирээдүйгүй",
+      "en_simple": "it will not become something serious",
+      "tip_mn": "Харилцаа, ажлын аль алинд нь: There's no future in this job.",
+      "quote": "why am I only attracted to guys where there's no future?",
+      "quote_mn": "би яагаад зөвхөн ирээдүйгүй залууст татагддаг юм бэ?",
+      "in_quote": "there's no future",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈10:09"
+    },
+    {
+      "id": "f-s03e19-22",
+      "phrase": "a serious relationship",
+      "mn": "нухацтай харилцаа",
+      "en_simple": "a relationship with strong, long-term feelings",
+      "tip_mn": "Эсрэг нь: a casual relationship.",
+      "quote": "I just got out of a really serious relationship.",
+      "quote_mn": "Би саяхан их нухацтай харилцаагаа дуусгасан.",
+      "in_quote": "serious relationship",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈16:26"
+    },
+    {
+      "id": "f-s03e19-23",
+      "phrase": "confident",
+      "mn": "өөртөө итгэлтэй",
+      "en_simple": "sure about yourself",
+      "tip_mn": "I'm confident that ... = Би ...-д итгэлтэй байна. Нэр үг: confidence.",
+      "quote": "you seem awfully confident",
+      "quote_mn": "чи өөртөө аймаар итгэлтэй юм аа",
+      "in_quote": "confident",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈17:14"
+    },
+    {
+      "id": "f-s03e19-24",
+      "phrase": "depressing",
+      "mn": "сэтгэл гутаам",
+      "en_simple": "making you feel sad",
+      "tip_mn": "depressing = гутаадаг зүйл, depressed = гутсан хүн.",
+      "quote": "'Cause this place is kinda depressing.",
+      "quote_mn": "Учир нь энэ газар жаахан сэтгэл гутаам байна.",
+      "in_quote": "depressing",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈17:26"
+    },
+    {
+      "id": "f-s03e19-25",
+      "phrase": "the greatest thing since sliced bread",
+      "mn": "хосгүй сайн зүйл",
+      "en_simple": "the best thing or person ever (often a joke)",
+      "tip_mn": "Шууд утга: «зүсмэл талхнаас хойших хамгийн агуу юм». Ихэвчлэн ёжилж хэлдэг.",
+      "quote": "she thinks she's like the greatest actress since, since, sliced bread!",
+      "quote_mn": "тэр өөрийгөө ертөнцийн хамгийн агуу жүжигчин гэж боддог юм!",
+      "in_quote": "sliced bread",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈18:18"
+    },
+    {
+      "id": "f-s03e19-26",
+      "phrase": "an improvement",
+      "mn": "сайжрал, ахиц",
+      "en_simple": "a change that makes something better",
+      "tip_mn": "Үйл үг: improve = сайжрах, сайжруулах.",
+      "quote": "Yeah, it was definitely an improvement.",
+      "quote_mn": "Тийм, гарцаагүй сайжирсан байна лээ.",
+      "in_quote": "an improvement",
+      "speaker": "Kate",
+      "gender": "f",
+      "time": "≈19:44"
+    },
+    {
+      "id": "f-s03e19-27",
+      "phrase": "a mug",
+      "mn": "бариултай том аяга",
+      "en_simple": "a big cup with a handle",
+      "tip_mn": "cup-аас том, тавагч тавагтай байдаггүй.",
+      "quote": "I'll keep the mug.",
+      "quote_mn": "Аягыг нь би авч үлдье.",
+      "in_quote": "the mug",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈07:41"
+    }
+  ],
+  "listening": [
+    {
+      "id": "f-s03e19-h01",
+      "from": "f-s03e19-01",
+      "line": "You are so just doing this out of spite.",
+      "mn": "Чи зүгээр л хорсолдоо ингэж байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "your",
+        "were"
+      ],
+      "time": "≈08:24"
+    },
+    {
+      "id": "f-s03e19-h02",
+      "from": "f-s03e19-02",
+      "line": "Oh, well, I guess I had that one coming.",
+      "mn": "Яах вэ дээ, би өөрөө л үүнийг хүссэн юм байна.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "have",
+        "this"
+      ],
+      "time": "≈21:05"
+    },
+    {
+      "id": "f-s03e19-h03",
+      "from": "f-s03e19-03",
+      "line": "It's so annoying. Does it bug you?",
+      "mn": "Ямар ядаргаатай юм бэ. Чиний дургүйг хүргэж байна уу?",
+      "speaker": "Chandler",
+      "gender": "m",
+      "traps": [
+        "is",
+        "your"
+      ],
+      "time": "≈11:54"
+    },
+    {
+      "id": "f-s03e19-h04",
+      "from": "f-s03e19-04",
+      "line": "you should buy a state and then just name it after yourself.",
+      "mn": "чи нэг муж худалдаж аваад өөрийнхөө нэрээр нэрлэх хэрэгтэй.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "could"
+      ],
+      "time": "≈09:27"
+    },
+    {
+      "id": "f-s03e19-h05",
+      "from": "f-s03e19-05",
+      "line": "That's so Monica can keep track.",
+      "mn": "Моника бүртгэж байхын тулд тэр.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "that",
+        "can't"
+      ],
+      "time": "≈14:51"
+    },
+    {
+      "id": "f-s03e19-h06",
+      "from": "f-s03e19-06",
+      "line": "Mark, I'm doing this for the wrong reasons, y'know?",
+      "mn": "Марк, би үүнийг буруу шалтгаанаар хийж байна, ойлгож байна уу?",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "I",
+        "these"
+      ],
+      "time": "≈15:18"
+    },
+    {
+      "id": "f-s03e19-h07",
+      "from": "f-s03e19-12",
+      "line": "which I'm allowed to do, and I felt guilty.",
+      "mn": "би тэгэх эрхтэй шүү дээ, гэтэл өөрийгөө буруутай юм шиг санасан.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "in",
+        "did"
+      ],
+      "time": "≈05:31"
+    },
+    {
+      "id": "f-s03e19-h08",
+      "from": "f-s03e19-15",
+      "line": "Right, at the end, you choked on a cookie.",
+      "mn": "Тийм, төгсгөлд нь чи жигнэмэг дээр хахсан.",
+      "speaker": "Kate",
+      "gender": "f",
+      "traps": [
+        "your",
+        "that"
+      ],
+      "time": "≈04:46"
+    },
+    {
+      "id": "f-s03e19-h09",
+      "from": "f-s03e19-19",
+      "line": "It doesn't say that in the script.",
+      "mn": "Зохиолд тэгж бичээгүй байна.",
+      "speaker": "Kate",
+      "gender": "f",
+      "traps": [
+        "said",
+        "this"
+      ],
+      "time": "≈11:32"
+    },
+    {
+      "id": "f-s03e19-h10",
+      "from": "f-s03e19-22",
+      "line": "I just got out of a really serious relationship.",
+      "mn": "Би саяхан их нухацтай харилцаагаа дуусгасан.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "must",
+        "get"
+      ],
+      "time": "≈16:26"
+    }
+  ]
+}

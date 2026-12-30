@@ -74,6 +74,8 @@ WORD = {   # word → Mongolian letters (names, slang, words the dictionary does
     "whoah": "уоу", "whoa": "уоу", "mmm": "мм", "ooooh": "үү", "shhhhhh": "шш", "aheh": "эхэ", "l.a": "эл эй", "c.h.e.e.s.e": "чийз",
     "5": "файв", "7": "сэвэн", "8": "эйт", "10": "тэн", "15": "фифтийн", "18": "эйтийн", "99": "найнти найн", "350": "срий хандрэд эн фифти",
     "2030": "туэнти сөрти",
+    "865": "эйт сиксти файв", "versachi": "вэрсачи", "info-mercial": "инфомөршл", "jeopardising": "жэпэрдайзин", "peephole": "пийпхоул",
+    "practising": "прэктисин", "yoghurt": "ёугөрт",
     "with": "уиз", "putting": "пүдин", "without": "уизаут",
     "wasn't": "уазнт", "haven't": "хэвнт", "hasn't": "хэзнт", "hadn't": "хэднт",
 }

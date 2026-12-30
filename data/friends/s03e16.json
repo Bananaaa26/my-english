@@ -1,0 +1,492 @@
+{
+  "id": "s03e16",
+  "type": "friends",
+  "season": 3,
+  "episode": 16,
+  "title": "The One the Morning After",
+  "title_mn": "Маргааш өглөө нь",
+  "items": [
+    {
+      "id": "f-s03e16-01",
+      "phrase": "on a break",
+      "mn": "түр салсан, завсарлага авсан байх",
+      "en_simple": "apart for a while, but maybe not finished",
+      "tip_mn": "Цуврал даяар давтагддаг алдарт мөр. Ажлын завсарлагад ч хэлдэг: I'm on a break.",
+      "quote": "We were on a break!",
+      "quote_mn": "Бид түр салсан байсан!",
+      "in_quote": "on a break",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈14:53"
+    },
+    {
+      "id": "f-s03e16-02",
+      "phrase": "cool off",
+      "mn": "уураа гаргах, тайвшрах",
+      "en_simple": "to become calm again after being angry",
+      "tip_mn": "Халуунд сэрүүцэх гэсэн утгатай ч байдаг: cool off in the pool.",
+      "quote": "let's cool off, okay, let's get some frozen yoghurt, or something",
+      "quote_mn": "тайвширъя, за юу, хөлдөөсөн тараг ч юм уу авч идье",
+      "in_quote": "cool off",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈00:47"
+    },
+    {
+      "id": "f-s03e16-03",
+      "phrase": "make up with (someone)",
+      "mn": "(хэн нэгэнтэй) эвлэрэх",
+      "en_simple": "to become friends again after a fight",
+      "tip_mn": "make up for = нөхөх, make up = зохиох. Энд with-тэй бол эвлэрэх.",
+      "quote": "We figured when we couldn't find you, you'd gone home to make up with Rachel.",
+      "quote_mn": "Чамайг олохгүй болохоор нь Рэйчелтэй эвлэрэхээр гэртээ харьсан байх гэж бодсон.",
+      "in_quote": "make up with Rachel",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈05:53"
+    },
+    {
+      "id": "f-s03e16-04",
+      "phrase": "reach (someone)",
+      "mn": "(хэн нэгэнтэй) холбогдох, холбоо барих",
+      "en_simple": "to contact someone, usually by phone",
+      "tip_mn": "You can reach me at this number. = Энэ дугаараар надтай холбогдож болно.",
+      "quote": "I've been trying to reach you all night.",
+      "quote_mn": "Би шөнөжин чамтай холбогдох гэж оролдлоо.",
+      "in_quote": "reach you",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈02:48"
+    },
+    {
+      "id": "f-s03e16-05",
+      "phrase": "take (it) back",
+      "mn": "хэлсэн, хийснээ буцаах",
+      "en_simple": "to wish you had not said or done something",
+      "tip_mn": "I take it back! = Хэлсэн үгээ буцааж авлаа!",
+      "quote": "And I'm sorry, I wish I could take it back, but I can't.",
+      "quote_mn": "Намайг уучлаарай, би хийснээ буцаадаг ч болоосой, гэвч чадахгүй.",
+      "in_quote": "take it back",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈19:53"
+    },
+    {
+      "id": "f-s03e16-06",
+      "phrase": "work past (a problem)",
+      "mn": "(асуудлыг) хамтдаа даван туулах",
+      "en_simple": "to solve a problem and move forward",
+      "tip_mn": "work through гэж бас хэлдэг.",
+      "quote": "there's got to be a way we can work past this",
+      "quote_mn": "бид үүнийг даван туулах арга заавал байгаа",
+      "in_quote": "work past this",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈20:43"
+    },
+    {
+      "id": "f-s03e16-07",
+      "phrase": "the timing is right",
+      "mn": "цаг нь тохиромжтой, таарсан үе",
+      "en_simple": "it is a good moment to do something",
+      "tip_mn": "Эсрэг нь: bad timing = буруу цагаа олсон.",
+      "quote": "if you absolutely have to tell her, at least wait until the timing's right",
+      "quote_mn": "хэрэв чи түүнд заавал хэлэх ёстой юм бол ядаж тохирсон цагийг нь хүлээ",
+      "in_quote": "the timing's right",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈06:49"
+    },
+    {
+      "id": "f-s03e16-08",
+      "phrase": "look out for (someone)",
+      "mn": "(хэн нэгнийг) хамгаалах, харж хандах",
+      "en_simple": "to protect someone and take care of them",
+      "tip_mn": "My brother always looks out for me. = Ах маань намайг үргэлж харж ханддаг.",
+      "quote": "Y'know we got to look out for each other.",
+      "quote_mn": "Бид чинь бие биеэ харж хандах хэрэгтэй шүү дээ.",
+      "in_quote": "look out for each other",
+      "speaker": "Isaac",
+      "gender": "m",
+      "time": "≈09:28"
+    },
+    {
+      "id": "f-s03e16-09",
+      "phrase": "happen to (do)",
+      "mn": "ингэхэд, яг таарч ... байх",
+      "en_simple": "used for something true by chance, or to say it politely",
+      "tip_mn": "Do you happen to know ...? = Та ... мэдэх болов уу? (эелдэг асуулт)",
+      "quote": "I happen to have a girlfriend.",
+      "quote_mn": "Ингэхэд би найз бүсгүйтэй л дээ.",
+      "in_quote": "happen to have",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈09:08"
+    },
+    {
+      "id": "f-s03e16-10",
+      "phrase": "get in on (something)",
+      "mn": "(юманд) нийлэх, оролцох",
+      "en_simple": "to join something that others are doing",
+      "tip_mn": "Can I get in on this game? = Би энэ тоглоомд нийлж болох уу?",
+      "quote": "can I get in on that?",
+      "quote_mn": "би үүнд нийлж болох уу?",
+      "in_quote": "get in on that",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈17:36"
+    },
+    {
+      "id": "f-s03e16-11",
+      "phrase": "mean nothing to (someone)",
+      "mn": "(хэн нэгэнд) ямар ч утгагүй байх",
+      "en_simple": "to not be important to someone",
+      "tip_mn": "Эсрэг нь: You mean everything to me. = Чи миний бүх зүйл.",
+      "quote": "she meant nothing to me!",
+      "quote_mn": "тэр надад ямар ч утгагүй!",
+      "in_quote": "meant nothing to me",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈14:36"
+    },
+    {
+      "id": "f-s03e16-12",
+      "phrase": "be out of (my) mind",
+      "mn": "ухаанаа алдах, солиорох",
+      "en_simple": "to be crazy; to not think clearly",
+      "tip_mn": "Are you out of your mind? = Чи солиорчихсон уу?",
+      "quote": "I was out of my mind.",
+      "quote_mn": "Би ухаан мэдрэлээ алдсан байсан.",
+      "in_quote": "out of my mind",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈18:51"
+    },
+    {
+      "id": "f-s03e16-13",
+      "phrase": "keep (doing)",
+      "mn": "дахин дахин ... хийх, хийсээр байх",
+      "en_simple": "to do something again and again",
+      "tip_mn": "Stop. You keep saying that. = Боль. Чи тэгж хэлсээр л байх юм.",
+      "quote": "I cannot keep having this same fight with you Ross!",
+      "quote_mn": "Би чамтай энэ нэг л хэрүүлээ дахин дахин хийж чадахгүй нь, Росс!",
+      "in_quote": "keep having",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈00:37"
+    },
+    {
+      "id": "f-s03e16-14",
+      "phrase": "How's it coming?",
+      "mn": "Хэр явж байна? Болж байна уу?",
+      "en_simple": "How much progress have you made?",
+      "tip_mn": "Ажлын явцыг асуудаг: How's the report coming? = Тайлан хэр явж байна?",
+      "quote": "Chloe, Chloe how's it coming?!!",
+      "quote_mn": "Клои, Клои, болж байна уу?!!",
+      "in_quote": "how's it coming",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈03:25"
+    },
+    {
+      "id": "f-s03e16-15",
+      "phrase": "right on time",
+      "mn": "яг цагтаа",
+      "en_simple": "at exactly the correct time",
+      "tip_mn": "just in time = арай ядан амжиж.",
+      "quote": "oh hey, you are right on time.",
+      "quote_mn": "өө, чи яг цагтаа ирлээ.",
+      "in_quote": "right on time",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈04:30"
+    },
+    {
+      "id": "f-s03e16-16",
+      "phrase": "mop",
+      "mn": "(шал) угаах, шалны алчуур",
+      "en_simple": "to wash a floor with a long tool",
+      "tip_mn": "Нэр үг ч, үйл үг ч болно: a mop, mop the floor.",
+      "quote": "Hey, why are you mopping your ceiling?",
+      "quote_mn": "Хөөе, чи яагаад таазаа угааж байгаа юм бэ?",
+      "in_quote": "mopping",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈04:52"
+    },
+    {
+      "id": "f-s03e16-17",
+      "phrase": "an infomercial",
+      "mn": "телевизийн урт сурталчилгаа",
+      "en_simple": "a long TV ad that looks like a show",
+      "tip_mn": "information + commercial гэсэн хоёр үгийн нийлбэр.",
+      "quote": "Um, but I saw this info-mercial",
+      "quote_mn": "Гэхдээ би нэг телевизийн сурталчилгаа үзсэн юм",
+      "in_quote": "info-mercial",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈05:14"
+    },
+    {
+      "id": "f-s03e16-18",
+      "phrase": "a trail",
+      "mn": "мөр, ул мөр",
+      "en_simple": "signs that show where someone went or what they did",
+      "tip_mn": "Ууланд явган зам ч гэсэн үг: a hiking trail.",
+      "quote": "You always have to think about the trail!",
+      "quote_mn": "Чи үргэлж ул мөрөө бодож байх ёстой!",
+      "in_quote": "the trail",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈07:26"
+    },
+    {
+      "id": "f-s03e16-19",
+      "phrase": "rebuild",
+      "mn": "дахин босгох, сэргээх",
+      "en_simple": "to build something again",
+      "tip_mn": "Эдийн засагт ч: rebuild the economy = эдийн засгаа сэргээх.",
+      "quote": "Look, we're trying to rebuild a relationship here, right.",
+      "quote_mn": "Хараач, бид чинь харилцаагаа сэргээх гэж оролдож байна, тийм биз.",
+      "in_quote": "rebuild",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈06:21"
+    },
+    {
+      "id": "f-s03e16-20",
+      "phrase": "devastated",
+      "mn": "сэтгэлээр унасан, цочирдсон",
+      "en_simple": "extremely sad and shocked",
+      "tip_mn": "sad-аас хамаагүй хүчтэй. Нэр үг: devastation = сүйрэл.",
+      "quote": "I would have been devastated but, I would still want to be with you.",
+      "quote_mn": "Би үнэхээр их сэтгэлээр унах байсан, гэхдээ чамтай хамт байхыг хүссэн хэвээр байх байсан.",
+      "in_quote": "devastated",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈16:53"
+    },
+    {
+      "id": "f-s03e16-21",
+      "phrase": "jeopardize",
+      "mn": "эрсдэлд оруулах",
+      "en_simple": "to put something important in danger",
+      "tip_mn": "Албан бичигт их гардаг: jeopardize stability. Британи бичлэг: jeopardise.",
+      "quote": "And yet she was worth jeopardising our relationship!!",
+      "quote_mn": "Гэтэл тэр бидний харилцааг эрсдэлд оруулах үнэтэй байж дээ!!",
+      "in_quote": "jeopardising",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈14:38"
+    },
+    {
+      "id": "f-s03e16-22",
+      "phrase": "on a technicality",
+      "mn": "дүрмийн жижиг заалтыг далимдуулан",
+      "en_simple": "because of a small detail in the rules",
+      "tip_mn": "He won on a technicality. = Тэр дүрмийн жижиг заалтаар яллаа.",
+      "quote": "You think you're gonna get out of this on a technicality?",
+      "quote_mn": "Чи дүрмийн жижиг заалт далимдуулаад үүнээс мултарчихна гэж бодож байна уу?",
+      "in_quote": "on a technicality",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈14:00"
+    },
+    {
+      "id": "f-s03e16-23",
+      "phrase": "a threshold",
+      "mn": "босго, тэвчих хэмжээ",
+      "en_simple": "the level where something starts to happen",
+      "tip_mn": "Эдийн засагт: threshold value = босго утга. Энд: өвдөлт тэсэх босго.",
+      "quote": "women just have a lower threshold of pain than men",
+      "quote_mn": "эмэгтэйчүүдийн өвдөлт тэсэх босго эрэгтэйчүүдийнхээс доогуур байдаг",
+      "in_quote": "threshold",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈11:31"
+    },
+    {
+      "id": "f-s03e16-24",
+      "phrase": "organic",
+      "mn": "органик, байгалийн гаралтай",
+      "en_simple": "natural, made without chemicals",
+      "tip_mn": "organic food = органик хүнс.",
+      "quote": "We could eat the wax! It's organic.",
+      "quote_mn": "Бид энэ лавыг идэж болно! Органик шүү дээ.",
+      "in_quote": "organic",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈17:25"
+    },
+    {
+      "id": "f-s03e16-25",
+      "phrase": "self-involved",
+      "mn": "зөвхөн өөрийгөө боддог",
+      "en_simple": "thinking only about yourself",
+      "tip_mn": "Ижил утгатай: self-centered.",
+      "quote": "Yeah, y'know, people can be so self-involved.",
+      "quote_mn": "Тийм ээ, хүмүүс зөвхөн өөрийгөө л боддог байж болох юм.",
+      "in_quote": "self-involved",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈19:18"
+    },
+    {
+      "id": "f-s03e16-26",
+      "phrase": "in a tough spot",
+      "mn": "хэцүү байдалд орсон",
+      "en_simple": "in a difficult situation",
+      "tip_mn": "tough spot = хэцүү байдал. put someone in a tough spot = хүнийг хэцүү байдалд оруулах.",
+      "quote": "Now we're in a tough spot again, Rach.",
+      "quote_mn": "Одоо бид дахиад хэцүү байдалд орлоо, Рэйч.",
+      "in_quote": "in a tough spot",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈19:39"
+    },
+    {
+      "id": "f-s03e16-27",
+      "phrase": "take notice",
+      "mn": "анзаарах, анхаарал хандуулах",
+      "en_simple": "to pay attention to someone or something",
+      "tip_mn": "take notice of something = юмыг анзаарах.",
+      "quote": "some guys they walk into a room and everybody takes notice",
+      "quote_mn": "зарим залуус өрөөнд ороод ирэхэд л бүгд анзаардаг",
+      "in_quote": "takes notice",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈18:31"
+    }
+  ],
+  "listening": [
+    {
+      "id": "f-s03e16-h01",
+      "from": "f-s03e16-04",
+      "line": "I've been trying to reach you all night.",
+      "mn": "Би шөнөжин чамтай холбогдох гэж оролдлоо.",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "I",
+        "being"
+      ],
+      "time": "≈02:48"
+    },
+    {
+      "id": "f-s03e16-h02",
+      "from": "f-s03e16-08",
+      "line": "Y'know we got to look out for each other.",
+      "mn": "Бид чинь бие биеэ харж хандах хэрэгтэй шүү дээ.",
+      "speaker": "Isaac",
+      "gender": "m",
+      "traps": [
+        "get",
+        "like"
+      ],
+      "time": "≈09:28"
+    },
+    {
+      "id": "f-s03e16-h03",
+      "from": "f-s03e16-16",
+      "line": "Hey, why are you mopping your ceiling?",
+      "mn": "Хөөе, чи яагаад таазаа угааж байгаа юм бэ?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "were"
+      ],
+      "time": "≈04:52"
+    },
+    {
+      "id": "f-s03e16-h04",
+      "from": "f-s03e16-17",
+      "line": "Um, but I saw this info-mercial",
+      "mn": "Гэхдээ би нэг телевизийн сурталчилгаа үзсэн юм",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "that",
+        "these"
+      ],
+      "time": "≈05:14"
+    },
+    {
+      "id": "f-s03e16-h05",
+      "from": "f-s03e16-18",
+      "line": "You always have to think about the trail!",
+      "mn": "Чи үргэлж ул мөрөө бодож байх ёстой!",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "your",
+        "had"
+      ],
+      "time": "≈07:26"
+    },
+    {
+      "id": "f-s03e16-h06",
+      "from": "f-s03e16-19",
+      "line": "Look, we're trying to rebuild a relationship here, right.",
+      "mn": "Хараач, бид чинь харилцаагаа сэргээх гэж оролдож байна, тийм биз.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "like",
+        "we"
+      ],
+      "time": "≈06:21"
+    },
+    {
+      "id": "f-s03e16-h07",
+      "from": "f-s03e16-21",
+      "line": "And yet she was worth jeopardising our relationship!!",
+      "mn": "Гэтэл тэр бидний харилцааг эрсдэлд оруулах үнэтэй байж дээ!!",
+      "speaker": "Rachel",
+      "gender": "f",
+      "traps": [
+        "in",
+        "he"
+      ],
+      "time": "≈14:38"
+    },
+    {
+      "id": "f-s03e16-h08",
+      "from": "f-s03e16-23",
+      "line": "women just have a lower threshold of pain than men",
+      "mn": "эмэгтэйчүүдийн өвдөлт тэсэх босго эрэгтэйчүүдийнхээс доогуур байдаг",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "must",
+        "had"
+      ],
+      "time": "≈11:31"
+    },
+    {
+      "id": "f-s03e16-h09",
+      "from": "f-s03e16-25",
+      "line": "Yeah, y'know, people can be so self-involved.",
+      "mn": "Тийм ээ, хүмүүс зөвхөн өөрийгөө л боддог байж болох юм.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "can't",
+        "some"
+      ],
+      "time": "≈19:18"
+    },
+    {
+      "id": "f-s03e16-h10",
+      "from": "f-s03e16-26",
+      "line": "Now we're in a tough spot again, Rach.",
+      "mn": "Одоо бид дахиад хэцүү байдалд орлоо, Рэйч.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "not",
+        "we"
+      ],
+      "time": "≈19:39"
+    }
+  ]
+}

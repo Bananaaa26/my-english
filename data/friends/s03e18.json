@@ -1,0 +1,493 @@
+{
+  "id": "s03e18",
+  "type": "friends",
+  "season": 3,
+  "episode": 18,
+  "title": "The One with the Hypnosis Tape",
+  "title_mn": "Гипнозын хуурцаг",
+  "items": [
+    {
+      "id": "f-s03e18-01",
+      "phrase": "talk (someone) out of (something)",
+      "mn": "ятгаж болиулах",
+      "en_simple": "to make someone decide not to do something",
+      "tip_mn": "Эсрэг нь: talk someone into = ятгаж хийлгэх.",
+      "quote": "please you gotta talk him out of it.",
+      "quote_mn": "гуйж байна, та нар түүнийг ятгаж болиулах хэрэгтэй.",
+      "in_quote": "talk him out of it",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈08:23"
+    },
+    {
+      "id": "f-s03e18-02",
+      "phrase": "rush into (something)",
+      "mn": "яаран шийдэх, ухасхийн орох",
+      "en_simple": "to do something too fast, without thinking",
+      "tip_mn": "Don't rush into marriage. = Гэрлэхээр бүү яар.",
+      "quote": "All we're saying is don't rush into anything.",
+      "quote_mn": "Бидний хэлэх гээд байгаа нь ердөө л юунд ч бүү яар.",
+      "in_quote": "rush into anything",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈11:14"
+    },
+    {
+      "id": "f-s03e18-03",
+      "phrase": "get (someone's) point",
+      "mn": "хэлэх гэснийг нь ойлгох",
+      "en_simple": "to understand what someone wants to say",
+      "tip_mn": "What's your point? = Чи юу хэлэх гээд байна?",
+      "quote": "All right, I get your point.",
+      "quote_mn": "За, чиний хэлэх гэснийг ойлголоо.",
+      "in_quote": "get your point",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈09:22"
+    },
+    {
+      "id": "f-s03e18-04",
+      "phrase": "(all) for the best",
+      "mn": "сайн талдаа болох",
+      "en_simple": "bad now, but good in the end",
+      "tip_mn": "Муу зүйл болсны дараа тайтгаруулж хэлдэг.",
+      "quote": "maybe it's just all for the best?",
+      "quote_mn": "магадгүй энэ бүхэн сайн талдаа ч юм бил үү?",
+      "in_quote": "for the best",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈16:58"
+    },
+    {
+      "id": "f-s03e18-05",
+      "phrase": "How hard can it be?",
+      "mn": "Юу нь хэцүү байх вэ дээ?",
+      "en_simple": "I think it is easy.",
+      "tip_mn": "Ихэвчлэн ингэж хэлээд дараа нь хэцүү болж таардаг 😄",
+      "quote": "I mean, how hard can it be?",
+      "quote_mn": "Юу нь тийм хэцүү байх вэ дээ?",
+      "in_quote": "how hard can it be",
+      "speaker": "Frank",
+      "gender": "m",
+      "time": "≈04:59"
+    },
+    {
+      "id": "f-s03e18-06",
+      "phrase": "have nothing to lose",
+      "mn": "алдах юмгүй байх",
+      "en_simple": "nothing bad can happen if you try",
+      "tip_mn": "Try it! You have nothing to lose. = Оролд! Алдах юм алга.",
+      "quote": "you have nothing to lose, I have everything to lose.",
+      "quote_mn": "та нарт алдах юм байхгүй, надад бол бүх юмаа алдах аюул бий.",
+      "in_quote": "have nothing to lose",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈08:34"
+    },
+    {
+      "id": "f-s03e18-07",
+      "phrase": "be cool about (something)",
+      "mn": "(юмыг) тайван, ойлгож хүлээж авах",
+      "en_simple": "to accept something calmly",
+      "tip_mn": "Thanks for being cool about it. = Ойлгож хүлээж авсанд баярлалаа.",
+      "quote": "Oh, I knew you'd be so cool about this.",
+      "quote_mn": "Чамайг үүнийг ингэж тайван хүлээж авна гэдгийг би мэдэж байсан юм.",
+      "in_quote": "be so cool about this",
+      "speaker": "Frank",
+      "gender": "m",
+      "time": "≈03:16"
+    },
+    {
+      "id": "f-s03e18-08",
+      "phrase": "bet good money",
+      "mn": "итгэлтэй байх, бооцоо тавихад ч бэлэн",
+      "en_simple": "to be very sure about something",
+      "tip_mn": "I'd bet good money on it. = Би үүнд бүрэн итгэлтэй байна.",
+      "quote": "I would've bet good money that he'd be the first one of us to get married.",
+      "quote_mn": "Биднээс хамгийн түрүүнд энэ гэрлэнэ гэж би бооцоо тавихад ч бэлэн байсан юм.",
+      "in_quote": "bet good money",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈03:32"
+    },
+    {
+      "id": "f-s03e18-09",
+      "phrase": "not do anything for (me)",
+      "mn": "(надад) огт таалагдахгүй, сэтгэл хөдөлгөхгүй",
+      "en_simple": "to not be exciting or attractive to someone",
+      "tip_mn": "This music does nothing for me. = Энэ хөгжим надад огт таалагддаггүй.",
+      "quote": "Nah, he doesn't do anything for me.",
+      "quote_mn": "Үгүй ээ, тэр миний сэтгэлийг огт хөдөлгөхгүй байна.",
+      "in_quote": "doesn't do anything for me",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈09:09"
+    },
+    {
+      "id": "f-s03e18-10",
+      "phrase": "be ready for (something)",
+      "mn": "(юманд) бэлэн байх",
+      "en_simple": "to be prepared for something",
+      "tip_mn": "Are you ready for the exam? = Шалгалтад бэлэн үү?",
+      "quote": "Frank, are you sure you're ready for that?",
+      "quote_mn": "Фрэнк, чи үүнд бэлэн гэдэгтээ итгэлтэй байна уу?",
+      "in_quote": "ready for that",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈04:56"
+    },
+    {
+      "id": "f-s03e18-11",
+      "phrase": "get into a fight",
+      "mn": "хэрүүл хийх, маргалдах",
+      "en_simple": "to start fighting or arguing with someone",
+      "tip_mn": "get into an argument = маргалдах.",
+      "quote": "Well, we got into a fight",
+      "quote_mn": "Бид хэрэлдчихсэн юм",
+      "in_quote": "got into a fight",
+      "speaker": "Frank",
+      "gender": "m",
+      "time": "≈03:03"
+    },
+    {
+      "id": "f-s03e18-12",
+      "phrase": "What's so funny?",
+      "mn": "Юу нь инээдтэй байна?",
+      "en_simple": "Why are you laughing?",
+      "tip_mn": "Уурлаж асуувал: Юунд инээгээд байгаа юм?",
+      "quote": "What's so funny?",
+      "quote_mn": "Юу нь тийм инээдтэй байна?",
+      "in_quote": "so funny",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈00:17"
+    },
+    {
+      "id": "f-s03e18-13",
+      "phrase": "fake",
+      "mn": "хуурамч, жинхэнэ биш",
+      "en_simple": "not real",
+      "tip_mn": "fake news = худал мэдээ. fake a smile = хуурамч инээмсэглэх.",
+      "quote": "It's an acting exercise, I'm practising my fake laugh.",
+      "quote_mn": "Энэ чинь жүжиглэлтийн дасгал, би хуурамч инээдээ дадлагажуулж байна.",
+      "in_quote": "fake",
+      "speaker": "Joey",
+      "gender": "m",
+      "time": "≈00:19"
+    },
+    {
+      "id": "f-s03e18-14",
+      "phrase": "hypnosis",
+      "mn": "гипноз, ховсдолт",
+      "en_simple": "a sleep-like state where you follow someone's words",
+      "tip_mn": "Үйл үг: hypnotize = ховсдох.",
+      "quote": "Come on, it's a hypnosis tape.",
+      "quote_mn": "Алив дээ, энэ гипнозын хуурцаг.",
+      "in_quote": "hypnosis",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈01:32"
+    },
+    {
+      "id": "f-s03e18-15",
+      "phrase": "lock (someone) out",
+      "mn": "(хүнийг) гадаа нь үлдээж цоожлох",
+      "en_simple": "to close the door so someone cannot come in",
+      "tip_mn": "I locked myself out. = Түлхүүрээ дотор үлдээгээд гадаа үлдчихлээ.",
+      "quote": "my Mom locked me out of the house so I couldn't find it.",
+      "quote_mn": "ээж намайг гэрээс гаргаад цоожилчихсон болохоор би олж чадаагүй.",
+      "in_quote": "locked me out",
+      "speaker": "Frank",
+      "gender": "m",
+      "time": "≈02:47"
+    },
+    {
+      "id": "f-s03e18-16",
+      "phrase": "a bachelor party",
+      "mn": "хуримын өмнөх эрчүүдийн үдэшлэг",
+      "en_simple": "a party for a man before his wedding",
+      "tip_mn": "bachelor = гэрлээгүй эр. Бүсгүйнх: bachelorette party.",
+      "quote": "it'll be illegal for him to drink at his own bachelor party.",
+      "quote_mn": "тэр өөрийнхөө хуримын өмнөх үдэшлэг дээр архи уувал хууль зөрчинө.",
+      "in_quote": "bachelor party",
+      "speaker": "Ross",
+      "gender": "m",
+      "time": "≈03:47"
+    },
+    {
+      "id": "f-s03e18-17",
+      "phrase": "an age difference",
+      "mn": "насны зөрүү",
+      "en_simple": "how many years older one person is",
+      "tip_mn": "a ten-year age difference = арван насны зөрүү.",
+      "quote": "there's an age difference between us.",
+      "quote_mn": "бид хоёрын хооронд насны зөрүү бий.",
+      "in_quote": "an age difference",
+      "speaker": "Alice",
+      "gender": "f",
+      "time": "≈05:15"
+    },
+    {
+      "id": "f-s03e18-18",
+      "phrase": "judgmental",
+      "mn": "хүнийг амархан шүүмжилдэг",
+      "en_simple": "too quick to say that others are wrong",
+      "tip_mn": "Don't be so judgmental. = Хүнийг битгий тэгж шүүмжил.",
+      "quote": "I don't want to be all judgmental",
+      "quote_mn": "Би хүн шүүмжлээд баймааргүй л байна",
+      "in_quote": "judgmental",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈07:24"
+    },
+    {
+      "id": "f-s03e18-19",
+      "phrase": "cover a topic",
+      "mn": "(сэдвийг) хөндөх, ярилцах",
+      "en_simple": "to talk about or deal with a subject",
+      "tip_mn": "The lecture covers inflation. = Лекц инфляцийн сэдвийг хамарна.",
+      "quote": "Haven't you and I covered that topic?",
+      "quote_mn": "Чи бид хоёр энэ сэдвээр ярьчихаагүй бил үү?",
+      "in_quote": "covered that topic",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈06:27"
+    },
+    {
+      "id": "f-s03e18-20",
+      "phrase": "a combination (to a lock)",
+      "mn": "(цоожны) код, тоон түлхүүр",
+      "en_simple": "the numbers that open a lock",
+      "tip_mn": "Өөр утга: хослол. a combination of A and B.",
+      "quote": "I forgot the combination to this about a year ago?",
+      "quote_mn": "Би үүний кодыг бараг жилийн өмнө мартчихсан.",
+      "in_quote": "the combination",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈09:30"
+    },
+    {
+      "id": "f-s03e18-21",
+      "phrase": "stunning",
+      "mn": "гайхалтай үзэсгэлэнтэй",
+      "en_simple": "extremely beautiful",
+      "tip_mn": "You look stunning! = Чи гайхалтай харагдаж байна!",
+      "quote": "that is a stunning blouse.",
+      "quote_mn": "гайхалтай гоё цамц байна.",
+      "in_quote": "stunning",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈09:50"
+    },
+    {
+      "id": "f-s03e18-22",
+      "phrase": "invent",
+      "mn": "зохион бүтээх",
+      "en_simple": "to make something new for the first time",
+      "tip_mn": "invention = шинэ бүтээл, inventor = зохион бүтээгч.",
+      "quote": "This guy invented Moss 865!",
+      "quote_mn": "Энэ залуу «Moss 865»-ыг зохион бүтээсэн!",
+      "in_quote": "invented",
+      "speaker": "Chandler",
+      "gender": "m",
+      "time": "≈10:32"
+    },
+    {
+      "id": "f-s03e18-23",
+      "phrase": "a millionaire",
+      "mn": "саятан",
+      "en_simple": "a person with a million dollars or more",
+      "tip_mn": "billionaire = тэрбумтан.",
+      "quote": "Oh my God, Monica's gonna go out with a millionaire.",
+      "quote_mn": "Бурхан минь, Моника саятантай болзох нь.",
+      "in_quote": "a millionaire",
+      "speaker": "Rachel",
+      "gender": "f",
+      "time": "≈10:41"
+    },
+    {
+      "id": "f-s03e18-24",
+      "phrase": "a best man",
+      "mn": "сүйт залуугийн гэрч найз",
+      "en_simple": "the groom's helper at a wedding",
+      "tip_mn": "Сүйт бүсгүйнх: maid of honor.",
+      "quote": "You're Frank's best man?!",
+      "quote_mn": "Чи Фрэнкийн гэрч найз нь болсон гэнэ ээ?!",
+      "in_quote": "best man",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "time": "≈12:49"
+    },
+    {
+      "id": "f-s03e18-25",
+      "phrase": "tip",
+      "mn": "цайны мөнгө (өгөх)",
+      "en_simple": "to give extra money to a waiter",
+      "tip_mn": "Америкт ихэвчлэн 15–20% өгдөг.",
+      "quote": "Well, y'know, I never know how much to tip.",
+      "quote_mn": "Би хэдий хэрийн цайны мөнгө өгөхөө хэзээ ч мэддэггүй юм.",
+      "in_quote": "tip",
+      "speaker": "Pete",
+      "gender": "m",
+      "time": "≈14:55"
+    },
+    {
+      "id": "f-s03e18-26",
+      "phrase": "encourage",
+      "mn": "урамшуулах, дэмжих, өөгшүүлэх",
+      "en_simple": "to make someone want to do something more",
+      "tip_mn": "Эсрэг нь: discourage. Британи бичлэг: behaviour.",
+      "quote": "'Cause I don't want to encourage this kind of behaviour.",
+      "quote_mn": "Учир нь би ийм авирыг өөгшүүлмээргүй байна.",
+      "in_quote": "encourage",
+      "speaker": "Monica",
+      "gender": "f",
+      "time": "≈15:51"
+    },
+    {
+      "id": "f-s03e18-27",
+      "phrase": "curl up",
+      "mn": "атиралдаж хэвтэх, эвхэрч суух",
+      "en_simple": "to lie or sit in a small, comfortable ball",
+      "tip_mn": "curl up with a book = номоо бариад тухтай эвхэрч суух.",
+      "quote": "I thought I'd curl up in it.",
+      "quote_mn": "би дотор нь эвхрээд хэвтье гэж бодсон юм.",
+      "in_quote": "curl up",
+      "speaker": "Frank",
+      "gender": "m",
+      "time": "≈16:26"
+    }
+  ],
+  "listening": [
+    {
+      "id": "f-s03e18-h01",
+      "from": "f-s03e18-01",
+      "line": "please you gotta talk him out of it.",
+      "mn": "гуйж байна, та нар түүнийг ятгаж болиулах хэрэгтэй.",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "your",
+        "them"
+      ],
+      "time": "≈08:23"
+    },
+    {
+      "id": "f-s03e18-h02",
+      "from": "f-s03e18-02",
+      "line": "All we're saying is don't rush into anything.",
+      "mn": "Бидний хэлэх гээд байгаа нь ердөө л юунд ч бүү яар.",
+      "speaker": "Ross",
+      "gender": "m",
+      "traps": [
+        "always",
+        "we"
+      ],
+      "time": "≈11:14"
+    },
+    {
+      "id": "f-s03e18-h03",
+      "from": "f-s03e18-04",
+      "line": "maybe it's just all for the best?",
+      "mn": "магадгүй энэ бүхэн сайн талдаа ч юм бил үү?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "is",
+        "must"
+      ],
+      "time": "≈16:58"
+    },
+    {
+      "id": "f-s03e18-h04",
+      "from": "f-s03e18-07",
+      "line": "Oh, I knew you'd be so cool about this.",
+      "mn": "Чамайг үүнийг ингэж тайван хүлээж авна гэдгийг би мэдэж байсан юм.",
+      "speaker": "Frank",
+      "gender": "m",
+      "traps": [
+        "out",
+        "these"
+      ],
+      "time": "≈03:16"
+    },
+    {
+      "id": "f-s03e18-h05",
+      "from": "f-s03e18-09",
+      "line": "Nah, he doesn't do anything for me.",
+      "mn": "Үгүй ээ, тэр миний сэтгэлийг огт хөдөлгөхгүй байна.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "from",
+        "she"
+      ],
+      "time": "≈09:09"
+    },
+    {
+      "id": "f-s03e18-h06",
+      "from": "f-s03e18-10",
+      "line": "Frank, are you sure you're ready for that?",
+      "mn": "Фрэнк, чи үүнд бэлэн гэдэгтээ итгэлтэй байна уу?",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "were",
+        "your"
+      ],
+      "time": "≈04:56"
+    },
+    {
+      "id": "f-s03e18-h07",
+      "from": "f-s03e18-13",
+      "line": "It's an acting exercise, I'm practising my fake laugh.",
+      "mn": "Энэ чинь жүжиглэлтийн дасгал, би хуурамч инээдээ дадлагажуулж байна.",
+      "speaker": "Joey",
+      "gender": "m",
+      "traps": [
+        "is",
+        "I"
+      ],
+      "time": "≈00:19"
+    },
+    {
+      "id": "f-s03e18-h08",
+      "from": "f-s03e18-18",
+      "line": "I don't want to be all judgmental",
+      "mn": "Би хүн шүүмжлээд баймааргүй л байна",
+      "speaker": "Phoebe",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "won't"
+      ],
+      "time": "≈07:24"
+    },
+    {
+      "id": "f-s03e18-h09",
+      "from": "f-s03e18-19",
+      "line": "Haven't you and I covered that topic?",
+      "mn": "Чи бид хоёр энэ сэдвээр ярьчихаагүй бил үү?",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "your",
+        "in"
+      ],
+      "time": "≈06:27"
+    },
+    {
+      "id": "f-s03e18-h10",
+      "from": "f-s03e18-26",
+      "line": "'Cause I don't want to encourage this kind of behaviour.",
+      "mn": "Учир нь би ийм авирыг өөгшүүлмээргүй байна.",
+      "speaker": "Monica",
+      "gender": "f",
+      "traps": [
+        "didn't",
+        "won't"
+      ],
+      "time": "≈15:51"
+    }
+  ]
+}

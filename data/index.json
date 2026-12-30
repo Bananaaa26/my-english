@@ -194,6 +194,46 @@
       "added": "2026-12-15"
     },
     {
+      "key": "friends/s03e16",
+      "type": "friends",
+      "file": "data/friends/s03e16.json",
+      "label": "S03E16",
+      "title": "The One the Morning After",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "friends/s03e17",
+      "type": "friends",
+      "file": "data/friends/s03e17.json",
+      "label": "S03E17",
+      "title": "The One Without the Ski Trip",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "friends/s03e18",
+      "type": "friends",
+      "file": "data/friends/s03e18.json",
+      "label": "S03E18",
+      "title": "The One with the Hypnosis Tape",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "friends/s03e19",
+      "type": "friends",
+      "file": "data/friends/s03e19.json",
+      "label": "S03E19",
+      "title": "The One with the Tiny T-Shirt",
+      "added": "2026-12-30"
+    },
+    {
+      "key": "friends/s03e20",
+      "type": "friends",
+      "file": "data/friends/s03e20.json",
+      "label": "S03E20",
+      "title": "The One with the Dollhouse",
+      "added": "2026-12-30"
+    },
+    {
       "key": "friends/s05e01",
       "type": "friends",
       "file": "data/friends/s05e01.json",

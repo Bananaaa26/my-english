@@ -89,7 +89,8 @@ Data files under `data/` are network-first, so new content appears without a cac
 made from what they studied. One talk per Friends episode, written by Claude (own story, own characters Tom/Sara/Mia/Ben — never
 the Friends characters or plots), 12 lines, uses most of the episode's 12 phrases marked `*like this*` (shown highlighted, not spoken)
 plus a few connected-speech lines of its listening level. `s05.json` (S05E19–E23, 2026-12-29) goes on two years later: 22–25 lines
-per talk, all 27 phrases of the episode, ≈ 7 min; do the same for other 27-item episodes. `{season, about_mn, cast:{Name:{voice, mn}}, narrator,
+per talk, all 27 phrases of the episode, ≈ 7–9 min; do the same for other 27-item episodes. `s03.json` (S03E16–E20, 2026-12-30) is one
+year after S1: Tom + Mia a couple, Sara starts dating her boss Gary, Ben leaves for L.A. at the end (so S5 fits); keep new talks in this order. `{season, about_mn, cast:{Name:{voice, mn}}, narrator,
 talks:[{id:"t-s01e01", unit:"friends/s01e01", title, title_mn, lines:[[who, en, mn]], questions:[[q, short answer, mn]]}]}`.
 MP3 = intro → whole talk → "Did you understand?" 2 questions (4 s to answer) → line by line with a pause to repeat → whole talk
 again (≈ 3–4 min). Add talks: write `data/talks/s06.json` (or append to a book), run `python scripts/make_talks.py`, commit the MP3s + index.
@@ -110,7 +111,7 @@ Optional `"listening":[{"id":"f-s01e02-h01","line":"real short line (3–12 word
 (wanna/gonna, did you → didja, t → d, dropped h, linking …). `rule` = one id of `data/sounds.json` (10 sound rules, page #/sounds:
 gonna, you, flap, drop, h, link, of, weak, can, coulda). check_data verifies each line is in the transcript and fills `time`;
 make_audio voices it. Traps that occur in the line are useless — leave them out.
-That hand-written form is Season 1 only. S05–S06 lists (v1.12.0) come from make_say.py: `{"id","from":"<item id>","line","mn","speaker",
+That hand-written form is Season 1 only. S03, S05–S06 lists (v1.12.0) come from make_say.py: `{"id","from":"<item id>","line","mn","speaker",
 "gender","traps","time"}`, no sounds/rule/tip_mn (the app takes them from data/say.json); ids are fixed once written.
 12 items per episode, or an extended set of 25–30 (check_data accepts both). On 2026-12-29 the user said 12 is not enough to follow
 an episode, so S05E19–S06E24 have 27: items 01–12 are the original phrases, 13–27 are words that help to follow the plot (useful
@@ -206,6 +207,7 @@ progress survives reload, iPhone viewport (390×844), dark mode.
       picture back with explanations, #/talk/<id> shows only its own episode
 - [x] v1.12.0 (2026-12-29): listening level for every episode (= 5 levels), Lv1 only the word, Lv2 «🇲🇳 translation» under the sentence,
       pronunciation tricks in Mongolian letters instead of the colour legend; home = review, goal, Friends, then ∞ · 🎧 · 🎙️
+- [x] S03E16–E20 (2026-12-30): 27 items, listening lines and one talk per episode, like S05E19–E23; content only, no app change (still v1.12.0)
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file
