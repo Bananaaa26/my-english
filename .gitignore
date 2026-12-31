@@ -17,4 +17,4 @@ desktop.ini
 audio/talks/cache/
 
 # private full texts (copyright): only on the user's own devices
-*friends-fun.json
+*friends-fun.*

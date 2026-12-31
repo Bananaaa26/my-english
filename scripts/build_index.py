@@ -2,14 +2,23 @@
 
 Usage: python scripts/build_index.py
 Keeps the "added" date of units already listed; new units get today's date.
+"files" = a hash of every data file: phones download a file again only when its hash changes, so an edited file without
+a new index is never seen. make_audio.py, make_say.py and make_talks.py call this at their end; after a hand edit run it yourself.
 """
 import datetime
+import hashlib
 import json
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 INDEX = ROOT / "data" / "index.json"
+
+
+def file_hashes():
+    paths = [p for p in (ROOT / "data").rglob("*.json") if p != INDEX and p.name != "extra_clips.json"] + [ROOT / "audio" / "clips.json"]
+    # line endings as git stores and GitHub serves them
+    return {p.relative_to(ROOT).as_posix(): hashlib.sha1(p.read_bytes().replace(b"\r\n", b"\n")).hexdigest()[:10] for p in sorted(paths)}
 
 
 def main():
@@ -48,7 +57,7 @@ def main():
         u = {k: v for k, v in u.items() if v is not None}
         u["added"] = old.get(u["key"], {}).get("added", today)
         out.append(u)
-    INDEX.write_text(json.dumps({"version": 1, "units": out}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    INDEX.write_text(json.dumps({"version": 1, "files": file_hashes(), "units": out}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"index.json: {len(out)} units")
 
 

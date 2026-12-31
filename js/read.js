@@ -30,7 +30,7 @@ function viewRead(view) {
     const units = Content.units.filter(u => u.type === 'read' && u.data.shelf === S.id && READ_OFF.indexOf(u.data.id) < 0 && !READ_EASY.test(u.data.id));
     if (!units.length && S.id !== 'paper') return;
     view.append(h('h2.sec', S.name), h('div.sec-note', S.note));
-    if (S.id === 'paper' && !FullText.doc) view.append(...importFile());
+    if (S.id === 'paper' && (!FullText.doc || !Speech.pack)) view.append(...importFile());
     units.forEach(u => view.append(unitCard(u)));
     if (S.id === 'paper' && FullText.doc) view.append(h('button.btn.btn-ghost.btn-block', { type: 'button', onclick: () => go('#/full') }, '📥 Файлаа шинэчлэх'));
   });
@@ -83,37 +83,65 @@ function showReadText(u) {
 const FullText = {
   doc: null, old: false, units: [], byWord: null,
 
-  db(mode, fn) {
+  db(mode, fn, store) {
+    store = store || 'docs';
     return new Promise((ok, no) => {
-      const o = indexedDB.open('fge_private', 1);
-      o.onupgradeneeded = () => o.result.createObjectStore('docs');
+      const o = indexedDB.open('fge_private', 2);
+      o.onupgradeneeded = () => ['docs', 'audio'].forEach(n => { if (!o.result.objectStoreNames.contains(n)) o.result.createObjectStore(n); });
       o.onerror = () => no(o.error);
       o.onsuccess = () => {
-        const tx = o.result.transaction('docs', mode), rq = fn(tx.objectStore('docs'));
-        tx.oncomplete = () => { o.result.close(); ok(rq.result); };
+        const tx = o.result.transaction(store, mode), rq = fn(tx.objectStore(store));
+        tx.oncomplete = () => { o.result.close(); ok(rq && rq.result); };
         tx.onerror = tx.onabort = () => { o.result.close(); no(tx.error); };
       };
     });
   },
+  read() {
+    this.db('readonly', s => s.get('sounds')).then(a => { if (a && !Speech.pack) Speech.pack = new Set(a.keys); }).catch(() => {});
+    return this.db('readonly', s => s.get('paper')).catch(() => null);      // private window: no storage
+  },
   // The storage of a phone can stay silent for a while; the app must open anyway, and the paper joins when it answers.
-  load() {
+  join(reading) {
     let late = false;
-    const read = this.db('readonly', s => s.get('paper')).then(d => {
+    const done = reading.then(d => {
       if (this.doc) return;                                     // a file was opened in the meantime
       if (d && d.v === 2) this.use(d); else this.old = !!d;      // v1 (v1.20.0) had only the sentences: ask for the new file
       if (late && /^#\/(read)?$/.test(location.hash || '#/')) window.dispatchEvent(new Event('hashchange'));
-    }).catch(() => { /* private window: no storage */ });
-    return Promise.race([read, new Promise(ok => setTimeout(() => { late = true; ok(); }, 3000))]);
+    });
+    return Promise.race([done, new Promise(ok => setTimeout(() => { late = true; ok(); }, 1500))]);
   },
-  // a wrong file must not replace a good one
-  async open(file) {
+  // the text (json) or the sound file (openSounds); a wrong file must not replace a good one
+  async open(file, onPart) {
+    if (await file.slice(0, 8).text() === 'FFAUDIO1') return this.openSounds(file, onPart);
     const d = JSON.parse(await file.text());
     if (!d || d.app !== 'friends-fun-text' || !Array.isArray(d.parts) || !d.parts.length) throw new Error('format');
     if (d.v !== 2) throw new Error('old');
     if (!d.parts.every(p => p.id && p.words && p.questions && p.summary && p.sents.every(s => s.c.length && s.mn))) throw new Error('format');
     await this.db('readwrite', s => s.put(d, 'paper'));
     this.use(d);
+    return 'text';
   },
+  /* Recordings of the paper's sentences: 'FFAUDIO1' · length of the list (uint32) · list [[text, bytes], …] as JSON · the mp3s one after another.
+     Saved one by one in small groups, so that a phone never holds the whole file in memory. */
+  async openSounds(file, onPart) {
+    const n = new DataView(await file.slice(8, 12).arrayBuffer()).getUint32(0, true);
+    const list = JSON.parse(await file.slice(12, 12 + n).text());
+    let at = 12 + n;
+    if (list.reduce((s, x) => s + x[1], at) !== file.size) throw new Error('part');      // the download was cut off
+    for (let i = 0; i < list.length; i += 25) {
+      const group = list.slice(i, i + 25), size = group.reduce((s, x) => s + x[1], 0), buf = await file.slice(at, at + size).arrayBuffer();
+      let p = 0;
+      const recs = group.map(([text, len]) => { p += len; return [text, buf.slice(p - len, p)]; });
+      await this.db('readwrite', s => { recs.forEach(([text, b]) => s.put(b, text)); }, 'audio');
+      at += size;
+      if (onPart) onPart(Math.min(1, (i + 25) / list.length));
+    }
+    const keys = list.map(x => x[0]);
+    await this.db('readwrite', s => s.put({ keys }, 'sounds'));
+    Speech.pack = new Set(keys);
+    return 'sounds';
+  },
+  sound(text) { return this.db('readonly', s => s.get(text), 'audio').then(b => b ? new Blob([b], { type: 'audio/mpeg' }) : null); },
   use(d) {
     this.units.forEach(u => Content.unregister(u));
     this.doc = d; this.old = false; this.byWord = null;
@@ -126,29 +154,73 @@ const FullText = {
       if (r && r.runs.length && !L[u.key + ':2']) L[u.key + ':2'] = { best: 100, done: true, date: r.runs[r.runs.length - 1][0], n: r.runs.length };
       return u;
     });
+    this.units.forEach(u => this.addWords(u));
   },
   after(u) { const i = this.units.indexOf(u); return i < 0 ? null : this.units[i + 1] || null; },
   partsOf(id) { return this.units.filter(u => u.data.units.indexOf(id) >= 0); },
   easyOf(u) { return this.units.indexOf(u) < 0 ? [] : u.data.units.filter(id => READ_OFF.indexOf(id) < 0).map(id => Content.unit('read/' + id)).filter(Boolean); },
 
-  // words with a known meaning in sentence n: longest first, each one once
-  gloss(u, n) {
-    if (!this.byWord) {
-      const G = Object.entries(this.doc.gloss || {}).map(([w, mn]) => ({ en: w, mn }));
-      Content.units.filter(x => x.type === 'read' && x.data.src === this.doc.id).forEach(x => x.itemIds.forEach(id => {
-        const w = Content.get(id), en = w.in_quote.toLowerCase(), g = G.find(y => y.en === en);
-        if (!g) G.push({ en, mn: w.mn, en_simple: w.en_simple }); else if (!g.en_simple) g.en_simple = w.en_simple;
-      }));
-      this.byWord = G.sort((a, b) => b.en.length - a.en.length);
+  // every word with a known meaning: first word -> [{en, mn, en_simple?, id: item of level 1}], the longest first
+  known() {
+    if (this.byWord) return this.byWord;
+    const all = {}, G = this.doc.gloss || {}, families = [], own = {};
+    const texts = Content.units.filter(x => x.type === 'read' && x.data.src === this.doc.id);
+    texts.sort((a, b) => this.units.indexOf(b) - this.units.indexOf(a));                   // the parts themselves before the easy versions
+    texts.forEach(x => x.data.words.forEach(w => { const en = w.in_quote.toLowerCase(); if (!own[en]) own[en] = w; }));
+    // capture, captures, captured = one word to learn: same meaning, same beginning
+    for (const en in G) {
+      const f = families.find(x => x.mn === G[en] && x.forms[0].slice(0, 3) === en.slice(0, 3));
+      if (f) f.forms.push(en); else families.push({ mn: G[en], forms: [en] });
     }
-    const s = u.data.full[n].toLowerCase(), used = [], out = [], letter = c => /[a-z-]/.test(c || '');
-    this.byWord.forEach(g => {
-      const at = s.indexOf(g.en), end = at + g.en.length;
-      if (at < 0 || letter(s[at - 1]) || letter(s[end]) || used.some(([a, b]) => at < b && end > a)) return;
-      used.push([at, end]);
-      out.push({ en: g.en, mn: g.mn, en_simple: g.en_simple, in_quote: g.en });
+    families.forEach(f => {
+      const key = f.mn.indexOf(';') < 0 && f.forms.find(en => own[en]);                     // two meanings («yield»): not the word that has only one of them
+      const id = key ? own[key].id : 'r-' + this.doc.id + '-g-' + f.forms[0].replace(/[^a-z]+/g, '-');
+      f.forms.forEach(en => { all[en] = { en, mn: f.mn, en_simple: own[en] && own[en].en_simple, id, base: f.forms[0] }; });
     });
+    for (const en in own) if (!all[en]) all[en] = { en, mn: own[en].mn, en_simple: own[en].en_simple, id: own[en].id, base: en };
+    const M = this.byWord = new Map();
+    Object.values(all).sort((a, b) => b.en.length - a.en.length).forEach(g => {
+      const k = g.en.match(/^[a-z-]+/)[0];
+      if (M.has(k)) M.get(k).push(g); else M.set(k, [g]);
+    });
+    return M;
+  },
+  // the known words of sentence n, each one once
+  gloss(u, n) {
+    const M = this.known(), s = u.data.full[n].toLowerCase(), out = [], re = /[a-z-]+/g;
+    for (let m; (m = re.exec(s));) {
+      const g = (M.get(m[0]) || []).find(x => s.startsWith(x.en, m.index) && !/[a-z-]/.test(s[m.index + x.en.length] || ''));
+      if (!g) continue;
+      re.lastIndex = m.index + g.en.length;
+      if (!out.some(x => x.en === g.en)) out.push({ en: g.en, mn: g.mn, en_simple: g.en_simple, in_quote: g.en, id: g.id, base: g.base });
+    }
     return out;
+  },
+  /* Level 1 = every word that level 2 explains (the user's request, v1.22.0), not only the 8 key words. A word of several parts is one
+     item, so it is learned once. The 8 key words stay first: `type_words` counts from them. */
+  addWords(u) {
+    u.data.sents.forEach((s, i) => this.gloss(u, i).forEach(g => {
+      if (u.itemIds.indexOf(g.id) >= 0 || u.data.words.some(w => w.in_quote.toLowerCase() === g.en)) return;
+      if (!Content.get(g.id)) {
+        const [en, mn] = this.around(s, g.en);
+        Content.add({ id: g.id, kind: 'rword', unit: u.key, phrase: g.base, en: g.base, mn: g.mn, in_quote: g.en, s: i, quote: en, quote_mn: mn });
+      }
+      u.itemIds.push(g.id);
+    }));
+  },
+  // the chunks of a sentence around a word: a short example instead of 40 words
+  around(s, word) {
+    const at = [];                    // where each chunk begins and ends
+    let p = 0;
+    s.c.forEach(c => { at.push([p, p + c[0].length]); p += c[0].length + 1; });
+    const full = s.c.map(c => c[0]).join(' ').toLowerCase();
+    let i = -1;
+    do { i = full.indexOf(word, i + 1); } while (i >= 0 && (/[a-z-]/.test(full[i - 1] || '') || /[a-z-]/.test(full[i + word.length] || '')));
+    let a = at.findIndex(x => i < x[1]), b = at.findIndex(x => i + word.length <= x[1]);
+    const long = () => at[b][1] - at[a][0];
+    while (long() < 45 && (a > 0 || b < at.length - 1)) { if (a > 0) a--; else b++; }
+    const cut = s.c.slice(a, b + 1);
+    return [(a ? '… ' : '') + cut.map(c => c[0]).join(' ') + (b < at.length - 1 ? ' …' : ''), cut.map(c => c[1]).join(' · ')];
   },
 
   // a figure or table of the paper with how to read it; a tap makes it large
@@ -169,26 +241,36 @@ function viewFull(view) {
   view.append(...importFile());
 }
 function importFile() {
-  const inp = h('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: () => {
+  const sounds = !!FullText.doc && !Speech.pack;      // the text is here, its recordings are not
+  const name = sounds ? 'w32417-audio-friends-fun.bin' : 'w32417-v2-friends-fun.json';
+  const btn = h('button.btn.btn-block.btn-primary', { type: 'button', onclick: () => inp.click() }, sounds ? '🔊 Дууны файлаа сонгох' : '📥 Файлаа сонгох');
+  const inp = h('input', { type: 'file', hidden: true, onchange: () => {
     const f = inp.files[0];
     if (!f) return;
-    FullText.open(f).then(() => { toast('📄 Өгүүлэл орлоо'); if (location.hash === '#/read') route(); else go('#/read'); },
-      e => toast(e && e.message === 'old' ? 'Энэ хуучин файл байна. w32417-v2-friends-fun.json-ийг сонгоорой'
-        : e && e.message === 'format' || e instanceof SyntaxError ? 'Энэ файл биш байна. w32417-v2-friends-fun.json-ийг сонгоорой' : 'Утсанд хадгалж чадсангүй. Дахин оролдоорой', 4000));
+    btn.disabled = true; btn.textContent = '⏳ Хадгалж байна…';
+    FullText.open(f, p => { btn.textContent = '⏳ Хадгалж байна… ' + Math.round(p * 100) + '%'; }).then(what => {
+      toast(what === 'sounds' ? '🔊 Дуу орлоо' : '📄 Өгүүлэл орлоо');
+      if (location.hash === '#/read') route(); else if (btn.isConnected) go('#/read');
+    }, e => {
+      btn.disabled = false; btn.textContent = '📥 Дахин сонгох';
+      const m = e && e.message;
+      toast(m === 'part' ? 'Файл дутуу татагдсан байна. Drive-аас дахин татаад сонгоорой'
+        : m === 'old' || m === 'format' || e instanceof SyntaxError ? 'Энэ файл биш байна. ' + name + '-ийг сонгоорой' : 'Утсанд хадгалж чадсангүй. Дахин оролдоорой', 4000);
+    });
     inp.value = '';
   } });
   return [inp, h('div.card.read-intro',
-    h('p', FullText.old ? 'Өгүүлэл мэдээ шиг бүтэцтэй боллоо. Шинэ файлаа нэг удаа оруулаарай (явц хэвээр үлдэнэ).'
+    h('p', sounds ? 'Өгүүлбэр бүрийн бэлэн бичлэг. Нэг удаа оруулбал 🔊 утасны хоолойноос хамаарахгүй, интернэтгүй ч уншина. Файл том тул Wi-Fi дээр татаарай.'
+      : FullText.old ? 'Өгүүлэл мэдээ шиг бүтэцтэй боллоо. Шинэ файлаа нэг удаа оруулаарай (явц хэвээр үлдэнэ).'
       : 'Өгүүлэл зохиогчийн эрхтэй тул эх бичвэр нь нийтийн сайт дээр биш, зөвхөн энэ утсанд хадгалагдана. Нэг л удаа оруулна.'),
-    h('p', '1. Доорх товчийг дар'), h('p', '2. Google Drive → 00_Inbox'), h('p', '3. ', h('b', 'w32417-v2-friends-fun.json'), '-ийг сонго')),
-    h('button.btn.btn-block.btn-primary', { type: 'button', onclick: () => inp.click() }, '📥 Файлаа сонгох')];
+    h('p', '1. Доорх товчийг дар'), h('p', '2. Google Drive → 00_Inbox'), h('p', '3. ', h('b', name), '-ийг сонго')), btn];
 }
 
 /* ---------- level 2: the reader ---------- */
 const Reader = {
   u: null, view: null, i: 0, t0: 0, hidAt: 0,
 
-  leave() { this.view = null; this.t0 = 0; this.hidAt = 0; },
+  leave() { if (this.view) Speech.stop(); this.view = null; this.t0 = 0; this.hidAt = 0; },
 
   open(view, id) {
     const u = Content.unit('read/' + id);
@@ -204,7 +286,7 @@ const Reader = {
   step(d) {
     const n = this.u.data.sents.length, to = this.i + d;
     if (this.t0 || to < 0 || to > n) return;
-    if (Speech.audio) Speech.audio.pause();
+    Speech.stop();
     this.i = to;
     readRec(this.u).pos = to; State.save();
     this.render(d);
@@ -231,6 +313,7 @@ const Reader = {
     if (i >= n) return this.whole(d);
     const s = u.data.sents[i], full = u.data.full[i], { card, foot } = this.frame(d);
     const gloss = h('div.read-gloss'), help = h('div');
+    Speech.prefetch([full, u.data.full[i + 1]].concat(u.gloss ? u.gloss(i).map(w => w.en) : []));     // ready before 🔊 is tapped
     const onWord = w => {
       gloss.replaceChildren(h('b', w.en), ' — ' + w.mn, w.en_simple ? h('div.info-simple', '= ' + w.en_simple) : '');
       Speech.say(cleanSpeak(w.en), 1);

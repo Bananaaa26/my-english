@@ -96,7 +96,7 @@ const Session = {
   back() {
     const c = this.cur;
     if (!c || c.i === 0) return false;
-    if (Speech.audio) Speech.audio.pause();
+    Speech.stop();
     c.i--; this.render('back');
     return true;
   },

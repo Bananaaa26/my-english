@@ -18,6 +18,8 @@ import re
 import sys
 from pathlib import Path
 
+import build_index
+
 import cmudict
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -447,3 +449,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    build_index.main()      # new hashes, or phones keep the old files

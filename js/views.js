@@ -205,10 +205,17 @@ function levelProgress(u, lv) {
     const n = u.data.sents.length, pos = Math.min(n, (State.data.reads[u.data.id] || {}).pos || 0);
     return { pct: pos ? part(pos / n) : rec.done ? 100 : 0, score: null, part: pos + '/' + n };
   }
+  if (allWords(u, lv)) {
+    const n = u.itemIds.length, k = u.itemIds.filter(id => State.data.items[id]).length, L = State.data.lessons[u.key + ':1'];
+    return { pct: k === n ? 100 : k ? part(k / n) : 0, score: L ? L.best : null, part: k + '/' + n };
+  }
   const run = levelRun(u, lv);
   if (run && run.asked) return { pct: part(run.asked / run.n), score: Math.round(run.ok / run.asked * 100), part: run.asked + '/' + run.n };
   return rec.done ? { pct: 100, score: rec.best } : { pct: 0, score: null };
 }
+// level 1 of a part of the paper: counted by words, because a word learned in another part is already known here
+function allWords(u, lv) { return u.type === 'read' && lv === 1 && !!u.gloss; }
+
 function progressRow(P) {
   return P.pct ? h('div.lv-prog' + (P.pct === 100 ? '.full' : ''),
     h('div.progress', h('div.progress-bar', { style: 'width:' + P.pct + '%' })),
@@ -228,6 +235,7 @@ function levelRec(u, lv) {
     const lines = speakUnitLines(u);
     return { done: lines.length > 0 && lines.every(l => speakDone(State.data.speak[l.key])), best: 100 };
   }
+  if (allWords(u, lv)) return u.itemIds.every(id => State.data.items[id]) ? { done: true, best: L ? L.best : 100 } : { done: false };
   const n = u.type === 'friends' && lv <= 3 ? friendsIds(u).length : 0;
   if (n > SESSION_MAX && !(L && L.n >= n)) {
     const P = rec[u.key + ':' + lv + ':p2'], a = !!(L && L.done), b = !!(P && P.done);
@@ -372,7 +380,7 @@ function viewUnit(view, key) {
     const rec = levelRec(u, L.lv);
     return h('button.card.level-card' + (L.cls ? '.p-' + L.cls : '') + (L.locked ? '.locked' : '') + (rec.done ? '.done' : ''), { type: 'button', onclick: () => openLevel(u, L) },
       h('div.level-ico', L.ico),
-      h('div.level-body', h('div.level-name', (L.no ? 'Lv' + L.no + ' · ' : '') + L.name), h('div.level-desc', L.desc),
+      h('div.level-body', h('div.level-name', (L.no ? 'Lv' + L.no + ' · ' : '') + L.name), h('div.level-desc', allWords(u, L.lv) ? 'Lv2 дээр тайлбарласан бүх үг: ' + u.itemIds.length : L.desc),
         L.locked ? null : progressRow(levelProgress(u, L.lv))),
       h('div.level-state', L.locked ? '🔒' : rec.done ? '✓' : '▶'));
   };
@@ -451,14 +459,17 @@ function startLesson(key, lv, fresh) {
     title = u.label + ' Lv' + lv;
   }
   if (u.type === 'read') {
-    if (lv === 1) queue = shuffle(ids).map(id => ({ id, mode: 'meaning' }));
+    if (lv === 1) {
+      const left = allWords(u, 1) && !fresh ? ids.filter(id => !State.data.items[id]) : [];      // only the words not met yet; all of them when none is left
+      queue = shuffle(left.length ? left : ids).map(id => ({ id, mode: 'meaning' }));
+    }
     if (lv === 3) queue = u.askIds.map(id => ({ id, mode: 'choice' })).concat(u.chainId ? { id: u.chainId, mode: 'order' } : []);
     if (lv === 4) queue = u.buildIds.map(id => ({ id, mode: 'chunks' }))
       .concat(u.data.type_words.map(i => ({ id: ids[i], mode: 'write' })), { id: u.sumId, mode: 'summary' });
     title = u.label + ' Lv' + lv;
   }
   if (!queue || !queue.length) return toast('Энэ түвшинд контент алга');
-  let run = fresh ? null : levelRun(u, lv);
+  let run = fresh || allWords(u, lv) ? null : levelRun(u, lv);
   if (run && run.n !== new Set(queue.map(x => x.id)).size) run = null;      // the content of the lesson has changed
   if (run && lv === 7) {      // ✍️ runs saved before v1.15.0 say 'write' (only the phrase was typed)
     run.q.forEach(x => { x[1] = LESSON_MODE[7]; });

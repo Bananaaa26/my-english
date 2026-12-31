@@ -1,7 +1,9 @@
 /* app.js — start-up, theme, router, service worker */
 'use strict';
 
-const APP_VERSION = '1.21.0';
+const APP_VERSION = '1.22.0';
+let newVersion = false;      // a new version is waiting: shown at the next visit to home, never in the middle of something
+let shownDay = '';
 
 function applyTheme() {
   const t = State.data.settings.theme;
@@ -15,6 +17,8 @@ function route() {
   const view = $('#view');
   const hash = location.hash || '#/';
   const inSession = hash === '#/session';
+  if (newVersion && hash === '#/' && !Session.cur) return location.reload();
+  shownDay = today();
   // the phone's own back gesture inside a session: one question back, not out of the lesson (✕ leaves it)
   if (!inSession && Session.cur && Session.cur.i > 0) {
     history.pushState(null, '', '#/session');
@@ -97,7 +101,7 @@ async function init() {
       Reader.hide();
     }
     else if (Reader.view) Reader.show();
-    else if (!Session.cur && !Speak.view) route();        // (the 🎙️ page stays as it is)
+    else if (!Session.cur && !Speak.view && shownDay !== today()) route();      // otherwise the page stays where the user left it
   });
   Rank.schedule(1500);
   if (State.data.profile.name) Cloud.schedule(2000);    // at each opening: take over what another copy saved, then save
@@ -108,8 +112,9 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   const hadSW = !!navigator.serviceWorker.controller;
   let reloaded = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!hadSW || reloaded || Session.cur) return;
-    reloaded = true; location.reload();
+    if (!hadSW || reloaded) return;
+    reloaded = true;
+    if ((location.hash || '#/') === '#/' && !Session.cur && performance.now() < 10000) location.reload(); else newVersion = true;
   });
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {}));
 }

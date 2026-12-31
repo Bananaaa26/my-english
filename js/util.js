@@ -184,31 +184,50 @@ const SILENT_WAV = 'data:audio/wav;base64,UklGRnQAAABXQVZFZm10IBAAAAABAAEAQB8AAE
 const Speech = {
   voice: null,
   clips: {},      // text -> mp3 path
-  blobs: {},      // mp3 path -> object URL (pre-loaded, also works offline)
+  pack: null,     // texts with a recording in the private sound file (Set), see FullText in read.js
+  blobs: {},      // source -> object URL (ready to play at once, also offline)
+  order: [],      // the same sources, oldest first: only the last KEEP stay in memory
+  KEEP: 60,
+  loading: {},    // source -> promise of its URL
   audio: null,
+  turn: 0,        // each say()/stop() is a new turn: a sound that arrives late must not play over the next one
+  hushed: 0,      // when the phone's voice was last cancelled (ms)
+  utter: [],      // iOS forgets an utterance nobody holds, and stays silent
   init() {
     if (!('speechSynthesis' in window)) return;
-    const choose = () => {
-      const vs = speechSynthesis.getVoices().filter(v => /^en[-_]US/i.test(v.lang));
-      this.voice = vs.find(v => /premium|enhanced|siri/i.test(v.name)) ||
-        vs.find(v => /samantha|jenny|aria|google us/i.test(v.name)) || vs[0] || null;
-    };
-    choose();
-    speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', choose);
+    this.choose();
+    speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', () => this.choose());
+  },
+  choose() {
+    const vs = speechSynthesis.getVoices().filter(v => /^en[-_]US/i.test(v.lang));
+    this.voice = vs.find(v => /premium|enhanced|siri/i.test(v.name)) ||
+      vs.find(v => /samantha|jenny|aria|google us/i.test(v.name)) || vs[0] || null;
   },
   async loadClips() {
     try { this.clips = await fetchJSON('audio/clips.json'); } catch (e) { this.clips = {}; }
   },
-  prefetch(texts) {
-    texts.forEach(t => {
-      const f = t && this.clips[t.trim()];
-      if (!f || this.blobs[f]) return;
-      this.blobs[f] = 'pending';
-      fetch(f).then(r => r.ok ? r.blob() : null)
-        .then(b => { if (b) this.blobs[f] = URL.createObjectURL(b); else delete this.blobs[f]; })
-        .catch(() => { delete this.blobs[f]; });
+  // where the recording of a text is: an mp3 path, 'pack:<text>' or nothing
+  source(text) {
+    text = String(text || '').trim();
+    return this.clips[text] || (this.pack && this.pack.has(text) ? 'pack:' + text : null);
+  },
+  // the recording as an object URL (null = could not be loaded)
+  load(src) {
+    if (this.blobs[src]) return Promise.resolve(this.blobs[src]);
+    if (this.loading[src]) return this.loading[src];
+    const get = src.indexOf('pack:') === 0 ? FullText.sound(src.slice(5)) : fetch(src).then(r => r.ok ? r.blob() : null);
+    return this.loading[src] = get.catch(() => null).then(b => {
+      delete this.loading[src];
+      if (!b) return null;
+      this.order.push(src);
+      if (this.order.length > this.KEEP) {        // hundreds of sounds in memory make a phone slow
+        const i = this.order.findIndex(k => !this.audio || this.audio.src !== this.blobs[k]), old = this.order.splice(i, 1)[0];
+        URL.revokeObjectURL(this.blobs[old]); delete this.blobs[old];
+      }
+      return this.blobs[src] = URL.createObjectURL(b);
     });
   },
+  prefetch(texts) { texts.forEach(t => { const src = this.source(t); if (src) this.load(src); }); },
   // iOS lets an <audio> element play later (outside a tap) only if it first played inside a tap.
   // Call this from the tap that starts a session, so the first question can speak by itself.
   unlock() {
@@ -223,33 +242,89 @@ const Speech = {
     if (State.data.settings.autoplay === false || !text) return;
     this.say(text, 1);
   },
-  say(text, rate) {
-    rate = rate || 1;
-    const f = this.clips[String(text || '').trim()];
-    if (f) {
-      if ('speechSynthesis' in window) speechSynthesis.cancel();
-      if (!this.audio) this.audio = new Audio();
-      const a = this.audio, b = this.blobs[f];
-      a.pause();
-      a.src = b && b !== 'pending' ? b : f;
-      a.defaultPlaybackRate = rate; a.playbackRate = rate;
-      a.play().catch(err => { if (err && err.name !== 'AbortError') this.tts(text, rate); });
-      this.prefetch([text]);
-      return;
-    }
-    this.tts(text, rate);
-  },
-  tts(text, rate) {
+  stop() {
+    this.turn++;
     if (this.audio) this.audio.pause();
+    if ('speechSynthesis' in window && (speechSynthesis.speaking || speechSynthesis.pending)) { speechSynthesis.cancel(); this.hushed = Date.now(); }
+  },
+  say(text, rate) {
+    text = String(text || '').trim();
+    if (!text) return;
+    this.stop();
+    rate = rate || 1;
+    const n = this.turn, src = this.source(text);
+    if (!src) return this.tts(text, rate);
+    if (this.blobs[src]) return this.play(this.blobs[src], text, rate);
+    this.unlock();                       // still inside the tap; the real sound follows when it is here
+    const late = setTimeout(() => { if (n === this.turn) { this.turn++; this.tts(text, rate); } }, 5000);
+    this.load(src).then(url => {
+      clearTimeout(late);
+      if (n !== this.turn) return;
+      if (url) this.play(url, text, rate); else this.tts(text, rate);
+    });
+  },
+  play(url, text, rate) {
+    if (!this.audio) this.audio = new Audio();
+    const a = this.audio, n = this.turn;
+    a.src = url;
+    a.defaultPlaybackRate = rate; a.playbackRate = rate;
+    a.play().catch(async err => {
+      if (n !== this.turn || !err || err.name === 'AbortError') return;
+      // a browser that refuses a blob: address gets the file itself, or the sound as a data: address
+      const src = this.source(text);
+      const plain = url.indexOf('blob:') !== 0 || err.name !== 'NotSupportedError' || !src ? null : src.indexOf('pack:') === 0 ? await this.dataURL(src) : src;
+      if (n !== this.turn) return;
+      if (plain) this.play(plain, text, rate); else this.tts(text, rate);
+    });
+  },
+  dataURL(src) {
+    return FullText.sound(src.slice(5)).then(b => b && new Promise(ok => {
+      const r = new FileReader();
+      r.onload = () => ok(r.result); r.onerror = () => ok(null);
+      r.readAsDataURL(b);
+    })).catch(() => null);
+  },
+  /* The phone's own voice. It can stay silent without any error: right after cancel(), when it was paused in the background, or in
+     a long sentence. So: short pieces, a pause after cancel(), one more try, and a message when nothing is heard. */
+  tts(text, rate) {
     if (!('speechSynthesis' in window)) { toast('Энэ хөтөч дуу унших боломжгүй'); return; }
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'en-US';
-    if (this.voice) u.voice = this.voice;
-    u.rate = rate || 1;
-    speechSynthesis.speak(u);
+    const S = speechSynthesis, n = this.turn;
+    if (!this.voice) this.choose();
+    let begun = false;
+    const speak = last => {
+      if (n !== this.turn) return;
+      S.resume();
+      this.utter = speechParts(text).map(t => {
+        const u = new SpeechSynthesisUtterance(t);
+        u.lang = 'en-US'; u.rate = rate || 1;
+        if (this.voice) u.voice = this.voice;
+        u.onstart = u.onend = () => { begun = true; };
+        return u;
+      });
+      this.utter.forEach(u => S.speak(u));
+      setTimeout(() => {
+        if (begun || n !== this.turn || document.hidden) return;
+        S.cancel();
+        if (last) toast('🔇 Дуу гарсангүй. Утасныхаа дуугүй горимыг унтраагаад дахин дараарай', 4000);
+        else setTimeout(() => speak(true), 200);
+      }, 2000);
+    };
+    if (Date.now() - this.hushed < 150) setTimeout(() => speak(false), 150); else speak(false);
   }
 };
+
+// a long sentence in pieces of at most ~180 letters, cut after , ; : or between words
+function speechParts(text) {
+  const out = [];
+  while (text.length > 180) {
+    const head = text.slice(0, 180), stop = Math.max(head.lastIndexOf(', '), head.lastIndexOf('; '), head.lastIndexOf(': '), head.lastIndexOf('. '));
+    let at = stop > 60 ? stop + 1 : head.lastIndexOf(' ');
+    if (at < 1) at = 180;
+    out.push(text.slice(0, at).trim()); text = text.slice(at).trim();
+  }
+  if (text) out.push(text);
+  return out;
+}
 
 function speakBtn(text, label) {
   return h('button.btn-icon.speak', {

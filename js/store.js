@@ -140,7 +140,8 @@ const Content = {
   order: [],        // ids in content order
 
   async load() {
-    const idx = await fetchJSON('data/index.json');
+    const paper = FullText.read();              // starts now, next to the files
+    const idx = await fileIndex();
     const units = await Promise.all(idx.units.filter(u => HIDDEN_TYPES.indexOf(u.type) < 0 && !HIDDEN_READ.test(u.key)).map(u =>
       fetchJSON(u.file).then(data => Object.assign({}, u, { data }), () => null)));
     this.units = units.filter(Boolean);
@@ -148,7 +149,7 @@ const Content = {
     if (HIDDEN_TYPES.indexOf('gali') < 0) this.galiToc = await fetchJSON('data/gali/toc.json').catch(() => null);
     const [sounds, say] = await Promise.all([fetchJSON('data/sounds.json').catch(() => null), fetchJSON('data/say.json').catch(() => ({}))]);
     this.sounds = sounds; this.say = say;
-    await FullText.load();
+    await FullText.join(paper);
   },
 
   add(item) {
@@ -204,8 +205,20 @@ const Content = {
   ofKind(kind) { return this.order.map(id => this.items[id]).filter(it => it.kind === kind); }
 };
 
+/* data/index.json also lists a hash of every data file (scripts/build_index.py). A file is asked for as <file>?v=<hash>, so sw.js can answer
+   from the phone without asking the network. Only the index itself is refreshed at each start (new content = the next start).
+   Before v1.22.0 every start asked the server about ~90 files: 6–9 s on a slow connection. */
+let indexPromise = null;
+function fileIndex() {
+  return indexPromise || (indexPromise = fetch('data/index.json', { cache: 'no-cache' }).then(r => {
+    if (!r.ok) throw new Error('data/index.json ' + r.status);
+    return r.json();
+  }).catch(e => { indexPromise = null; throw e; }));
+}
+
 async function fetchJSON(url) {
-  const r = await fetch(url, { cache: 'no-cache' });
+  const idx = await fileIndex(), v = idx.files && idx.files[url];
+  const r = v ? await fetch(url + '?v=' + v) : await fetch(url, { cache: 'no-cache' });
   if (!r.ok) throw new Error(url + ' ' + r.status);
   return r.json();
 }

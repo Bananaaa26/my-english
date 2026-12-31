@@ -22,6 +22,7 @@ import re
 import sys
 from pathlib import Path
 
+import build_index
 import edge_tts
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -152,3 +153,4 @@ async def main(force: bool):
 
 if __name__ == "__main__":
     asyncio.run(main("--force" in sys.argv))
+    build_index.main()      # new hashes, or phones keep the old files

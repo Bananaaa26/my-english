@@ -85,7 +85,7 @@ const Talks = {
     if (!t || !A) return;
     if (this.onPage()) this.single = this.only;
     const a = this.ensureAudio();
-    if (Speech.audio) Speech.audio.pause();
+    Speech.stop();
     if ('speechSynthesis' in window) speechSynthesis.cancel();
     if (this.cur !== id || !a.src) {
       if (this.cur) this.keepPos(true);

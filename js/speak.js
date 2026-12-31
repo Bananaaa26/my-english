@@ -306,8 +306,7 @@ const Speak = {
     this.tok++;
     if (this.audio) { this.audio.onended = null; this.audio.pause(); }
     if (Talks.audio && !Talks.audio.paused) Talks.audio.pause();
-    if (Speech.audio) Speech.audio.pause();
-    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    Speech.stop();
     this.paintPlay(null);
   },
   play(url, rate, which, auto) {   // auto = not started by a tap on ▶: stay quiet if the browser refuses

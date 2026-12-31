@@ -88,7 +88,10 @@ audio/clips/*.mp3 + audio/clips.json  natural-voice clip per English text (text 
 sources/       full transcripts / book text — in .gitignore, NEVER commit
 ```
 **After changing any app file, bump `CACHE` in `sw.js`** (e.g. `fge-v2`), or phones keep the old version.
-Data files under `data/` are network-first, so new content appears without a cache bump.
+Data files (v1.22.0): `data/index.json` lists a hash of every data file and of `audio/clips.json`; the app asks for `<file>?v=<hash>` and sw.js answers from
+the phone (cache `fge-data`, kept across versions, checked by hash; sounds in `fge-clips`). Only the index is refreshed at a start, so new content shows at the
+next start. **After any hand edit of a data file run `python scripts/build_index.py`**, or phones never see it (make_audio / make_say / make_talks run it at
+their end). Reason: before, every start asked the server about ~90 files = 6–9 s on a slow connection, and every update threw all data and sounds away.
 
 ## Item kinds (registry ids must be globally unique and never change — progress is keyed by id)
 | kind | from | modes (rotate by answer count) |
@@ -256,6 +259,8 @@ Items outside the scope keep their dates. Goal = `settings.goalXp` (default 100,
 XP a day = streak +1. The goal card is the first card on home, title on one line, no explanation text (user's request, v1.15.0); #/rules explains it.
 
 ## Testing
+Hashes are of the LF files that GitHub serves; the working copy may have CRLF, then the local server's files never match and starts look slow (4 s). For speed tests
+serve a copy with LF line endings. Test with a server that delays each request (~400 ms): DevTools throttling does not reach the service worker.
 `python -m http.server 8765` in this folder, open http://127.0.0.1:8765/. Check: no console errors,
 progress survives reload, iPhone viewport (390×844), dark mode.
 
@@ -290,6 +295,12 @@ progress survives reload, iPhone viewport (390×844), dark mode.
 - [x] v1.19.0 (2026-12-30): 📄 shelf = one whole paper (NBER w32417) in 13 parts with logic chains, audience questions and a spoken talk
 - [x] v1.20.0 (2026-12-31): the same paper word for word from a private file (26 parts, 693 sentences + translation), lectures hidden, 📖 last on home
 - [x] v1.21.0 (2026-12-31): the whole paper in the news structure (26 parts × 4 levels, chunks, 19 figures/tables), presentation parts and Galí texts hidden for now
+- [x] v1.22.0 (2026-12-31, the user: the app hangs, some words/sentences stay silent, Lv1 lacks words that Lv2 explains): start from the phone's own copy;
+      `Speech` = recording first (kept ready, at most 60 in memory), phone voice only as a fallback (short pieces, retry, message when silent);
+      Lv1 of a paper part = every word Lv2 underlines (`FullText.addWords`: ids `r-w32417-g-<word>`, one item for all parts and forms, progress counted by
+      words = `allWords` in views.js, the 8 key words stay first in `itemIds`); private sound file `w32417-audio-friends-fun.bin` for the paper's sentences
+      (`scripts/make_pack.py`, IndexedDB store `audio`, never in the repo). The page no longer redraws when the user comes back to the app on the same day,
+      and a new version reloads only at home
 - [ ] Stage 2: earphone-mode episode MP3s (+ mn-MN-YesuiNeural), earphone mode + Media Session, dictation, listening levels L1–L4, Friends Lv4 + 🎙 recording (IndexedDB), 📺 watch mode
 - [x] Lecture section (pulled forward from stage 3): Macro II L1a parts I–II (terms, logic cards, true/false); backup file + auto-recovery
 - [ ] Stage 3: W1–W5, "Миний бичвэрүүд", 4-skill panel + charts, Sunday test, finalize this file
